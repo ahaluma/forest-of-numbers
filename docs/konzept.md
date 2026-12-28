@@ -138,6 +138,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Über den Zehner | In zwei Schritten über die 10 | Zwanzigerfeld | zwei Sprünge am Zahlenstrahl bis 20 | ab 7 Jahren |
 | Im Hunderterfeld | Zur Seite einer mehr, nach unten zehn mehr | Hunderterfeld | Stangen und Würfel | ab 7 Jahren |
 | Plus und Minus bis 100 | Erst die Zehner, dann die Einer | Stangen und Würfel in zwei Farben | zwei Sprünge am Zahlenstrahl bis 100 | ab 7 Jahren |
+| Über den Zehner bis 100 | Zehn Einer werden ein neuer Zehner, am Zehner hält man an | Stangen und Würfel, zehn Würfel eingerahmt | Zahlenstrahl mit Halt am Zehner | ab 7 Jahren |
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
@@ -163,7 +164,7 @@ mit einem Hauptbild.
 | Alter | Orte |
 | --- | --- |
 | ab 6 | Mengen auf einen Blick |
-| ab 7 | Plus und Minus bis 100 mit Übertrag, Muster |
+| ab 7 | Muster |
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Hundertstel |

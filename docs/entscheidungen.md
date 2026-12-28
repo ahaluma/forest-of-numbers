@@ -295,6 +295,16 @@ Repository für sich lesbar ist.
     eine Zeile auf dem Handy, und an der Null liegen die meisten Fehler. Zahlen mit vier Ziffern ohne Null gibt es
     nur mit Bild und ohne Rechnung. Für vierstellige Zahlen sind Zeile und Angebote kleiner geschrieben
     (`ziffern` ab 4 in `app/raetsel.mjs`). → [aufgaben.md](aufgaben.md)
+33. **Ort „Über den Zehner bis 100“** (28.12.2026): Der einundzwanzigste Ort, ab 7 Jahren, nach „Plus und Minus bis
+    100“. Zehn Einer werden ein neuer Zehner: Im Hauptbild stehen die Würfel in einer Säule, und sind es zehn,
+    bekommt die Säule einen Rahmen. Zweites Bild ist ein Ausschnitt des Zahlenstrahls mit Sprüngen, die am Zehner
+    anhalten (37 + 20, + 3, + 2). Minus gibt es nur am Zahlenstrahl: Eine Stange in zehn Würfel zu tauschen
+    (entbündeln) wäre ein eigenes Bild und kommt später. Keine Rechnung dieses Ortes kommt auch in „Plus und Minus
+    bis 100“ vor, ein Test prüft das. → [aufgaben.md](aufgaben.md)
+34. **Jede Runde hat ihre volle Zahl an Aufgaben** (28.12.2026): Ein Durchlauf aller Orte mit je 20 000 Startwerten
+    fand einen Fehler: Beim „ganzen Einmaleins“ hatte die Runde „Anwenden“ in 17 von 20 000 Fällen 9 statt 10
+    Rechnungen. Behoben. Die Tests über alle Orte (`test/regeln.test.mjs`) prüfen jetzt 300 Startwerte statt 30,
+    mit `GRUENDLICH=1` 3000. → [technik.md](technik.md)
 
 ## Noch offen
 

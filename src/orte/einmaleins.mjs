@@ -70,11 +70,11 @@ export function raetselFuer(phase, seed) {
   }
   if (phase === 'anwenden') {
     // Zehn verschiedene Rechnungen: jede Zahl von Reihen mindestens zweimal, höchstens dreimal.
-    const gewaehlt = [];
-    for (const r of alle(z, REIHEN, [3, 4, 6, 7, 8, 9])) {
-      if (gewaehlt.filter((g) => g.r === r.r).length < (gewaehlt.length >= 8 ? 3 : 2)) gewaehlt.push(r);
-      if (gewaehlt.length === 10) break;
-    }
+    // Erst zwei je Zahl von Reihen, dann aus dem Rest zwei weitere. In einem einzigen Durchgang blieben selten nur
+    // neun übrig (gefunden mit GRUENDLICH=1, 17 von 20 000 Startwerten).
+    const liste = alle(z, REIHEN, [3, 4, 6, 7, 8, 9]), gewaehlt = [], wieOft = (n) => gewaehlt.filter((g) => g.r === n).length;
+    for (const r of liste) if (wieOft(r.r) < 2) gewaehlt.push(r);
+    for (const r of liste) if (gewaehlt.length < 10 && !gewaehlt.includes(r) && wieOft(r.r) < 3) gewaehlt.push(r);
     return z.mische(gewaehlt).map((r) => mit(r, { bild: 'feld', offen: false, eingabe: 'tasten' }));
   }
   throw new Error(`Keine Rätsel für die Phase ${phase}`);
