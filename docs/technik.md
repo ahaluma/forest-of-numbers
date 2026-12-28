@@ -9,12 +9,14 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | --- | --- |
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
+| `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
-| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand |
+| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand, Anpassen |
+| `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
@@ -38,19 +40,35 @@ oder zu viel ist. Damit spielt die Oberfläche die Antwort im Bild aus.
 Ein neuer Ort bekommt:
 
 1. eine Datei unter `src/orte/` mit `beispiel()`, `raetselFuer(phase, seed)`, `loesung(raetsel)`, `pruefe(raetsel,
-   antwort)` und `zeile(raetsel)`,
+   antwort)`, `zeile(raetsel)`, `schluessel(raetsel)` und `ausSchluessel(text)`,
 2. eine Datei unter `app/orte/`, die `ort = { id, logik, ziffern, zeigeSpielen, bild, knopf }` liefert: `bild(raetsel)`
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen,
-3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `braucht`: welcher Ort wie weit gewachsen sein muss) und in
+3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
 4. seine Dateien in `DATEIEN` in `sw.js`,
 5. seinen Abschnitt in [aufgaben.md](aufgaben.md).
 
 ## Speicher
 
-`localStorage`, je Ort ein Schlüssel (`forest-of-numbers-zehn`, `forest-of-numbers-stellen`, `forest-of-numbers-mal`): `{ "gewachsen": 0 bis 4 }`,
-die Zahl der geschafften Phasen. Ein
-nicht lesbarer Wert fängt bei 0 an. Ohne `localStorage` spielt das Spiel und merkt sich nichts.
+`localStorage`, ein Schlüssel für alles: `forest-of-numbers-profile`. Der Wert ist die Ablage aus `src/profile.mjs`:
+
+```json
+{ "aktiv": 1, "profile": [ { "id": 1, "name": "Mira", "alter": 7, "farbe": "#f28b6f",
+    "staende": { "zehn": { "gewachsen": 3, "zurueck": false, "schwer": { "a+_|7": 2 } } },
+    "verlauf": [ { "tag": 20815, "ort": "zehn", "phase": "anwenden", "ohne": 7, "mit": 2, "falsch": 1 } ] } ] }
+```
+
+- `gewachsen`: Zahl der geschafften Phasen (0 bis 4). `zurueck`: Das letzte Anwenden war nicht bestanden.
+- `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
+  (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).
+- `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970.
+
+Beim Lesen wird alles geprüft: Ein kaputter Wert fängt leer an, ein kaputtes Profil fällt heraus. Ohne
+`localStorage` spielt das Spiel und merkt sich nichts. Das Spiel bittet den Browser um dauerhaften Speicher
+(`navigator.storage.persist()`).
+
+Bis Entscheidung 8 hatte jeder Ort einen eigenen Schlüssel (`forest-of-numbers-zehn` und so weiter). Das erste Kind,
+das angelegt wird, bekommt diesen Stand, danach werden die alten Schlüssel gelöscht.
 
 ## Entwickeln
 

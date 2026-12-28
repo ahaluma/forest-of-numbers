@@ -117,6 +117,45 @@ Repository für sich lesbar ist.
    - **Ein Test prüft das** (`test/doku.test.mjs`): Jeder Ort aus `src/welt.mjs` hat seinen Abschnitt mit allen
      Überschriften.
 
+8. **Jedes Kind hat ein Profil mit Name und Alter. Mehrere Kinder spielen an einem Gerät.**
+   → [technik.md](technik.md), [konzept.md](konzept.md)
+   - **Ein Profil** ist ein Wesen in einer von sechs Farben, ein Name (höchstens 12 Zeichen, jede Schrift) und ein
+     Alter von 6 bis 12. Höchstens acht Kinder je Gerät. Das Wesen in dieser Farbe begleitet das Kind durch alle Orte.
+   - **Der Name ist die eine Stelle mit Buchstaben** in der Ansicht des Kindes. Er ist kein Text des Spiels, das Kind
+     tippt ihn selbst. Alles andere bleibt ohne Wörter: Farben und Alter wählt man durch Tippen.
+   - **Wer spielt?** Gibt es ein Kind, öffnet sich gleich seine Welt. Gibt es mehrere, fragt das Spiel zuerst. Der
+     Knopf mit dem Wesen oben in der Welt wechselt das Kind.
+   - **Entfernen in zwei Schritten:** erst der Eimer, dann das Kind, dann noch einmal der rote Eimer. So löscht
+     niemand aus Versehen.
+   - **Start nach Alter, ohne Test:** Jeder Ort hat ein Alter, zu dem er passt. Was zum Alter des Kindes passt oder
+     früher liegt, ist von Anfang an offen. Das Spiel lockt an den Ort, der zum Alter passt. Für jüngere Kinder
+     öffnen sich spätere Orte weiter über die Wege.
+   - **Die Welt ist eine Karte zum Schieben.** Die Orte liegen abwechselnd links und rechts an einem Weg. Die Karte
+     ist so lang wie nötig und fasst beliebig viele Orte.
+   - **Alter Stand:** Wer vor den Profilen gespielt hat, findet seinen Stand beim ersten Kind wieder, das angelegt
+     wird.
+
+9. **Das Spiel speichert die Spieldaten jedes Kindes auf dem Gerät und passt sich damit an.**
+   → [technik.md](technik.md), [aufgaben.md](aufgaben.md)
+   - **Was gespeichert wird:** je Ort, wie weit der Baum gewachsen ist, welche Rechnungen dem Kind schwerfallen, und
+     ob das letzte Anwenden nicht bestanden war. Dazu ein Verlauf der letzten 200 Runden: Tag, Ort, Phase und wie
+     viele Antworten ohne Hilfe, mit Hilfe und falsch waren. Nichts verlässt das Gerät.
+   - **Anpassung 1: Was schwerfällt, kommt wieder.** Eine Rechnung, die im Anwenden nicht ohne Hilfe gelöst wurde,
+     gilt als schwer. In jeder neuen Runde Anwenden ersetzen bis zu drei schwere Rechnungen andere. Dreimal ohne
+     Hilfe gelöst, und sie gilt nicht mehr als schwer.
+   - **Anpassung 2: Zurück zum Bild.** Nach einem nicht bestandenen Anwenden führt der nächste Schritt zuerst noch
+     einmal durch Verbinden, also zurück zum Bild. Danach kommt wieder Anwenden. Der Baum schrumpft dabei nicht.
+   - **Anpassung 3: Start nach Alter** (Entscheidung 8).
+   - **Später:** Nachprüfung nach 30 Tagen und eine Ansicht für Eltern nutzen denselben Verlauf.
+
+10. **Das ganze Spiel wird gebaut, ohne auf die Prüfung mit Kindern zu warten.** Reihenfolge: Profile und Karte
+    (8, 9), dann die Orte für 6 bis 8 Jahre, für 8 bis 10 Jahre, für 11 und 12 Jahre, dann Begleiter, Lichtung, Ton
+    und Einstellungen je Land. Die Liste der Orte steht in [konzept.md](konzept.md). Das Risiko ist bekannt: Zeigt
+    sich mit Kindern, dass die Art zu spielen nicht trägt, muss mehr umgebaut werden.
+    - **Offline auf Android und iOS:** Das Spiel läuft im Browser und über „Zum Startbildschirm“ als App, ohne Netz.
+      Auf dem iPhone und iPad sollte es zum Startbildschirm hinzugefügt werden: Safari kann die Daten einer Seite
+      löschen, die länger nicht besucht wurde. Für eine Seite auf dem Startbildschirm gilt das nicht.
+
 ## Noch offen
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).

@@ -44,8 +44,18 @@ beliebig oft wiederholen, mit neuen Rechnungen.
 **Belohnung:** Der Ort ist ein Baum. Nach jeder geschafften Phase wächst er, nach bestandenem Anwenden trägt er
 Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
 
-**Wege:** Ein Ort öffnet sich, wenn am Ort davor die Phasen Spielen, Entdecken und Verbinden geschafft sind. Das
-Anwenden muss dafür nicht bestanden sein.
+**Wege und Alter:** Jeder Ort hat ein Alter, zu dem er passt. Was zum Alter des Kindes passt oder früher liegt, ist
+von Anfang an offen. Spätere Orte öffnen sich, wenn am Ort davor die Phasen Spielen, Entdecken und Verbinden
+geschafft sind. Das Anwenden muss dafür nicht bestanden sein.
+
+**So passt sich das Spiel an das Kind an:**
+
+- **Was schwerfällt, kommt wieder.** Eine Rechnung, die das Kind im Anwenden nicht ohne Hilfe gelöst hat, merkt sich
+  das Spiel. In der nächsten Runde Anwenden kommen bis zu drei solche Rechnungen wieder. Löst das Kind eine dreimal
+  ohne Hilfe, gilt sie nicht mehr als schwer.
+- **Zurück zum Bild.** Ist ein Anwenden nicht bestanden, führt der nächste Schritt zuerst noch einmal durch
+  Verbinden, also zu den Rätseln mit Bild. Danach kommt wieder Anwenden.
+- **Start nach Alter.** Das Spiel lockt an den Ort, der zum Alter passt. Es gibt keinen Test am Anfang.
 
 ---
 
@@ -56,11 +66,11 @@ Anwenden muss dafür nicht bestanden sein.
 Zwei Teile machen zusammen die 10 voll. Wer einen Teil kennt, weiß den anderen: Zu 7 gehört 3. Das ist die
 Grundlage für das Rechnen über den Zehner (8 + 5 = 8 + 2 + 3).
 
-Alter: etwa 6 bis 7 Jahre.
+Alter: ab 6 Jahren.
 
 ### Was es vorher können muss
 
-Bis 10 zählen und die Ziffern 0 bis 9 lesen. Der Ort ist von Anfang an offen.
+Bis 10 zählen und die Ziffern 0 bis 9 lesen. Der Ort ist für jedes Kind von Anfang an offen.
 
 ### Die Bilder
 
@@ -108,11 +118,12 @@ Zerlegen anderer Zahlen (zum Beispiel der 8), Ergänzen zum nächsten Zehner (27
 Zehn Einzelne sind ein Zehner. Eine Zahl bis 99 besteht aus Zehnern und Einern, und die linke Ziffer zählt die
 Zehner: 34 sind 3 Zehner und 4 Einer, also 30 + 4.
 
-Alter: etwa 6 bis 8 Jahre.
+Alter: ab 7 Jahren.
 
 ### Was es vorher können muss
 
-Die volle 10 kennen. Der Ort öffnet sich nach drei Phasen bei „Ergänzen zur 10“.
+Die volle 10 kennen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Ergänzen zur 10“.
 
 ### Die Bilder
 
@@ -163,12 +174,12 @@ Zehnern (34 + 10).
 Gleiche Reihen kann man malnehmen. 3 Reihen mit je 4 sind 4 + 4 + 4, und dafür schreibt man kurz 3 × 4. Das Kind
 soll das Malzeichen als „so viele gleiche Reihen“ verstehen, bevor es Ergebnisse auswendig lernt.
 
-Alter: etwa 7 bis 9 Jahre.
+Alter: ab 8 Jahren.
 
 ### Was es vorher können muss
 
-Zweistellige Zahlen lesen, weil die Ergebnisse bis 50 gehen. Der Ort öffnet sich nach drei Phasen bei „Zehner und
-Einer“.
+Zweistellige Zahlen lesen, weil die Ergebnisse bis 50 gehen. Für Kinder ab 8 Jahren ist der Ort von Anfang
+an offen, für jüngere öffnet er sich nach drei Phasen bei „Zehner und Einer“.
 
 ### Die Bilder
 
