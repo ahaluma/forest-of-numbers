@@ -192,7 +192,7 @@ svg .versteckt { visibility: hidden; }
 .ziel { fill: none; stroke-width: 3; transform-box: fill-box; transform-origin: center; }
 .ziel.gut { stroke: var(--gruen); }
 .ziel.schlecht { stroke: var(--rot); stroke-dasharray: 4 3; }
-.vorzeichen { stroke: #1f2a24; stroke-width: 3; stroke-linecap: round; }
+.vorzeichen { stroke: #1f2a24; stroke-width: 4; stroke-linecap: round; }
 .zaehler.rechnung { gap: 14px; }
 .zaehler.rechnung span { color: #5b645f; }
 .regler { display: flex; justify-content: center; gap: 10px; }
@@ -218,6 +218,9 @@ svg .versteckt { visibility: hidden; }
 .vgl.schlecht { fill: var(--rot); }
 .neben.farbe-a { border-color: var(--blau); border-width: 3px; }
 .neben.farbe-b { border-color: var(--gelb); border-width: 3px; }
+/* Plus und Minus haben die Farbe der Punkte, die der Knopf ändert (Entscheidung 23) */
+.neben.farbe-a .vorzeichen-bild { stroke: var(--blau); }
+.neben.farbe-b .vorzeichen-bild { stroke: var(--gelb); }
 .wahl button { font-weight: 700; }
 
 /* Fortschritt sichtbar machen (Entscheidung 14) */

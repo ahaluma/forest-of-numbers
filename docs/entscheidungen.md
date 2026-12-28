@@ -232,6 +232,10 @@ Repository für sich lesbar ist.
     fehlender Ecke, zweites Bild der Umriss mit Seitenlängen. Das Zeichen ▢ steht für „wie viele Quadrate?“.
     Angewendet werden Fläche und fehlende Seite (8 × ☐ = 48). Der Umfang bekommt einen eigenen Ort, damit dieser
     bei einer Idee bleibt. Die Suche nach neuen Rechtecken endet nach 500 Versuchen sicher. → [aufgaben.md](aufgaben.md)
+23. **Plus und Minus dick und in der Farbe der Punkte** (28.12.2026): Der Auftraggeber fand die Zeichen auf den
+    Knöpfen am Handy zu dünn. Plus und Minus sind jetzt auf allen Knöpfen dicker gezeichnet. Wo ein Knopfpaar
+    Punkte einer Farbe ändert (blau oder gelb, bei „Vergleichen“ und „Über den Zehner“), hat das Zeichen dieselbe
+    Farbe wie die Punkte und der Rand des Knopfes.
 
 ## Noch offen
 

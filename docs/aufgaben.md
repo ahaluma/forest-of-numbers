@@ -23,6 +23,9 @@ nur Bilder, Zahlen und Zeichen.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 
+**Knöpfe mit Plus und Minus** haben dicke Zeichen. Ändert ein Knopf Punkte einer Farbe, hat sein Zeichen diese
+Farbe.
+
 **Zahlen stehen oben.** Was beim Tippen mitzählt, steht über dem Bild und über den Knöpfen, damit der Finger es
 nicht verdeckt.
 
