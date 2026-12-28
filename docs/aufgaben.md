@@ -1,0 +1,214 @@
+# Aufgabenarten
+
+Hier steht jede Aufgabenart des Spiels in einfachen Worten: was das Kind lernen soll, wie die Aufgabe aussieht und
+abläuft, welche Stufen es gibt und wann sie geschafft ist. Das Dokument ist für Eltern, Lehrkräfte und alle, die am
+Spiel mitarbeiten. Es beschreibt, was gebaut ist, nicht was geplant ist.
+
+**Regel (Entscheidung 7):** Jede neue oder geänderte Aufgabenart wird im selben Schritt hier beschrieben, mit
+denselben Überschriften wie unten. Ein Test prüft, dass kein Ort fehlt.
+
+## Was für alle Aufgabenarten gilt
+
+Eine Aufgabenart heißt im Spiel **Ort**. Ein Ort lehrt genau eine mathematische Idee. Das Kind sieht keine Wörter,
+nur Bilder, Zahlen und Zeichen.
+
+**Jeder Ort hat vier Phasen, immer in dieser Reihenfolge:**
+
+| Phase | Was passiert | Zählt richtig und falsch? |
+| --- | --- | --- |
+| 1. Spielen | Das Kind probiert das Bild frei aus. Es gibt keine Frage. | nein |
+| 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
+| 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
+| 4. Anwenden | Zehn Rechnungen ohne Bild. | ja |
+
+**Die Stufen der Schwierigkeit** sind bei jedem Ort gleich gebaut. Von Stufe zu Stufe fällt eine Stütze weg:
+
+1. Bild sichtbar, das Kind wählt eines von drei Bildern.
+2. Bild sichtbar, dazu die Rechnung, das Kind wählt eine von drei Zahlen.
+3. Nur die Rechnung, das Kind tippt die Zahl selbst. Das Bild ist zugedeckt.
+
+Dazu wachsen innerhalb einer Phase die Zahlen von klein nach groß. Welche Zahlen das sind, steht bei jedem Ort.
+
+**Hilfen:**
+
+- **Das Auge.** Ist das Bild zugedeckt, öffnet der Knopf mit dem Auge es. Das zählt als Hilfe.
+- **Die falsche Antwort im Bild.** Es gibt kein Kreuz. Das Bild zeigt, was die Antwort bewirkt: was fehlt, was zu
+  viel ist. Danach darf das Kind noch einmal.
+- **Die Hand.** Nach zwei falschen Versuchen zeigt die Hand die Lösung, und das Bild spielt sie aus.
+
+**Wann ein Ort geschafft ist:** In Anwenden wird jede der zehn Rechnungen gewertet: ohne Hilfe richtig (erster
+Versuch, Auge nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die
+Lösung gezeigt). Bestanden ist mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden
+beliebig oft wiederholen, mit neuen Rechnungen.
+
+**Belohnung:** Der Ort ist ein Baum. Nach jeder geschafften Phase wächst er, nach bestandenem Anwenden trägt er
+Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
+
+**Wege:** Ein Ort öffnet sich, wenn am Ort davor die Phasen Spielen, Entdecken und Verbinden geschafft sind. Das
+Anwenden muss dafür nicht bestanden sein.
+
+---
+
+## Ergänzen zur 10 (`zehn`)
+
+### Was das Kind lernen soll
+
+Zwei Teile machen zusammen die 10 voll. Wer einen Teil kennt, weiß den anderen: Zu 7 gehört 3. Das ist die
+Grundlage für das Rechnen über den Zehner (8 + 5 = 8 + 2 + 3).
+
+Alter: etwa 6 bis 7 Jahre.
+
+### Was es vorher können muss
+
+Bis 10 zählen und die Ziffern 0 bis 9 lesen. Der Ort ist von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: das Zehnerfeld.** Zwei Reihen mit je fünf Plätzen. Blaue Punkte sind schon da, leere Plätze fehlen.
+- **Zweites Bild: die Brücke.** Zehn Bretter über Wasser, einige fehlen. Ein Wesen will hinüber.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein leeres Zehnerfeld, zwei Zahlen zählen mit: belegt und frei | Punkte hinein- und heraustippen. Nach zwei vollen Feldern geht es weiter. | 6 belegt, 4 frei |
+| Entdecken | ein Zehnerfeld mit Punkten | aus drei Bündeln Punkte das wählen, das die 10 voll macht | 7 Punkte liegen, zur Wahl stehen 2, 3 und 4 Punkte |
+| Verbinden 1 und 2 | die Brücke mit Lücke | aus drei Bündeln Bretter das passende wählen | 6 Bretter da, 4 fehlen |
+| Verbinden 3 und 4 | Bild und Rechnung | eine von drei Zahlen wählen | 7 + ☐ = 10 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 + ☐ = 10, ☐ + 8 = 10 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3 + ☐ = 10, ☐ + 6 = 10, 10 − 7 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken fehlen erst wenige (2, 3 oder 4 fehlen), dann viele (5 bis 9 fehlen). Das Beispiel der
+  Hand ist das leichteste: Es fehlt 1.
+- **Stützen:** Bündel wählen, dann Zahl wählen, dann Zahl tippen (siehe oben).
+- **Form der Rechnung:** erst 7 + ☐ = 10, dann ☐ + 7 = 10, in Anwenden auch 10 − 7 = ☐.
+- **Anwenden:** Jede Zahl von 1 bis 9 kommt einmal vor, eine davon ein zweites Mal in anderer Form. Alle drei Formen
+  kommen vor.
+
+### Typische Fehler und was das Bild zeigt
+
+Die falschen Angebote liegen immer nah an der richtigen Zahl (eins oder zwei daneben). So muss das Kind zählen,
+Raten reicht nicht.
+
+- **Zu wenig:** Plätze bleiben leer und wackeln rot. An der Brücke fällt das Wesen ins Wasser.
+- **Zu viel:** Die überzähligen Punkte oder Bretter passen nicht hinein und fallen herunter.
+
+### Noch nicht enthalten
+
+Zerlegen anderer Zahlen (zum Beispiel der 8), Ergänzen zum nächsten Zehner (27 + ☐ = 30), Ziehen statt Tippen.
+
+---
+
+## Zehner und Einer (`stellen`)
+
+### Was das Kind lernen soll
+
+Zehn Einzelne sind ein Zehner. Eine Zahl bis 99 besteht aus Zehnern und Einern, und die linke Ziffer zählt die
+Zehner: 34 sind 3 Zehner und 4 Einer, also 30 + 4.
+
+Alter: etwa 6 bis 8 Jahre.
+
+### Was es vorher können muss
+
+Die volle 10 kennen. Der Ort öffnet sich nach drei Phasen bei „Ergänzen zur 10“.
+
+### Die Bilder
+
+- **Hauptbild: Würfel und Stangen.** Einzelne Würfel sind Einer. Zehn Würfel rasten zu einer Stange ein, das ist ein
+  Zehner.
+- **Zweites Bild: Zehnerfelder.** Ein volles Zehnerfeld ist ein Zehner. Das Kind kennt das Feld vom ersten Ort.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Würfel, drei Zahlen zählen mit: Stangen, lose Würfel, die ganze Zahl | mit + und − Würfel legen und wegnehmen. Der zehnte rastet zur Stange ein, mit − bricht eine Stange wieder auf. Nach zwei Stangen geht es weiter. | 1 Stange, 4 Würfel, 14 |
+| Entdecken | lose Würfel in Zehnerreihen | aus drei Bildern mit Stangen und Würfeln das wählen, das gleich viel zeigt. Danach rasten die Reihen ein. | 15 lose Würfel, zur Wahl stehen 15, 16 und 51 |
+| Verbinden 1 und 2 | Zehnerfelder | dasselbe: das passende Bild aus Stangen und Würfeln wählen | ein volles Feld und 2 Punkte sind 12 |
+| Verbinden 3 und 4 | Stangen und Würfel mit Rechnung | eine von drei Zahlen wählen | 20 + 9 = ☐, zur Wahl stehen 29, 19 und 92 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 40 + 9 = ☐, 70 + ☐ = 79 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 60 + 2 = ☐, 70 + ☐ = 78, ☐ + 8 = 68 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst 11 bis 19 (eine Stange), dann 21 bis 39 (zwei oder drei Stangen). In Verbinden bis
+  59, am Ende bis 99. In Anwenden 11 bis 99. Glatte Zehner (20, 30) kommen nicht vor, weil dort kein Einer zu sehen
+  ist.
+- **Stützen:** Bild wählen, dann Zahl wählen, dann Zahl tippen.
+- **Form der Rechnung:** erst 30 + 4 = ☐ (zusammensetzen), dann 30 + ☐ = 34 und ☐ + 4 = 34 (zerlegen).
+- **Anwenden:** zehn verschiedene Zahlen, jede Zehnerzahl höchstens zweimal, alle drei Formen kommen vor.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist der **Zahlendreher**: 92 statt 29. Er steht immer unter den falschen Angeboten, wenn es ihn
+gibt. Die anderen falschen Angebote sind Nachbarn: ein Würfel oder eine Stange mehr oder weniger.
+
+- **Zu wenig:** Die Stangen oder Würfel, die der Antwort fehlen, werden leer und rot gestrichelt.
+- **Zu viel:** Überzählige Stangen oder Würfel liegen rot daneben und fallen herunter. Beim Zahlendreher 41 statt 14
+  sieht das Kind beides zugleich: drei Stangen zu viel, drei Würfel fehlen.
+
+### Noch nicht enthalten
+
+Glatte Zehner und die Null als Platzhalter (30, 105), Zahlen über 99, Vergleichen (größer, kleiner), Rechnen mit
+Zehnern (34 + 10).
+
+---
+
+## Malnehmen als Reihen (`mal`)
+
+### Was das Kind lernen soll
+
+Gleiche Reihen kann man malnehmen. 3 Reihen mit je 4 sind 4 + 4 + 4, und dafür schreibt man kurz 3 × 4. Das Kind
+soll das Malzeichen als „so viele gleiche Reihen“ verstehen, bevor es Ergebnisse auswendig lernt.
+
+Alter: etwa 7 bis 9 Jahre.
+
+### Was es vorher können muss
+
+Zweistellige Zahlen lesen, weil die Ergebnisse bis 50 gehen. Der Ort öffnet sich nach drei Phasen bei „Zehner und
+Einer“.
+
+### Die Bilder
+
+- **Hauptbild: das Punktefeld.** Gleiche Reihen aus Punkten untereinander, jede Reihe mit einem Band hinterlegt. In
+  3 × 4 zählt die erste Zahl die Reihen, die zweite die Punkte je Reihe.
+- **Zweites Bild: der Zahlenstrahl.** Gleiche Sprünge hintereinander, von 0 bis höchstens 25. 4 × 5 sind vier
+  Sprünge der Weite 5.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Punktefeld, die Rechnung zählt mit | mit vier Knöpfen bauen: eine Reihe dazu oder weg, ein Punkt je Reihe dazu oder weg. Bis 5 Reihen mit je 10. Nach fünf verschiedenen Feldern geht es weiter. | 3 × 4 = 12 |
+| Entdecken | ein Punktefeld und die Plusrechnung | eine von drei Zahlen wählen. Das Malzeichen kommt noch nicht vor. | 4 + 4 + 4 = ☐ |
+| Verbinden 1 und 2 | dasselbe Punktefeld, jetzt mit dem Malzeichen | eine von drei Zahlen wählen | 2 × 3 = ☐, zur Wahl stehen 6, 5 und 9 |
+| Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 4 × 5 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2 × 4 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3 × 10 = ☐, 4 × 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst zwei Reihen, dann drei, dann vier, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5
+  Reihen mit je 2 bis 5 (Ergebnis höchstens 25). In Anwenden 2 bis 5 Reihen mit je 2, 3, 4, 5 oder 10 (Ergebnis
+  höchstens 50). Die 10 kennt das Kind vom Zehner.
+- **Stützen:** Bild mit Plusrechnung, dann Bild mit Malrechnung, dann die Malrechnung allein.
+- **Schreibweise:** erst die lange Form 4 + 4 + 4, dann die kurze Form 3 × 4.
+- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen höchstens dreimal, die 10 je Reihe höchstens
+  zweimal.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **das Malzeichen als Plus zu lesen**: 7 statt 12 bei 3 × 4. Diese Zahl steht immer unter
+den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
+
+- **Zu wenig:** Die letzten Punkte des Feldes werden leer und rot gestrichelt, so viele, wie der Antwort fehlen.
+- **Zu viel:** Die überzähligen Punkte liegen als weitere Reihe darunter und fallen herunter.
+- **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Das Kind sieht, dass die Sprünge woanders
+  landen.
+
+### Noch nicht enthalten
+
+Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Teilen, Reihen mit 6 bis 9,
+Malnehmen mit 0 und 1.

@@ -110,6 +110,13 @@ Repository für sich lesbar ist.
    - **primary-math bleibt, wie es ist.** Dort wird nichts mehr geändert, auch das Spielzeug unter `wald.html` bleibt
      stehen. Entwickelt wird nur noch hier.
 
+7. **Jede Aufgabenart wird in einfachen Worten beschrieben, in [aufgaben.md](aufgaben.md).** Für jeden Ort steht
+   dort: was das Kind lernen soll, was es vorher können muss, die Bilder, der Ablauf in den vier Phasen mit
+   Beispielen, die Schwierigkeitsstufen, typische Fehler und was das Bild dazu zeigt, und was noch fehlt. Kein Code.
+   - **Regel für die Zukunft:** Ein neuer oder geänderter Ort wird im selben Commit dort nachgetragen.
+   - **Ein Test prüft das** (`test/doku.test.mjs`): Jeder Ort aus `src/welt.mjs` hat seinen Abschnitt mit allen
+     Überschriften.
+
 ## Noch offen
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).

@@ -43,7 +43,8 @@ Ein neuer Ort bekommt:
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen,
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
-4. seine Dateien in `DATEIEN` in `sw.js`.
+4. seine Dateien in `DATEIEN` in `sw.js`,
+5. seinen Abschnitt in [aufgaben.md](aufgaben.md).
 
 ## Speicher
 

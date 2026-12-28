@@ -6,6 +6,9 @@
 - Das Konzept in `docs/konzept.md` gilt: Verstehen zuerst, jede Idee in vier Phasen, das Bild spielt die Antwort aus.
 - Jede Entscheidung sofort dokumentieren: `docs/entscheidungen.md` (mit Datum), dazu `docs/konzept.md` oder
   `docs/technik.md` und bei Bedarf das README. Code, Tests und Dokumentation im selben Commit ändern.
+- Jede Aufgabenart (jeder Ort) steht in `docs/aufgaben.md`, in einfachen Worten und mit denselben Überschriften: was
+  das Kind lernen soll, was es vorher können muss, die Bilder, der Ablauf, die Schwierigkeitsstufen, typische Fehler,
+  was noch fehlt. Neue oder geänderte Orte im selben Commit dort nachtragen. `test/doku.test.mjs` prüft das.
 - Keine Abhängigkeiten, kein Bauschritt, kein Server, kein Konto. Alles läuft auf dem Gerät.
 - Jede Datei unter `app/` und `src/` gehört in `DATEIEN` in `sw.js`. Ändert sich eine, `SPEICHER` hochzählen.
 - Tests: `npm test` (Node.js 20 oder neuer).

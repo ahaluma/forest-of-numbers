@@ -49,6 +49,7 @@ npm start   # Spiel lokal unter http://localhost:8080
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |
 | `docs/konzept.md` | das Konzept in Kurzfassung |
+| `docs/aufgaben.md` | jede Aufgabenart in einfachen Worten: Ziel, Ablauf, Stufen |
 | `docs/entscheidungen.md` | alle Entscheidungen mit Datum |
 | `docs/technik.md` | Aufbau, Speicher, Entwickeln |
 
