@@ -85,9 +85,9 @@ test('Ausspielen: Das Bild zeigt, wie viele Punkte der Antwort fehlen oder zu vi
   assert.equal(pruefe(r, 'x').richtig, false);
 });
 
-test('Die Welt: Der Weg zu „Malnehmen als Reihen“ öffnet sich nach drei Phasen bei „Zehner und Einer“', () => {
+test('Die Welt: Der Weg zu „Malnehmen als Reihen“ öffnet sich nach drei Phasen bei „Über den Zehner“', () => {
   assert(ORTE.findIndex((o) => o.id === 'stellen') < ORTE.findIndex((o) => o.id === 'mal'));
   assert.equal(offen('mal', { zehn: { gewachsen: 4 } }), false);
-  assert.equal(offen('mal', { stellen: { gewachsen: 2 } }), false);
-  assert.equal(offen('mal', { stellen: { gewachsen: 3 } }), true);
+  assert.equal(offen('mal', { zwanzig: { gewachsen: 2 } }), false);
+  assert.equal(offen('mal', { zwanzig: { gewachsen: 3 } }), true);
 });

@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Zehner und Einer“ (Entscheidung 4): seine Bilder und sein freies Spiel.
 // Bild 1 sind Würfel, von denen je zehn zu einer Stange einrasten. Bild 2 sind Zehnerfelder: Ein volles Feld ist ein
 // Zehner. Was ein Rätsel ist, steht in src/orte/stellen.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/stellen.mjs';
 
 const { BUENDEL, HOECHSTENS, BUENDELN_FUER_WEITER, teile, lege } = logik;
@@ -82,6 +82,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let n = 0, gebuendelt = 0, getippt = false;
   const lage = LAGE.stangen, w = wesen(160, 34), bild = svg('g');
   const zahlZ = el('b', {}, '0'), zahlE = el('b', {}, '0'), zahl = el('b', { class: 'gesamt' }, '0');
+  const ziel = ziele(BUENDELN_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const plus = el('button', { class: 'neben puls', 'aria-label': '+', onclick: () => tipp(1) }, ZEICHEN.plus());
   const minus = el('button', { class: 'neben', 'aria-label': '−', onclick: () => tipp(-1) }, ZEICHEN.minus());
@@ -103,13 +104,14 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     if (erg.gebuendelt) {
       gebuendelt += 1;
       bewege(w, 'hopp');
+      ziel.setze(gebuendelt);
       if (gebuendelt >= BUENDELN_FUER_WEITER) weiter.classList.replace('versteckt', 'puls');
     }
     plus.disabled = n >= HOECHSTENS; minus.disabled = n <= 0;
   }
   minus.disabled = true;
   zeige(
-    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), null, leer()),
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'zaehler' }, el('span', { class: 'zehnerzahl' }, el('i'), zahlZ), el('span', { class: 'einerzahl' }, el('i'), zahlE), zahl),
     el('div', { class: 'weiter' }, minus, plus, weiter));

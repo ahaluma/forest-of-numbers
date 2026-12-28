@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Plus und Minus bis 10“ (Entscheidung 11): seine Bilder und sein freies Spiel.
 // Bild 1 ist das Zehnerfeld: Bei Plus kommen gelbe Punkte zu den blauen, bei Minus sind Punkte durchgestrichen.
 // Bild 2 ist der Zahlenstrahl von 0 bis 10: Plus ist ein Sprung nach vorn, Minus ein Sprung zurück.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/plus.mjs';
 
 const { MAX, SCHRITTE_FUER_WEITER, schritt, loesung } = logik;
@@ -66,6 +66,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let n = 0, getippt = false, schritte = 0, zurueckGegangen = false;
   const y0 = 46, y = 190, punkte = svg('g'), wo = svg('g'), w = wesen(MITTE, 22);
   const teile = [0, 1, 2, 3, 4].map((i) => el(i % 2 ? 'span' : 'b', {}, ''));
+  const ziel = ziele(SCHRITTE_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const plus = el('button', { class: 'neben puls', 'aria-label': '+', onclick: () => tipp(1) }, ZEICHEN.plus());
   const minus = el('button', { class: 'neben', 'aria-label': '−', disabled: true, onclick: () => tipp(-1) }, ZEICHEN.minus());
@@ -82,11 +83,12 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     n = erg.n; schritte += 1; zurueckGegangen ||= richtung < 0;
     male(erg.rechnung);
     if (n === MAX || n === 0) bewege(w, 'hopp');
+    ziel.setze(Math.min(schritte, SCHRITTE_FUER_WEITER - (zurueckGegangen ? 0 : 1)));
     if (schritte >= SCHRITTE_FUER_WEITER && zurueckGegangen) weiter.classList.replace('versteckt', 'puls');
   }
   male();
   zeige(
-    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), null, leer()),
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: '40 0 240 230' }, rahmen(y0), punkte, strahl(y), wo, w)),
     el('div', { class: 'zaehler rechnung' }, teile),
     el('div', { class: 'weiter' }, minus, plus, weiter));

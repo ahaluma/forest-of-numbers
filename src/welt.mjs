@@ -11,9 +11,13 @@ export const ORTE = [
   // Plus und Minus bauen auf dem Zehnerfeld auf, Verdoppeln auf dem Plus.
   { id: 'plus', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
   { id: 'doppelt', ab: 6, braucht: { ort: 'plus', gewachsen: 3 } },
+  // Vergleichen braucht nur das Zählen. Es steht hier, weil die Zeichen < und > nach + und − kommen.
+  { id: 'vergleich', ab: 6, braucht: { ort: 'doppelt', gewachsen: 3 } },
   { id: 'stellen', ab: 7, braucht: { ort: 'zehn', gewachsen: 3 } },
+  // Über den Zehner rechnet, wer die 10 ergänzen kann und Zahlen bis 20 als Zehner und Einer liest.
+  { id: 'zwanzig', ab: 7, braucht: { ort: 'stellen', gewachsen: 3 } },
   // „Malnehmen als Reihen“ hat Ergebnisse bis 50. Dafür braucht das Kind die zweistelligen Zahlen.
-  { id: 'mal', ab: 8, braucht: { ort: 'stellen', gewachsen: 3 } },
+  { id: 'mal', ab: 8, braucht: { ort: 'zwanzig', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.

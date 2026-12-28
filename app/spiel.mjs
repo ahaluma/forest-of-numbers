@@ -4,20 +4,22 @@
 // Die Welt zeigt jeden Ort als Baum. Ein Ort führt durch vier Phasen: freies Spiel (app/orte/…), dann Rätsel
 // (app/raetsel.mjs). Was ein Rätsel ist und was richtig ist, entscheidet die Logik unter src/.
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte.
-import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu } from './basis.mjs';
+import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as plus } from './orte/plus.mjs';
 import { ort as doppelt } from './orte/doppelt.mjs';
+import { ort as vergleich } from './orte/vergleich.mjs';
 import { ort as stellen } from './orte/stellen.mjs';
+import { ort as zwanzig } from './orte/zwanzig.mjs';
 import { ort as mal } from './orte/mal.mjs';
 import { leseStand, neuerStand, nachPhase, naechstePhase, bestanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, stellen, mal };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, mal };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
@@ -87,7 +89,8 @@ function zeigeWelt() {
     const schloss = !auf && el('span', { class: 'schloss' }, ZEICHEN.schloss(),
       [1, 2, 3].map((n) => el('i', { class: stand(o.braucht.ort).gewachsen >= n ? 'voll' : '' })));
     const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, 'aria-disabled': auf ? null : 'true',
-      'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schloss);
+      'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schloss,
+      auf && el('span', { class: 'punkte' }, PHASEN.map((_, n) => el('i', { class: stand(o.id).gewachsen > n ? 'voll' : '' }))));
     knoepfe.set(o.id, knopf);
     return knopf;
   });
@@ -111,7 +114,8 @@ function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false) {
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: neuerWeg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
       letzte ? schritte(letzte.length, -1, letzte, true) : null, leer()),
-    el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen)),
+    el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen), gewachsen && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
+    phasenLeiste(s.gewachsen, PHASEN.length, gewachsen),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
 }
 

@@ -102,6 +102,25 @@ export function baumBild(stufe, neu, mitWesen = true) {
     mitWesen && wesen(236, 250));
 }
 
+// Die Punkte oben in einer Runde: einer je Rätsel. Der zuletzt geschaffte springt kurz auf, damit das Kind sieht,
+// dass es vorangeht (Entscheidung 14).
 export const schritte = (anzahl, jetzt, ergebnis = [], gross = false) => el('div', { class: gross ? 'schritte breit' : 'schritte' },
-  Array.from({ length: anzahl }, (_, i) => el('span', { class: `schritt ${ergebnis.at(i) ?? (i === jetzt ? 'jetzt' : '')}` })));
+  Array.from({ length: anzahl }, (_, i) => el('span', { class: `schritt ${ergebnis.at(i) ?? (i === jetzt ? 'jetzt' : '')}${i === jetzt - 1 ? ' frisch' : ''}` })));
+
+// Das Ziel im freien Spiel: so viele Punkte, wie das Kind etwas entdecken muss, bevor es weitergeht. setze(n) füllt
+// die ersten n. Sind alle voll, erscheint der Knopf zum Weitergehen.
+export function ziele(anzahl) {
+  const punkte = Array.from({ length: anzahl }, () => el('span', { class: 'schritt' }));
+  const e = el('div', { class: 'schritte ziele' }, punkte);
+  e.setze = (n) => punkte.forEach((p, i) => {
+    if (i < n && !p.classList.contains('ohne')) p.classList.add('ohne', 'frisch');
+    if (i >= n) p.classList.remove('ohne', 'frisch');
+  });
+  return e;
+}
+
+// Die vier Phasen eines Ortes als Leiste: geschafft, jetzt dran, noch offen.
+export const phasenLeiste = (geschafft, anzahl, neu = false) => el('div', { class: 'phasen' },
+  Array.from({ length: anzahl }, (_, i) => el('span', { class: `phase${i < geschafft ? ' voll' : i === geschafft ? ' jetzt' : ''}${neu && i === geschafft - 1 ? ' frisch' : ''}` },
+    i < geschafft ? ZEICHEN.haken() : null)));
 

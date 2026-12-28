@@ -41,6 +41,15 @@ Versuch, Auge nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benut
 Lösung gezeigt). Bestanden ist mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden
 beliebig oft wiederholen, mit neuen Rechnungen.
 
+**So sieht das Kind, dass es vorangeht:**
+
+- **Im freien Spiel** stehen oben gestrichelte Punkte: so viele Dinge gibt es zu entdecken. Jede Entdeckung füllt
+  einen Punkt. Sind alle voll, erscheint der Knopf zum Weitergehen.
+- **In den Rätseln** steht oben ein Punkt je Rätsel. Der gerade geschaffte springt kurz auf.
+- **Am Ort** zeigt eine Leiste die vier Phasen: geschafft mit Haken, die nächste gelb umrandet. Wächst der Baum,
+  sprühen Funken.
+- **Auf der Karte** stehen unter jedem offenen Ort vier kleine Punkte für die vier Phasen.
+
 **Belohnung:** Der Ort ist ein Baum. Nach jeder geschafften Phase wächst er, nach bestandenem Anwenden trägt er
 Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
 
@@ -225,6 +234,60 @@ Verdoppeln über 10 je Seite, fast Doppelte (6 + 7), ungerade Zahlen halbieren, 
 
 ---
 
+## Vergleichen (`vergleich`)
+
+### Was das Kind lernen soll
+
+Von zwei Mengen ist eine größer, oder beide sind gleich. Dafür gibt es drei Zeichen: <, = und >. Das Zeichen ist zur
+größeren Zahl hin offen. Das Kind soll Mengen erst Paar für Paar vergleichen und dann Zahlen nach ihrer Stelle am
+Zahlenstrahl.
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Bis 20 zählen und die Zahlen bis 20 lesen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: zwei Reihen, Paar für Paar.** Oben blaue Punkte (die erste Zahl), unten gelbe (die zweite). Ein Strich
+  verbindet jedes Paar. Was keinen Partner hat, ist mehr.
+- **Zweites Bild: der Zahlenstrahl bis 20.** Die erste Zahl ist eine blaue Stelle, die zweite eine gelbe. Was weiter
+  hinten liegt, ist mehr.
+
+### Ablauf
+
+Die Antwort ist hier keine Zahl. Das Kind wählt immer eines der drei Zeichen.
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | zwei Reihen, dazwischen Zahlen und Zeichen | mit zwei Paaren von Knöpfen jede Reihe länger oder kürzer machen. Das Zeichen ändert sich mit. Weiter geht es, wenn alle drei Zeichen einmal da waren. | 6 > 4 |
+| Entdecken | zwei Reihen bis 10, Paar für Paar verbunden | das Zeichen wählen | 2 ☐ 10 |
+| Verbinden 1 bis 4 | zwei Stellen am Zahlenstrahl, erst bis 10, dann bis 20 | das Zeichen wählen | 15 ☐ 19 |
+| Verbinden 5 und 6 | nur die Zahlen, Bild zugedeckt | das Zeichen wählen | 18 ☐ 17 |
+| Anwenden | nur die Zahlen, Bild zugedeckt | das Zeichen wählen | 7 ☐ 16, 5 ☐ 5 |
+
+### Schwierigkeitsstufen
+
+- **Abstand:** In Entdecken erst ein großer Unterschied (mindestens 3), den man sofort sieht, dann gleich viele, dann
+  nur einer Unterschied.
+- **Zahlen:** erst bis 10, in Verbinden und Anwenden bis 20, auch mit der 0.
+- **Stützen:** Reihen mit Paaren, dann Zahlenstrahl, dann nur die Zahlen.
+- **Anwenden:** vier Mal kleiner, vier Mal größer, zwei Mal gleich. Mindestens vier Vergleiche sind knapp (Abstand 1
+  oder 2).
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **die beiden Zeichen < und > zu verwechseln**. Das Bild stellt das gewählte Zeichen
+zwischen die Mengen, in Rot, wenn es nicht stimmt, und hebt hervor, was die größere Reihe mehr hat. Danach darf das
+Kind noch einmal.
+
+### Noch nicht enthalten
+
+Zahlen über 20, drei Zahlen ordnen, „um wie viel mehr“, Vergleichen von Rechnungen (3 + 4 ☐ 8).
+
+---
+
 ## Zehner und Einer (`stellen`)
 
 ### Was das Kind lernen soll
@@ -281,6 +344,64 @@ Zehnern (34 + 10).
 
 ---
 
+## Über den Zehner (`zwanzig`)
+
+### Was das Kind lernen soll
+
+Über die 10 rechnet man in zwei Schritten: erst bis zur 10, dann den Rest. 8 + 5 ist 8 + 2 + 3. Zurück genauso:
+13 − 5 ist 13 − 3 − 2. Das ist die wichtigste Rechenstrategie im Zahlenraum bis 20.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Zur 10 ergänzen und Zahlen bis 20 als Zehner und Einer lesen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen,
+für jüngere öffnet er sich nach drei Phasen bei „Zehner und Einer“.
+
+### Die Bilder
+
+- **Hauptbild: das Zwanzigerfeld.** Zwei Reihen mit je 10 Plätzen. Die blauen Punkte sind die erste Zahl, die gelben
+  kommen dazu: Sie füllen erst die obere Reihe bis zur 10, der Rest liegt in der unteren. Bei Minus sind die Punkte,
+  die weggehen, durchgestrichen.
+- **Zweites Bild: der Zahlenstrahl bis 20.** Zwei Sprünge, einer bis zur 10 und einer weiter. Über jedem Sprung steht
+  seine Weite.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Zwanzigerfeld, die Rechnung zählt mit | blaue und gelbe Punkte dazulegen und wegnehmen. Weiter geht es nach vier verschiedenen Rechnungen, bei denen die gelben über die erste Reihe hinausgehen. | 7 + 7 = 14 |
+| Entdecken | Zwanzigerfeld mit blauen und gelben Punkten, dazu die Rechnung | eine von drei Zahlen wählen | 8 + 5 = ☐ |
+| Verbinden 1 und 2 | zwei Sprünge am Zahlenstrahl | eine Zahl wählen, dann tippen | 4 + 7 = ☐ mit den Sprüngen 6 und 1 |
+| Verbinden 3 und 4 | Minus, im Feld und am Zahlenstrahl | eine von drei Zahlen wählen | 15 − 8 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 + 8 = ☐, 13 − 9 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 + 7 = ☐, 16 − 7 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Abstand zur 10:** In Entdecken beginnt die erste Zahl bei 9 (einer fehlt bis zur 10), dann 8, dann 7, dann 6
+  oder weniger.
+- **Rechenart:** erst nur Plus, in Verbinden kommt Minus dazu.
+- **Stützen:** Zwanzigerfeld, dann Zahlenstrahl mit beschrifteten Sprüngen, dann die Rechnung allein.
+- **Anwenden:** fünf Mal Plus und fünf Mal Minus. Jede Rechnung geht wirklich über die 10: Bei Plus sind beide
+  Zahlen zwischen 2 und 9, bei Minus liegt das Ergebnis unter 10.
+
+### Typische Fehler und was das Bild zeigt
+
+Kinder **verzählen sich um 1** oder **bleiben an der 10 hängen** und landen um 10 daneben (3 statt 13). Beide Zahlen
+stehen unter den falschen Angeboten.
+
+- **Zu wenig:** Die letzten Punkte des Ergebnisses werden leer und rot gestrichelt.
+- **Zu viel:** Die überzähligen Punkte liegen rot dahinter und fallen herunter.
+- **Am Zahlenstrahl:** Ein roter Ring zeigt, wo die Antwort liegt.
+
+### Noch nicht enthalten
+
+Die fehlende Zahl (8 + ☐ = 13), Rechnen ohne Zehnerübergang bis 20 (12 + 5), drei Zahlen, andere Wege als über die 10
+(Verdoppeln und einer mehr).
+
+---
+
 ## Malnehmen als Reihen (`mal`)
 
 ### Was das Kind lernen soll
@@ -293,7 +414,7 @@ Alter: ab 8 Jahren.
 ### Was es vorher können muss
 
 Zweistellige Zahlen lesen, weil die Ergebnisse bis 50 gehen. Für Kinder ab 8 Jahren ist der Ort von Anfang
-an offen, für jüngere öffnet er sich nach drei Phasen bei „Zehner und Einer“.
+an offen, für jüngere öffnet er sich nach drei Phasen bei „Über den Zehner“.
 
 ### Die Bilder
 

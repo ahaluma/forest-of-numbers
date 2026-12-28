@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Verdoppeln und Halbieren“ (Entscheidung 11): seine Bilder und sein freies Spiel.
 // Bild 1 ist der Spiegel: Punkte auf der einen Seite, ihr Spiegelbild auf der anderen. Bild 2 sind zwei gleich hohe
 // Türme. In beiden Bildern gibt es eine erste und eine zweite Seite mit gleich vielen.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/doppelt.mjs';
 
 const { MAX, MENGEN_FUER_WEITER, lege } = logik;
@@ -39,6 +39,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let n = 0, getippt = false;
   const gesehen = new Set(), bild = svg('g'), w = wesen(MITTE, 34);
   const zahlA = el('b', {}, '0'), zahlB = el('b', {}, '0'), zahlN = el('b', { class: 'gesamt' }, '0');
+  const ziel = ziele(MENGEN_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const plus = el('button', { class: 'neben puls', 'aria-label': '+', onclick: () => tipp(1) }, ZEICHEN.plus());
   const minus = el('button', { class: 'neben', 'aria-label': '−', disabled: true, onclick: () => tipp(-1) }, ZEICHEN.minus());
@@ -55,11 +56,12 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     if (n > 0 && !gesehen.has(n)) {
       gesehen.add(n);
       bewege(w, 'hopp');
+      ziel.setze(gesehen.size);
       if (gesehen.size >= MENGEN_FUER_WEITER) weiter.classList.replace('versteckt', 'puls');
     }
   }
   zeige(
-    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), null, leer()),
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, mitte('spiegel'), bild, w)),
     el('div', { class: 'zaehler rechnung' }, zahlA, el('span', {}, '+'), zahlB, el('span', {}, '='), zahlN),
     el('div', { class: 'weiter' }, minus, plus, weiter));
