@@ -278,6 +278,11 @@ Repository für sich lesbar ist.
     verteiltes Üben), steht jetzt als nummerierte Liste in [regeln.md](regeln.md). Sie gilt für jeden künftigen Ort.
     `test/regeln.test.mjs` prüft, was sich prüfen lässt, über alle Orte hinweg, auch über neue. Welche Regeln noch
     das Auge brauchen, steht am Ende der Liste.
+30. **Ort „Hunderter“** (28.12.2026): Der achtzehnte Ort, ab 8 Jahren, nach „Plus und Minus bis 100“. Zehn Zehner
+    sind ein Hunderter, jede Ziffer zählt an ihrer Stelle. Hauptbild sind Platten, Stangen und Würfel, zweites Bild
+    die Stellentafel mit gleichen Plättchen in drei Spalten. Die Null bekommt eigene Rätsel (508, 310), weil dort
+    die meisten Fehler liegen. Eine falsche Antwort wird Stelle für Stelle neben das Bild gestellt (3 ≠ 5) und
+    nicht mit Platten ausgelegt, dafür reicht der Platz auf dem Handy nicht. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

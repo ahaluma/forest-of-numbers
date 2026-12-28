@@ -143,6 +143,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
+| Hunderter | Zehn Zehner sind ein Hunderter, jede Ziffer zählt an ihrer Stelle | Platten, Stangen und Würfel | Stellentafel | ab 8 Jahren |
 | Umfang | Der Weg einmal außen herum, im Rechteck Breite + Höhe + Breite + Höhe | Gitter mit dem Weg am Rand | Umriss mit Seitenlängen | ab 9 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
@@ -161,7 +162,7 @@ mit einem Hauptbild.
 | --- | --- |
 | ab 6 | Mengen auf einen Blick |
 | ab 7 | Plus und Minus bis 100 mit Übertrag, Muster |
-| ab 8 | Tauschaufgaben, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
+| ab 8 | Tauschaufgaben, Tausender, Uhr, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Hundertstel |
 | ab 11 | Verhältnis und Prozent, Winkel, Koordinaten, Volumen |

@@ -27,6 +27,7 @@ export const ORTE = [
   // Schwere Malaufgaben aus leichten: fünf Reihen und der Rest.
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Brüche: ein Ganzes in gleiche Teile teilen.
+  { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },

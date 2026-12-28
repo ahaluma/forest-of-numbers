@@ -392,3 +392,17 @@ svg .versteckt { visibility: hidden; }
 
 /* Die gemischte Runde (Entscheidung 28) */
 .rund.gemischt { border-color: var(--gelb); background: #fff4d2; }
+
+/* Ort „Hunderter“ (Entscheidung 30) */
+.plattenflaeche { fill: #1d4fa3; }
+.plattenstrich { stroke: rgba(255, 255, 255, .4); stroke-width: .6; }
+.platte { transform-box: fill-box; transform-origin: center; }
+.tafelrahmen { fill: #fff; stroke: var(--rand); stroke-width: 2; }
+.tafelstrich { stroke: var(--rand); stroke-width: 2; }
+.stellenzahl { font-size: 15px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.stellenzahl.gut { fill: var(--gruen); }
+.stellenzahl.schlecht { fill: var(--rot); }
+.zaehler .hunderterzahl { display: inline-flex; align-items: center; gap: 6px; }
+.zaehler .hunderterzahl i { width: 24px; height: 24px; border-radius: 4px; background: #1d4fa3; }
+.zaehler .zehnerzahl.hoch i { width: 8px; height: 24px; border-radius: 3px; }
+.zaehler .einerzahl i { flex: none; }
