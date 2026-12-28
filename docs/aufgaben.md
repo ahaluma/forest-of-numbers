@@ -456,5 +456,65 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 
 ### Noch nicht enthalten
 
-Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Teilen, Reihen mit 6 bis 9,
-Malnehmen mit 0 und 1.
+Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Reihen mit 6 bis 9, Malnehmen
+mit 0 und 1. Teilen hat einen eigenen Ort.
+
+## Teilen als Verteilen (`teilen`)
+
+### Was das Kind lernen soll
+
+Teilen heißt gerecht verteilen: 12 Punkte auf 3 Teller, und auf jedem liegen gleich viele. Dafür schreibt man
+12 ÷ 3 = 4. Das Kind soll das Geteiltzeichen als „auf so viele Teller verteilen“ verstehen und sehen, dass Teilen
+das Malnehmen rückwärts ist: Die Teller sind dieselben gleichen Reihen.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Malnehmen als gleiche Reihen. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich
+nach drei Phasen bei „Malnehmen als Reihen“.
+
+### Die Bilder
+
+- **Hauptbild: die Teller.** Runde Teller, auf jedem liegen gleich viele Punkte. In 12 ÷ 3 ist die erste Zahl die
+  Menge aller Punkte, die zweite die Zahl der Teller. Punkte, die sich nicht gerecht verteilen lassen, liegen rot
+  unter den Tellern.
+- **Zweites Bild: das Punktefeld.** Dasselbe als gleiche Reihen, wie beim Malnehmen. Jede Reihe ist ein Teller.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Teller mit Punkten, die Rechnung zählt mit | mit vier Knöpfen wählen: ein Punkt dazu oder weg (bis 30), ein Teller dazu oder weg (bis 5). Das Spiel verteilt sofort neu. Was nicht aufgeht, bleibt als rote Punkte übrig. Nach fünf verschiedenen Verteilungen, die aufgehen, geht es weiter. | 13 ÷ 2 = 6 und ein roter Punkt |
+| Entdecken | fertig verteilte Punkte auf zwei oder drei Tellern, dazu eine Plusrechnung mit gleichen Feldern | eine von drei Zahlen wählen. Sie erscheint in allen Feldern zugleich. Das Geteiltzeichen kommt noch nicht vor. | ☐ + ☐ + ☐ = 12 |
+| Verbinden 1 und 2 | dieselben Teller, jetzt mit dem Geteiltzeichen | eine von drei Zahlen wählen | 20 ÷ 5 = ☐, zur Wahl stehen 4, 5 und 15 |
+| Verbinden 3 und 4 | das Punktefeld aus gleichen Reihen mit Rechnung | eine von drei Zahlen wählen | 8 ÷ 4 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 12 ÷ 3 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 30 ÷ 3 = ☐, 15 ÷ 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst zwei Teller, dann drei, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5 Teller mit je
+  2 bis 5 (höchstens 25 Punkte). In Anwenden 2 bis 5 Teller mit je 2, 3, 4, 5 oder 10 (höchstens 50 Punkte). Alle
+  Rechnungen gehen auf.
+- **Stützen:** Teller mit Plusrechnung, dann Teller mit Geteiltrechnung, dann Reihen, dann die Rechnung allein.
+- **Schreibweise:** erst gleiche Felder (☐ + ☐ + ☐ = 12), dann die kurze Form 12 ÷ 3.
+- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Tellern höchstens dreimal, das Ergebnis 10 höchstens
+  zweimal.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Zahl der Teller als Ergebnis zu nehmen** (5 bei 20 ÷ 5) oder **abzuziehen statt zu
+teilen** (15 bei 20 ÷ 5). Beide Zahlen stehen unter den falschen Angeboten, dazu das Ergebnis um eins daneben.
+
+Das Bild verteilt die Punkte so, wie die Antwort sagt, Teller für Teller:
+
+- **Zu wenig:** Jeder Teller bekommt so viele wie geantwortet. Der Rest bleibt als rote Punkte unter den Tellern
+  liegen.
+- **Zu viel:** Die ersten Teller bekommen so viele wie geantwortet, dann sind die Punkte aus. Auf den letzten
+  Tellern sind die fehlenden Plätze leer und rot gestrichelt.
+
+### Noch nicht enthalten
+
+Teilen mit Rest als Aufgabe (der Rest kommt nur im freien Spiel vor), Aufteilen (wie viele Teller mit je 4?), die
+fehlende Zahl (12 ÷ ☐ = 4), Teilen durch 6 bis 9 und durch 1, Mal- und Geteiltaufgaben gemischt.

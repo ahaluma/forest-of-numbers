@@ -244,3 +244,13 @@ svg .versteckt { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .funken { display: none; } .schritt.frisch, .phase.frisch { animation: none; } }
 .zelle.duenn { stroke-width: 1.5; }
 .strich-weg.duenn { stroke-width: 2; }
+
+/* Teilen als Verteilen (Entscheidung 15) */
+.teller { fill: #fff; stroke: #b9a98a; stroke-width: 3; }
+.bild.richtig .teller { stroke: var(--gruen); }
+.wuerfel.uebrig { fill: var(--rot); animation: wackeln .4s 2; transform-box: fill-box; transform-origin: center; }
+.zaehler .rest { gap: 4px; }
+.zaehler .rest i { width: 14px; height: 14px; border-radius: 50%; background: var(--rot); }
+/* Eine Zeile mit mehr als fünf Teilen (☐ + ☐ + ☐ = 12) rückt zusammen, damit sie auf ein schmales Handy passt. */
+.zeile.lang { gap: 6px; font-size: 2rem; }
+.zeile.lang .feld { min-width: 52px; height: 54px; }

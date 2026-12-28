@@ -23,7 +23,7 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
   const felder = [];
   const neuesFeld = () => { const f = el('span', { class: 'feld' }); felder.push(f); return f; };
   const teile = zeile(r);
-  const zeileEl = teile && el('div', { class: 'zeile' }, teile.map((t) => (t === null ? neuesFeld()
+  const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map((t) => (t === null ? neuesFeld()
     : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)))));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
 

@@ -189,6 +189,12 @@ Repository für sich lesbar ist.
     - **Am Ort:** eine Leiste mit den vier Phasen (Haken für geschafft, gelber Rand für die nächste) und Funken, wenn
       der Baum wächst.
     - **Karte:** vier kleine Punkte unter jedem offenen Ort.
+15. **Ort „Teilen als Verteilen“** (28.12.2026): Der achte Ort, ab 8 Jahren, nach „Malnehmen als Reihen“. Teilen
+    heißt gerecht verteilen. Hauptbild sind Teller mit gleich vielen Punkten, zweites Bild das Punktefeld vom
+    Malnehmen. Im freien Spiel wählt das Kind Punkte und Teller, das Spiel verteilt, und was nicht aufgeht, bleibt
+    rot übrig. In den Rätseln gehen alle Rechnungen auf. Eine falsche Antwort wird ausgeteilt: Entweder bleiben
+    Punkte übrig oder die letzten Teller gehen leer aus. Entdecken nutzt höchstens drei Teller, weil mehr gleiche
+    Felder nicht in eine Zeile passen. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

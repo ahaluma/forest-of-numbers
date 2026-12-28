@@ -18,6 +18,8 @@ export const ORTE = [
   { id: 'zwanzig', ab: 7, braucht: { ort: 'stellen', gewachsen: 3 } },
   // „Malnehmen als Reihen“ hat Ergebnisse bis 50. Dafür braucht das Kind die zweistelligen Zahlen.
   { id: 'mal', ab: 8, braucht: { ort: 'zwanzig', gewachsen: 3 } },
+  // Teilen ist Malnehmen rückwärts und nutzt dasselbe Punktefeld.
+  { id: 'teilen', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.
