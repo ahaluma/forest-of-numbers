@@ -36,39 +36,48 @@ test('Anwenden endet früh, wenn es nicht mehr zu bestehen ist', () => {
   }
 });
 
-test('Der Stand merkt sich, wann der Ort zuletzt geübt wurde', () => {
+test('Der Stand merkt sich, in welcher Runde der Ort zuletzt geübt wurde', () => {
   const vor = { gewachsen: 3, zurueck: false, schwer: {} };
-  assert.deepEqual(nachPhase(vor, 'anwenden', true, 100), { gewachsen: 4, zurueck: false, schwer: {}, geuebt: 100, stufe: 0 });
-  assert.deepEqual(nachPhase(vor, 'anwenden', true), { gewachsen: 4, zurueck: false, schwer: {} }, 'ohne Tag bleibt der Stand wie früher');
+  assert.deepEqual(nachPhase(vor, 'anwenden', true, 100), { gewachsen: 4, zurueck: false, schwer: {}, runde: 100, stufe: 0 });
+  assert.deepEqual(nachPhase(vor, 'anwenden', true), { gewachsen: 4, zurueck: false, schwer: {} }, 'ohne Runde bleibt der Stand wie früher');
   assert.deepEqual(nachPhase(vor, 'anwenden', false, 100), { gewachsen: 3, zurueck: true, schwer: {} });
-  assert.deepEqual(nachPhase({ gewachsen: 4, zurueck: false, schwer: {}, geuebt: 100, stufe: 2 }, 'anwenden', true, 105).stufe, 2, 'noch einmal Anwenden ändert die Stufe nicht');
-  assert.deepEqual(pruefeStand({ gewachsen: 4, schwer: {}, geuebt: 100, stufe: 2 }), { gewachsen: 4, zurueck: false, schwer: {}, geuebt: 100, stufe: 2 });
-  assert.deepEqual(pruefeStand({ gewachsen: 2, schwer: {}, geuebt: 100, stufe: 2 }), { gewachsen: 2, zurueck: false, schwer: {} });
-  assert.deepEqual(pruefeStand({ gewachsen: 4, schwer: {}, geuebt: 'x', stufe: -1 }), { gewachsen: 4, zurueck: false, schwer: {} });
+  assert.deepEqual(nachPhase({ gewachsen: 4, zurueck: false, schwer: {}, runde: 100, stufe: 2 }, 'anwenden', true, 105).stufe, 2, 'noch einmal Anwenden ändert die Stufe nicht');
+  assert.deepEqual(pruefeStand({ gewachsen: 4, schwer: {}, runde: 100, stufe: 2 }), { gewachsen: 4, zurueck: false, schwer: {}, runde: 100, stufe: 2 });
+  assert.deepEqual(pruefeStand({ gewachsen: 2, schwer: {}, runde: 100, stufe: 2 }), { gewachsen: 2, zurueck: false, schwer: {} });
+  assert.deepEqual(pruefeStand({ gewachsen: 4, schwer: {}, runde: 'x', stufe: -1 }), { gewachsen: 4, zurueck: false, schwer: {} });
   assert.deepEqual(neuerStand(), { gewachsen: 0, zurueck: false, schwer: {} });
 });
 
-test('Fällig: nach einem Tag, dann nach drei, sieben, einundzwanzig und sechzig', () => {
-  assert.deepEqual(ABSTAENDE, [1, 3, 7, 21, 60]);
-  const s = (stufe, geuebt = 100) => ({ gewachsen: 4, zurueck: false, schwer: {}, geuebt, stufe });
+test('Ein alter Stand, der sich einen Tag gemerkt hat, ist sofort fällig (Entscheidung 38)', () => {
+  const alt = pruefeStand({ gewachsen: 4, schwer: {}, geuebt: 20450, stufe: 3 });
+  assert.deepEqual(alt, { gewachsen: 4, zurueck: false, schwer: {} }, 'der Tag fällt weg');
+  assert.equal(faellig(alt, 0), true);
+});
+
+test('Fällig: nach drei gespielten Runden, dann nach 6, 12, 24 und 48', () => {
+  assert.deepEqual(ABSTAENDE, [3, 6, 12, 24, 48]);
+  assert(ABSTAENDE.every((n, i) => i === 0 || n > ABSTAENDE.at(i - 1)), 'die Pausen wachsen');
+  assert(ABSTAENDE.at(-1) <= 50, 'auch die längste Pause erreicht ein Kind, das nur einige Wochen spielt');
+  const s = (stufe, runde = 100) => ({ gewachsen: 4, zurueck: false, schwer: {}, runde, stufe });
   assert.equal(faellig(s(0), 100), false);
-  assert.equal(faellig(s(0), 101), true);
-  assert.equal(faellig(s(1), 102), false);
-  assert.equal(faellig(s(1), 103), true);
-  assert.equal(faellig(s(9), 159), false, 'eine zu hohe Stufe zählt wie die höchste');
-  assert.equal(faellig(s(9), 160), true);
+  assert.equal(faellig(s(0), 102), false);
+  assert.equal(faellig(s(0), 103), true);
+  assert.equal(faellig(s(1), 105), false);
+  assert.equal(faellig(s(1), 106), true);
+  assert.equal(faellig(s(9), 147), false, 'eine zu hohe Stufe zählt wie die höchste');
+  assert.equal(faellig(s(9), 148), true);
   assert.equal(faellig({ gewachsen: 3, zurueck: false, schwer: {} }, 500), false, 'nur ausgewachsene Orte');
-  assert.equal(faellig({ gewachsen: 4, zurueck: false, schwer: {} }, 0), true, 'ein alter Stand ohne Tag ist sofort dran');
+  assert.equal(faellig({ gewachsen: 4, zurueck: false, schwer: {} }, 0), true, 'ein Stand ohne Runde ist sofort dran');
 });
 
 test('Die Orte der Runde: fällige zuerst, höchstens drei, nie nur einer, wenn es zwei gibt', () => {
-  const s = (geuebt, stufe = 0, gewachsen = 4) => ({ gewachsen, zurueck: false, schwer: {}, geuebt, stufe });
+  const s = (runde, stufe = 0, gewachsen = 4) => ({ gewachsen, zurueck: false, schwer: {}, runde, stufe });
   const karte = ['a', 'b', 'c', 'd', 'e'];
-  assert.deepEqual(orteDerRunde({ a: s(100), b: s(100) }, karte, 100), [], 'heute geübt: keine Runde');
-  assert.deepEqual(orteDerRunde({ a: s(90), b: s(99), c: s(95), d: s(98), e: s(50, 0, 3) }, karte, 100), ['a', 'c', 'd']);
-  assert.equal(orteDerRunde({ a: s(90), b: s(99), c: s(95), d: s(98) }, karte, 100).length, ORTE_JE_RUNDE);
-  assert.deepEqual(orteDerRunde({ a: s(100), b: s(99) }, karte, 100), ['b', 'a'], 'ein zweiter Ort kommt dazu');
-  assert.deepEqual(orteDerRunde({ b: s(99) }, karte, 100), ['b']);
+  assert.deepEqual(orteDerRunde({ a: s(100), b: s(100) }, karte, 100), [], 'gerade geübt: keine Runde');
+  assert.deepEqual(orteDerRunde({ a: s(80), b: s(97), c: s(90), d: s(95), e: s(50, 0, 3) }, karte, 100), ['a', 'c', 'd']);
+  assert.equal(orteDerRunde({ a: s(80), b: s(97), c: s(90), d: s(95) }, karte, 100).length, ORTE_JE_RUNDE);
+  assert.deepEqual(orteDerRunde({ a: s(100), b: s(97) }, karte, 100), ['b', 'a'], 'ein zweiter Ort kommt dazu');
+  assert.deepEqual(orteDerRunde({ b: s(97) }, karte, 100), ['b']);
   assert.deepEqual(orteDerRunde({}, karte, 100), []);
 });
 
@@ -81,11 +90,16 @@ test('Abwechselnd und die schweren Aufgaben zuerst', () => {
 });
 
 test('Nach der Runde: gelungen verlängert die Pause, misslungen beginnt wieder kurz', () => {
-  const s = { gewachsen: 4, zurueck: false, schwer: {}, geuebt: 100, stufe: 1 };
-  assert.deepEqual(nachRunde(s, [o, o], 103), { ...s, geuebt: 103, stufe: 2 });
-  assert.deepEqual(nachRunde(s, [o, m], 103), { ...s, geuebt: 103, stufe: 0 });
-  assert.deepEqual(nachRunde(s, [o, o], 101), s, 'war noch nicht fällig: Die Pause bleibt');
-  assert.deepEqual(nachRunde(s, [f, o], 101), { ...s, geuebt: 101, stufe: 0 });
+  const s = { gewachsen: 4, zurueck: false, schwer: {}, runde: 100, stufe: 1 };
+  assert.deepEqual(nachRunde(s, [o, o], 106), { ...s, runde: 107, stufe: 2 }, 'die Runde selbst ist die nächste');
+  assert.deepEqual(nachRunde(s, [o, m], 106), { ...s, runde: 107, stufe: 0 });
+  assert.deepEqual(nachRunde(s, [o, o], 102), s, 'war noch nicht fällig: Die Pause bleibt');
+  assert.deepEqual(nachRunde(s, [f, o], 102), { ...s, runde: 103, stufe: 0 });
   assert.equal(nachRunde({ ...s, stufe: 4 }, [o, o], 500).stufe, 4);
-  assert.deepEqual(nachRunde(s, [], 103), s);
+  assert.deepEqual(nachRunde(s, [], 106), s);
+  // Wer nur gemischte Runden spielt, sieht einen Ort nach 3 Runden wieder, dann nach 6
+  let t = { gewachsen: 4, zurueck: false, schwer: {}, runde: 1, stufe: 0 }, gespielt = 1;
+  const besuche = [];
+  while (besuche.length < 3) { if (faellig(t, gespielt)) { besuche.push(gespielt); t = nachRunde(t, [o, o], gespielt); } gespielt += 1; }
+  assert.deepEqual(besuche, [4, 11, 24]);
 });

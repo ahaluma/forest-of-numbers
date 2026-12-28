@@ -40,6 +40,7 @@ export const ORTE = [
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },
+  { id: 'prozent', ab: 11, braucht: { ort: 'hundertstel', gewachsen: 3 } },
   { id: 'waage', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
 ];
 

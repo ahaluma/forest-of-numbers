@@ -450,3 +450,7 @@ svg .versteckt { visibility: hidden; }
 /* Ort „Hundertstel“ (Entscheidung 36) */
 .teil.duenn { stroke-width: 1; }
 .lupe { stroke: #9aa39d; stroke-width: 1.5; stroke-dasharray: 4 3; }
+
+/* Ort „Prozent“ (Entscheidung 37) */
+.bandteil { fill: var(--blau); }
+.teilung { stroke: #1f2a24; stroke-width: 1.5; stroke-dasharray: 3 2; }

@@ -4,7 +4,7 @@
 // Die Welt zeigt jeden Ort als Baum. Ein Ort führt durch vier Phasen: freies Spiel (app/orte/…), dann Rätsel
 // (app/raetsel.mjs). Was ein Rätsel ist und was richtig ist, entscheidet die Logik unter src/.
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte,
-// ?tag=20100 stellt den Tag fest (Tage seit 1970).
+// ?runde=40 tut so, als hätte das Kind schon 40 Runden gespielt (für Tests der gemischten Runde).
 import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
@@ -20,6 +20,7 @@ import { ort as mal } from './orte/mal.mjs';
 import { ort as teilen } from './orte/teilen.mjs';
 import { ort as einmaleins } from './orte/einmaleins.mjs';
 import { ort as uhr } from './orte/uhr.mjs';
+import { ort as prozent } from './orte/prozent.mjs';
 import { ort as hundertstel } from './orte/hundertstel.mjs';
 import { ort as bruchvgl } from './orte/bruchvgl.mjs';
 import { ort as uebertrag } from './orte/uebertrag.mjs';
@@ -37,7 +38,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, uebertrag, mal, teilen, einmaleins, uhr, hunderter, tausender, bruch, flaeche, umfang, bruchvgl, dezimal, hundertstel, negativ, waage };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, uebertrag, mal, teilen, einmaleins, uhr, hunderter, tausender, bruch, flaeche, umfang, bruchvgl, dezimal, hundertstel, negativ, prozent, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
@@ -60,8 +61,10 @@ function alterStand() {
 }
 
 const kind = () => aktives(ablage);
-// Heute, in Tagen seit 1970. ?tag=20100 stellt den Tag fest (für Tests).
-const heute = () => Number(adresse.get('tag')) || Math.floor(Date.now() / 86400000);
+// Heute, in Tagen seit 1970, für den Verlauf.
+const heute = () => Math.floor(Date.now() / 86400000);
+// Wie viele Runden das Kind bisher gespielt hat. Danach richtet sich, wann ein Ort wiederkommt (Entscheidung 38).
+const gespielt = () => Number(adresse.get('runde')) || kind().runden;
 const alleStaende = () => Object.fromEntries(ORTE.map((o) => [o.id, stand(o.id)]));
 const stand = (id) => kind().staende[id] ?? neuerStand();
 const istOffen = (id) => adresse.has('offen') || offen(id, kind().staende, kind().alter);
@@ -118,7 +121,7 @@ function zeigeWelt() {
   const ziel = knoepfe.get(lockt);
   const ich = el('button', { class: 'rund ich', 'aria-label': '☺', onclick: zeigeStart }, svg('svg', { viewBox: '0 0 44 44', 'aria-hidden': 'true' }, wesen(22, 22)));
   // Sind Orte nach ihrer Pause wieder dran, lockt oben rechts die gemischte Runde (Entscheidung 28). Sonst fehlt der Knopf.
-  const gemischt = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), heute()).length
+  const gemischt = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), gespielt()).length
     ? el('button', { class: 'rund gemischt puls', 'aria-label': '↻', onclick: starteGemischt }, ZEICHEN.wieder()) : leer();
   zeige(
     el('div', { class: 'kopf' }, ich, el('b', { class: 'wer' }, k.name), gemischt),
@@ -162,7 +165,7 @@ function phaseFertig(id, phase, geschafft = true, rd = null) {
   const ort = OBERFLAECHE[id], k = kind(), vorher = stand(id).gewachsen, offenVorher = ORTE.filter((o) => istOffen(o.id)).length;
   let s = stand(id);
   if (phase === 'anwenden') rd.ergebnis.forEach((wert, i) => { s = merke(s, ort.logik.schluessel(rd.liste.at(i)), wert); });
-  s = nachPhase(s, phase, geschafft, heute());
+  s = nachPhase(s, phase, geschafft, gespielt() + 1);
   let neu = mitStand(ablage, k.id, id, s);
   if (rd) neu = mitRunde(neu, k.id, { ort: id, phase, ergebnis: rd.ergebnis, jetzt: heute() * 86400000 });
   sichere(neu);
@@ -172,7 +175,7 @@ function phaseFertig(id, phase, geschafft = true, rd = null) {
 // ---------- Die gemischte Runde: wenige Aufgaben aus verschiedenen Orten, abwechselnd (Entscheidung 28) ----------
 function starteGemischt() {
   seed += 1;
-  const tag = heute(), ids = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), tag);
+  const vorher = gespielt(), ids = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), vorher);
   if (ids.length === 0) return zeigeWelt();
   const folge = abwechselnd(ids.map((id, i) => {
     const { logik } = OBERFLAECHE[id], { schwer } = stand(id);
@@ -180,10 +183,10 @@ function starteGemischt() {
     return aufgabenAus(liste, schwer, logik).map((r) => ({ id, r }));
   }));
   const rd = { phase: 'anwenden', liste: folge.map((x) => x.r), orte: folge.map((x) => OBERFLAECHE[x.id]), nr: 0, ergebnis: [] };
-  return zeigeRaetsel(null, rd, { zurueck: zeigeWelt, fertig: () => gemischtFertig(folge, rd, tag) });
+  return zeigeRaetsel(null, rd, { zurueck: zeigeWelt, fertig: () => gemischtFertig(folge, rd, vorher) });
 }
 // Die Runde ist zu Ende: Jeder Ort merkt sich, was schwerfiel, und ruht länger oder wieder kurz.
-function gemischtFertig(folge, rd, tag) {
+function gemischtFertig(folge, rd, vorher) {
   const k = kind();
   let neu = ablage;
   for (const id of new Set(folge.map((x) => x.id))) {
@@ -193,9 +196,9 @@ function gemischtFertig(folge, rd, tag) {
       if (x.id !== id || !rd.ergebnis.at(i)) return;
       s = merke(s, OBERFLAECHE[id].logik.schluessel(x.r), rd.ergebnis.at(i)); werte.push(rd.ergebnis.at(i));
     });
-    neu = mitStand(neu, k.id, id, nachRunde(s, werte, tag));
+    neu = mitStand(neu, k.id, id, nachRunde(s, werte, vorher));
   }
-  sichere(mitRunde(neu, k.id, { ort: 'gemischt', phase: 'gemischt', ergebnis: rd.ergebnis, jetzt: tag * 86400000 }));
+  sichere(mitRunde(neu, k.id, { ort: 'gemischt', phase: 'gemischt', ergebnis: rd.ergebnis, jetzt: heute() * 86400000 }));
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()), schritte(rd.ergebnis.length, -1, rd.ergebnis, true), leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: '0 0 120 120', role: 'img' }, svg('g', { transform: 'translate(60 64) scale(1.5)' }, wesen(0, 0))),

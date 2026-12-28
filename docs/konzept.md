@@ -79,7 +79,7 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 | Kante | ein Weg, der sich öffnet |
 | Front | Orte, die leuchten. Das Kind wählt |
 | Gekonnt | der Ort ist ausgewachsen |
-| Wiederholen nach Tagen | die gemischte Runde: ein Knopf auf der Karte, wenn Orte nach ihrer Pause wieder dran sind |
+| Wiederholen nach einer Pause | die gemischte Runde: ein Knopf auf der Karte, wenn Orte nach ihrer Pause wieder dran sind |
 | Rückschritt | der Weg führt zuerst zu einem früheren Ort. Nichts wird weggenommen |
 
 ## Üben: kurz, gemischt, verteilt
@@ -90,8 +90,10 @@ ermüdet (Entscheidung 28):
 - **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen. Höchstens sind es zehn.
 - **Gemischt.** Ist ein Ort ausgewachsen, kommt er in gemischten Runden wieder: höchstens drei Orte, je zwei
   Aufgaben, abwechselnd. Das Kind muss bei jeder Aufgabe neu überlegen, welche Idee gefragt ist.
-- **Verteilt.** Jeder Ort ruht zwischen zwei Besuchen: erst einen Tag, dann 3, 7, 21 und 60 Tage. Gelingt der Besuch
-  ohne Hilfe, wird die Pause länger. Sonst beginnt sie wieder kurz.
+- **Verteilt.** Jeder Ort ruht zwischen zwei Besuchen. Die Pause zählt in gespielten Runden, nicht in Tagen: erst
+  3 Runden, dann 6, 12, 24 und 48 (Entscheidung 38). Kein Kind spielt freiwillig über Monate, und wer viel spielt,
+  wiederholt so früher als wer selten spielt. Gelingt der Besuch ohne Hilfe, wird die Pause länger. Sonst beginnt
+  sie wieder kurz.
 - **Ohne Druck.** Die gemischte Runde ist ein Knopf auf der Karte, der nur da ist, wenn Orte fällig sind. Es gibt
   keine Serie, die reißt, und keine Erinnerung.
 
@@ -123,7 +125,7 @@ ermüdet (Entscheidung 28):
 ## Inhalt für 6 bis 12 Jahre
 
 Der Wald deckt heute 6 bis 10 Jahre ab. Für 11 und 12 Jahre kommen neue Aufgabenarten dazu, geschätzt etwa zehn:
-Brüche, Dezimalzahlen, negative Zahlen, Verhältnis und Prozent, Unbekannte, Winkel, Koordinaten, Volumen.
+Brüche, Dezimalzahlen, negative Zahlen, Prozent, Verhältnis, Unbekannte, Winkel, Koordinaten, Volumen.
 Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 
 ## Gebaute Orte
@@ -151,6 +153,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Brüche vergleichen | Gleiche Teile: mehr Teile sind mehr. Gleich viele Teile: kleinere Teile sind weniger. Verschiedene Brüche können gleich groß sein | zwei gleich lange Streifen | Zahlenstrahl von 0 bis 1 | ab 10 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
 | Hundertstel | Ein Zehntel hat zehn Hundertstel, die Stelle hinter dem Komma entscheidet: 0,4 ist mehr als 0,34 | Hunderterquadrat | zwei Quadrate zum Vergleichen, vergrößerter Zahlenstrahl | ab 10 Jahren |
+| Prozent | Prozent heißt von hundert, und 50 %, 25 %, 10 % sind einfache Teile einer Zahl | Doppelstreifen (oben Prozent, unten die Zahl) | Hunderterquadrat, Streifen aus gleichen Teilen | ab 11 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 
@@ -170,7 +173,7 @@ mit einem Hauptbild.
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Symmetrie |
 | ab 10 | Große Zahlen, Brüche erweitern |
-| ab 11 | Verhältnis und Prozent, Winkel, Koordinaten, Volumen |
+| ab 11 | Verhältnis, Winkel, Koordinaten, Volumen |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.

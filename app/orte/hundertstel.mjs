@@ -12,7 +12,7 @@ const SICHT = '40 8 240 236', MITTE = 160;
 // ---------- Das Hunderterquadrat ----------
 // Kästchen nr (ab 0) liegt in Spalte nr / 10, von unten nach oben. n Kästchen sind gefärbt.
 // klassen(nr) färbt ein Kästchen anders. farbe: '' (blau) oder 'gelbvoll'.
-function quadrat(x0, y0, seite, n, { klassen = () => null, farbe = '' } = {}) {
+export function quadrat(x0, y0, seite, n, { klassen = () => null, farbe = '' } = {}) {
   const k = seite / 10;
   return [svg('rect', { class: 'ganzrahmen', x: x0 - 3, y: y0 - 3, width: seite + 6, height: seite + 6, rx: 6 }),
     Array.from({ length: 100 }, (_, nr) => svg('rect', { class: `teil duenn ${klassen(nr) ?? (nr < n ? `voll ${farbe}` : 'frei')}`, x: x0 + Math.floor(nr / 10) * k + 0.7, y: y0 + seite - ((nr % 10) + 1) * k + 0.7, width: k - 1.4, height: k - 1.4, rx: 2 }))];
