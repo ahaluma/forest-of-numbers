@@ -21,6 +21,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/plus.mjs`, `src/orte/doppelt.mjs` | die Orte „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“ |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
 | `src/zufall.mjs` | Zufall mit Startwert |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
@@ -40,7 +41,7 @@ oder zu viel ist. Damit spielt die Oberfläche die Antwort im Bild aus.
 Ein neuer Ort bekommt:
 
 1. eine Datei unter `src/orte/` mit `beispiel()`, `raetselFuer(phase, seed)`, `loesung(raetsel)`, `pruefe(raetsel,
-   antwort)`, `zeile(raetsel)`, `schluessel(raetsel)` und `ausSchluessel(text)`,
+   antwort)`, `zeile(raetsel)` (ein Feld oder zwei gleiche), `schluessel(raetsel)` und `ausSchluessel(text)`,
 2. eine Datei unter `app/orte/`, die `ort = { id, logik, ziffern, zeigeSpielen, bild, knopf }` liefert: `bild(raetsel)`
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen,
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in

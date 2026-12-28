@@ -156,6 +156,22 @@ Repository für sich lesbar ist.
       Auf dem iPhone und iPad sollte es zum Startbildschirm hinzugefügt werden: Safari kann die Daten einer Seite
       löschen, die länger nicht besucht wurde. Für eine Seite auf dem Startbildschirm gilt das nicht.
 
+11. **Zwei weitere Orte ab 6 Jahren: „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“.**
+    → [aufgaben.md](aufgaben.md)
+    - **Plus und Minus:** Hauptbild ist das Zehnerfeld in zwei Farben (dazu) und mit durchgestrichenen Punkten (weg),
+      zweites Bild der Zahlenstrahl von 0 bis 10 mit Schritten vor und zurück. Unter den falschen Antworten ist das
+      Ergebnis der anderen Rechenart.
+    - **Verdoppeln und Halbieren:** Hauptbild ist der Spiegel, zweites Bild sind zwei gleich hohe Türme. Halbieren
+      steht als ☐ + ☐ = 8: Eine Rechnung kann jetzt zwei Felder haben, in beiden steht dieselbe Zahl.
+    - **Reihenfolge auf der Karte:** Ergänzen zur 10, Plus und Minus, Verdoppeln, Zehner und Einer, Malnehmen.
+
+12. **Ein geschlossener Ort zeigt, wie er sich öffnet.** Auslöser: Beim ersten Ausprobieren war nicht zu erkennen,
+    warum der zweite und dritte Ort zu sind und wie man sie öffnet.
+    - **Schloss und drei Punkte** auf dem geschlossenen Ort: So viele der drei nötigen Phasen sind am Ort davor
+      geschafft.
+    - **Ein Tipp auf den geschlossenen Ort** lässt ihn wackeln, dann zeigt die Hand auf den Ort davor.
+    - Mit dem Alter im Profil (8) sind die Orte, die zum Alter passen, ohnehin offen.
+
 ## Noch offen
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).

@@ -19,11 +19,13 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
     hilfe = true; buehne.classList.remove('zu'); auge.classList.add('leer');
   } }, ZEICHEN.auge());
 
-  let feldEl = null;
+  // Die Felder der Rechnung. Meist ist es eines. Gibt es zwei (☐ + ☐ = 8), steht in beiden dieselbe Zahl.
+  const felder = [];
+  const neuesFeld = () => { const f = el('span', { class: 'feld' }); felder.push(f); return f; };
   const teile = zeile(r);
-  const zeileEl = teile && el('div', { class: 'zeile' }, teile.map((t) => (t === null ? (feldEl = el('span', { class: 'feld' }))
+  const zeileEl = teile && el('div', { class: 'zeile' }, teile.map((t) => (t === null ? neuesFeld()
     : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)))));
-  const schreibe = (text, klasse = '') => { if (feldEl) { feldEl.textContent = text; feldEl.className = `feld ${klasse}`; } };
+  const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
   const knoepfe = new Map();

@@ -100,7 +100,7 @@ test('Ausspielen: Das Bild zeigt, was der Antwort fehlt und was sie zu viel hat'
 });
 
 test('Die Welt: Der Weg zu „Zehner und Einer“ öffnet sich nach drei Phasen bei „Ergänzen zur 10“', () => {
-  assert.deepEqual(ORTE.map((o) => o.id).slice(0, 2), ['zehn', 'stellen']);
+  assert(ORTE.findIndex((o) => o.id === 'zehn') < ORTE.findIndex((o) => o.id === 'stellen'));
   assert.equal(offen('zehn', {}), true);
   assert.equal(offen('stellen', {}), false);
   assert.equal(offen('stellen', { zehn: { gewachsen: 2 } }), false);

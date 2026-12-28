@@ -65,8 +65,8 @@ test('Start nach Alter: Was zum Alter passt, ist offen, und dort geht es weiter'
   assert.equal(dran({}, 8), 'mal');
   assert.equal(dran({}, 12), 'mal', 'ältere Kinder beginnen am letzten Ort, den es gibt');
   assert.equal(dran({ zehn: { gewachsen: 3 } }, 6), 'zehn', 'der eigene Ort ist noch nicht ausgewachsen');
-  assert.equal(dran({ zehn: { gewachsen: 4 } }, 6), 'stellen');
-  assert.equal(dran({ zehn: { gewachsen: 4 }, stellen: { gewachsen: 4 }, mal: { gewachsen: 4 } }, 6), null);
+  assert.equal(dran({ zehn: { gewachsen: 4 } }, 6), 'plus');
+  assert.equal(dran(Object.fromEntries(ORTE.map((o) => [o.id, { gewachsen: 4 }])), 6), null);
 });
 
 test('Anpassen: Nach einem nicht bestandenen Anwenden geht es zuerst zurück zum Bild', () => {

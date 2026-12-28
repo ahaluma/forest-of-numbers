@@ -86,7 +86,7 @@ test('Ausspielen: Das Bild zeigt, wie viele Punkte der Antwort fehlen oder zu vi
 });
 
 test('Die Welt: Der Weg zu „Malnehmen als Reihen“ öffnet sich nach drei Phasen bei „Zehner und Einer“', () => {
-  assert.deepEqual(ORTE.map((o) => o.id), ['zehn', 'stellen', 'mal']);
+  assert(ORTE.findIndex((o) => o.id === 'stellen') < ORTE.findIndex((o) => o.id === 'mal'));
   assert.equal(offen('mal', { zehn: { gewachsen: 4 } }), false);
   assert.equal(offen('mal', { stellen: { gewachsen: 2 } }), false);
   assert.equal(offen('mal', { stellen: { gewachsen: 3 } }), true);
