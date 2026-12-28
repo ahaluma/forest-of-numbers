@@ -454,3 +454,9 @@ svg .versteckt { visibility: hidden; }
 /* Ort „Prozent“ (Entscheidung 37) */
 .bandteil { fill: var(--blau); }
 .teilung { stroke: #1f2a24; stroke-width: 1.5; stroke-dasharray: 3 2; }
+
+/* Runden: der Hügel zwischen zwei Nachbarn (Entscheidung 39) */
+.huegel { fill: #dcebd2; stroke: #1f2a24; stroke-width: 2; stroke-linejoin: round; }
+.marke.klein.zahlen-mitte { fill: var(--rot); font-weight: 700; }
+.strahl.mitte { stroke: var(--rot); stroke-width: 2.5; }
+.mittepfeil { fill: none; stroke: var(--rot); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

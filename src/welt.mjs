@@ -36,6 +36,7 @@ export const ORTE = [
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
+  { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
