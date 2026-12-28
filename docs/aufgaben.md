@@ -21,6 +21,9 @@ nur Bilder, Zahlen und Zeichen.
 | 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
 | 4. Anwenden | Zehn Rechnungen ohne Bild. | ja |
 
+**Zahlen stehen oben.** Was beim Tippen mitzählt, steht über dem Bild und über den Knöpfen, damit der Finger es
+nicht verdeckt.
+
 **Die Stufen der Schwierigkeit** sind bei jedem Ort gleich gebaut. Von Stufe zu Stufe fällt eine Stütze weg:
 
 1. Bild sichtbar, das Kind wählt eines von drei Bildern.

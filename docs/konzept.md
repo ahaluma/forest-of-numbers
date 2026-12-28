@@ -47,6 +47,8 @@ den ersten Schritt, dann löst sie die Aufgabe, und eine Zwillingsaufgabe folgt.
 
 ## Ein Hauptbild je Idee
 
+Zahlen, die beim Tippen mitzählen, stehen immer über dem, was das Kind antippt, damit der Finger sie nicht verdeckt.
+
 Zu viele Bilder auf einmal verwirren. Jede Idee hat ein Hauptbild, ein zweites kommt erst in der Phase Verbinden.
 
 | Idee | Bild |

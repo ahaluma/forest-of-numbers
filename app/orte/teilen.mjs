@@ -88,8 +88,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   zeichne();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'zaehler rechnung' }, zahlN, el('span', {}, '÷'), zahlK, el('span', {}, '='), zahlJe, rest),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));
   if (erstesMal) {

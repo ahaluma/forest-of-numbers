@@ -50,3 +50,18 @@ test('Elternseite: derselbe Aufbau in Deutsch, Englisch und Nepali, offline und 
   // Das Spiel verlinkt die Seite nicht: Dort gäbe es sonst ein Wort.
   assert.doesNotMatch(await lies('index.html'), /eltern/);
 });
+
+test('Zahlen stehen oben: Im freien Spiel jedes Ortes kommt der Zähler vor dem Bild, im Rätsel die Rechnung vor der Eingabe (Entscheidung 19)', async () => {
+  const orte = (await readdir(new URL('app/orte/', wurzel))).filter((d) => d.endsWith('.mjs'));
+  assert(orte.length >= 10);
+  for (const d of orte) {
+    const code = await lies(`app/orte/${d}`), ab = code.indexOf('function zeigeSpielen');
+    const zaehler = code.indexOf("class: 'zaehler", ab), buehne = code.indexOf("class: 'buehne'", ab);
+    assert(ab >= 0 && zaehler > ab && buehne > ab, `${d}: freies Spiel ohne Zähler oder Bild`);
+    assert(zaehler < buehne, `${d}: Der Zähler steht unter dem Bild`);
+    // Knöpfe, die das Kind tippt, stehen unter dem Zähler
+    for (const marke of ["class: 'regler'", "class: 'weiter'"]) { const i = code.indexOf(marke, ab); assert(i < 0 || i > zaehler, `${d}: ${marke} über dem Zähler`); }
+  }
+  const raetsel = await lies('app/raetsel.mjs');
+  assert.match(raetsel, /buehne, zeileEl, el\('div', \{ class: 'eingabe' \}/);
+});

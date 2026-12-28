@@ -211,6 +211,11 @@ Repository für sich lesbar ist.
     was Eltern tun können und dass alle Daten auf dem Gerät bleiben. Das Spiel selbst ändert sich nicht und
     verlinkt die Seite nicht, sie ist unter ihrer Adresse erreichbar und läuft offline. Die Sprache folgt dem
     Gerät und lässt sich umschalten. Der nepalische Text ist noch nicht von einer Muttersprachlerin geprüft.
+19. **Zahlen stehen oben** (28.12.2026): Der Auftraggeber hat am Handy gespielt: Am ersten Ort standen die
+    mitzählenden Zahlen unter dem Zehnerfeld, und der Finger verdeckte sie beim Tippen. Regel für alle Orte und
+    Bildschirme: Was sich beim Tippen ändert, steht über dem, was getippt wird. Im freien Spiel jedes Ortes stehen
+    die Zähler jetzt direkt unter der Kopfzeile, über dem Bild. In den Rätseln steht die Rechnung schon über den
+    Knöpfen und Tasten und bleibt dort. Ein Test prüft die Reihenfolge in jedem Ort.
 
 ## Noch offen
 

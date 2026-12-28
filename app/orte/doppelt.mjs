@@ -62,8 +62,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, mitte('spiegel'), bild, w)),
     el('div', { class: 'zaehler rechnung' }, zahlA, el('span', {}, '+'), zahlB, el('span', {}, '='), zahlN),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, mitte('spiegel'), bild, w)),
     el('div', { class: 'weiter' }, minus, plus, weiter));
   if (erstesMal) {
     const meiner = laufNr();
