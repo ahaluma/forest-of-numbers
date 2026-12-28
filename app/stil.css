@@ -460,3 +460,8 @@ svg .versteckt { visibility: hidden; }
 .marke.klein.zahlen-mitte { fill: var(--rot); font-weight: 700; }
 .strahl.mitte { stroke: var(--rot); stroke-width: 2.5; }
 .mittepfeil { fill: none; stroke: var(--rot); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Volumen: der Quader aus Würfeln. Jede zweite Schicht ist heller (Entscheidung 40) */
+.wuerfel { stroke: #1d4fa3; stroke-width: 1; stroke-linejoin: round; }
+.wuerfel.vorn.schicht0 { fill: #3b78e0; } .wuerfel.oben.schicht0 { fill: #7fa9f0; } .wuerfel.seite.schicht0 { fill: #2a5fc0; }
+.wuerfel.vorn.schicht1 { fill: #6fa0ee; } .wuerfel.oben.schicht1 { fill: #a9c6f6; } .wuerfel.seite.schicht1 { fill: #5587d8; }

@@ -1611,3 +1611,66 @@ abzurunden**, **die falsche Stelle zu nehmen** (bei 347 ≈ ☐0 die 3 oder die 
 
 Runden zum Tausender, Runden von Dezimalzahlen, Überschlagen von Rechnungen (38 + 53 ≈ 40 + 50), Schätzen von
 Mengen und Längen.
+
+## Volumen (`volumen`)
+
+### Was das Kind lernen soll
+
+Ein Quader besteht aus gleichen Schichten. Eine Schicht ist ein Rechteck aus Würfeln, Länge mal Breite. Davon liegen
+so viele übereinander, wie der Quader hoch ist: 3 × 2 × 4 = 24 Würfel. Gezählt werden auch die Würfel, die man nicht
+sieht.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Fläche. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Fläche“.
+
+### Die Bilder
+
+- **Hauptbild: der Quader aus Würfeln**, schräg von vorn gesehen. Jede zweite Schicht ist heller, damit man die
+  Schichten auch im ganzen Quader sieht.
+- **Zweites Bild: die Schichten einzeln.** Derselbe Quader, aber zwischen den Schichten ist Luft. Man sieht, dass
+  jede Schicht gleich ist.
+- **Die Zahlen neben dem Bild:** Rechts neben jeder Schicht steht, wie viele Würfel es bis dorthin sind: 6, 12, 18.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Quader, oben die Rechnung mit Ergebnis, rechts neben jeder Schicht die Zahl bis dorthin | mit vier Knöpfen: eine Schicht weniger, eine Schicht mehr (bis vier), die vorige und die nächste Grundfläche (2 × 2, 3 × 2, 3 × 3, 4 × 3). Nach fünf verschiedenen Stapeln geht es weiter | 4 × 3 × 3 = 36 |
+| Entdecken 1 | eine einzelne Schicht | die Würfel der Schicht wählen | 2 × 2 = ☐ mit 4, 8, 2 |
+| Entdecken 2 und 3 | zwei, dann drei Schichten einzeln | wählen, wie viele Würfel es zusammen sind | 9 × 2 = ☐, 8 × 3 = ☐ |
+| Entdecken 4 | die Schichten einzeln, jetzt mit allen drei Zahlen | alle Würfel wählen | 4 × 3 × 2 = ☐ mit 12, 24, 18 |
+| Entdecken 5 | der ganze Quader | alle Würfel wählen | 3 × 2 × 2 = ☐ |
+| Verbinden 1 und 2 | der ganze Quader, der zweite größer | alle Würfel wählen | 2 × 2 × 4 = ☐, 3 × 3 × 4 = ☐ |
+| Verbinden 3 und 4 | die Schichten, dann der ganze Quader | die Höhe wählen | 3 × 2 × ☐ = 24 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 × 3 × 2 = ☐, 4 × 3 × ☐ = 24 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 × 4 × 2 = ☐, 4 × 2 × ☐ = 24 |
+
+### Schwierigkeitsstufen
+
+- **Größe:** Die Länge ist 2 bis 5, die Breite 2 bis 4 und nie größer als die Länge, die Höhe 1 bis 4. Ein Quader
+  hat höchstens 60 Würfel.
+- **Frage:** erst eine Schicht, dann Schicht mal Höhe, dann alle drei Zahlen, dann die fehlende Höhe.
+- **Stützen:** die Schichten einzeln, der ganze Quader, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Quader: sechs Mal alle Würfel, vier Mal die Höhe. Die Höhe ist dabei nie gleich
+  der Länge oder der Breite, damit man sie nicht einfach abliest.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur die sichtbaren Würfel zu zählen**, **nur eine Schicht zu zählen**, **die drei Zahlen zu
+addieren** (3 + 2 + 4) und bei der Schicht **den Umfang statt der Fläche zu nehmen**. Diese Zahlen stehen unter den
+falschen Angeboten.
+
+- **Jede Antwort:** Das Bild zählt Schicht für Schicht ab. Neben jeder Schicht erscheint die Zahl bis dorthin:
+  9, 18, 27, 36. Die letzte ist grün.
+- **Frage nach der Höhe:** Das Bild zählt die Schichten: 1, 2, 3.
+- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 10 ≠ 36.
+- **Ohne Bild:** Das Auge öffnet den Quader. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Einheiten (cm³, Liter), Körper, die keine Quader sind, die fehlende Länge oder Breite, Quader mit mehr als 60
+Würfeln, die Oberfläche, Netze von Körpern.
