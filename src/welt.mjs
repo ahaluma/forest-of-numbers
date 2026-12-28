@@ -30,6 +30,8 @@ export const ORTE = [
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
+  // Zehntel: Dezimalzahlen als Ganze und Zehntel.
+  { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.

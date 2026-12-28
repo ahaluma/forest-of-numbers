@@ -236,6 +236,11 @@ Repository für sich lesbar ist.
     Knöpfen am Handy zu dünn. Plus und Minus sind jetzt auf allen Knöpfen dicker gezeichnet. Wo ein Knopfpaar
     Punkte einer Farbe ändert (blau oder gelb, bei „Vergleichen“ und „Über den Zehner“), hat das Zeichen dieselbe
     Farbe wie die Punkte und der Rand des Knopfes.
+24. **Ort „Zehntel“** (28.12.2026): Der vierzehnte Ort und der erste ab 10 Jahren, nach „Brüche als Teile“. Ein
+    Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel. Hauptbild sind Streifen aus zehn Teilen, zweites Bild der
+    Zahlenstrahl von 0 bis 3. Das Zeichen zwischen Ganzen und Zehnteln (Komma oder Punkt) folgt der Sprache des
+    Geräts, damit das Spiel überall die gewohnte Schreibweise zeigt. Eine Wahl von Hand kommt mit den Einstellungen
+    je Land. In der Rechnung gilt auch ein Text mit Ziffern (1,3) als Zahl. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

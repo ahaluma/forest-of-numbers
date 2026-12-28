@@ -26,7 +26,8 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
   // Ein Teil ist das Feld (null), eine Zahl, ein Zeichen oder ein Bruch: ein Paar [oben, unten] mit Bruchstrich.
   const stueck = (t) => (t === null ? neuesFeld()
     : Array.isArray(t) ? el('span', { class: 'bruch' }, stueck(t[0]), el('i', { class: 'bruchstrich' }), stueck(t[1]))
-      : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)));
+      // Auch ein Text mit Ziffern ist eine Zahl, etwa „1,3“ oder „0,“ vor dem Feld.
+      : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
   const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map(stueck));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
 
