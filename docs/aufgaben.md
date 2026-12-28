@@ -9,6 +9,9 @@ denselben Überschriften wie unten. Ein Test prüft, dass kein Ort fehlt.
 
 ## Was für alle Aufgabenarten gilt
 
+Die Regeln, denen jeder Ort folgen muss, stehen als Liste in [regeln.md](regeln.md). Hier steht, wie sie im Spiel
+aussehen.
+
 Eine Aufgabenart heißt im Spiel **Ort**. Ein Ort lehrt genau eine mathematische Idee. Das Kind sieht keine Wörter,
 nur Bilder, Zahlen und Zeichen.
 
@@ -55,10 +58,11 @@ Dazu wachsen innerhalb einer Phase die Zahlen von klein nach groß. Welche Zahle
   viel ist. Danach darf das Kind noch einmal.
 - **Die Hand.** Nach zwei falschen Versuchen zeigt die Hand die Lösung, und das Bild spielt sie aus.
 
-**Wann ein Ort geschafft ist:** In Anwenden wird jede der zehn Rechnungen gewertet: ohne Hilfe richtig (erster
-Versuch, Auge nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die
-Lösung gezeigt). Bestanden ist mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden
-beliebig oft wiederholen, mit neuen Rechnungen.
+**Wann ein Ort geschafft ist:** In Anwenden wird jede Rechnung gewertet: ohne Hilfe richtig (erster Versuch, Auge
+nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die Lösung gezeigt).
+Bestanden ist, sobald vier Rechnungen hintereinander ohne Hilfe richtig sind. Kommt es dazu nicht, zählen alle zehn:
+bestanden ist dann mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden beliebig oft
+wiederholen, mit neuen Rechnungen.
 
 **So sieht das Kind, dass es vorangeht:**
 
