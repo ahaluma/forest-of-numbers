@@ -19,7 +19,18 @@ nur Bilder, Zahlen und Zeichen.
 | 1. Spielen | Das Kind probiert das Bild frei aus. Es gibt keine Frage. | nein |
 | 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
 | 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
-| 4. Anwenden | Zehn Rechnungen ohne Bild. | ja |
+| 4. Anwenden | Höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
+
+**Anwenden ist kurz.** Löst das Kind vier Rechnungen hintereinander beim ersten Versuch und ohne das Bild zu öffnen,
+ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann das Kind sie nicht mehr bestehen,
+endet sie auch früh, und der Weg führt zurück zum Bild. Wo unten bei einem Ort „zehn Rechnungen“ steht, ist das die
+Liste, aus der die Runde nimmt.
+
+**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Nach einem Tag ist er wieder dran, später
+nach 3, 7, 21 und 60 Tagen. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die Runde hat
+höchstens drei Orte mit je zwei Rechnungen ohne Bild, abwechselnd, also höchstens sechs Rechnungen. Rechnungen, die
+dem Kind schwerfallen, kommen zuerst. Löst das Kind beide Rechnungen eines Ortes ohne Hilfe, ruht der Ort länger.
+Sonst ist er am nächsten Tag wieder dran.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 

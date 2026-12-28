@@ -35,6 +35,8 @@ const vorzeichen = (...formen) => { const z = zeichen('#1f2a24', ...formen); z.s
 export const ZEICHEN = {
   los: () => zeichen('#fff', svg('polygon', { points: '8,4 20,12 8,20', fill: '#fff' })),
   zurueck: () => zeichen('#1f2a24', svg('polyline', { points: '15,4 7,12 15,20' })),
+  // Noch einmal: ein Pfeil im Kreis, für die gemischte Runde
+  wieder: () => zeichen('#1f2a24', svg('path', { d: 'M19.5 12a7.5 7.5 0 1 1-2.3-5.4' }), svg('polyline', { points: '17.6,2.6 17.6,7 13.2,7' })),
   auge: () => zeichen('#1f2a24', svg('path', { d: 'M2 12Q12 2 22 12Q12 22 2 12Z', 'stroke-width': 2 }), svg('circle', { cx: 12, cy: 12, r: 3, fill: '#1f2a24' })),
   haken: () => zeichen('#fff', svg('polyline', { points: '4,13 10,19 20,6' })),
   weg: () => zeichen('#1f2a24', svg('polyline', { points: '20,12 5,12' }), svg('polyline', { points: '11,6 5,12 11,18' })),

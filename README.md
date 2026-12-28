@@ -19,7 +19,8 @@ am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
 2. **Entdecken:** Eine Hand macht ein Beispiel vor, dann Rätsel: Welches Bündel Punkte macht die 10 voll?
 3. **Verbinden:** dieselbe Idee an einer Brücke aus 10 Brettern, dann mit der Rechnung 7 + ☐ = 10.
-4. **Anwenden:** 10 Rechnungen. Nur hier zählt richtig und falsch.
+4. **Anwenden:** höchstens 10 Rechnungen. Vier hintereinander sofort richtig beenden die Runde. Nur hier zählt
+   richtig und falsch.
 
 Eine falsche Antwort bekommt kein Kreuz. Das Bild spielt sie aus: Plätze bleiben leer, Punkte passen nicht hinein, das
 Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.
@@ -48,6 +49,9 @@ Bei „Zehntel“ werden zehn Teile zu einem Ganzen: 1,3 sind 13 Zehntel. Komma 
 Bei „Unter null“ taucht das Wesen am Zahlenstrahl unter die Null: 3 − 5 = −2.
 
 Bei „Waage“ versteckt eine Kiste eine Zahl: Die Waage steht gerade, wenn beide Seiten gleich schwer sind.
+
+Geübt wird kurz, gemischt und über Tage verteilt: Ein fertiger Ort kommt nach einem Tag, dann nach 3, 7, 21 und 60
+Tagen in einer gemischten Runde mit wenigen Aufgaben aus mehreren Orten wieder.
 
 Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 

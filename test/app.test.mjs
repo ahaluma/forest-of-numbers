@@ -65,3 +65,14 @@ test('Zahlen stehen oben: Im freien Spiel jedes Ortes kommt der Zähler vor dem 
   const raetsel = await lies('app/raetsel.mjs');
   assert.match(raetsel, /buehne, zeileEl, el\('div', \{ class: 'eingabe' \}/);
 });
+
+test('Jedes Rätselbild lässt sich zudecken: Die Bilder der Orte liegen in einer Gruppe „bild“', async () => {
+  const { readdir, readFile } = await import('node:fs/promises');
+  for (const datei of await readdir(new URL('../app/orte/', import.meta.url))) {
+    const text = await readFile(new URL(`../app/orte/${datei}`, import.meta.url), 'utf8');
+    // Jedes svg mit role img ist ein Rätselbild. In seiner Zeile muss die Gruppe „bild“ stehen oder eine Variable namens bild.
+    for (const zeile of text.split('\n').filter((z) => z.includes("role: 'img'"))) {
+      assert(/class: 'bild'|\bbild\b/.test(zeile.replace("role: 'img'", '')), `${datei}: ${zeile.trim().slice(0, 90)}`);
+    }
+  }
+});

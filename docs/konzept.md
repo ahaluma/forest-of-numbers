@@ -79,8 +79,21 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 | Kante | ein Weg, der sich öffnet |
 | Front | Orte, die leuchten. Das Kind wählt |
 | Gekonnt | der Ort ist ausgewachsen |
-| Nachprüfung nach 30 Tagen | ein Wesen kommt zurück und bittet um einen Besuch |
+| Wiederholen nach Tagen | die gemischte Runde: ein Knopf auf der Karte, wenn Orte nach ihrer Pause wieder dran sind |
 | Rückschritt | der Weg führt zuerst zu einem früheren Ort. Nichts wird weggenommen |
+
+## Üben: kurz, gemischt, verteilt
+
+Verstehen kommt zuerst, aber ohne Üben bleibt es nicht. Geübt wird so, wie es am meisten bringt und am wenigsten
+ermüdet (Entscheidung 28):
+
+- **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen. Höchstens sind es zehn.
+- **Gemischt.** Ist ein Ort ausgewachsen, kommt er in gemischten Runden wieder: höchstens drei Orte, je zwei
+  Aufgaben, abwechselnd. Das Kind muss bei jeder Aufgabe neu überlegen, welche Idee gefragt ist.
+- **Verteilt.** Jeder Ort ruht zwischen zwei Besuchen: erst einen Tag, dann 3, 7, 21 und 60 Tage. Gelingt der Besuch
+  ohne Hilfe, wird die Pause länger. Sonst beginnt sie wieder kurz.
+- **Ohne Druck.** Die gemischte Runde ist ein Knopf auf der Karte, der nur da ist, wenn Orte fällig sind. Es gibt
+  keine Serie, die reißt, und keine Erinnerung.
 
 ## Damit Kinder es lieben
 
@@ -154,7 +167,7 @@ mit einem Hauptbild.
 | ab 11 | Verhältnis und Prozent, Winkel, Koordinaten, Volumen |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
-Nachprüfung nach 30 Tagen und eine Ansicht für Eltern.
+eine Ansicht für Eltern.
 
 ## Reihenfolge
 

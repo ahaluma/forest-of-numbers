@@ -7,7 +7,9 @@ import { VERSUCHE, wertung } from '../src/ort.mjs';
 
 // rd: { phase, liste, nr, ergebnis }. vormachen: Die Hand löst das Beispiel, das Kind schaut zu, danach kommt das
 // erste Rätsel der Runde. zurueck(): zum Ort. fertig(rd): Die Runde ist zu Ende.
-export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
+// rd.orte: In einer gemischten Runde hat jedes Rätsel seinen eigenen Ort. rd.genug(ergebnis): Die Runde endet früh.
+export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig }) {
+  const ort = (!vormachen && rd.orte?.at(rd.nr)) || einOrt;
   const { beispiel, loesung, pruefe, zeile } = ort.logik;
   const r = vormachen ? beispiel() : rd.liste.at(rd.nr);
   const bild = ort.bild(r);
@@ -84,9 +86,9 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
     if (meiner === laufNr()) weiter('falsch');
   }
   function weiter(wert) {
-    if (vormachen) return zeigeRaetsel(ort, rd, { zurueck, fertig });
+    if (vormachen) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
     rd.ergebnis.push(wert); rd.nr += 1;
-    if (rd.nr < rd.liste.length) return zeigeRaetsel(ort, rd, { zurueck, fertig });
+    if (rd.nr < rd.liste.length && !rd.genug?.(rd.ergebnis)) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
     return fertig(rd);
   }
 

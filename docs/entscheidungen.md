@@ -256,6 +256,23 @@ Repository für sich lesbar ist.
     den Rand zählt und nicht das Innere. Formen mit fehlender Ecke zeigen, dass der Umfang gleich bleibt, auch wenn
     die Fläche kleiner wird. Im Rechteck steht die Rechnung als 5 + 3 + 5 + 3, noch nicht als 2 × (5 + 3).
     → [aufgaben.md](aufgaben.md)
+28. **Üben: kurz, gemischt, verteilt** (28.12.2026): Beim Spielen von „Vergleichen“ zeigte sich: Zehn gleiche
+    Rechnungen am Stück machen müde, erst recht ein Kind von sechs Jahren. Die Lernforschung sagt dazu drei Dinge:
+    Wiederholen wirkt, wenn es über Tage verteilt ist und nicht an einem Stück geschieht (Cepeda u. a. 2006). Gemischte
+    Aufgaben wirken besser als ein Block von einer Art, weil das Kind jedes Mal neu erkennen muss, welche Idee
+    gefragt ist (Rohrer und Taylor 2007). Und wenige richtige Antworten hintereinander genügen als Zeichen, dass es
+    sitzt. Daraus folgt für alle Orte:
+    - **Anwenden endet früh.** Vier Rechnungen hintereinander beim ersten Versuch und ohne Bild beenden die Runde,
+      sie ist bestanden. Spätestens nach zehn Rechnungen ist Schluss, dann gilt die alte Regel. Ist die Runde nicht
+      mehr zu bestehen, endet sie auch früh und führt zurück zum Bild.
+    - **Die gemischte Runde.** Ein ausgewachsener Ort ruht. Nach seiner Pause kommt er in einer gemischten Runde
+      wieder: höchstens drei Orte, je zwei Aufgaben, abwechselnd. Auf der Karte lockt dann oben rechts ein Knopf mit
+      einem Pfeil im Kreis. Ist kein Ort fällig, fehlt der Knopf: Das Spiel drängt nicht.
+    - **Die Pausen wachsen.** Erst ein Tag, dann 3, 7, 21 und 60 Tage. Beide Aufgaben ohne Hilfe gelöst: Die
+      nächste Pause ist länger. Sonst beginnt sie wieder bei einem Tag, und die Rechnung gilt als schwer.
+    - Entdecken und Verbinden bleiben bei fünf und sechs Rätseln: Dort ist jedes Rätsel ein neuer Schritt und
+      keine Wiederholung.
+    Das ersetzt die geplante „Nachprüfung nach 30 Tagen“. → [konzept.md](konzept.md), [technik.md](technik.md)
 
 ## Noch offen
 

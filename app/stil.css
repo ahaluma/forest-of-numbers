@@ -389,3 +389,6 @@ svg .versteckt { visibility: hidden; }
 .umriss.blass { stroke: #9aa6b8; stroke-dasharray: 4 3; }
 .zaehler.rechnung.eng { gap: 8px; font-size: 1.6rem; }
 .zaehler.rechnung.eng .gesamt { font-size: 2.6rem; }
+
+/* Die gemischte Runde (Entscheidung 28) */
+.rund.gemischt { border-color: var(--gelb); background: #fff4d2; }

@@ -40,7 +40,7 @@ function strahlBild(r) {
   const startSchild = weg.at(-1);
   s.setze(von);
   return {
-    svg: svg('svg', { viewBox: SICHT, role: 'img' }, s.fest, weg, neu, s.figur),
+    svg: svg('svg', { viewBox: SICHT, role: 'img' }, svg('g', { class: 'bild' }, s.fest, weg, neu), s.figur),
     async spiele(erg) {
       const meiner = laufNr();
       // Das Wesen geht den Weg Schritt für Schritt.
