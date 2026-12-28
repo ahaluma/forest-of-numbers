@@ -9,7 +9,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 ## Stand
 
-Gebaut ist der erste Ort, **„Ergänzen zur 10“**, als rohes Spielzeug mit einfachen Formen. Er führt durch vier Phasen:
+Gebaut sind zwei Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“** und **„Zehner und Einer“**. Das
+Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Der zweite Ort öffnet sich, wenn am ersten Entdecken und
+Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
 2. **Entdecken:** Eine Hand macht ein Beispiel vor, dann Rätsel: Welches Bündel Punkte macht die 10 voll?
@@ -19,7 +21,9 @@ Gebaut ist der erste Ort, **„Ergänzen zur 10“**, als rohes Spielzeug mit ei
 Eine falsche Antwort bekommt kein Kreuz. Das Bild spielt sie aus: Plätze bleiben leer, Punkte passen nicht hinein, das
 Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.
 
-Als Nächstes: den Ort mit Kindern prüfen, dann die Orte „Zehner und Einer“ und „Malnehmen als Reihen“.
+Bei „Zehner und Einer“ rasten zehn Würfel zu einer Stange ein. Die Rechnungen heißen 20 + 9 = ☐ und 70 + ☐ = 79.
+
+Als Nächstes: beide Orte mit Kindern prüfen, dann der Ort „Malnehmen als Reihen“.
 
 ## Loslegen
 
@@ -34,8 +38,9 @@ npm start   # Spiel lokal unter http://localhost:8080
 
 | Pfad | Inhalt |
 | --- | --- |
-| `index.html`, `app/` | das Spiel im Browser: `app/spiel.mjs` zeichnet, `app/stil.css` |
-| `src/orte/` | ein Modul je Ort, reine Logik. Bisher `zehn.mjs` |
+| `index.html`, `app/` | das Spiel im Browser: Welt und Orte (`spiel.mjs`), Rätsel (`raetsel.mjs`), Bausteine (`basis.mjs`), Bilder je Ort (`orte/`) |
+| `src/orte/` | ein Modul je Ort, reine Logik: `zehn.mjs`, `stellen.mjs` |
+| `src/ort.mjs`, `src/welt.mjs` | was für jeden Ort gilt, und welche Wege die Orte verbinden |
 | `src/regeln.mjs`, `src/zufall.mjs` | wann Anwenden bestanden ist, Zufall mit Startwert |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |

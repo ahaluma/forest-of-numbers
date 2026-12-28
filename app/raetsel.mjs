@@ -1,0 +1,101 @@
+// Forest of Numbers: ein Rätsel der Phasen Entdecken, Verbinden und Anwenden, gleich für jeden Ort.
+// Der Ort liefert die Logik (src/orte/…) und seine Bilder: ort.logik, ort.bild(raetsel) und ort.knopf(zahl, raetsel).
+// Eine Antwort bekommt kein Kreuz: Das Bild spielt aus, was sie bewirkt. Nach zwei falschen Versuchen zeigt die Hand
+// die Lösung.
+import { el, zeige, laufNr, warte, leer, ZEICHEN, handZu, schritte } from './basis.mjs';
+import { VERSUCHE, wertung } from '../src/ort.mjs';
+
+// rd: { phase, liste, nr, ergebnis }. vormachen: Die Hand löst das Beispiel, das Kind schaut zu, danach kommt das
+// erste Rätsel der Runde. zurueck(): zum Ort. fertig(rd): Die Runde ist zu Ende.
+export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
+  const { beispiel, loesung, pruefe, zeile } = ort.logik;
+  const r = vormachen ? beispiel() : rd.liste.at(rd.nr);
+  const bild = ort.bild(r);
+  let versuche = 0, hilfe = false, wert = '', gesperrt = vormachen;
+  const buehne = el('div', { class: r.offen ? 'buehne' : 'buehne zu' }, bild.svg);
+  // Das Auge öffnet die Rechnung als Bild. Das zählt als Hilfe.
+  const auge = r.offen ? leer() : el('button', { class: 'rund', 'aria-label': '👁', onclick: () => {
+    if (gesperrt) return;
+    hilfe = true; buehne.classList.remove('zu'); auge.classList.add('leer');
+  } }, ZEICHEN.auge());
+
+  let feldEl = null;
+  const teile = zeile(r);
+  const zeileEl = teile && el('div', { class: 'zeile' }, teile.map((t) => (t === null ? (feldEl = el('span', { class: 'feld' }))
+    : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)))));
+  const schreibe = (text, klasse = '') => { if (feldEl) { feldEl.textContent = text; feldEl.className = `feld ${klasse}`; } };
+
+  // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
+  const knoepfe = new Map();
+  let eingabe, fertigKnopf = null;
+  if (r.eingabe === 'tasten') {
+    const tippe = (zeichen) => {
+      if (gesperrt) return;
+      wert = zeichen === 'weg' ? wert.slice(0, -1) : (wert + zeichen).slice(0, ort.ziffern);
+      schreibe(wert);
+      fertigKnopf.disabled = wert === '';
+    };
+    fertigKnopf = el('button', { class: 'fertig', disabled: true, 'aria-label': '✓', onclick: () => antworte(Number(wert)) }, ZEICHEN.haken());
+    for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]) knoepfe.set(n, el('button', { onclick: () => tippe(String(n)) }, String(n)));
+    eingabe = el('div', { class: 'tasten' }, [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => knoepfe.get(n)),
+      el('button', { class: 'weg', 'aria-label': '⌫', onclick: () => tippe('weg') }, ZEICHEN.weg()), knoepfe.get(0), fertigKnopf);
+  } else {
+    for (const n of r.wahl) knoepfe.set(n, el('button', { 'aria-label': String(n), onclick: () => antworte(n) }, r.eingabe === 'zahl' ? String(n) : ort.knopf(n, r)));
+    eingabe = el('div', { class: 'wahl' }, [...knoepfe.values()]);
+  }
+  const markiere = (n) => { for (const [k, knopf] of knoepfe) knopf.classList.toggle('gewaehlt', k === n); };
+
+  async function antworte(n) {
+    if (gesperrt) return;
+    gesperrt = true; versuche += 1;
+    const meiner = laufNr(), erg = pruefe(r, n);
+    if (r.eingabe !== 'tasten') markiere(n);
+    schreibe(String(n), erg.richtig ? 'gut' : 'schlecht');
+    // Das Bild spielt die Antwort aus, auch wenn es bis jetzt zu war
+    buehne.classList.remove('zu');
+    await bild.spiele(erg);
+    if (meiner !== laufNr()) return;
+    if (erg.richtig) return weiter(wertung({ versuche, hilfe, gezeigt: false }));
+    await warte(300);
+    if (meiner !== laufNr()) return;
+    bild.leere(); markiere(null); wert = '';
+    if (versuche >= VERSUCHE) return zeigeLoesung();
+    schreibe('');
+    if (fertigKnopf) fertigKnopf.disabled = true;
+    gesperrt = false;
+  }
+  // Nach zwei falschen Versuchen zeigt die Hand die Lösung. Die Frage zählt dann als falsch.
+  async function zeigeLoesung() {
+    const meiner = laufNr(), n = loesung(r);
+    schreibe('');
+    // Bei einer Zahl mit zwei Ziffern tippt die Hand auf die erste und schreibt dann die ganze Zahl
+    if (!await handZu(knoepfe.get(n) ?? knoepfe.get(Number(String(n).at(0))))) return;
+    if (r.eingabe !== 'tasten') markiere(n);
+    schreibe(String(n), 'gezeigt');
+    await bild.spiele(pruefe(r, n));
+    if (meiner === laufNr()) weiter('falsch');
+  }
+  function weiter(wert) {
+    if (vormachen) return zeigeRaetsel(ort, rd, { zurueck, fertig });
+    rd.ergebnis.push(wert); rd.nr += 1;
+    if (rd.nr < rd.liste.length) return zeigeRaetsel(ort, rd, { zurueck, fertig });
+    return fertig(rd);
+  }
+
+  zeige(
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()),
+      vormachen ? null : schritte(rd.liste.length, rd.nr, rd.phase === 'anwenden' ? rd.ergebnis : rd.ergebnis.map(() => 'ohne')), auge),
+    buehne, zeileEl, el('div', { class: 'eingabe' }, eingabe));
+
+  if (vormachen) {
+    const meiner = laufNr(), n = loesung(r);
+    warte(700).then(() => meiner === laufNr() && handZu(knoepfe.get(n))).then(async (da) => {
+      if (!da || meiner !== laufNr()) return;
+      markiere(n);
+      await bild.spiele(pruefe(r, n));
+      if (meiner !== laufNr()) return;
+      await warte(500);
+      if (meiner === laufNr()) weiter();
+    });
+  }
+}

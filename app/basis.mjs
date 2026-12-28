@@ -1,0 +1,102 @@
+// Forest of Numbers: Bausteine der Oberfläche, die jeder Ort braucht. Ohne Wörter: nur Bilder, Zahlen und Zeichen.
+// Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte.
+export const wurzel = document.getElementById('spiel');
+export const adresse = new URLSearchParams(location.search);
+const TEMPO = adresse.has('schnell') ? 0.05 : 1;
+export const warte = (ms) => new Promise((r) => setTimeout(r, ms * TEMPO));
+
+// ---------- Bausteine ----------
+function fuelle(e, attr, kinder) {
+  for (const [k, v] of Object.entries(attr)) {
+    if (v === undefined || v === null || v === false) continue;
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kinder.flat(3)) if (k !== null && k !== undefined && k !== false) e.append(k instanceof Node ? k : String(k));
+  return e;
+}
+export const el = (tag, attr = {}, ...kinder) => fuelle(document.createElement(tag), attr, kinder);
+export const svg = (tag, attr = {}, ...kinder) => fuelle(document.createElementNS('http://www.w3.org/2000/svg', tag), attr, kinder);
+
+// lauf zählt die Bildschirme. Was nach einer Wartezeit weitermachen will, prüft, ob sein Bildschirm noch da ist.
+let lauf = 0;
+export const laufNr = () => lauf;
+export function zeige(...kinder) {
+  lauf += 1;
+  wurzel.replaceChildren(...kinder.flat().filter(Boolean));
+}
+
+// Zeichen statt Wörter. Alle im Kästchen 24 × 24.
+const zeichen = (farbe, ...formen) => svg('svg', { viewBox: '0 0 24 24', fill: 'none', stroke: farbe, 'stroke-width': 3,
+  'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }, formen);
+export const ZEICHEN = {
+  los: () => zeichen('#fff', svg('polygon', { points: '8,4 20,12 8,20', fill: '#fff' })),
+  zurueck: () => zeichen('#1f2a24', svg('polyline', { points: '15,4 7,12 15,20' })),
+  auge: () => zeichen('#1f2a24', svg('path', { d: 'M2 12Q12 2 22 12Q12 22 2 12Z', 'stroke-width': 2 }), svg('circle', { cx: 12, cy: 12, r: 3, fill: '#1f2a24' })),
+  haken: () => zeichen('#fff', svg('polyline', { points: '4,13 10,19 20,6' })),
+  weg: () => zeichen('#1f2a24', svg('polyline', { points: '20,12 5,12' }), svg('polyline', { points: '11,6 5,12 11,18' })),
+  plus: () => zeichen('#1f2a24', svg('line', { x1: 12, y1: 4, x2: 12, y2: 20 }), svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
+  minus: () => zeichen('#1f2a24', svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
+  feld: () => zeichen('#1f2a24', svg('rect', { x: 2, y: 7, width: 20, height: 10, rx: 1, 'stroke-width': 2 }),
+    [6, 10, 14, 18].map((x) => svg('line', { x1: x, y1: 7, x2: x, y2: 17, 'stroke-width': 1.5 })), svg('line', { x1: 2, y1: 12, x2: 22, y2: 12, 'stroke-width': 1.5 })),
+};
+export const leer = () => el('span', { class: 'rund leer' });
+
+// Das Wesen, das dabei ist: ein gelber Kreis mit Augen. Es hüpft, wackelt oder läuft über die Brücke.
+export function wesen(x, y) {
+  return svg('g', { class: 'wesen sofort' }, svg('g', { class: 'innen' },
+    svg('circle', { class: 'leib', cx: x, cy: y, r: 16 }),
+    svg('circle', { class: 'auge', cx: x - 6, cy: y - 3, r: 2.6 }), svg('circle', { class: 'auge', cx: x + 6, cy: y - 3, r: 2.6 }),
+    svg('path', { d: `M${x - 5} ${y + 5}Q${x} ${y + 10} ${x + 5} ${y + 5}`, fill: 'none', stroke: '#1f2a24', 'stroke-width': 2, 'stroke-linecap': 'round' })));
+}
+// Eine Bewegung neu anstoßen, auch wenn dieselbe gerade erst lief
+export function bewege(e, klasse) {
+  e.classList.remove('hopp', 'nein');
+  void e.getBoundingClientRect();
+  e.classList.add(klasse);
+}
+
+// ---------- Die Hand, die vormacht ----------
+function handBild() {
+  return svg('svg', { viewBox: '0 0 56 56', 'aria-hidden': 'true' },
+    svg('rect', { x: 14, y: 4, width: 13, height: 34, rx: 6.5, fill: '#fff', stroke: '#1f2a24', 'stroke-width': 2.5 }),
+    svg('rect', { x: 10, y: 26, width: 34, height: 26, rx: 10, fill: '#fff', stroke: '#1f2a24', 'stroke-width': 2.5 }),
+    svg('rect', { x: 15.5, y: 24, width: 10, height: 10, fill: '#fff' }));
+}
+// Die Hand kommt von der Mitte, geht zu einem Element und tippt darauf.
+export async function handZu(ziel) {
+  const meiner = lauf, hand = el('div', { class: 'hand' }, handBild());
+  const wo = (r) => { const a = wurzel.getBoundingClientRect(); return `translate(${r.left - a.left + r.width / 2 - 20}px, ${r.top - a.top + r.height / 2 - 6}px)`; };
+  const a = wurzel.getBoundingClientRect();
+  hand.style.transform = `translate(${a.width / 2 - 28}px, ${a.height / 2}px)`;
+  wurzel.append(hand);
+  void hand.getBoundingClientRect();
+  hand.classList.add('da');
+  hand.style.transform = wo(ziel.getBoundingClientRect());
+  await warte(1100);
+  hand.classList.add('tipp');
+  await warte(400);
+  setTimeout(() => hand.remove(), 500 * TEMPO);
+  return meiner === lauf;
+}
+
+// ---------- Der Ort: ein Baum, der mit jeder Phase wächst ----------
+// mitWesen: Das Wesen steht am Baum. In der Welt steht es nur an offenen Orten.
+export function baumBild(stufe, neu, mitWesen = true) {
+  const hoehe = [26, 60, 90, 110, 110].at(stufe), oben = 262 - hoehe;
+  const klasse = (ab, name) => (neu && stufe === ab ? `${name} neu` : name);
+  const laub = [[1, 160, oben - 18, 38], [2, 126, oben - 6, 30], [2, 194, oben - 6, 30], [3, 138, oben - 52, 32], [3, 184, oben - 52, 32]];
+  const frucht = [[132, -62], [152, -78], [176, -74], [196, -56], [116, -18], [142, -34], [166, -40], [190, -28], [206, -8], [160, -8]];
+  return svg('svg', { viewBox: '40 40 240 250', class: 'baum', role: 'img', 'aria-label': `${stufe}` },
+    svg('ellipse', { class: 'boden', cx: 160, cy: 270, rx: 130, ry: 16 }),
+    svg('rect', { class: 'stamm', x: 152, y: oben, width: 16, height: hoehe + 6, rx: 4 }),
+    stufe === 0 && [svg('ellipse', { class: 'laub', cx: 148, cy: oben, rx: 13, ry: 7, transform: `rotate(-25 148 ${oben})` }),
+      svg('ellipse', { class: 'laub', cx: 172, cy: oben, rx: 13, ry: 7, transform: `rotate(25 172 ${oben})` })],
+    laub.filter(([ab]) => stufe >= ab).map(([ab, cx, cy, r]) => svg('circle', { class: klasse(ab, 'laub'), cx, cy, r })),
+    stufe >= 4 && frucht.map(([x, dy], k) => svg('circle', { class: klasse(4, 'frucht'), cx: x, cy: oben + dy, r: 7, style: `animation-delay:${0.3 + k * 0.08}s` })),
+    mitWesen && wesen(236, 250));
+}
+
+export const schritte = (anzahl, jetzt, ergebnis = [], gross = false) => el('div', { class: gross ? 'schritte breit' : 'schritte' },
+  Array.from({ length: anzahl }, (_, i) => el('span', { class: `schritt ${ergebnis.at(i) ?? (i === jetzt ? 'jetzt' : '')}` })));
+
