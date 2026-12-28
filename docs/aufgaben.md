@@ -1082,3 +1082,65 @@ den falschen Angeboten.
 
 Quadrate, Formen mit mehreren Ecken und andere Formen als Rechtecke, die Schreibweise 2 × (5 + 3), Einheiten wie
 Zentimeter, Umfang und Fläche im Vergleich (gleiche Fläche, anderer Umfang).
+
+## Hunderter (`hunderter`)
+
+### Was das Kind lernen soll
+
+Zehn Zehner sind ein Hunderter. Eine Zahl bis 999 besteht aus Hundertern, Zehnern und Einern, und jede Ziffer zählt
+an ihrer Stelle: 342 sind 300 + 40 + 2. Steht an einer Stelle eine 0, gibt es davon keinen: 305 hat keinen Zehner.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Zehner und Einer, Plus und Minus bis 100. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet
+er sich nach drei Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: Platten, Stangen und Würfel.** Eine Platte hat 100 kleine Quadrate, eine Stange 10, ein Würfel ist
+  einer. Oben liegen die Platten, darunter links die Stangen und rechts die Würfel.
+- **Zweites Bild: die Stellentafel.** Drei Spalten mit Plättchen. Über jeder Spalte steht klein, was ein Plättchen
+  dort wert ist: eine Platte, eine Stange, ein Würfel. Alle Plättchen sehen gleich aus, nur die Spalte entscheidet.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | 8 Stangen, oben drei Zähler (Platten, Stangen, Würfel) und die Zahl | mit vier Knöpfen: −10, +1, +10, +100, bis 999. Die zehnte Stange rastet zu einer Platte ein. Nach zwei solchen Platten geht es weiter. | 253 |
+| Entdecken 1 und 2 | Platten, Stangen und Würfel | die Zahl wählen | ☐ mit 176, 716, 167 |
+| Entdecken 3 | Platten und Würfel, keine Stange | die Zahl wählen | ☐ mit 58, 580, 508 |
+| Entdecken 4 | Platten und Stangen, kein Würfel | die Zahl wählen | ☐ mit 301, 130, 310 |
+| Entdecken 5 | eine größere Zahl | die Zahl wählen | ☐ |
+| Verbinden 1 und 2 | die Stellentafel, beim zweiten Mal mit leerer Spalte in der Mitte | die Zahl wählen | ☐ mit 990, 99, 909 |
+| Verbinden 3 | Platten, Stangen, Würfel und die Rechnung | die Zahl wählen | 200 + 60 + 7 = ☐ |
+| Verbinden 4 | die Stellentafel und die Rechnung | den fehlenden Zehner wählen | 800 + ☐ + 6 = 876 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 10 + 8 = 618 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 400 + 60 = ☐, 200 + ☐ + 5 = 235 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst mit einer Platte (101 bis 199), dann mehr. Am Anfang sind alle drei Ziffern verschieden, damit
+  ein Dreher auffällt.
+- **Die Null:** erst ohne, dann eine Zahl ohne Zehner (508) und eine ohne Einer (310).
+- **Stützen:** Platten, Stangen und Würfel, dann die Stellentafel, dann die Rechnung allein.
+- **Frage:** erst die ganze Zahl, dann der fehlende Zehner, dann der fehlende Hunderter.
+- **Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (zwei davon mit einer Null, die Rechnung hat dann nur
+  zwei Teile: 400 + 60), drei fehlende Zehner, drei fehlende Hunderter.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **Stellen zu vertauschen** (385 statt 358), **die Null wegzulassen** (58 statt 508) oder **an
+die falsche Stelle zu setzen** (580 statt 508), und beim fehlenden Teil **nur die Ziffer zu nennen** (7 statt 70).
+Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Ganze Zahl gefragt:** Unter Platten, Stangen und Würfeln erscheint, wie viele es sind. Sagt die Antwort an einer
+  Stelle etwas anderes, steht es dort rot: 3 ≠ 5 heißt, die Antwort hat 3 Zehner, im Bild sind 5.
+- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint der Vergleich, zum Beispiel 7 ≠ 70.
+
+### Noch nicht enthalten
+
+Tausender, Zahlen ordnen und vergleichen, Nachbarzahlen und der Zahlenstrahl bis 1000, Plus und Minus mit
+Hundertern, entbündeln (eine Platte in zehn Stangen tauschen), das Auslegen einer falschen Antwort mit Platten und
+Stangen.
