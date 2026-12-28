@@ -11,9 +11,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind dreizehn Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+Gebaut sind sechzehn Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
 **„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Plus und Minus bis 100“**, **„Malnehmen als
-Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“** und **„Fläche“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
+Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“** und **„Waage“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
@@ -42,6 +42,12 @@ Bei „Das ganze Einmaleins“ wird 7 × 6 zu fünf blauen und zwei gelben Reihe
 Bei „Brüche als Teile“ teilt das Kind einen Streifen und färbt Teile. Der Bruch steht mit Bruchstrich da.
 
 Bei „Fläche“ zählt das Kind Quadrate und findet: Im Rechteck sind es Breite mal Höhe.
+
+Bei „Zehntel“ werden zehn Teile zu einem Ganzen: 1,3 sind 13 Zehntel. Komma oder Punkt folgt dem Gerät.
+
+Bei „Unter null“ taucht das Wesen am Zahlenstrahl unter die Null: 3 − 5 = −2.
+
+Bei „Waage“ versteckt eine Kiste eine Zahl: Die Waage steht gerade, wenn beide Seiten gleich schwer sind.
 
 Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 

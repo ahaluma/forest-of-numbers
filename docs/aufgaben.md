@@ -813,3 +813,198 @@ Angeboten.
 
 Umfang, Flächen mit Einheiten (cm²), zusammengesetzte Formen berechnen statt zählen, Dreiecke, gleiche Fläche bei
 verschiedener Form, Rechtecke größer als 8 × 6.
+
+## Zehntel (`dezimal`)
+
+### Was das Kind lernen soll
+
+Ein Ganzes hat zehn Zehntel. In einer Dezimalzahl stehen vor dem Komma die Ganzen und dahinter die Zehntel: 0,3
+sind 3/10, und 1,3 sind ein Ganzes und 3 Zehntel, zusammen 13 Zehntel. Das Kind soll Dezimalzahlen als Menge
+sehen und nicht als zwei getrennte Zahlen.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Brüche als Teile eines Ganzen. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich
+nach drei Phasen bei „Brüche als Teile“.
+
+### Die Bilder
+
+- **Hauptbild: Streifen aus zehn Teilen.** Ein voller Streifen ist ein Ganzes, jedes Teil ein Zehntel. Bis zu drei
+  Streifen stehen untereinander.
+- **Zweites Bild: der Zahlenstrahl von 0 bis 3.** Ein kleiner Strich je Zehntel, ein großer je Ganzes. Ein blauer
+  Zeiger steht auf der Zahl.
+- **Komma oder Punkt:** Das Zeichen zwischen Ganzen und Zehnteln folgt der Sprache des Geräts. Hier steht das Komma.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | drei Streifen, oben die Zahl und derselbe Wert als Zehntel | mit vier Knöpfen: +0,1, −0,1, +1, −1, von 0 bis 2,9. Wird ein Streifen voll, hüpft das Wesen. Nach fünf verschiedenen Zahlen mit Ganzen und Zehnteln geht es weiter. | 2,1 = 21/10 |
+| Entdecken 1 und 2 | einen Streifen, davor der Bruch | die Zehntel hinter dem Komma wählen | 6/10 = 0,☐ |
+| Entdecken 3 und 5 | zwei oder drei Streifen | die Zehntel wählen | 1,☐ |
+| Entdecken 4 | drei Streifen | die Ganzen wählen | ☐,7 |
+| Verbinden 1 und 2 | den Zahlenstrahl mit Zeiger | erst die Zehntel, dann die Ganzen wählen | 0,☐ und ☐,1 |
+| Verbinden 3 und 4 | Streifen, dann den Zahlenstrahl | alle Zehntel zählen | 1,7 = ☐/10 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen, die zum Ganzen fehlt | 0,7 + 0,☐ = 1 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 0,6 + 0,☐ = 1, 2,1 = ☐/10 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst unter einem Ganzen (0,1 bis 0,9), dann mit einem oder zwei Ganzen (bis 2,9). Genau die Hälfte
+  (0,5) kommt beim Abzählen nicht vor, damit gefärbte und leere Teile verschieden viele sind.
+- **Stützen:** der Streifen mit dem Bruch davor, dann Streifen ohne Bruch, dann der Zahlenstrahl, dann die Rechnung
+  allein.
+- **Frage:** erst die Zehntel, dann die Ganzen, dann alle Zehntel zusammen, dann ergänzen.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf Mal zum Ganzen ergänzen, fünf Mal Zehntel zählen.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die leeren Teile zu zählen**, **Ganze und Zehntel zu verwechseln** und bei 1,7 = ☐/10 **nur
+die 7 hinter dem Komma zu nehmen**. Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Zehntel gefragt:** Das Bild zählt die Teile im letzten Streifen ab: 1, 2, 3.
+- **Ganze gefragt:** Das Bild nummeriert die vollen Streifen. Am Zahlenstrahl wird die Zahl des letzten Ganzen
+  eingekreist.
+- **Alle Zehntel gefragt:** Das Bild zählt alle gefärbten Teile durch, auch die in den vollen Streifen. Am
+  Zahlenstrahl stehen die Nummern über den Strichen.
+- **Ergänzen:** Das Bild färbt so viele Teile dazu, wie die Antwort sagt. Was zum Ganzen fehlt, bleibt leer und rot
+  gestrichelt. Bei zu vielen ist der Streifen voll und rot.
+
+### Noch nicht enthalten
+
+Hundertstel, Dezimalzahlen vergleichen und ordnen, Plus und Minus mit Dezimalzahlen über das Ergänzen hinaus,
+Zahlen ab 3, Geld und Längen als Dezimalzahlen, die Wahl von Komma oder Punkt je Land von Hand.
+
+## Unter null (`negativ`)
+
+### Was das Kind lernen soll
+
+Die Zahlen hören bei null nicht auf. Unter der Null geht es weiter: −1, −2, −3. Die Zahl −3 liegt drei Schritte
+unter der Null. Wer von 3 aus 5 Schritte nach unten geht, kommt durch die Null und landet bei −2. Wer von −2 aus 5
+Schritte nach oben geht, landet bei 3. Das Kind soll negative Zahlen als Orte am Zahlenstrahl sehen und nicht als
+Regel mit Vorzeichen.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 20 und den Zahlenstrahl. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Zehntel“.
+
+### Die Bilder
+
+- **Hauptbild: der Turm.** Ein senkrechter Zahlenstrahl von −10 bis 10. Unter der Null steht Wasser, das Wesen
+  taucht also unter null ein. An den Strichen stehen nur −10, −5, 0, 5 und 10, die anderen zählt das Kind ab.
+- **Zweites Bild: derselbe Zahlenstrahl waagerecht.** Links von der Null ist er blau hinterlegt.
+- **Der Weg:** Bei einer Rechnung liegt auf jedem Strich, über den das Wesen geht, ein blauer Punkt. Am Ende steht
+  ein offener Kreis.
+- **Das Minuszeichen** vor einer Zahl ist dasselbe Zeichen wie beim Abziehen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | den Turm, das Wesen bei 3, oben die Zahl, bei der es steht | mit vier Knöpfen: −1, +1, −5, +5, von −10 bis 10. Nach fünf verschiedenen Zahlen unter null geht es weiter. | −8 |
+| Entdecken 1 und 2 | das Wesen unter der Null | die Zahl wählen, bei der es steht | ☐ mit −8, −9, 8 |
+| Entdecken 3 und 4 | das Wesen über der Null und den Weg nach unten | wählen, wo es landet | 2 − 4 = ☐ |
+| Entdecken 5 | das Wesen unter der Null und den Weg nach oben | wählen, wo es landet | −4 + 8 = ☐ |
+| Verbinden 1 bis 3 | den waagerechten Zahlenstrahl | erst den Ort, dann nach unten, dann nach oben | 2 − 7 = ☐ |
+| Verbinden 4 | noch einmal den Turm | wählen, wo das Wesen landet | −5 + 9 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 9 = −☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 6 = −☐, −3 + 8 = ☐ |
+
+Der Ziffernblock hat kein Minus. Bei Rechnungen nach unten steht das Minus deshalb schon vor dem Feld, und das Kind
+tippt nur die Zahl.
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst nah an der Null (bis 4 Schritte), dann bis 9 Schritte von der Null.
+- **Frage:** erst nur der Ort einer Zahl, dann nach unten durch die Null, dann von unten wieder hinauf.
+- **Stützen:** der Turm mit Wasser, dann der waagerechte Zahlenstrahl, dann die Rechnung allein.
+- **Jede Rechnung geht durch die Null.** Rechnungen, die ganz über oder ganz unter null bleiben, kommen nicht vor.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf nach unten, fünf nach oben. Die Antwort hat eine Ziffer.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **das Minus zu vergessen** (3 statt −3) oder **falsch herum zu rechnen** (bei 3 − 5 die
+5 − 3 = 2 zu nehmen). Dieselbe Zahl mit dem anderen Vorzeichen steht deshalb immer unter den Angeboten. Bei −4 + 8
+steht auch 12 dabei: beide Zahlen zusammengezählt.
+
+- **Richtig:** Das Wesen geht den Weg Schritt für Schritt, und die Zahl erscheint grün neben ihm.
+- **Falsch:** Das Wesen geht den Weg genauso. Ein roter gestrichelter Kreis mit der Antwort zeigt, wo die Antwort
+  liegt. Das Kind sieht: Das Wesen steht woanders, zum Beispiel unter Wasser und nicht darüber.
+
+### Noch nicht enthalten
+
+Rechnungen ganz unter null (−2 − 3), eine negative Zahl abziehen oder dazuzählen, negative Zahlen vergleichen und
+ordnen, Temperatur und Schulden als Beispiele, Zahlen unter −10, Malnehmen mit negativen Zahlen.
+
+## Waage (`waage`)
+
+### Was das Kind lernen soll
+
+Eine Kiste versteckt eine Zahl. Die Waage steht gerade, wenn auf beiden Seiten gleich viel liegt. Liegen links eine
+Kiste und 2 Steine und rechts 6 Steine, dann sind in der Kiste 4 Steine. Das Kind soll das Gleichheitszeichen als
+„beide Seiten sind gleich schwer“ verstehen und eine unbekannte Zahl finden: der Anfang der Algebra, ohne
+Buchstaben.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 20, Verdoppeln und Halbieren. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Unter null“.
+
+### Die Bilder
+
+- **Hauptbild: die Waage.** Links liegen eine oder zwei Kisten und gelbe Steine, rechts nur Steine. Die Waage neigt
+  sich zur schwereren Seite. Die Kiste sieht aus wie das leere Feld in der Rechnung: weiß mit blauem, gestricheltem
+  Rand.
+- **Zweites Bild: zwei Streifen.** Oben die Kisten und die Steine daneben, unten alle Steine. Beide Streifen sind
+  gleich lang, jede Kiste ist so breit wie ihre Zahl.
+- **Zwei Kisten** enthalten immer dieselbe Zahl. In der Rechnung stehen dann zwei Felder, und beide bekommen
+  dieselbe Zahl.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine schiefe Waage, links eine Kiste und Steine, oben die Rechnung mit <, = oder > | mit +1 und −1 rechts Steine auflegen, bis die Waage gerade steht. Dann geht die Kiste auf und zeigt ihre Zahl. Nach drei Waagen geht es weiter. | ☐ + 5 > 6, dann 3 + 5 = 8 |
+| Entdecken 1 bis 3 | die gerade Waage mit einer Kiste | die Zahl in der Kiste wählen | ☐ + 1 = 3 |
+| Entdecken 4 | zwei Kisten, nichts daneben | die Zahl wählen, die in jeder Kiste ist | ☐ + ☐ = 4 |
+| Entdecken 5 | zwei Kisten und Steine | die Zahl wählen | ☐ + ☐ + 5 = 13 |
+| Verbinden 1, 2 und 4 | die zwei Streifen | die Zahl wählen | ☐ + ☐ + 4 = 12 |
+| Verbinden 3 | noch einmal die Waage | die Zahl wählen | ☐ + ☐ + 1 = 7 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 4 = 9 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 3 = 7, ☐ + ☐ + 2 = 12 |
+
+Im freien Spiel sind es immer dieselben drei Waagen: 4 + 2, 6 + 1 und 3 + 5.
+
+### Schwierigkeitsstufen
+
+- **Kisten:** erst eine, dann zwei gleiche.
+- **Steine daneben:** bei zwei Kisten erst keine (nur halbieren), dann welche (erst wegnehmen, dann halbieren).
+- **Zahlen:** Das erste Rätsel ist klein (Kiste bis 4, zusammen höchstens 7). Danach eine Kiste bis 8 und zusammen
+  höchstens 12, zwei Kisten bis je 5 und zusammen höchstens 14.
+- **Stützen:** die Waage, dann die Streifen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf mit einer Kiste, fünf mit zwei Kisten.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **alle Steine von rechts zu nehmen** (bei ☐ + 3 = 11 die 11), bei zwei Kisten **nicht zu
+halbieren** (bei ☐ + ☐ = 10 die 10) oder **die Steine daneben zu vergessen**. Diese Zahlen stehen unter den
+falschen Angeboten.
+
+- **An der Waage:** Die Antwort erscheint in jeder Kiste, und die Waage neigt sich. Ist die Antwort zu groß, sinkt
+  die linke Seite, ist sie zu klein, steigt sie. Bei der richtigen Antwort bleibt die Waage gerade, und die Kiste
+  wird grün.
+- **An den Streifen:** Jede Kiste wird so breit wie die Antwort. Der obere Streifen ist dann länger oder kürzer als
+  der untere.
+
+### Noch nicht enthalten
+
+Steine von beiden Seiten wegnehmen als eigener Schritt, Kisten auf beiden Seiten (☐ + ☐ + 1 = ☐ + 5), drei und mehr
+Kisten, die Schreibweise 2 × ☐ und Buchstaben wie x, Minus in der Rechnung (☐ − 3 = 4), wechselnde Waagen im freien
+Spiel.

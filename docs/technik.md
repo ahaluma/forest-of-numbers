@@ -19,12 +19,15 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand, Anpassen |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
+| `src/orte/waage.mjs` | der Ort „Waage“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/bis100.mjs` | der Ort „Plus und Minus bis 100“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/bruch.mjs` | der Ort „Brüche als Teile“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/flaeche.mjs` | der Ort „Fläche“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/dezimal.mjs` | der Ort „Zehntel“: Rätsel und Prüfen. Reine Logik. Komma oder Punkt kommt aus `Intl.NumberFormat` |
+| `src/orte/negativ.mjs` | der Ort „Unter null“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/einmaleins.mjs` | der Ort „Das ganze Einmaleins“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/hundert.mjs` | der Ort „Im Hunderterfeld“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/teilen.mjs` | der Ort „Teilen als Verteilen“: Rätsel und Prüfen. Reine Logik |

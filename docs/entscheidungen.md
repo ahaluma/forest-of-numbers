@@ -236,6 +236,21 @@ Repository für sich lesbar ist.
     Knöpfen am Handy zu dünn. Plus und Minus sind jetzt auf allen Knöpfen dicker gezeichnet. Wo ein Knopfpaar
     Punkte einer Farbe ändert (blau oder gelb, bei „Vergleichen“ und „Über den Zehner“), hat das Zeichen dieselbe
     Farbe wie die Punkte und der Rand des Knopfes.
+24. **Ort „Zehntel“** (28.12.2026): Der vierzehnte Ort und der erste ab 10 Jahren, nach „Brüche als Teile“. Ein
+    Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel. Hauptbild sind Streifen aus zehn Teilen, zweites Bild der
+    Zahlenstrahl von 0 bis 3. Das Zeichen zwischen Ganzen und Zehnteln (Komma oder Punkt) folgt der Sprache des
+    Geräts, damit das Spiel überall die gewohnte Schreibweise zeigt. Eine Wahl von Hand kommt mit den Einstellungen
+    je Land. In der Rechnung gilt auch ein Text mit Ziffern (1,3) als Zahl. → [aufgaben.md](aufgaben.md)
+25. **Ort „Unter null“** (28.12.2026): Der fünfzehnte Ort und der erste ab 11 Jahren, nach „Zehntel“. Die Zahlen
+    gehen unter null weiter. Hauptbild ist der Turm, ein senkrechter Zahlenstrahl von −10 bis 10 mit Wasser unter
+    der Null, zweites Bild derselbe Zahlenstrahl waagerecht. Jede Rechnung geht durch die Null. Der Ziffernblock
+    bekommt kein Minus: Bei Rechnungen nach unten steht es schon vor dem Feld (3 − 5 = −☐). Zahlen unter null
+    stehen in Angeboten und im Feld mit dem Minuszeichen. → [aufgaben.md](aufgaben.md)
+26. **Ort „Waage“** (28.12.2026): Der sechzehnte Ort, ab 11 Jahren, nach „Unter null“. Eine Kiste versteckt eine
+    Zahl, die Waage steht gerade, wenn beide Seiten gleich schwer sind. Die Kiste sieht aus wie das Feld in der
+    Rechnung, damit das Kind beide verbindet. Zweites Bild sind zwei gleich lange Streifen. Zwei Kisten enthalten
+    immer dieselbe Zahl und stehen als ☐ + ☐ da, noch nicht als 2 × ☐ und ohne Buchstaben. Eine falsche Antwort
+    liegt in der Kiste, und die Waage neigt sich. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
