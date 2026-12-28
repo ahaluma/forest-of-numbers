@@ -21,6 +21,8 @@ nur Bilder, Zahlen und Zeichen.
 | 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
 | 4. Anwenden | Zehn Rechnungen ohne Bild. | ja |
 
+**Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
+
 **Zahlen stehen oben.** Was beim Tippen mitzählt, steht über dem Bild und über den Knöpfen, damit der Finger es
 nicht verdeckt.
 
@@ -685,3 +687,64 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 
 Tauschaufgaben (7 × 6 und 6 × 7 sind gleich viel), andere Zerlegungen (9 × 6 als 10 × 6 minus 6), die fehlende
 Zahl (7 × ☐ = 42), Malnehmen mit 10 und darüber, das Einmaleins unter Zeitdruck (bewusst nicht geplant).
+
+## Brüche als Teile (`bruch`)
+
+### Was das Kind lernen soll
+
+Ein Ganzes kann man in gleiche Teile teilen. Ein Bruch hat zwei Zahlen: Die untere sagt, in wie viele Teile geteilt
+ist, die obere, wie viele davon gemeint sind. Alle Teile zusammen sind wieder das Ganze: 3/4 und 1/4 sind 1, und
+4/4 ist 1.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Gerecht teilen (gleiche Teile) und bis 10 ergänzen. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Teilen als Verteilen“.
+
+### Die Bilder
+
+- **Hauptbild: der Streifen.** Ein Ganzes aus gleichen Teilen nebeneinander. Gemeinte Teile sind blau, die anderen
+  weiß.
+- **Zweites Bild: der Kreis.** Dasselbe als gleiche Stücke eines Kreises.
+- **Der Bruch** steht mit Bruchstrich da: obere Zahl, Strich, untere Zahl. Das Feld für die Antwort kann oben oder
+  unten stehen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | einen Streifen, oben zählt der Bruch mit | mit vier Knöpfen: ein Teil mehr oder weniger färben, den Streifen in mehr oder weniger Teile teilen (2 bis 8). Sind alle Teile gefärbt, erscheint „= 1“. Nach fünf verschiedenen Brüchen geht es weiter. | 3/7, und 3/3 = 1 |
+| Entdecken 1 bis 3 | einen gefärbten Streifen, die untere Zahl steht da | die obere Zahl aus drei Zahlen wählen: Wie viele Teile sind blau? | ☐/5, zur Wahl stehen 3, 2 und 5 |
+| Entdecken 4 und 5 | einen gefärbten Streifen, die obere Zahl steht da | die untere Zahl wählen: In wie viele Teile ist geteilt? | 2/☐ |
+| Verbinden 1 und 2 | einen gefärbten Kreis | erst die obere, dann die untere Zahl wählen | ☐/8 |
+| Verbinden 3 und 4 | einen Bruch und einen leeren Streifen | aus drei kleinen Streifen den wählen, der zum Bruch passt | 4/6 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen, die zum Ganzen fehlt | 1/6 + ☐/6 = 1 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3/5 + ☐/5 = 1, ☐/8 = 1 |
+
+### Schwierigkeitsstufen
+
+- **Teile:** In Entdecken erst 3, 4 oder 5 Teile, dann bis 8. In Verbinden 3 bis 8 Teile. In Anwenden 3, 4, 5, 6, 8
+  oder 10 Teile.
+- **Frage:** erst die obere Zahl (abzählen), dann die untere, dann vom Bruch zum Bild, dann ohne Bild ergänzen.
+- **Halbe:** Solange das Kind Teile abzählt, ist nie genau die Hälfte gefärbt. So sind blaue und weiße Teile
+  verschieden viele, und eine Verwechslung fällt auf.
+- **Anwenden:** zehn verschiedene Rechnungen: sieben Mal zum Ganzen ergänzen, drei Mal das Ganze selbst (☐/5 = 1).
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **die weißen Teile zu zählen statt aller Teile**: 2/3 statt 2/5, wenn zwei Teile blau und
+drei weiß sind. Diese Zahl steht immer unter den falschen Angeboten. Dazu kommt, obere und untere Zahl zu
+verwechseln.
+
+- **Obere Zahl gefragt:** Das Bild zählt die blauen Teile ab, in jedem steht seine Nummer: 1, 2, 3.
+- **Untere Zahl gefragt:** Das Bild zählt alle Teile ab, auch die weißen.
+- **Bild gewählt oder ergänzt:** Das Bild färbt so viele Teile, wie die Antwort sagt, rot bei einer falschen
+  Antwort. Was zum Bruch oder zum Ganzen fehlt, bleibt leer und rot gestrichelt. Bei zu vielen ist der Streifen
+  voll und rot.
+
+### Noch nicht enthalten
+
+Brüche vergleichen und ordnen, gleichwertige Brüche (1/2 = 2/4), Brüche größer als 1, Brüche am Zahlenstrahl,
+Brüche von Mengen (1/4 von 12), Plus und Minus mit Brüchen über das Ergänzen hinaus.

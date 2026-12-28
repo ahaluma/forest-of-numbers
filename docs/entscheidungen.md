@@ -221,6 +221,12 @@ Repository für sich lesbar ist.
     geteilte Punktefeld (fünf Reihen blau, der Rest gelb, an jedem Teil seine Zahl), zweites Bild der Zahlenstrahl
     mit einem weiten und mehreren kurzen Sprüngen. Auswendiglernen unter Zeitdruck gibt es nicht. „Nur der blaue
     Teil“ steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
+21. **Ort „Brüche als Teile“** (28.12.2026): Der zwölfte Ort und der erste ab 9 Jahren, nach „Teilen als
+    Verteilen“. Ein Ganzes in gleiche Teile, die untere Zahl zählt alle Teile, die obere die gemeinten. Hauptbild
+    ist der Streifen, zweites Bild der Kreis. Neu für alle Orte: Eine Rechnung kann einen Bruch mit Bruchstrich
+    enthalten (ein Paar [oben, unten] in `zeile`), das Feld steht oben oder unten. Angewendet wird ohne Bild das
+    Ergänzen zum Ganzen (3/5 + ☐/5 = 1), weil sich Abzählen ohne Bild nicht prüfen lässt. „Die weißen Teile
+    gezählt“ steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

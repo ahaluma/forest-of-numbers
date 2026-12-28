@@ -302,3 +302,21 @@ svg .versteckt { visibility: hidden; }
 .teilzahl.blau { fill: var(--blau); }
 .teilzahl.gelb { fill: #b98510; }
 .sprung.gelbsprung { stroke: var(--gelb); }
+
+/* Brüche als Teile (Entscheidung 21) */
+.bruch { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; line-height: 1; }
+.bruchstrich { align-self: stretch; height: 4px; min-width: 1.4em; border-radius: 2px; background: var(--text); display: block; }
+.zeile .bruch { font-size: 2rem; }
+.zeile .bruch .feld { min-width: 50px; height: 42px; font-size: 1.8rem; border-radius: 10px; }
+.zaehler .bruch b { min-width: 1.2em; text-align: center; }
+.zaehler .bruch .bruchstrich { width: 100%; height: 4px; border-radius: 2px; }
+.zaehler .ganzes { font-size: 2.6rem; }
+.teil { stroke-width: 2; }
+.teil.frei { fill: #fff; stroke: var(--rand); }
+.teil.voll { fill: var(--blau); stroke: #1d4fa3; }
+.teil.neu.gut { fill: var(--gruen); stroke: #1f4a37; }
+.teil.neu.schlecht { fill: var(--rot); stroke: #8f2a22; }
+.teil.loch { fill: #fff; stroke: var(--rot); stroke-dasharray: 5 4; }
+.teilnummer { font-size: 17px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.teilnummer.hell { fill: #fff; }
+.zaehler .bruch, .zaehler .ganzes { color: var(--text); }

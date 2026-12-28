@@ -26,6 +26,8 @@ export const ORTE = [
   { id: 'teilen', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   // Schwere Malaufgaben aus leichten: fünf Reihen und der Rest.
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
+  // Brüche: ein Ganzes in gleiche Teile teilen.
+  { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.

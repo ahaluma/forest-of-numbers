@@ -23,8 +23,11 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
   const felder = [];
   const neuesFeld = () => { const f = el('span', { class: 'feld' }); felder.push(f); return f; };
   const teile = zeile(r);
-  const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map((t) => (t === null ? neuesFeld()
-    : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)))));
+  // Ein Teil ist das Feld (null), eine Zahl, ein Zeichen oder ein Bruch: ein Paar [oben, unten] mit Bruchstrich.
+  const stueck = (t) => (t === null ? neuesFeld()
+    : Array.isArray(t) ? el('span', { class: 'bruch' }, stueck(t[0]), el('i', { class: 'bruchstrich' }), stueck(t[1]))
+      : el('span', { class: typeof t === 'number' ? 'zahl' : 'zeichen' }, String(t)));
+  const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map(stueck));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
