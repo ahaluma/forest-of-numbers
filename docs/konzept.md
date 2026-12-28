@@ -111,6 +111,15 @@ Der Wald deckt heute 6 bis 10 Jahre ab. Für 11 und 12 Jahre kommen neue Aufgabe
 Brüche, Dezimalzahlen, negative Zahlen, Verhältnis und Prozent, Unbekannte, Winkel, Koordinaten, Volumen.
 Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 
+## Gebaute Orte
+
+| Ort | Idee | Hauptbild | zweites Bild | öffnet sich |
+| --- | --- | --- | --- | --- |
+| Ergänzen zur 10 | Zwei Teile machen die 10 voll | Zehnerfeld | Brücke aus 10 Brettern | von Anfang an |
+| Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
+
+Die Welt zeigt jeden Ort als Baum, dazwischen die Wege (Entscheidung 4).
+
 ## Reihenfolge
 
 1. **Pilot ohne Wörter:** drei Ideen durch alle vier Phasen: Ergänzen zur 10, Zehner und Einer, Malnehmen als Reihen.

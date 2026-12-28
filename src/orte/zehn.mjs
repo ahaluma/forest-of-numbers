@@ -4,16 +4,12 @@
 //   entdecken  Rätsel im Zehnerfeld: Welches Bündel Punkte macht die 10 voll?
 //   verbinden  dieselbe Idee im zweiten Bild (Brücke aus 10 Brettern), dann mit Zeichen: 7 + ☐ = 10
 //   anwenden   10 Rechnungen, nur hier zählt richtig und falsch, mit derselben Regel wie eine Station
-// Gezeichnet und gesteuert wird in app/spiel.mjs.
+// Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/zehn.mjs.
 import { zufall } from '../zufall.mjs';
-import { STATION, bewerteStation } from '../regeln.mjs';
 
 export const ZIEL = 10;
-export const PHASEN = ['spielen', 'entdecken', 'verbinden', 'anwenden'];
 // Freies Spiel: So oft muss das Feld voll gewesen sein, bevor es weitergeht. Einmal kann Zufall sein.
 export const VOLL_FUER_WEITER = 2;
-// Nach so vielen falschen Versuchen zeigt die Hand die Lösung (wie die dritte Hilfe im Konzept).
-export const VERSUCHE = 2;
 
 // ---------- Freies Spiel ----------
 export const leeresFeld = () => Array.from({ length: ZIEL }, () => false);
@@ -29,6 +25,8 @@ export const tippe = (feld, i) => feld.map((x, k) => (k === i ? !x : x));
 //   da       wie viele schon da sind (1 bis 9). Gesucht ist immer ZIEL − da.
 //   wahl     bei 'buendel' und 'zahl' drei verschiedene Angebote, genau eines stimmt
 export const fehlt = (raetsel) => ZIEL - raetsel.da;
+// Die richtige Antwort, unter dem Namen, den jeder Ort hat
+export const loesung = fehlt;
 export const FORMEN = ['a+_', '_+a', '10-a'];
 
 // Drei Angebote: das richtige und zwei daneben, alle von 1 bis 9. Die falschen liegen nah am richtigen, damit
@@ -91,30 +89,3 @@ export function zeile(raetsel) {
   if (raetsel.zeile === '10-a') return [ZIEL, '−', a, '=', null];
   return null;
 }
-
-// ---------- Anwenden: zählen wie eine Station ----------
-// Je Frage: 'ohne' (beim ersten Versuch, ohne das Bild zu öffnen), 'mit' (selbst gelöst, aber mit Bild oder im
-// zweiten Versuch), 'falsch' (die Hand hat die Lösung gezeigt).
-export function wertung({ versuche, hilfe, gezeigt }) {
-  if (gezeigt) return 'falsch';
-  return versuche === 1 && !hilfe ? 'ohne' : 'mit';
-}
-export const FRAGEN = STATION.fragen;
-export const bestanden = (antworten) => bewerteStation(antworten) === 'gekonnt';
-
-// ---------- Stand des Ortes ----------
-// gewachsen: wie viele Phasen geschafft sind (0 bis 4). So groß ist der Baum, und dort geht es weiter.
-export const neuerStand = () => ({ gewachsen: 0 });
-export function leseStand(text) {
-  try {
-    const s = JSON.parse(text ?? 'null');
-    return Number.isInteger(s?.gewachsen) && s.gewachsen >= 0 && s.gewachsen <= PHASEN.length ? { gewachsen: s.gewachsen } : neuerStand();
-  } catch { return neuerStand(); }
-}
-// Eine Phase ist geschafft. Der Baum wächst nur, wenn es die nächste offene war: Wiederholen lässt ihn nicht schrumpfen.
-export function nachPhase(stand, phase, geschafft = true) {
-  const i = PHASEN.indexOf(phase);
-  return geschafft && i === stand.gewachsen ? { gewachsen: stand.gewachsen + 1 } : stand;
-}
-// Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden.
-export const naechstePhase = (stand) => PHASEN.at(Math.min(stand.gewachsen, PHASEN.length - 1));

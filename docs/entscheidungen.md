@@ -62,9 +62,31 @@ Repository für sich lesbar ist.
      Der Stand aus dem Spielzeug unter primary-math wird nicht mitgenommen, es war nur ein Baum.
    - **Die Seite hat keine Sprache** (`lang="und"`), und ein Test prüft, dass die Ansicht des Kindes keine Wörter zeigt.
 
+4. **Der zweite Ort ist „Zehner und Einer“, und das Spiel beginnt in einer Welt mit beiden Orten.** Die Idee: Zehn
+   Einzelne sind ein Zehner, und eine Zahl bis 99 besteht aus Zehnern und Einern.
+   → [konzept.md](konzept.md), [technik.md](technik.md)
+   - **Hauptbild: Würfel und Stangen.** Zehn Würfel rasten zu einer Stange ein. Das zweite Bild sind Zehnerfelder:
+     Ein volles Feld ist ein Zehner. So kennt das Kind das zweite Bild schon vom ersten Ort.
+   - **Spielen:** Mit + und − Würfel legen und wegnehmen. Der zehnte Würfel rastet zur Stange ein, mit − bricht eine
+     Stange wieder auf. Drei Zahlen zählen mit: Stangen, Würfel, die Zahl. Nach zwei Stangen geht es weiter.
+   - **Entdecken:** Lose Würfel liegen in Zehnerreihen. Welches Bild aus Stangen und Würfeln ist dieselbe Menge?
+     Nach der Antwort rasten die Reihen ein. Erst Zahlen von 11 bis 19, dann bis 39.
+   - **Verbinden:** dieselbe Frage mit Zehnerfeldern, dann die Zahl zum Bild mit der Rechnung 20 + 9 = ☐, dann die
+     Rechnung allein, auch als 70 + ☐ = 79. Unter den falschen Antworten ist immer der Zahlendreher (92 statt 29).
+   - **Anwenden:** 10 Rechnungen in den Formen Z + E = ☐, Z + ☐ = Zahl und ☐ + E = Zahl, ohne glatte Zehner.
+   - **Eine falsche Antwort im Bild:** Was der Antwort fehlt, wird im Bild leer und rot gestrichelt. Was sie zu viel
+     hat, liegt rot daneben und fällt herunter.
+   - **Die Welt:** Der Startbildschirm zeigt jeden Ort als seinen Baum, dazwischen einen Weg. Der zweite Ort öffnet
+     sich, sobald am ersten Entdecken und Verbinden geschafft sind (Baum auf Stufe 3). Das Anwenden muss dafür nicht
+     bestanden sein, damit kein Kind an zehn Rechnungen hängen bleibt. Öffnet sich ein Weg, lockt der Pfeil zur Welt.
+   - **Gemeinsames für alle Orte:** Phasen, Versuche, Wertung und Stand stehen in `src/ort.mjs`, die Wege in
+     `src/welt.mjs`. Die Oberfläche ist geteilt in Bausteine, Rätsel und je eine Datei pro Ort.
+   - **Für Tests:** `?offen` hinter der Adresse öffnet alle Orte.
+   - **Vorläufig:** + und − stehen als Zeichen auf den Knöpfen des freien Spiels, weiter getippt statt gezogen.
+
 ## Noch offen
 
-- Den ersten Ort mit Kindern prüfen (2).
-- Die Orte „Zehner und Einer“ und „Malnehmen als Reihen“ bauen (1).
+- Beide Orte mit Kindern prüfen (2, 4).
+- Den Ort „Malnehmen als Reihen“ bauen (1).
 - Wo das Spiel veröffentlicht wird. GitHub Pages braucht bei einem privaten Repository einen bezahlten Tarif.
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).

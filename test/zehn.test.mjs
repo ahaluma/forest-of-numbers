@@ -1,8 +1,8 @@
 // Forest of Numbers, Ort „Ergänzen zur 10“ (Entscheidung 2): die Logik der vier Phasen.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ZIEL, PHASEN, FORMEN, FRAGEN, leeresFeld, belegt, tippe, raetselFuer, beispiel, fehlt, pruefe, zeile, wertung, bestanden,
-  neuerStand, leseStand, nachPhase, naechstePhase } from '../src/orte/zehn.mjs';
+import { ZIEL, FORMEN, leeresFeld, belegt, tippe, raetselFuer, beispiel, fehlt, loesung, pruefe, zeile } from '../src/orte/zehn.mjs';
+import { PHASEN, FRAGEN, wertung, bestanden, neuerStand, leseStand, nachPhase, naechstePhase } from '../src/ort.mjs';
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -34,6 +34,7 @@ test('Jedes Angebot: drei verschiedene von 1 bis 9, genau eines stimmt', () => {
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
   }
   const b = beispiel();
+  assert.equal(loesung(b), fehlt(b));
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
 });
 
