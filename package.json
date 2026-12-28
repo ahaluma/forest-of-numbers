@@ -1,0 +1,13 @@
+{
+  "name": "forest-of-numbers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Forest of Numbers: ein Mathespiel ohne Wörter für Kinder von 6 bis 12 Jahren, das mathematische Ideen mit Bildern lehrt",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node werkzeug/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:gruendlich": "GRUENDLICH=1 node --test test/*.test.mjs"
+  }
+}

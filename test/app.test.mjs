@@ -1,0 +1,36 @@
+// Die App als Ganzes: installierbar, offline und ohne Wörter in der Ansicht des Kindes (Entscheidungen 1 und 3).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile, readdir } from 'node:fs/promises';
+
+const wurzel = new URL('../', import.meta.url);
+const lies = (pfad) => readFile(new URL(pfad, wurzel), 'utf8');
+
+test('Installierbar und offline: Manifest, Symbole und jede Datei im Service Worker', async () => {
+  const manifest = JSON.parse(await lies('manifest.webmanifest'));
+  assert.equal(manifest.display, 'standalone');
+  assert.equal(manifest.start_url, './');
+  for (const i of manifest.icons) await readFile(new URL(i.src, wurzel));
+  const sw = await lies('sw.js');
+  const liste = JSON.parse(sw.match(/const DATEIEN = (\[[\s\S]*?\]);/)[1].replace(/'/g, '"').replace(/,\s*\]/, ']'));
+  for (const d of liste.filter((x) => x !== './')) await readFile(new URL(d, wurzel));
+  // Alles unter app/ und src/ muss drin sein, sonst fehlt es offline
+  const alle = async (ordner) => (await readdir(new URL(ordner, wurzel), { recursive: true, withFileTypes: true }))
+    .filter((e) => e.isFile()).map((e) => `${e.parentPath ?? e.path}/${e.name}`.replace(new URL('.', wurzel).pathname, '').replace(/\/+/g, '/'));
+  for (const d of [...await alle('app/'), ...await alle('src/')]) assert(liste.includes(d), `${d} fehlt in sw.js`);
+  assert.match(await lies('index.html'), /rel="manifest" href="manifest.webmanifest"/);
+  assert.match(await lies('app/spiel.mjs'), /serviceWorker\.register\('sw\.js'\)/);
+});
+
+test('Ohne Wörter: Die Seite und alles, was das Spiel beschriftet, kommt ohne Buchstaben aus', async () => {
+  const html = await lies('index.html');
+  const rumpf = html.slice(html.indexOf('<body>')).replace(/<[^>]*>/g, '').trim();
+  assert.equal(rumpf, '', 'index.html zeigt Text');
+  assert.match(html, /<html lang="und">/, 'die Seite hat keine Sprache');
+  // Beschriftungen für Bildschirmleser sind Zeichen oder Zahlen, keine Wörter
+  const spiel = await lies('app/spiel.mjs');
+  for (const [, text] of spiel.matchAll(/'aria-label': '([^']*)'/g)) assert.doesNotMatch(text, /\p{L}/u, `Wort in aria-label: ${text}`);
+  // Was als Text auf den Bildschirm kommt, ist eine Zahl oder ein Zeichen: Jedes el(…) endet mit einem Kind, das kein
+  // fester Text mit Buchstaben ist
+  for (const [, text] of spiel.matchAll(/el\('[a-z]+', \{[^}]*\}, '([^']*)'\)/g)) assert.doesNotMatch(text, /\p{L}/u, `Wort auf dem Bildschirm: ${text}`);
+});

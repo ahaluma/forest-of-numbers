@@ -1,0 +1,55 @@
+# Forest of Numbers
+
+Ein Mathespiel ohne Wörter für Kinder von 6 bis 12 Jahren auf der ganzen Welt. Es lehrt mathematische Ideen mit
+Bildern, die das Kind bewegt, und ist keine Aufgabensammlung. Das Kind liest nichts: Auf dem Bildschirm stehen nur
+Bilder, Zahlen und Zeichen.
+
+Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bildern und Quellen im Dokument
+[Concept for a wordless math game](https://claude.ai/artifact/NXmodMHQpXf2tsnuWMh757).
+
+## Stand
+
+Gebaut ist der erste Ort, **„Ergänzen zur 10“**, als rohes Spielzeug mit einfachen Formen. Er führt durch vier Phasen:
+
+1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
+2. **Entdecken:** Eine Hand macht ein Beispiel vor, dann Rätsel: Welches Bündel Punkte macht die 10 voll?
+3. **Verbinden:** dieselbe Idee an einer Brücke aus 10 Brettern, dann mit der Rechnung 7 + ☐ = 10.
+4. **Anwenden:** 10 Rechnungen. Nur hier zählt richtig und falsch.
+
+Eine falsche Antwort bekommt kein Kreuz. Das Bild spielt sie aus: Plätze bleiben leer, Punkte passen nicht hinein, das
+Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.
+
+Als Nächstes: den Ort mit Kindern prüfen, dann die Orte „Zehner und Einer“ und „Malnehmen als Reihen“.
+
+## Loslegen
+
+Node.js 20 oder neuer, sonst nichts.
+
+```sh
+npm test    # alle Tests
+npm start   # Spiel lokal unter http://localhost:8080
+```
+
+## Aufbau
+
+| Pfad | Inhalt |
+| --- | --- |
+| `index.html`, `app/` | das Spiel im Browser: `app/spiel.mjs` zeichnet, `app/stil.css` |
+| `src/orte/` | ein Modul je Ort, reine Logik. Bisher `zehn.mjs` |
+| `src/regeln.mjs`, `src/zufall.mjs` | wann Anwenden bestanden ist, Zufall mit Startwert |
+| `sw.js`, `manifest.webmanifest` | installierbar und offline |
+| `test/` | Tests mit `node:test` |
+| `docs/konzept.md` | das Konzept in Kurzfassung |
+| `docs/entscheidungen.md` | alle Entscheidungen mit Datum |
+| `docs/technik.md` | Aufbau, Speicher, Entwickeln |
+
+## Herkunft
+
+Das Spiel ist im Repository [primary-math](https://github.com/ahaluma/primary-math) entstanden, einem Mathespiel mit
+Text für die Grundschule. Dort steht der Lernteil, der Aufgabenwald. Er wird hierher übernommen, sobald die Orte mit
+dem Lernstand verbunden werden (Entscheidung 3).
+
+## Arbeitsweise
+
+Jede Entscheidung wird sofort dokumentiert: in `docs/entscheidungen.md` mit Datum, dazu in `docs/konzept.md` oder
+`docs/technik.md`. Code, Tests und Dokumentation ändern sich im selben Commit.
