@@ -446,3 +446,7 @@ svg .versteckt { visibility: hidden; }
 .messlinie { stroke: var(--text); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; }
 .bruchlinie { stroke: var(--text); stroke-width: 2; stroke-linecap: round; }
 .teilstrich { stroke: #5b645f; stroke-width: 1.5; }
+
+/* Ort „Hundertstel“ (Entscheidung 36) */
+.teil.duenn { stroke-width: 1; }
+.lupe { stroke: #9aa39d; stroke-width: 1.5; stroke-dasharray: 4 3; }

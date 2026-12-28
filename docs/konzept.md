@@ -150,6 +150,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Umfang | Der Weg einmal außen herum, im Rechteck Breite + Höhe + Breite + Höhe | Gitter mit dem Weg am Rand | Umriss mit Seitenlängen | ab 9 Jahren |
 | Brüche vergleichen | Gleiche Teile: mehr Teile sind mehr. Gleich viele Teile: kleinere Teile sind weniger. Verschiedene Brüche können gleich groß sein | zwei gleich lange Streifen | Zahlenstrahl von 0 bis 1 | ab 10 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
+| Hundertstel | Ein Zehntel hat zehn Hundertstel, die Stelle hinter dem Komma entscheidet: 0,4 ist mehr als 0,34 | Hunderterquadrat | zwei Quadrate zum Vergleichen, vergrößerter Zahlenstrahl | ab 10 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 
@@ -168,7 +169,7 @@ mit einem Hauptbild.
 | ab 7 | Muster |
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Symmetrie |
-| ab 10 | Große Zahlen, Brüche erweitern, Hundertstel |
+| ab 10 | Große Zahlen, Brüche erweitern |
 | ab 11 | Verhältnis und Prozent, Winkel, Koordinaten, Volumen |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
