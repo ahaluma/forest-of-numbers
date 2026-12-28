@@ -22,12 +22,13 @@ import { ort as bruch } from './orte/bruch.mjs';
 import { ort as flaeche } from './orte/flaeche.mjs';
 import { ort as dezimal } from './orte/dezimal.mjs';
 import { ort as negativ } from './orte/negativ.mjs';
+import { ort as waage } from './orte/waage.mjs';
 import { leseStand, neuerStand, nachPhase, naechstePhase, bestanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, mal, teilen, einmaleins, bruch, flaeche, dezimal, negativ };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, mal, teilen, einmaleins, bruch, flaeche, dezimal, negativ, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------

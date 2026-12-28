@@ -19,6 +19,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand, Anpassen |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
+| `src/orte/waage.mjs` | der Ort „Waage“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |

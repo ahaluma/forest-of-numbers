@@ -357,3 +357,21 @@ svg .versteckt { visibility: hidden; }
 .marke.start.blass { fill: #8a918c; }
 .zeiger.duenn { stroke-width: 2; }
 .zaehler .gesamt.unten { color: var(--blau); }
+
+/* Ort „Waage“ (Entscheidung 26) */
+.stein { fill: var(--gelb); stroke: #b98510; stroke-width: 1; }
+.kiste { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
+.kiste.gut { stroke: var(--gruen); stroke-dasharray: none; }
+.kiste.schlecht { stroke: var(--rot); }
+.kistenzahl { font-size: 16px; font-weight: 700; text-anchor: middle; fill: #1f2a24; }
+.kistenzahl.gut { fill: var(--gruen); }
+.kistenzahl.schlecht { fill: var(--rot); }
+.gestell { stroke: var(--holz); stroke-width: 6; stroke-linecap: round; }
+.waagarm { stroke: var(--holz); stroke-width: 5; stroke-linecap: round; transition: transform .5s; }
+.schale { transition: transform .5s; }
+.seil { stroke: #5b645f; stroke-width: 1.5; }
+.teller { stroke: var(--holz); stroke-width: 4; stroke-linecap: round; }
+.achse { fill: var(--holz); }
+.kistenfeld { display: inline-block; min-width: 1.3em; height: 1.3em; line-height: 1.3em; text-align: center; border: 3px dashed var(--blau); border-radius: 10px; }
+.kistenfeld.gut { border-style: solid; border-color: var(--gruen); color: var(--gruen); }
+@media (prefers-reduced-motion: reduce) { .waagarm, .schale { transition: none; } }

@@ -33,6 +33,7 @@ export const ORTE = [
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },
+  { id: 'waage', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.

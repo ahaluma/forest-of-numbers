@@ -246,6 +246,11 @@ Repository für sich lesbar ist.
     der Null, zweites Bild derselbe Zahlenstrahl waagerecht. Jede Rechnung geht durch die Null. Der Ziffernblock
     bekommt kein Minus: Bei Rechnungen nach unten steht es schon vor dem Feld (3 − 5 = −☐). Zahlen unter null
     stehen in Angeboten und im Feld mit dem Minuszeichen. → [aufgaben.md](aufgaben.md)
+26. **Ort „Waage“** (28.12.2026): Der sechzehnte Ort, ab 11 Jahren, nach „Unter null“. Eine Kiste versteckt eine
+    Zahl, die Waage steht gerade, wenn beide Seiten gleich schwer sind. Die Kiste sieht aus wie das Feld in der
+    Rechnung, damit das Kind beide verbindet. Zweites Bild sind zwei gleich lange Streifen. Zwei Kisten enthalten
+    immer dieselbe Zahl und stehen als ☐ + ☐ da, noch nicht als 2 × ☐ und ohne Buchstaben. Eine falsche Antwort
+    liegt in der Kiste, und die Waage neigt sich. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
