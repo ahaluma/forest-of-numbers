@@ -1339,3 +1339,64 @@ Zahlen stehen unter den falschen Angeboten.
 
 Minus mit Stangen und Würfeln (eine Stange in zehn Würfel tauschen), Rechnungen, die genau am Zehner landen
 (37 + 23), die fehlende Zahl (37 + ☐ = 62), Ergebnisse über 100, drei Zahlen, schriftliches Rechnen untereinander.
+
+## Brüche vergleichen (`bruchvgl`)
+
+### Was das Kind lernen soll
+
+Welcher von zwei Brüchen größer ist. Drei Einsichten: Sind die Teile gleich groß, zählt, wie viele gefärbt sind
+(3/8 < 5/8). Sind gleich viele Teile gefärbt, zählt, wie groß ein Teil ist: Je mehr Teile das Ganze hat, desto
+kleiner ist jedes (1/3 > 1/5). Und Brüche mit verschiedenen Zahlen können gleich groß sein (1/2 = 2/4).
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Brüche als Teile und die Zeichen <, = und > aus „Vergleichen“. Für Kinder ab 10 Jahren ist der Ort von Anfang an
+offen, für jüngere öffnet er sich nach drei Phasen bei „Brüche als Teile“.
+
+### Die Bilder
+
+- **Hauptbild: zwei gleich lange Streifen übereinander.** Oben der erste Bruch in Blau, unten der zweite in Gelb.
+  Beide beginnen links. Welche Farbe weiter nach rechts reicht, ist der größere Bruch.
+- **Zweites Bild: der Zahlenstrahl von 0 bis 1.** Der erste Bruch ist ein blauer Punkt über dem Strahl, der zweite
+  ein gelber Punkt darunter. Über dem Strahl stehen die Teilstriche des ersten Bruchs, darunter die des zweiten.
+  Bei jedem Punkt steht sein Bruch.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | oben der blaue Streifen mit 1/2, darunter ein gelber. Ganz oben steht der Vergleich. | mit vier Knöpfen den gelben Streifen in 2 bis 8 Teile teilen und Teile färben. Das Zeichen ändert sich mit. Weiter geht es, wenn <, > und = einmal da waren. Für = muss das Kind 2/4, 3/6 oder 4/8 finden. | 1/2 > 3/7 |
+| Entdecken 1 | zwei Streifen mit gleichen Teilen | das Zeichen wählen | 3/4 ☐ 2/4 |
+| Entdecken 2 und 3 | gleich viele gefärbte Teile, verschieden große | das Zeichen wählen | 1/6 ☐ 1/3 |
+| Entdecken 4 | zwei gleich große Brüche | das Zeichen wählen | 3/6 ☐ 1/2 |
+| Entdecken 5 | knapp daneben | das Zeichen wählen | 2/4 ☐ 5/8 |
+| Verbinden 1 bis 4 | zwei Stellen am Zahlenstrahl | das Zeichen wählen | 7/8 ☐ 3/4 |
+| Verbinden 5 und 6 | nur die Brüche, Bild zugedeckt | das Zeichen wählen | 1/4 ☐ 1/3 |
+| Anwenden | nur die Brüche, Bild zugedeckt | das Zeichen wählen | 4/5 ☐ 1/5, 6/8 ☐ 3/4 |
+
+### Schwierigkeitsstufen
+
+- **Art des Paares:** erst gleiche Teile, dann gleich viele Teile, dann gleich groß, dann knapp daneben. Bei „knapp
+  daneben“ hat ein Bruch doppelt bis fünfmal so viele Teile wie der andere und liegt ein oder zwei kleine Teile
+  über oder unter ihm (3/4 und 5/8).
+- **Nenner:** 2, 3, 4, 5, 6, 8 und 10. In Entdecken höchstens 8, damit die Teile im Streifen groß bleiben.
+- **Stützen:** die Streifen, dann der Zahlenstrahl, dann nur die Brüche.
+- **Anwenden:** zehn verschiedene Paare: zwei mit gleichen Teilen, drei mit gleich vielen Teilen, zwei gleich
+  große, drei knapp daneben. Vier Mal ist < richtig, vier Mal >, zwei Mal =.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **die größere Zahl für den größeren Bruch zu halten**: 1/6 > 1/3, weil 6 mehr ist als 3,
+oder 8/10 > 4/5. Deshalb kommen Paare mit gleich vielen Teilen und gleich große Brüche in jeder Phase vor.
+
+- **An den Streifen:** Eine gestrichelte Linie erscheint am Ende des kleineren Bruchs und geht durch beide
+  Streifen. Der größere reicht über sie hinaus. Sind beide gleich groß, enden beide an der Linie. Darunter steht
+  das gewählte Zeichen, grün oder rot.
+- **Am Zahlenstrahl:** Dieselbe Linie am kleineren Punkt, darunter das Zeichen.
+
+### Noch nicht enthalten
+
+Paare ohne gemeinsame Teilung (2/3 und 3/5), Erweitern und Kürzen als Rechnung (1/2 = ☐/6), Brüche ordnen, Brüche
+größer als ein Ganzes, Vergleich mit 1/2 als Merkhilfe, Vergleich von Bruch und Kommazahl.
