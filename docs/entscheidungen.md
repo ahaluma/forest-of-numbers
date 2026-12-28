@@ -283,6 +283,18 @@ Repository für sich lesbar ist.
     die Stellentafel mit gleichen Plättchen in drei Spalten. Die Null bekommt eigene Rätsel (508, 310), weil dort
     die meisten Fehler liegen. Eine falsche Antwort wird Stelle für Stelle neben das Bild gestellt (3 ≠ 5) und
     nicht mit Platten ausgelegt, dafür reicht der Platz auf dem Handy nicht. → [aufgaben.md](aufgaben.md)
+31. **Ort „Uhr“** (28.12.2026): Der neunzehnte Ort, ab 8 Jahren, nach „Malnehmen als Reihen“, weil die Minuten in
+    Fünferschritten gezählt werden. Der große Zeiger zählt die Minuten rund um das Blatt, eine Runde sind 60. Der
+    kleine Zeiger zeigt die Stunde und wandert dabei zur nächsten Zahl. Hauptbild ist das Zifferblatt mit zwölf
+    Zahlen, zweites Bild die Stunde als gerades Band von 0 bis 60. Die Zeit steht als 3:15 da, ohne Wörter wie
+    „Viertel nach“, und nur mit den Stunden 1 bis 12, weil das Zifferblatt keine anderen zeigt. Gerechnet wird
+    innerhalb einer Stunde und bis zur vollen Stunde, in Schritten von 5 Minuten. → [aufgaben.md](aufgaben.md)
+32. **Ort „Tausender“** (28.12.2026): Der zwanzigste Ort, ab 8 Jahren, nach „Hunderter“. Zehn Hunderter sind ein
+    Tausender. Hauptbild sind Blöcke, Platten, Stangen und Würfel, zweites Bild die Stellentafel mit vier Spalten.
+    Jede Rechnung hat genau eine Null in der Zahl und damit drei Teile (2000 + 300 + 5): Vier Teile passen nicht in
+    eine Zeile auf dem Handy, und an der Null liegen die meisten Fehler. Zahlen mit vier Ziffern ohne Null gibt es
+    nur mit Bild und ohne Rechnung. Für vierstellige Zahlen sind Zeile und Angebote kleiner geschrieben
+    (`ziffern` ab 4 in `app/raetsel.mjs`). → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

@@ -63,7 +63,7 @@ test('Zahlen stehen oben: Im freien Spiel jedes Ortes kommt der Zähler vor dem 
     for (const marke of ["class: 'regler'", "class: 'weiter'"]) { const i = code.indexOf(marke, ab); assert(i < 0 || i > zaehler, `${d}: ${marke} über dem Zähler`); }
   }
   const raetsel = await lies('app/raetsel.mjs');
-  assert.match(raetsel, /buehne, zeileEl, el\('div', \{ class: 'eingabe' \}/);
+  assert.match(raetsel, /buehne, zeileEl, el\('div', \{ class: `eingabe/);
 });
 
 test('Jedes Rätselbild lässt sich zudecken: Die Bilder der Orte liegen in einer Gruppe „bild“', async () => {
