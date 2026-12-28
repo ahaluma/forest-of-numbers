@@ -1543,3 +1543,71 @@ Häufige Fehler sind, **die leeren Kästchen zu zählen** (79 statt 21), **Zehne
 
 Beliebige Prozentzahlen an beliebigen Zahlen (17 % von 60), Ergebnisse mit Komma, mehr als 100 %, den Grundwert oder
 den Prozentsatz suchen (☐ % × 80 = 20), Rabatt und Zuwachs, Verhältnisse.
+
+## Runden (`runden`)
+
+### Was das Kind lernen soll
+
+Runden heißt, zum nächsten Zehner oder Hunderter zu gehen. 43 liegt näher an der 40, 47 näher an der 50. Genau in
+der Mitte, bei der 5, geht es nach vorn: 45 wird 50. Beim Runden zum Hunderter zählt nur, auf welcher Seite der
+Mitte die Zahl liegt: 449 wird 400, nicht 500.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: der Hügel.** Zwischen zwei Nachbarn (40 und 50, oder 300 und 400) liegt ein Hügel mit zehn
+  Schritten. Das Wesen steht bei seiner Zahl am Hang und rollt zu der Seite hinunter, auf der es steht. Die Kuppe
+  liegt kurz vor der Mitte, sodass die Mitte schon am vorderen Hang liegt. Die Mitte ist rot markiert, und unter
+  ihrer Zahl zeigt ein kleiner roter Pfeil nach vorn.
+- **Zweites Bild: der gerade Zahlenstrahl.** Dieselbe Strecke ohne Hügel. Das Kind muss selbst sehen, welcher
+  Nachbar näher ist.
+- **Das Zeichen ≈** steht für „ist gerundet“. Das Feld steht vor den Nullen: 347 ≈ ☐0 fragt nach dem Zehner (35),
+  347 ≈ ☐00 nach dem Hunderter (3). So zeigt die Rechnung ohne Wort, auf welche Stelle gerundet wird.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | der Hügel, oben die Zahl und ihr gerundeter Wert | mit vier Knöpfen: −1, +1, −10, +10, von 10 bis 100. Punkte am Hang zeigen, wohin das Wesen rollt. Zu entdecken sind vier Dinge: zurückrollen, vorrollen, die Mitte und eine runde Zahl | 59 ≈ 60, 50 = 50 |
+| Entdecken 1 und 2 | der Hügel, das Wesen steht deutlich auf einer Seite | den Zehner wählen | 37 ≈ ☐0 mit 3, 4, 7 |
+| Entdecken 3 | das Wesen steht knapp neben der Mitte | den Zehner wählen | 84 ≈ ☐0 |
+| Entdecken 4 | das Wesen steht genau in der Mitte | den Zehner wählen | 15 ≈ ☐0 mit 5, 1, 2 |
+| Entdecken 5 | eine Zahl mit drei Ziffern | den Zehner wählen | 931 ≈ ☐0 mit 93, 1, 94 |
+| Verbinden 1 | der gerade Zahlenstrahl | den Zehner wählen | 31 ≈ ☐0 |
+| Verbinden 2 und 3 | der Hügel zwischen zwei Hundertern, einmal mit der Mitte | den Hunderter wählen | 164 ≈ ☐00, 750 ≈ ☐00 |
+| Verbinden 4 | der gerade Zahlenstrahl, die Zahl liegt knapp vor der Mitte | den Hunderter wählen | 449 ≈ ☐00 mit 4, 5, 45 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 715 ≈ ☐0, 537 ≈ ☐00 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 77 ≈ ☐0, 248 ≈ ☐00 |
+
+### Schwierigkeitsstufen
+
+- **Lage:** erst deutlich auf einer Seite (1 bis 3 oder 7 bis 9), dann knapp neben der Mitte (4 oder 6), dann genau
+  die Mitte (5).
+- **Zahlen:** erst zwei Ziffern, dann drei Ziffern zum Zehner, dann drei Ziffern zum Hunderter.
+- **Zum Hunderter:** erst deutlich (12 bis 38 oder 62 bis 88), dann die Mitte (50 bis 59), dann Zahlen, die täuschen
+  (45 bis 49): Wer erst zum Zehner rundet und dann noch einmal, landet falsch.
+- **Stützen:** der Hügel, der gerade Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf zum Zehner (eine mit der 5, zwei mit drei Ziffern), fünf zum
+  Hunderter (eine mit der Mitte, eine, die täuscht). Keine Zahl ist schon rund, und die Antwort ist nie 0.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **in die falsche Richtung zu runden** oder einfach abzuschneiden (47 ≈ 40), **die 5
+abzurunden**, **die falsche Stelle zu nehmen** (bei 347 ≈ ☐0 die 3 oder die 7 statt 35) und **zweimal zu runden**
+(449 ≈ 450 ≈ 500). Diese Zahlen stehen unter den falschen Angeboten, der falsche Nachbar immer.
+
+- **Jede Antwort:** Das Wesen rollt zu seinem Nachbarn. Ein grüner Kreis liegt um diese Zahl.
+- **Der falsche Nachbar:** Ein roter gestrichelter Kreis liegt um ihn. Das Wesen ist zur anderen Seite gerollt.
+- **Eine Zahl außerhalb des Bildes:** Oben steht in Rot, was die Antwort bedeutet: 600 ≠ 200.
+- **Ohne Bild:** Das Auge öffnet den Hügel. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Runden zum Tausender, Runden von Dezimalzahlen, Überschlagen von Rechnungen (38 + 53 ≈ 40 + 50), Schätzen von
+Mengen und Längen.

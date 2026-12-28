@@ -330,6 +330,12 @@ Repository für sich lesbar ist.
     viel spielt, wiederholt früher, und wer nur wenige Wochen spielt, erreicht trotzdem alle Stufen. Alte Stände
     mit einem Tag gelten als sofort fällig. Der Nachteil: Vergessen hängt an der Zeit, nicht an Runden. Nach einer
     langen Spielpause ist deshalb nichts von selbst fällig. → [regeln.md](regeln.md), [konzept.md](konzept.md)
+39. **Ort „Runden“** (28.12.2026): Der fünfundzwanzigste Ort, ab 9 Jahren, nach „Hunderter“. Hauptbild ist ein
+    Hügel zwischen zwei Nachbarn: Das Wesen rollt zu der Seite, auf der es steht. Die Kuppe liegt kurz vor der
+    Mitte, damit die 5 sichtbar nach vorn rollt. Zweites Bild ist dieselbe Strecke als gerader Zahlenstrahl. Das
+    Feld steht vor den Nullen (347 ≈ ☐0 oder 347 ≈ ☐00): So sagt die Rechnung ohne Wort, auf welche Stelle
+    gerundet wird. Beim Hunderter gibt es immer eine Zahl zwischen 45 und 49, weil dort doppeltes Runden falsch
+    endet. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
