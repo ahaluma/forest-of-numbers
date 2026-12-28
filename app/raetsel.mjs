@@ -29,6 +29,8 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
       // Auch ein Text mit Ziffern ist eine Zahl, etwa „1,3“ oder „0,“ vor dem Feld.
       : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
   const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map(stueck));
+  // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
+  const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
@@ -46,7 +48,7 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
     eingabe = el('div', { class: 'tasten' }, [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => knoepfe.get(n)),
       el('button', { class: 'weg', 'aria-label': '⌫', onclick: () => tippe('weg') }, ZEICHEN.weg()), knoepfe.get(0), fertigKnopf);
   } else {
-    for (const n of r.wahl) knoepfe.set(n, el('button', { 'aria-label': String(n), onclick: () => antworte(n) }, r.eingabe === 'zahl' ? String(n) : ort.knopf(n, r)));
+    for (const n of r.wahl) knoepfe.set(n, el('button', { 'aria-label': lies(n), onclick: () => antworte(n) }, r.eingabe === 'zahl' ? lies(n) : ort.knopf(n, r)));
     eingabe = el('div', { class: 'wahl' }, [...knoepfe.values()]);
   }
   const markiere = (n) => { for (const [k, knopf] of knoepfe) knopf.classList.toggle('gewaehlt', k === n); };
@@ -56,7 +58,7 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
     gesperrt = true; versuche += 1;
     const meiner = laufNr(), erg = pruefe(r, n);
     if (r.eingabe !== 'tasten') markiere(n);
-    schreibe(String(n), erg.richtig ? 'gut' : 'schlecht');
+    schreibe(lies(n), erg.richtig ? 'gut' : 'schlecht');
     // Das Bild spielt die Antwort aus, auch wenn es bis jetzt zu war
     buehne.classList.remove('zu');
     await bild.spiele(erg);
@@ -77,7 +79,7 @@ export function zeigeRaetsel(ort, rd, { vormachen = false, zurueck, fertig }) {
     // Bei einer Zahl mit zwei Ziffern tippt die Hand auf die erste und schreibt dann die ganze Zahl
     if (!await handZu(knoepfe.get(n) ?? knoepfe.get(Number(String(n).at(0))))) return;
     if (r.eingabe !== 'tasten') markiere(n);
-    schreibe(String(n), 'gezeigt');
+    schreibe(lies(n), 'gezeigt');
     await bild.spiele(pruefe(r, n));
     if (meiner === laufNr()) weiter('falsch');
   }

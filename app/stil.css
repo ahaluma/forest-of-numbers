@@ -349,3 +349,11 @@ svg .versteckt { visibility: hidden; }
 .zeile .zahl + .feld { margin-left: -6px; }
 .zeile .feld + .zahl { margin-left: -6px; }
 .zaehler.rechnung .bruch, .zaehler.rechnung .ganzes { color: var(--text); }
+
+/* Ort „Unter null“ (Entscheidung 25) */
+.wegpunkt { fill: var(--blau); }
+.marke.null { font-size: 18px; }
+.marke.start { fill: var(--blau); }
+.marke.start.blass { fill: #8a918c; }
+.zeiger.duenn { stroke-width: 2; }
+.zaehler .gesamt.unten { color: var(--blau); }

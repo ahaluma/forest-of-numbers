@@ -876,3 +876,67 @@ die 7 hinter dem Komma zu nehmen**. Diese Zahlen stehen unter den falschen Angeb
 
 Hundertstel, Dezimalzahlen vergleichen und ordnen, Plus und Minus mit Dezimalzahlen über das Ergänzen hinaus,
 Zahlen ab 3, Geld und Längen als Dezimalzahlen, die Wahl von Komma oder Punkt je Land von Hand.
+
+## Unter null (`negativ`)
+
+### Was das Kind lernen soll
+
+Die Zahlen hören bei null nicht auf. Unter der Null geht es weiter: −1, −2, −3. Die Zahl −3 liegt drei Schritte
+unter der Null. Wer von 3 aus 5 Schritte nach unten geht, kommt durch die Null und landet bei −2. Wer von −2 aus 5
+Schritte nach oben geht, landet bei 3. Das Kind soll negative Zahlen als Orte am Zahlenstrahl sehen und nicht als
+Regel mit Vorzeichen.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 20 und den Zahlenstrahl. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Zehntel“.
+
+### Die Bilder
+
+- **Hauptbild: der Turm.** Ein senkrechter Zahlenstrahl von −10 bis 10. Unter der Null steht Wasser, das Wesen
+  taucht also unter null ein. An den Strichen stehen nur −10, −5, 0, 5 und 10, die anderen zählt das Kind ab.
+- **Zweites Bild: derselbe Zahlenstrahl waagerecht.** Links von der Null ist er blau hinterlegt.
+- **Der Weg:** Bei einer Rechnung liegt auf jedem Strich, über den das Wesen geht, ein blauer Punkt. Am Ende steht
+  ein offener Kreis.
+- **Das Minuszeichen** vor einer Zahl ist dasselbe Zeichen wie beim Abziehen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | den Turm, das Wesen bei 3, oben die Zahl, bei der es steht | mit vier Knöpfen: −1, +1, −5, +5, von −10 bis 10. Nach fünf verschiedenen Zahlen unter null geht es weiter. | −8 |
+| Entdecken 1 und 2 | das Wesen unter der Null | die Zahl wählen, bei der es steht | ☐ mit −8, −9, 8 |
+| Entdecken 3 und 4 | das Wesen über der Null und den Weg nach unten | wählen, wo es landet | 2 − 4 = ☐ |
+| Entdecken 5 | das Wesen unter der Null und den Weg nach oben | wählen, wo es landet | −4 + 8 = ☐ |
+| Verbinden 1 bis 3 | den waagerechten Zahlenstrahl | erst den Ort, dann nach unten, dann nach oben | 2 − 7 = ☐ |
+| Verbinden 4 | noch einmal den Turm | wählen, wo das Wesen landet | −5 + 9 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 9 = −☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 6 = −☐, −3 + 8 = ☐ |
+
+Der Ziffernblock hat kein Minus. Bei Rechnungen nach unten steht das Minus deshalb schon vor dem Feld, und das Kind
+tippt nur die Zahl.
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst nah an der Null (bis 4 Schritte), dann bis 9 Schritte von der Null.
+- **Frage:** erst nur der Ort einer Zahl, dann nach unten durch die Null, dann von unten wieder hinauf.
+- **Stützen:** der Turm mit Wasser, dann der waagerechte Zahlenstrahl, dann die Rechnung allein.
+- **Jede Rechnung geht durch die Null.** Rechnungen, die ganz über oder ganz unter null bleiben, kommen nicht vor.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf nach unten, fünf nach oben. Die Antwort hat eine Ziffer.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **das Minus zu vergessen** (3 statt −3) oder **falsch herum zu rechnen** (bei 3 − 5 die
+5 − 3 = 2 zu nehmen). Dieselbe Zahl mit dem anderen Vorzeichen steht deshalb immer unter den Angeboten. Bei −4 + 8
+steht auch 12 dabei: beide Zahlen zusammengezählt.
+
+- **Richtig:** Das Wesen geht den Weg Schritt für Schritt, und die Zahl erscheint grün neben ihm.
+- **Falsch:** Das Wesen geht den Weg genauso. Ein roter gestrichelter Kreis mit der Antwort zeigt, wo die Antwort
+  liegt. Das Kind sieht: Das Wesen steht woanders, zum Beispiel unter Wasser und nicht darüber.
+
+### Noch nicht enthalten
+
+Rechnungen ganz unter null (−2 − 3), eine negative Zahl abziehen oder dazuzählen, negative Zahlen vergleichen und
+ordnen, Temperatur und Schulden als Beispiele, Zahlen unter −10, Malnehmen mit negativen Zahlen.

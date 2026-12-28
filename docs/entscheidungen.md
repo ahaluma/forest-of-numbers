@@ -241,6 +241,11 @@ Repository für sich lesbar ist.
     Zahlenstrahl von 0 bis 3. Das Zeichen zwischen Ganzen und Zehnteln (Komma oder Punkt) folgt der Sprache des
     Geräts, damit das Spiel überall die gewohnte Schreibweise zeigt. Eine Wahl von Hand kommt mit den Einstellungen
     je Land. In der Rechnung gilt auch ein Text mit Ziffern (1,3) als Zahl. → [aufgaben.md](aufgaben.md)
+25. **Ort „Unter null“** (28.12.2026): Der fünfzehnte Ort und der erste ab 11 Jahren, nach „Zehntel“. Die Zahlen
+    gehen unter null weiter. Hauptbild ist der Turm, ein senkrechter Zahlenstrahl von −10 bis 10 mit Wasser unter
+    der Null, zweites Bild derselbe Zahlenstrahl waagerecht. Jede Rechnung geht durch die Null. Der Ziffernblock
+    bekommt kein Minus: Bei Rechnungen nach unten steht es schon vor dem Feld (3 − 5 = −☐). Zahlen unter null
+    stehen in Angeboten und im Feld mit dem Minuszeichen. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

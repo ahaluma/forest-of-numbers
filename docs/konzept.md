@@ -131,6 +131,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
+| Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
 Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
@@ -148,7 +149,7 @@ mit einem Hauptbild.
 | ab 8 | Tauschaufgaben, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Umfang, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Hundertstel |
-| ab 11 | Negative Zahlen, Verhältnis und Prozent, Unbekannte an der Waage, Winkel, Koordinaten, Volumen |
+| ab 11 | Verhältnis und Prozent, Unbekannte an der Waage, Winkel, Koordinaten, Volumen |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 Nachprüfung nach 30 Tagen und eine Ansicht für Eltern.
