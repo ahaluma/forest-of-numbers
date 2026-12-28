@@ -128,6 +128,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
+| Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
 Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
@@ -143,7 +144,7 @@ mit einem Hauptbild.
 | ab 6 | Mengen auf einen Blick |
 | ab 7 | Plus und Minus bis 100 mit Übertrag, Muster |
 | ab 8 | Tauschaufgaben, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
-| ab 9 | Schriftlich rechnen, Runden, Brüche als Teile, Fläche und Umfang, Symmetrie |
+| ab 9 | Schriftlich rechnen, Runden, Fläche und Umfang, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Dezimalzahlen |
 | ab 11 | Negative Zahlen, Verhältnis und Prozent, Unbekannte an der Waage, Winkel, Koordinaten, Volumen |
 
