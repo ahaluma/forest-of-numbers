@@ -28,6 +28,8 @@ export const ORTE = [
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Brüche: ein Ganzes in gleiche Teile teilen.
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
+  // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
+  { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.
