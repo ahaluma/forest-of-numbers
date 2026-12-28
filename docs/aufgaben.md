@@ -29,11 +29,12 @@ ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann
 endet sie auch früh, und der Weg führt zurück zum Bild. Wo unten bei einem Ort „zehn Rechnungen“ steht, ist das die
 Liste, aus der die Runde nimmt.
 
-**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Nach einem Tag ist er wieder dran, später
-nach 3, 7, 21 und 60 Tagen. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die Runde hat
+**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Die Pause zählt in gespielten Runden,
+nicht in Tagen: Nach drei Runden ist er wieder dran, später nach 6, 12, 24 und 48 Runden. Eine Runde ist jede
+gespielte Phase an irgendeinem Ort und jede gemischte Runde. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die Runde hat
 höchstens drei Orte mit je zwei Rechnungen ohne Bild, abwechselnd, also höchstens sechs Rechnungen. Rechnungen, die
 dem Kind schwerfallen, kommen zuerst. Löst das Kind beide Rechnungen eines Ortes ohne Hilfe, ruht der Ort länger.
-Sonst ist er am nächsten Tag wieder dran.
+Sonst ist er nach drei Runden wieder dran.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 
@@ -1475,3 +1476,70 @@ Ziffer einzeln zur 10 zu ergänzen** (0,41 + 0,69 statt 0,59). Diese Zahlen steh
 
 Zahlen über 1 (1,34), Plus und Minus mit Hundertsteln außer dem Ergänzen, Vergleiche zweier beliebiger Zahlen,
 Runden, Tausendstel, Geld und Längen als Anwendung, Prozent.
+
+## Prozent (`prozent`)
+
+### Was das Kind lernen soll
+
+Prozent heißt „von hundert“: 34 % sind 34 von 100 Kästchen, also dasselbe wie 34/100 und 0,34. Einige Prozente sind
+einfache Teile: 50 % ist die Hälfte, 25 % ein Viertel, 10 % ein Zehntel. Damit rechnet man den Anteil an einer Zahl
+aus: 25 % von 80 ist ein Viertel von 80, also 20.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Hundertstel. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen
+bei „Hundertstel“.
+
+### Die Bilder
+
+- **Hauptbild: der Doppelstreifen.** Ein Streifen mit zwei Leitern: oben Prozent von 0 bis 100 %, unten die Zahl
+  von 0 bis zum Ganzen (zum Beispiel 80). Der blaue Teil reicht bis zur Prozentzahl, darunter steht, wie viel das
+  von der Zahl ist.
+- **Zweites Bild: das Hunderterquadrat** aus dem Ort „Hundertstel“. Jedes Kästchen ist ein Prozent.
+- **Drittes Bild: der Streifen aus gleichen Teilen.** Zwei, vier, fünf oder zehn Teile, einer ist blau. Die Teile
+  tragen ihre Nummer.
+- **Das Wort „von“:** „25 % von 80“ steht als 25 % × 80 da. So kommt die Rechnung ohne Wort aus.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | der Doppelstreifen, oben die Rechnung mit Ergebnis | mit vier Knöpfen: 10 % weniger, 10 % mehr, die vorige und die nächste ganze Zahl (20, 40, 50, 80, 200). Nach fünf verschiedenen Ergebnissen geht es weiter | 60 % × 80 = 48 |
+| Entdecken 1 | das Hunderterquadrat | die Prozentzahl wählen | ☐ % mit 79, 21, 12 |
+| Entdecken 2 | das Quadrat, davor der Bruch | die Prozentzahl wählen | 86/100 = ☐ % |
+| Entdecken 3 | das Quadrat, davor die Dezimalzahl | die Prozentzahl wählen | 0,73 = ☐ % |
+| Entdecken 4 und 5 | der Streifen aus gleichen Teilen | wählen, der wievielte Teil es ist | 50 % = 1/☐, 25 % = 1/☐ |
+| Verbinden 1 bis 4 | der Doppelstreifen und die Rechnung | den Anteil wählen | 50 % × 34 = ☐, 25 % × 52 = ☐, 10 % × 30 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 50 % × 16 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 % × 44 = ☐, 10 % × 70 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Prozentzahl:** erst beliebige Prozente im Quadrat ablesen (11 bis 89, nie zwei gleiche Ziffern). Gerechnet wird
+  erst mit 50 %, dann 25 %, dann 10 %, dann mit mehreren Teilen: 75 % (drei Viertel), 20 % und 30 % (zwei und drei
+  Zehntel).
+- **Die ganze Zahl:** passt immer zu den Teilen: gerade bei 50 %, durch 4 teilbar bei 25 % und 75 %, ein Zehner bei
+  10 %, 20 % und 30 %. Sie ist höchstens 200 und nie 100, weil dort Anteil und Prozentzahl gleich wären.
+- **Frage:** Prozent ablesen, Bruch und Dezimalzahl in Prozent, Prozent als ein Teil, dann der Anteil an einer Zahl.
+- **Stützen:** das Quadrat, der Streifen aus Teilen, der Doppelstreifen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: je zwei mit 50 %, 25 %, 10 % und 20 %, je eine mit 75 % und 30 %.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die leeren Kästchen zu zählen** (79 statt 21), **Zehner und Einer zu vertauschen** (12 statt
+21), **die Prozentzahl selbst als Antwort zu nennen** (25 % × 52 = 25), **abzuziehen statt zu teilen** (52 − 25) und
+**bei 50 % = 1/☐ die 50 einzusetzen**. Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Im Quadrat:** Das Bild zählt die gefärbten Spalten ab: 10, 20, 30 und am Ende die ganze Zahl.
+- **Am Streifen aus Teilen:** Die Teile werden gezählt, jeder trägt seine Nummer. Man sieht: 50 % ist einer von
+  zwei.
+- **Am Doppelstreifen:** Gestrichelte Linien teilen den Streifen in seine gleichen Teile, unter dem blauen Teil
+  steht die richtige Zahl in Grün. Eine rote gestrichelte Linie zeigt, wo die Antwort auf der unteren Leiter läge.
+- **Ohne Bild:** Das Auge öffnet den Doppelstreifen. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Beliebige Prozentzahlen an beliebigen Zahlen (17 % von 60), Ergebnisse mit Komma, mehr als 100 %, den Grundwert oder
+den Prozentsatz suchen (☐ % × 80 = 20), Rabatt und Zuwachs, Verhältnisse.

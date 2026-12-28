@@ -317,6 +317,19 @@ Repository für sich lesbar ist.
     Fehler mit der Null und der Länge: 0,04 ist nicht 0,4, 0,4 sind 40 Hundertstel, und 0,4 ist mehr als 0,34.
     Verglichen wird deshalb immer ein volles Zehntel mit einer Zahl, deren Ziffern täuschen. Zahlen über 1 kommen
     in diesem Ort nicht vor. → [aufgaben.md](aufgaben.md)
+37. **Ort „Prozent“** (28.12.2026): Der vierundzwanzigste Ort, ab 11 Jahren, nach „Hundertstel“. Prozent heißt „von hundert“. Der Ort beginnt am Hunderterquadrat aus
+    „Hundertstel“ (34 % = 34/100 = 0,34), zeigt 50 %, 25 %, 20 % und 10 % als einen Teil von zwei, vier, fünf und
+    zehn und rechnet dann am Doppelstreifen: oben Prozent, unten die Zahl. „25 % von 80“ steht als 25 % × 80 da,
+    damit die Rechnung ohne Wort auskommt. Gerechnet wird nur mit 50 %, 25 %, 75 %, 10 %, 20 % und 30 % an Zahlen,
+    bei denen das Ergebnis ganz ist. → [aufgaben.md](aufgaben.md)
+
+38. **Wiederholen zählt in gespielten Runden, nicht in Tagen** (28.12.2026, ändert Entscheidung 28): Pausen von bis zu 60
+    Tagen sind nicht realistisch: Kein Kind spielt eine Lern-App freiwillig so lange. Ein ausgewachsener Ort ruht
+    jetzt 3, 6, 12, 24 und 48 Runden. Eine Runde ist jede gespielte Phase und jede gemischte Runde. Jedes Profil
+    zählt seine Runden (`runden`), der Stand eines Ortes merkt sich die Runde seiner letzten Übung (`runde`). Wer
+    viel spielt, wiederholt früher, und wer nur wenige Wochen spielt, erreicht trotzdem alle Stufen. Alte Stände
+    mit einem Tag gelten als sofort fällig. Der Nachteil: Vergessen hängt an der Zeit, nicht an Runden. Nach einer
+    langen Spielpause ist deshalb nichts von selbst fällig. → [regeln.md](regeln.md), [konzept.md](konzept.md)
 
 ## Noch offen
 

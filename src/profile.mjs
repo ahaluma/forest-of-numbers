@@ -1,7 +1,8 @@
 // Profile (Entscheidung 8): Mehrere Kinder spielen an einem Gerät. Jedes hat einen Namen, ein Alter, ein Wesen in
 // seiner Farbe und seinen eigenen Spielstand. Alles bleibt auf dem Gerät. Hier steht nur die Logik, ohne Oberfläche.
 // Die Ablage ist ein Wert, der als Ganzes gespeichert wird: { profile: [ … ], aktiv: id oder null }.
-// Ein Profil: { id, name, alter, farbe, staende: { ort: Stand }, verlauf: [ Runde ] }.
+// Ein Profil: { id, name, alter, farbe, staende: { ort: Stand }, verlauf: [ Runde ], runden }.
+// runden: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein Ort wiederkommt (src/wiederholen.mjs).
 import { pruefeStand } from './ort.mjs';
 
 export const ALTER = [6, 7, 8, 9, 10, 11, 12];
@@ -23,7 +24,9 @@ function pruefeProfil(p) {
   if (!Number.isInteger(p?.id) || !gueltig(p)) return null;
   const staende = Object.fromEntries(Object.entries(p.staende && typeof p.staende === 'object' ? p.staende : {}).map(([ort, s]) => [ort, pruefeStand(s)]));
   const verlauf = (Array.isArray(p.verlauf) ? p.verlauf : []).filter((r) => r && typeof r.ort === 'string' && typeof r.phase === 'string').slice(-VERLAUF_MAX);
-  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf };
+  // Ein Profil aus der Zeit vor dem Zähler bekommt die Länge seines Verlaufs.
+  const runden = Number.isInteger(p.runden) && p.runden >= 0 ? p.runden : verlauf.length;
+  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf, runden };
 }
 
 // Gespeicherten Text lesen. Was nicht lesbar ist, fängt leer an. Ein einzelnes kaputtes Profil fällt heraus.
@@ -57,8 +60,9 @@ const aendere = (ablage, id, wie) => ({ ...ablage, profile: ablage.profile.map((
 export const mitStand = (ablage, id, ort, stand) => aendere(ablage, id, (p) => ({ ...p, staende: { ...p.staende, [ort]: stand } }));
 
 // Eine gespielte Runde in den Verlauf schreiben: { tag, ort, phase, ohne, mit, falsch }. tag: Tage seit 1970.
+// Der Verlauf merkt sich nur die letzten Runden, der Zähler runden zählt alle.
 export function mitRunde(ablage, id, { ort, phase, ergebnis, jetzt = Date.now() }) {
   const zaehle = (w) => ergebnis.filter((x) => x === w).length;
   const runde = { tag: Math.floor(jetzt / 86400000), ort, phase, ohne: zaehle('ohne'), mit: zaehle('mit'), falsch: zaehle('falsch') };
-  return aendere(ablage, id, (p) => ({ ...p, verlauf: [...p.verlauf, runde].slice(-VERLAUF_MAX) }));
+  return aendere(ablage, id, (p) => ({ ...p, verlauf: [...p.verlauf, runde].slice(-VERLAUF_MAX), runden: p.runden + 1 }));
 }

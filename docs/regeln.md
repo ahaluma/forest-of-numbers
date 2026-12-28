@@ -76,8 +76,10 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 25. **Gemischt.** Ein ausgewachsener Ort kommt in gemischten Runden wieder: höchstens drei Orte, je zwei Rechnungen,
     abwechselnd. Dafür muss sich jede Rechnung aus dem Anwenden an ihrem Schlüssel wiedererkennen lassen
     (`schluessel` und `ausSchluessel`). Test: `test/regeln.test.mjs`.
-26. **Verteilt.** Ein Ort ruht zwischen zwei Besuchen 1, 3, 7, 21 und 60 Tage. Gelingt der Besuch ohne Hilfe, wird die
-    Pause länger, sonst beginnt sie wieder bei einem Tag.
+26. **Verteilt, gezählt in gespielten Runden, nicht in Tagen.** Ein Ort ruht zwischen zwei Besuchen 3, 6, 12, 24 und
+    48 Runden. Eine Runde ist jede gespielte Phase und jede gemischte Runde des Kindes. Gelingt der Besuch ohne Hilfe,
+    wird die Pause länger, sonst beginnt sie wieder bei drei Runden. Nichts im Spiel rechnet damit, dass ein Kind
+    über Wochen wiederkommt. Test: `test/wiederholen.test.mjs`.
 27. **Angepasst.** Rechnungen, die einem Kind schwerfallen, kommen zuerst wieder. Ein nicht bestandenes Anwenden
     führt zurück zum Bild.
 28. **Ohne Druck.** Das Spiel erinnert nicht und drängt nicht. Die gemischte Runde ist ein Knopf, der nur da ist,

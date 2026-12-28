@@ -11,7 +11,7 @@ import * as mal from '../src/orte/mal.mjs';
 
 test('Ein Kind anlegen: Name und Alter müssen stimmen, das neue Kind ist das aktive', () => {
   let a = legeAn(neueAblage(), { name: '  Mira  ', alter: 7, farbe: FARBEN.at(2) });
-  assert.deepEqual(a.profile, [{ id: 1, name: 'Mira', alter: 7, farbe: FARBEN.at(2), staende: {}, verlauf: [] }]);
+  assert.deepEqual(a.profile, [{ id: 1, name: 'Mira', alter: 7, farbe: FARBEN.at(2), staende: {}, verlauf: [], runden: 0 }]);
   assert.equal(aktives(a).name, 'Mira');
   assert.equal(legeAn(a, { name: '   ', alter: 7 }), a, 'ohne Namen kein Kind');
   assert.equal(legeAn(a, { name: 'Tom', alter: 5 }), a, 'nur 6 bis 12 Jahre');

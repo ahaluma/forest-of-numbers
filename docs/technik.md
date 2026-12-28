@@ -16,11 +16,12 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
-| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit Tag der letzten Übung und Stufe der Pause), Anpassen |
+| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/hundertstel.mjs` | der Ort „Hundertstel“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/prozent.mjs` | der Ort „Prozent“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/hunderter.mjs` | der Ort „Hunderter“: Stellen, Rätsel und Prüfen. Reine Logik |
 | `src/orte/tausender.mjs` | der Ort „Tausender“: Stellen, Rätsel und Prüfen. Reine Logik |
 | `src/orte/bruchvgl.mjs` | der Ort „Brüche vergleichen“: Paare von Brüchen, Rätsel und Prüfen. Reine Logik |
@@ -81,7 +82,10 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 - `gewachsen`: Zahl der geschafften Phasen (0 bis 4). `zurueck`: Das letzte Anwenden war nicht bestanden.
 - `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
   (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).
-- `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970.
+- `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970 und dient nur der Auskunft.
+- `runden`: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein ausgewachsener Ort wiederkommt:
+  Sein Stand merkt sich in `runde`, die wievielte Runde seine letzte Übung war. Ein alter Stand mit einem Tag
+  (`geuebt`) gilt als sofort fällig.
 
 Beim Lesen wird alles geprüft: Ein kaputter Wert fängt leer an, ein kaputtes Profil fällt heraus. Ohne
 `localStorage` spielt das Spiel und merkt sich nichts. Das Spiel bittet den Browser um dauerhaften Speicher

@@ -11,9 +11,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind dreiundzwanzig Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+Gebaut sind vierundzwanzig Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
 **„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Plus und Minus bis 100“**, **„Malnehmen als
-Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“**, **„Waage“**, **„Umfang“**, **„Hunderter“**, **„Uhr“**, **„Tausender“**, **„Über den Zehner bis 100“**, **„Brüche vergleichen“** und **„Hundertstel“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
+Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“**, **„Waage“**, **„Umfang“**, **„Hunderter“**, **„Uhr“**, **„Tausender“**, **„Über den Zehner bis 100“**, **„Brüche vergleichen“**, **„Hundertstel“** und **„Prozent“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
@@ -50,8 +50,8 @@ Bei „Unter null“ taucht das Wesen am Zahlenstrahl unter die Null: 3 − 5 = 
 
 Bei „Waage“ versteckt eine Kiste eine Zahl: Die Waage steht gerade, wenn beide Seiten gleich schwer sind.
 
-Geübt wird kurz, gemischt und über Tage verteilt: Ein fertiger Ort kommt nach einem Tag, dann nach 3, 7, 21 und 60
-Tagen in einer gemischten Runde mit wenigen Aufgaben aus mehreren Orten wieder.
+Geübt wird kurz, gemischt und verteilt: Ein fertiger Ort kommt nach 3 gespielten Runden, dann nach 6, 12, 24 und 48
+Runden in einer gemischten Runde mit wenigen Aufgaben aus mehreren Orten wieder.
 
 Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 

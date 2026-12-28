@@ -11,7 +11,7 @@
   eine Regel, die Datei im selben Commit ändern. `test/regeln.test.mjs` prüft viele davon für alle Orte.
 - Fortschritt ist immer sichtbar: Punkte im freien Spiel, in den Rätseln, am Ort und auf der Karte.
 - Üben ist kurz, gemischt und verteilt (Entscheidung 28): Anwenden endet nach vier richtigen hintereinander, fertige
-  Orte kommen nach Tagen in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und
+  Orte kommen nach einigen gespielten Runden (nicht nach Tagen, Entscheidung 38) in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und
   `ausSchluessel`.
 - Das Konzept in `docs/konzept.md` gilt: Verstehen zuerst, jede Idee in vier Phasen, das Bild spielt die Antwort aus.
 - Jede Entscheidung sofort dokumentieren: `docs/entscheidungen.md` (mit Datum), dazu `docs/konzept.md` oder

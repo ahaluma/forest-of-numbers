@@ -40,8 +40,9 @@ export function urteil(antworten) {
 //   gewachsen  wie viele Phasen geschafft sind (0 bis 4). So groß ist der Baum, und dort geht es weiter.
 //   zurueck    Das letzte Anwenden war nicht bestanden. Dann führt der Weg zuerst zurück zum Bild (Verbinden).
 //   schwer     Rechnungen, die dem Kind schwerfallen: { Schlüssel: wie oft zuletzt nicht ohne Hilfe gelöst (1 bis 3) }
-//   geuebt     der Tag (Tage seit 1970), an dem der Ort zuletzt im Anwenden oder in einer gemischten Runde dran war.
-//              Fehlt, solange Anwenden noch nie bestanden wurde.
+//   runde      die wievielte gespielte Runde des Kindes es war, als der Ort zuletzt im Anwenden oder in einer
+//              gemischten Runde dran war (src/profile.mjs zählt die Runden). Fehlt, solange Anwenden noch nie
+//              bestanden wurde. Früher stand hier ein Tag (geuebt): Solche Stände gelten als sofort fällig.
 //   stufe      wie lange der Ort bis zur nächsten gemischten Runde ruht (src/wiederholen.mjs)
 export const SCHWER_MAX = 3;
 // So viele schwere Rechnungen kommen höchstens in eine Runde Anwenden. Der Rest bleibt gemischt.
@@ -51,7 +52,7 @@ export function pruefeStand(s) {
   if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
   const schwer = Object.fromEntries(Object.entries(s.schwer && typeof s.schwer === 'object' ? s.schwer : {})
     .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
-  const ruhe = Number.isInteger(s.geuebt) && s.gewachsen === PHASEN.length ? { geuebt: s.geuebt, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
+  const ruhe = Number.isInteger(s.runde) && s.runde >= 0 && s.gewachsen === PHASEN.length ? { runde: s.runde, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
   return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe };
 }
 export function leseStand(text) {
@@ -59,14 +60,14 @@ export function leseStand(text) {
 }
 // Eine Phase ist geschafft. Der Baum wächst nur, wenn es die nächste offene war: Wiederholen lässt ihn nicht schrumpfen.
 // Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
-// tag: heute, in Tagen seit 1970. Ein bestandenes Anwenden merkt sich den Tag, damit der Ort erst nach einer Pause
-// in einer gemischten Runde wiederkommt.
-export function nachPhase(stand, phase, geschafft = true, tag = null) {
+// runde: die wievielte gespielte Runde des Kindes das war. Ein bestandenes Anwenden merkt sie sich, damit der Ort erst
+// nach einer Pause von einigen Runden in einer gemischten Runde wiederkommt.
+export function nachPhase(stand, phase, geschafft = true, runde = null) {
   const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
   if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
   const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
   const gewachsen = geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen;
-  const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(tag) ? { geuebt: tag, stufe: stand.stufe ?? 0 } : {};
+  const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(runde) ? { runde, stufe: stand.stufe ?? 0 } : {};
   return { ...stand, zurueck, gewachsen, ...ruhe };
 }
 // Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden. Nach einem nicht bestandenen
