@@ -251,6 +251,11 @@ Repository für sich lesbar ist.
     Rechnung, damit das Kind beide verbindet. Zweites Bild sind zwei gleich lange Streifen. Zwei Kisten enthalten
     immer dieselbe Zahl und stehen als ☐ + ☐ da, noch nicht als 2 × ☐ und ohne Buchstaben. Eine falsche Antwort
     liegt in der Kiste, und die Waage neigt sich. → [aufgaben.md](aufgaben.md)
+27. **Ort „Umfang“** (28.12.2026): Der siebzehnte Ort, ab 9 Jahren, nach „Fläche“. Der Umfang ist der Weg außen
+    herum, gezählt in Schritten von einer Quadratseite. Die Quadrate sind blass, der Weg ist dick, damit das Kind
+    den Rand zählt und nicht das Innere. Formen mit fehlender Ecke zeigen, dass der Umfang gleich bleibt, auch wenn
+    die Fläche kleiner wird. Im Rechteck steht die Rechnung als 5 + 3 + 5 + 3, noch nicht als 2 × (5 + 3).
+    → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
