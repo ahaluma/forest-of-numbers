@@ -8,6 +8,9 @@ import { neuerStand } from './ort.mjs';
 // „Zehner und Einer“ baut auf der vollen 10 auf. Wer sie im Bild und mit Zeichen kennt (drei Phasen), kann bündeln.
 export const ORTE = [
   { id: 'zehn', ab: 6, braucht: null },
+  // Plus und Minus bauen auf dem Zehnerfeld auf, Verdoppeln auf dem Plus.
+  { id: 'plus', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
+  { id: 'doppelt', ab: 6, braucht: { ort: 'plus', gewachsen: 3 } },
   { id: 'stellen', ab: 7, braucht: { ort: 'zehn', gewachsen: 3 } },
   // „Malnehmen als Reihen“ hat Ergebnisse bis 50. Dafür braucht das Kind die zweistelligen Zahlen.
   { id: 'mal', ab: 8, braucht: { ort: 'stellen', gewachsen: 3 } },

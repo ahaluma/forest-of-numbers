@@ -48,6 +48,10 @@ Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
 von Anfang an offen. Spätere Orte öffnen sich, wenn am Ort davor die Phasen Spielen, Entdecken und Verbinden
 geschafft sind. Das Anwenden muss dafür nicht bestanden sein.
 
+**Ein Ort, der noch zu ist,** zeigt auf der Karte ein Schloss und drei Punkte. Die Punkte füllen sich mit jeder Phase,
+die am Ort davor geschafft ist. Sind alle drei voll, ist der Ort offen. Tippt das Kind auf einen geschlossenen Ort,
+wackelt er, und die Hand zeigt auf den Ort, an dem es weitergeht.
+
 **So passt sich das Spiel an das Kind an:**
 
 - **Was schwerfällt, kommt wieder.** Eine Rechnung, die das Kind im Anwenden nicht ohne Hilfe gelöst hat, merkt sich
@@ -108,6 +112,116 @@ Raten reicht nicht.
 ### Noch nicht enthalten
 
 Zerlegen anderer Zahlen (zum Beispiel der 8), Ergänzen zum nächsten Zehner (27 + ☐ = 30), Ziehen statt Tippen.
+
+---
+
+## Plus und Minus bis 10 (`plus`)
+
+### Was das Kind lernen soll
+
+Plus heißt: Es kommen welche dazu. Minus heißt: Es gehen welche weg. Am Zahlenstrahl ist Plus ein Sprung nach vorn
+und Minus ein Sprung zurück. Das Kind soll die beiden Zeichen als Handlung verstehen, bevor es Ergebnisse auswendig
+weiß.
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Bis 10 zählen und das Zehnerfeld kennen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: das Zehnerfeld in zwei Farben.** Bei Plus liegen blaue Punkte da, gelbe kommen dazu. Bei Minus sind
+  die Punkte, die weggehen, blass und durchgestrichen.
+- **Zweites Bild: der Zahlenstrahl von 0 bis 10.** Ein voller Punkt zeigt den Start. Jeder Schritt ist ein kleiner
+  Bogen: blau nach vorn, rot zurück.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Zehnerfeld und Zahlenstrahl zugleich, die Rechnung des letzten Schritts | mit + und − einen Schritt vor oder zurück gehen. Das Feld füllt und leert sich mit. Nach acht Schritten, davon einer zurück, geht es weiter. | 5 + 1 = 6 |
+| Entdecken 1 bis 3 | Zehnerfeld mit blauen und gelben Punkten, dazu die Rechnung | eine von drei Zahlen wählen | 5 + 4 = ☐ |
+| Entdecken 4 und 5 | Zehnerfeld mit durchgestrichenen Punkten, dazu die Rechnung | eine von drei Zahlen wählen | 4 − 1 = ☐ |
+| Verbinden 1 und 2 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 5 + 3 = ☐, 7 − 2 = ☐ |
+| Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | die Zahl tippen | 7 + 1 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5 + 1 = ☐, 8 − 4 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1 + 6 = ☐, 10 − 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken beginnt Plus mit einem Ergebnis bis 5, dann bis 10. Minus beginnt mit einer Zahl bis 5,
+  dann bis 10. Das Ergebnis ist nie größer als 10 und nie kleiner als 1.
+- **Stützen:** Zehnerfeld mit Zahlenwahl, dann Zahlenstrahl mit Zahlenwahl, dann Zahlenstrahl mit Tippen, dann die
+  Rechnung allein.
+- **Rechenart:** erst Plus, dann Minus, in Verbinden und Anwenden gemischt.
+- **Anwenden:** fünf Mal Plus und fünf Mal Minus, zehn verschiedene Rechnungen, jedes Ergebnis höchstens zweimal je
+  Rechenart.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **die Zeichen zu verwechseln**: 7 statt 3 bei 5 − 2. Diese Zahl steht unter den falschen
+Angeboten, wenn sie zwischen 0 und 10 liegt. Dazu kommt ein Nachbar (eins daneben), wie beim Verzählen.
+
+- **Zu wenig:** Die letzten Punkte des Ergebnisses werden leer und rot gestrichelt.
+- **Zu viel:** Die überzähligen Punkte liegen rot dahinter und fallen herunter.
+- **Am Zahlenstrahl:** Ein roter Ring zeigt, wo die Antwort liegt. Das Kind sieht, dass die Sprünge woanders enden.
+
+### Noch nicht enthalten
+
+Die fehlende Zahl (3 + ☐ = 7), Rechnen mit der 0, drei Zahlen (2 + 3 + 1), Plus und Minus über den Zehner bis 20.
+
+---
+
+## Verdoppeln und Halbieren (`doppelt`)
+
+### Was das Kind lernen soll
+
+Das Doppelte ist dasselbe noch einmal: 4 + 4. Die Hälfte ist einer von zwei gleichen Teilen: 8 sind 4 und 4.
+Verdoppeln und Halbieren gehören zusammen. Wer die Doppelten kennt, rechnet später schneller (6 + 7 ist 6 + 6 + 1).
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Plus bis 10 als „dazu“ verstehen und Zahlen bis 20 lesen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: der Spiegel.** Punkte auf der einen Seite einer gestrichelten Linie, auf der anderen Seite blass ihr
+  Spiegelbild. Beim Halbieren sind beide Seiten gleich kräftig: Das Ganze ist schon da, die Linie teilt es.
+- **Zweites Bild: zwei Türme.** Zwei gleich hohe Türme aus Steinen nebeneinander.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | der Spiegel, die Rechnung zählt mit | mit + und − Punkte vor den Spiegel legen. Dahinter liegen immer gleich viele. Nach fünf verschiedenen Mengen geht es weiter. | 7 + 7 = 14 |
+| Entdecken | Punkte und ihr Spiegelbild, dazu die Rechnung | eine von drei Zahlen wählen | 3 + 3 = ☐, zur Wahl stehen 5, 6 und 3 |
+| Verbinden 1 und 2 | zwei gleich hohe Türme mit Rechnung | eine von drei Zahlen wählen | 5 + 5 = ☐ |
+| Verbinden 3 und 4 | Spiegel oder Türme, jetzt wird halbiert | eine von drei Zahlen wählen. Sie steht dann in beiden Feldern. | ☐ + ☐ = 6 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 9 + 9 = ☐, ☐ + ☐ = 16 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 + 7 = ☐, ☐ + ☐ = 18 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst 1 bis 5 je Seite, dann 6 bis 10. Das Doppelte geht bis 20.
+- **Stützen:** Spiegel mit Zahlenwahl, dann Türme, dann die Rechnung allein.
+- **Richtung:** erst verdoppeln (4 + 4 = ☐), dann halbieren (☐ + ☐ = 8).
+- **Anwenden:** sechs Mal verdoppeln und vier Mal halbieren, mit 2 bis 10 je Seite. Die 1 fehlt, sie ist zu leicht.
+
+### Typische Fehler und was das Bild zeigt
+
+Beim Verdoppeln zählen Kinder oft **nur eine Seite**: 5 statt 10 bei 5 + 5. Beim Halbieren nennen sie **das Ganze**:
+8 statt 4 bei ☐ + ☐ = 8. Beide Zahlen stehen immer unter den falschen Angeboten.
+
+- **Zu wenig:** Auf der zweiten Seite werden so viele Punkte oder Steine leer und rot gestrichelt, wie fehlen. Wer
+  nur eine Seite gezählt hat, sieht die ganze zweite Seite leer.
+- **Zu viel:** Die überzähligen liegen rot dahinter und fallen herunter.
+
+### Noch nicht enthalten
+
+Verdoppeln über 10 je Seite, fast Doppelte (6 + 7), ungerade Zahlen halbieren, das Zeichen 2 × für das Doppelte.
 
 ---
 

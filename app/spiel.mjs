@@ -4,10 +4,12 @@
 // Die Welt zeigt jeden Ort als Baum. Ein Ort führt durch vier Phasen: freies Spiel (app/orte/…), dann Rätsel
 // (app/raetsel.mjs). Was ein Rätsel ist und was richtig ist, entscheidet die Logik unter src/.
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte.
-import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe } from './basis.mjs';
+import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
+import { ort as plus } from './orte/plus.mjs';
+import { ort as doppelt } from './orte/doppelt.mjs';
 import { ort as stellen } from './orte/stellen.mjs';
 import { ort as mal } from './orte/mal.mjs';
 import { leseStand, neuerStand, nachPhase, naechstePhase, bestanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
@@ -15,7 +17,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, stellen, mal };
+const OBERFLAECHE = { zehn, plus, doppelt, stellen, mal };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
@@ -70,14 +72,26 @@ function zeigeWelt() {
     const a = lage(i), b = lage(i + 1);
     return svg('path', { class: istOffen(o.id) ? 'pfad auf' : 'pfad', d: `M${a.x} ${a.y}C${a.x} ${a.y + 90} ${b.x} ${b.y - 90} ${b.x} ${b.y}`, 'vector-effect': 'non-scaling-stroke' });
   });
-  let ziel = null;
+  // Ein Ort, der noch zu ist, zeigt ein Schloss und drei Punkte: so viele Phasen sind am Ort davor geschafft, drei
+  // öffnen ihn. Ein Tipp darauf öffnet nichts, aber die Hand zeigt auf den Ort, an dem es weitergeht.
+  const knoepfe = new Map();
+  const zeigeWeg = async (o, knopf) => {
+    knopf.classList.remove('nein'); void knopf.getBoundingClientRect(); knopf.classList.add('nein');
+    const davor = knoepfe.get(o.braucht.ort), meiner = laufNr();
+    davor.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    await warte(400);
+    if (meiner === laufNr() && await handZu(davor)) { davor.classList.remove('wink'); void davor.getBoundingClientRect(); davor.classList.add('wink'); }
+  };
   const orte = ORTE.map((o, i) => {
     const auf = istOffen(o.id), { x, y } = lage(i);
-    const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, disabled: !auf, 'aria-label': String(i + 1),
-      onclick: () => zeigeOrt(o.id) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt));
-    if (o.id === lockt) ziel = knopf;
+    const schloss = !auf && el('span', { class: 'schloss' }, ZEICHEN.schloss(),
+      [1, 2, 3].map((n) => el('i', { class: stand(o.braucht.ort).gewachsen >= n ? 'voll' : '' })));
+    const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, 'aria-disabled': auf ? null : 'true',
+      'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schloss);
+    knoepfe.set(o.id, knopf);
     return knopf;
   });
+  const ziel = knoepfe.get(lockt);
   const ich = el('button', { class: 'rund ich', 'aria-label': '☺', onclick: zeigeStart }, svg('svg', { viewBox: '0 0 44 44', 'aria-hidden': 'true' }, wesen(22, 22)));
   zeige(
     el('div', { class: 'kopf' }, ich, el('b', { class: 'wer' }, k.name), leer()),
