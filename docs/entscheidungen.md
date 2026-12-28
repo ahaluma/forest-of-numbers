@@ -216,6 +216,11 @@ Repository für sich lesbar ist.
     Bildschirme: Was sich beim Tippen ändert, steht über dem, was getippt wird. Im freien Spiel jedes Ortes stehen
     die Zähler jetzt direkt unter der Kopfzeile, über dem Bild. In den Rätseln steht die Rechnung schon über den
     Knöpfen und Tasten und bleibt dort. Ein Test prüft die Reihenfolge in jedem Ort.
+20. **Ort „Das ganze Einmaleins“** (28.12.2026): Der elfte Ort, ab 8 Jahren, nach „Teilen als Verteilen“. Schwere
+    Malaufgaben werden aus leichten hergeleitet: fünf Reihen und der Rest, 7 × 6 = 30 + 12. Hauptbild ist das
+    geteilte Punktefeld (fünf Reihen blau, der Rest gelb, an jedem Teil seine Zahl), zweites Bild der Zahlenstrahl
+    mit einem weiten und mehreren kurzen Sprüngen. Auswendiglernen unter Zeitdruck gibt es nicht. „Nur der blaue
+    Teil“ steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

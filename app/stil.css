@@ -292,3 +292,13 @@ svg .versteckt { visibility: hidden; }
 .marke.blass { fill: #8a918c; }
 .sprung.kurz { stroke-width: 2; }
 .ziel.offen { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 3 2; }
+
+/* Das ganze Einmaleins (Entscheidung 20) */
+.teil { fill: none; stroke-width: 2; }
+.teil.blau { fill: #e3ecfb; stroke: #b9cdf3; }
+.teil.gelb { fill: #fdf1cf; stroke: #f0d48a; }
+.punkt.gelbpunkt { fill: var(--gelb); stroke: #b98510; stroke-width: 1; }
+.teilzahl { font-size: 17px; font-weight: 700; }
+.teilzahl.blau { fill: var(--blau); }
+.teilzahl.gelb { fill: #b98510; }
+.sprung.gelbsprung { stroke: var(--gelb); }

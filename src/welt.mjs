@@ -24,6 +24,8 @@ export const ORTE = [
   { id: 'mal', ab: 8, braucht: { ort: 'zwanzig', gewachsen: 3 } },
   // Teilen ist Malnehmen rückwärts und nutzt dasselbe Punktefeld.
   { id: 'teilen', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
+  // Schwere Malaufgaben aus leichten: fünf Reihen und der Rest.
+  { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim. alter: das Alter des Kindes.

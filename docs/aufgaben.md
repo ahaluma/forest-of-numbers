@@ -570,7 +570,7 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 ### Noch nicht enthalten
 
 Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Reihen mit 6 bis 9, Malnehmen
-mit 0 und 1. Teilen hat einen eigenen Ort.
+mit 0 und 1. Teilen und Reihen mit 6 bis 9 haben eigene Orte.
 
 ## Teilen als Verteilen (`teilen`)
 
@@ -631,3 +631,57 @@ Das Bild verteilt die Punkte so, wie die Antwort sagt, Teller für Teller:
 
 Teilen mit Rest als Aufgabe (der Rest kommt nur im freien Spiel vor), Aufteilen (wie viele Teller mit je 4?), die
 fehlende Zahl (12 ÷ ☐ = 4), Teilen durch 6 bis 9 und durch 1, Mal- und Geteiltaufgaben gemischt.
+
+## Das ganze Einmaleins (`einmaleins`)
+
+### Was das Kind lernen soll
+
+Eine schwere Malaufgabe zerlegt man in zwei leichte. 7 × 6 sind 5 × 6 und 2 × 6, also 30 + 12. Das Kind soll die
+Aufgaben mit 6, 7, 8 und 9 Reihen aus den Fünferreihen herleiten können, statt sie nur auswendig zu wissen.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Malnehmen als gleiche Reihen mit 2 bis 5 Reihen und plus rechnen bis 100. Für Kinder ab 8 Jahren ist der Ort von
+Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Teilen als Verteilen“.
+
+### Die Bilder
+
+- **Hauptbild: das geteilte Punktefeld.** Fünf blaue Reihen in einem blauen Kasten, darunter die übrigen Reihen
+  gelb in einem gelben Kasten. Rechts neben jedem Kasten kann stehen, wie viele Punkte er hat.
+- **Zweites Bild: der Zahlenstrahl bis 90.** Ein weiter blauer Sprung für die fünf Reihen, dann für jede weitere
+  Reihe ein kurzer gelber Sprung. Unter dem Ende des weiten Sprungs steht seine Zahl, über den kurzen ihre Weite.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das geteilte Feld mit beiden Zahlen, oben zählt die Rechnung mit | mit vier Knöpfen bauen: eine gelbe Reihe dazu oder weg (6 bis 9 Reihen), ein Punkt je Reihe dazu oder weg (2 bis 9). Nach fünf verschiedenen Feldern geht es weiter. | 9 × 6 = 54, am Feld stehen 30 und 24 |
+| Entdecken | das geteilte Feld mit beiden Zahlen und die Rechnung | eine von drei Zahlen wählen | 6 × 4 = ☐, am Feld stehen 20 und 4 |
+| Verbinden 1 und 2 | das geteilte Feld ohne Zahlen | eine von drei Zahlen wählen | 6 × 7 = ☐ |
+| Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 9 × 7 = ☐: ein Sprung bis 35, dann viermal +7 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 × 7 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 × 7 = ☐, 9 × 8 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst 6 Reihen, dann 7, dann 8 oder 9, mit je 2 bis 6 Punkten. In Verbinden 6 bis 9
+  Reihen mit je 3, 4, 6, 7 oder 8. In Anwenden 6 bis 9 Reihen mit je 3, 4, 6, 7, 8 oder 9, bis 9 × 9 = 81.
+- **Stützen:** das Feld mit den Zahlen beider Teile, dann das Feld ohne Zahlen, dann der Zahlenstrahl, dann die
+  Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen zwei- oder dreimal.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **nur den blauen Teil zu nehmen**: 30 statt 42 bei 7 × 6. Diese Zahl steht immer unter
+den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
+
+- **Am Feld:** Nach jeder Antwort erscheinen an beiden Teilen ihre Zahlen, auch wenn sie vorher fehlten. Das Kind
+  kann nachrechnen: 30 und 12. Punkte, die fehlen oder zu viel sind, zeigt das Bild nicht einzeln.
+- **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Die Sprünge landen woanders.
+
+### Noch nicht enthalten
+
+Tauschaufgaben (7 × 6 und 6 × 7 sind gleich viel), andere Zerlegungen (9 × 6 als 10 × 6 minus 6), die fehlende
+Zahl (7 × ☐ = 42), Malnehmen mit 10 und darüber, das Einmaleins unter Zeitdruck (bewusst nicht geplant).
