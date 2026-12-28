@@ -305,6 +305,12 @@ Repository für sich lesbar ist.
     fand einen Fehler: Beim „ganzen Einmaleins“ hatte die Runde „Anwenden“ in 17 von 20 000 Fällen 9 statt 10
     Rechnungen. Behoben. Die Tests über alle Orte (`test/regeln.test.mjs`) prüfen jetzt 300 Startwerte statt 30,
     mit `GRUENDLICH=1` 3000. → [technik.md](technik.md)
+35. **Ort „Brüche vergleichen“** (28.12.2026): Der zweiundzwanzigste Ort, ab 10 Jahren, nach „Brüche als Teile“.
+    Hauptbild sind zwei gleich lange Streifen übereinander, zweites Bild zwei Stellen am Zahlenstrahl von 0 bis 1.
+    Die Antwort ist eines der Zeichen <, = und >, wie bei „Vergleichen“. Vier Arten von Paaren: gleiche Teile,
+    gleich viele Teile, gleich groß (1/2 = 2/4) und knapp daneben (3/4 und 5/8). Paare, bei denen kein Nenner das
+    Vielfache des anderen ist (2/3 und 3/5), kommen nicht vor: Sie brauchen das Erweitern auf einen gemeinsamen
+    Nenner, das ist ein eigener Ort. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

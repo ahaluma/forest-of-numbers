@@ -440,3 +440,9 @@ svg .versteckt { visibility: hidden; }
 /* Ort „Über den Zehner bis 100“ (Entscheidung 33) */
 .buendelrahmen { fill: none; stroke: var(--text); stroke-width: 2; }
 .landung.klein { fill: #1f2a24; }
+
+/* Ort „Brüche vergleichen“ (Entscheidung 35) */
+.teil.voll.gelbvoll { fill: var(--gelb); stroke: #b98510; }
+.messlinie { stroke: var(--text); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; }
+.bruchlinie { stroke: var(--text); stroke-width: 2; stroke-linecap: round; }
+.teilstrich { stroke: #5b645f; stroke-width: 1.5; }
