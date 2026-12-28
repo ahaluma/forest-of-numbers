@@ -50,7 +50,7 @@ Bild (`feld` oder `bruecke`), ob das Bild offen ist, Eingabe (`buendel`, `zahl`,
 viele schon da sind. `pruefe(raetsel, antwort)` sagt nicht nur richtig oder falsch, sondern auch, wie viel zu wenig
 oder zu viel ist. Damit spielt die Oberfläche die Antwort im Bild aus.
 
-Ein neuer Ort bekommt:
+Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 
 1. eine Datei unter `src/orte/` mit `beispiel()`, `raetselFuer(phase, seed)`, `loesung(raetsel)`, `pruefe(raetsel,
    antwort)`, `zeile(raetsel)` (ein Feld oder zwei gleiche), `schluessel(raetsel)` und `ausSchluessel(text)`,
@@ -59,7 +59,8 @@ Ein neuer Ort bekommt:
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
 4. seine Dateien in `DATEIEN` in `sw.js`,
-5. seinen Abschnitt in [aufgaben.md](aufgaben.md).
+5. seinen Abschnitt in [aufgaben.md](aufgaben.md),
+6. einen eigenen Test unter `test/`. `test/regeln.test.mjs` prüft ihn außerdem von selbst mit.
 
 ## Speicher
 

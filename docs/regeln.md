@@ -1,0 +1,110 @@
+# Regeln für jeden Ort
+
+Diese Regeln gelten für jede Aufgabenart (jeden Ort) im Spiel, für die gebauten und für alle künftigen. Sie fassen
+zusammen, was in [entscheidungen.md](entscheidungen.md) beschlossen wurde. Wer einen Ort baut oder ändert, geht diese
+Liste durch. Was ein Test prüft, steht dabei: Bricht ein neuer Ort eine solche Regel, schlägt `npm test` fehl.
+
+Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das Spiel so gebaut ist, steht in
+[konzept.md](konzept.md).
+
+## Ohne Wörter
+
+1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, <, >, ☐). Ausnahmen sind der Name
+   des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
+2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
+   Inhalt. Das Spiel verlinkt sie nicht. Test: `test/app.test.mjs`.
+3. **Schreibweisen folgen dem Gerät**, wo sie sich zwischen Ländern unterscheiden, zum Beispiel Komma oder Punkt.
+   Zahlen unter null stehen mit dem Minuszeichen (−3), nicht mit dem Bindestrich.
+
+## Eine Idee, vier Phasen
+
+4. **Ein Ort lehrt genau eine mathematische Idee.** Er übt keine Sammlung von Aufgaben. Die Idee steht als erster
+   Satz in seinem Abschnitt in aufgaben.md.
+5. **Jeder Ort hat vier Phasen in fester Reihenfolge:** Spielen (frei, ohne Frage), Entdecken (fünf Rätsel im
+   Hauptbild), Verbinden (sechs Rätsel: zweites Bild, dann Zeichen, zuletzt ohne Bild), Anwenden (Rechnungen ohne
+   Bild). Richtig und falsch zählen nur im Anwenden. Test: `test/regeln.test.mjs`.
+6. **Vor dem ersten Rätsel macht die Hand stumm ein Beispiel vor.** Das Beispiel kommt in der Runde nicht noch einmal.
+7. **Von Stufe zu Stufe fällt eine Stütze weg:** erst das Bild mit Auswahl, dann Bild und Rechnung, dann nur die
+   Rechnung mit Ziffernblock. Die Zahlen wachsen von klein nach groß.
+8. **Jeder Ort hat ein passendes Alter** (`ab`) und einen Ort, der vorher gewachsen sein muss (`braucht`). Kinder ab
+   diesem Alter finden ihn offen vor.
+
+## Das Bild
+
+9. **Ein Hauptbild und ein zweites Bild je Idee.** Das zweite zeigt dieselbe Idee anders, damit das Kind sie nicht
+   an ein einziges Bild bindet.
+10. **Das Bild spielt die Antwort aus.** Es gibt kein Kreuz und keinen Ton für falsch. Das Bild zeigt, was die Antwort
+    bewirkt: was fehlt, was zu viel ist, wo das Wesen landet. Danach darf das Kind noch einmal. Die Logik liefert
+    dazu mit `pruefe` mehr als richtig oder falsch.
+11. **Typische Fehler stehen unter den falschen Angeboten.** Bei jeder Auswahl gibt es drei verschiedene Angebote,
+    genau eines stimmt. Test: `test/regeln.test.mjs` und der Test des Ortes.
+12. **Jede Rechnung lässt sich als Bild öffnen.** Im Anwenden ist das Bild zugedeckt, der Knopf mit dem Auge öffnet
+    es. Das zählt als Hilfe. Dafür liegt jedes Rätselbild in einer Gruppe `bild`. Test: `test/app.test.mjs`.
+13. **Nach zwei falschen Versuchen zeigt die Hand die Lösung**, und das Bild spielt sie aus.
+14. **Das unbekannte Ding im Bild sieht aus wie das Feld in der Rechnung:** weiß mit blauem, gestricheltem Rand.
+
+## Was das Kind sieht und tippt
+
+15. **Zahlen stehen oben.** Was sich beim Tippen ändert, steht über dem, was getippt wird, nie darunter: Der Finger
+    verdeckt sonst, was sich ändert. Im freien Spiel stehen die Zähler über dem Bild, in den Rätseln steht die
+    Rechnung über den Knöpfen. Test: `test/app.test.mjs`.
+16. **Plus und Minus auf Knöpfen sind dick gezeichnet.** Ändert ein Knopf Dinge einer Farbe, hat sein Zeichen diese
+    Farbe, zum Beispiel Blau und Gelb wie die Punkte.
+17. **Der Ziffernblock hat nur Ziffern.** Braucht eine Antwort ein Minus oder ein Komma, steht es schon in der
+    Rechnung (3 − 5 = −☐). Sind Zeichen gefragt (<, =, >), wählt das Kind aus. Test: `test/regeln.test.mjs`.
+18. **Farbe ist nie das einzige Merkmal.** Richtig und falsch unterscheiden sich auch durch Form: durchgezogen oder
+    gestrichelt, voll oder leer.
+19. **Alles passt auf ein Handy** mit 360 × 640 Punkten, ohne Scrollen innerhalb eines Ortes. Knöpfe sind groß
+    genug für einen Kinderfinger.
+
+## Fortschritt
+
+20. **Das Kind sieht immer, dass es vorangeht.** Im freien Spiel zeigen Punkte oben, wie viel es noch zu entdecken
+    gibt. Sind alle voll, erscheint der Knopf zum Weitergehen. Er erscheint nie ohne Ankündigung. Test:
+    `test/regeln.test.mjs`.
+21. **In den Rätseln** zeigen Punkte oben, das wievielte Rätsel dran ist. **Am Ort** zeigt eine Leiste die vier
+    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte.
+22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
+    Ein Tipp darauf lässt die Hand auf diesen Ort zeigen.
+23. **Nichts wird weggenommen.** Ein Baum schrumpft nicht. Es gibt keine Punkte, Münzen, Leben oder Serien, die
+    reißen, und keine Zeitmessung.
+
+## Üben
+
+24. **Kurz.** Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen. Die
+    Liste hat zehn verschiedene Rechnungen, mehr werden es nie. Test: `test/wiederholen.test.mjs`.
+25. **Gemischt.** Ein ausgewachsener Ort kommt in gemischten Runden wieder: höchstens drei Orte, je zwei Rechnungen,
+    abwechselnd. Dafür muss sich jede Rechnung aus dem Anwenden an ihrem Schlüssel wiedererkennen lassen
+    (`schluessel` und `ausSchluessel`). Test: `test/regeln.test.mjs`.
+26. **Verteilt.** Ein Ort ruht zwischen zwei Besuchen 1, 3, 7, 21 und 60 Tage. Gelingt der Besuch ohne Hilfe, wird die
+    Pause länger, sonst beginnt sie wieder bei einem Tag.
+27. **Angepasst.** Rechnungen, die einem Kind schwerfallen, kommen zuerst wieder. Ein nicht bestandenes Anwenden
+    führt zurück zum Bild.
+28. **Ohne Druck.** Das Spiel erinnert nicht und drängt nicht. Die gemischte Runde ist ein Knopf, der nur da ist,
+    wenn Orte fällig sind.
+
+## Dokumentation
+
+29. **Jeder Ort steht in aufgaben.md**, in einfachen Worten und ohne Code, mit denselben Überschriften: Was das Kind
+    lernen soll, Was es vorher können muss, Die Bilder, Ablauf, Schwierigkeitsstufen, Typische Fehler und was das
+    Bild zeigt, Noch nicht enthalten. Test: `test/doku.test.mjs`.
+30. **Jede Entscheidung steht sofort in entscheidungen.md**, mit Datum und Grund. Dazu konzept.md oder technik.md
+    und bei Bedarf das README.
+31. **Code, Tests und Dokumentation ändern sich im selben Commit.** Sprache überall: Deutsch.
+32. **Ändert sich eine Regel, ändert sich diese Datei** im selben Commit, und wo es geht, der Test dazu.
+
+## Tests
+
+33. **Die Logik eines Ortes ist rein** (`src/orte/`): ohne Bildschirm, mit festem Zufall je seed, und hat einen
+    eigenen Test für Phasen, Angebote und Lösungen.
+34. **Jede Datei unter `app/` und `src/` steht in `DATEIEN` in `sw.js`**, damit das Spiel offline läuft. Ändert sich
+    eine, wird `SPEICHER` hochgezählt. Test: `test/regeln.test.mjs` und `test/app.test.mjs`.
+35. **Jeder neue Ort wird im Browser bei 360 × 640 durch alle vier Phasen gespielt**, mit richtigen und falschen
+    Antworten, bevor er in einen Pull Request kommt.
+36. **Keine Abhängigkeiten, kein Bauschritt, kein Server, kein Konto.** Alles läuft auf dem Gerät, alle Daten bleiben
+    dort.
+
+## Noch nicht geprüft
+
+Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 10, 14, 16, 18, 19, 22 und 23. Offen ist auch die
+Prüfung mit Kindern (konzept.md, „Prüfung mit Kindern“): Erst sie zeigt, ob die Regeln reichen.

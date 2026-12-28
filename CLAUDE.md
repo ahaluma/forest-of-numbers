@@ -7,6 +7,12 @@
   Inhalt. Das Spiel verlinkt sie nicht.
 - Zahlen, die sich beim Tippen ändern, stehen über dem, was getippt wird, nie darunter: Der Finger verdeckt sonst,
   was sich ändert. Im freien Spiel stehen die Zähler deshalb über dem Bild. `test/app.test.mjs` prüft das.
+- Die Regeln für jeden Ort stehen in `docs/regeln.md`: vor jedem neuen oder geänderten Ort durchgehen. Ändert sich
+  eine Regel, die Datei im selben Commit ändern. `test/regeln.test.mjs` prüft viele davon für alle Orte.
+- Fortschritt ist immer sichtbar: Punkte im freien Spiel, in den Rätseln, am Ort und auf der Karte.
+- Üben ist kurz, gemischt und verteilt (Entscheidung 28): Anwenden endet nach vier richtigen hintereinander, fertige
+  Orte kommen nach Tagen in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und
+  `ausSchluessel`.
 - Das Konzept in `docs/konzept.md` gilt: Verstehen zuerst, jede Idee in vier Phasen, das Bild spielt die Antwort aus.
 - Jede Entscheidung sofort dokumentieren: `docs/entscheidungen.md` (mit Datum), dazu `docs/konzept.md` oder
   `docs/technik.md` und bei Bedarf das README. Code, Tests und Dokumentation im selben Commit ändern.

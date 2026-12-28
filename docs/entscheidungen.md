@@ -273,6 +273,11 @@ Repository für sich lesbar ist.
     - Entdecken und Verbinden bleiben bei fünf und sechs Rätseln: Dort ist jedes Rätsel ein neuer Schritt und
       keine Wiederholung.
     Das ersetzt die geplante „Nachprüfung nach 30 Tagen“. → [konzept.md](konzept.md), [technik.md](technik.md)
+29. **Regeln für jeden Ort in einem Dokument** (28.12.2026): Was an diesem Tag für alle Orte beschlossen wurde
+    (ohne Wörter, vier Phasen, Zahlen oben, sichtbarer Fortschritt, dicke farbige Zeichen, kurzes, gemischtes und
+    verteiltes Üben), steht jetzt als nummerierte Liste in [regeln.md](regeln.md). Sie gilt für jeden künftigen Ort.
+    `test/regeln.test.mjs` prüft, was sich prüfen lässt, über alle Orte hinweg, auch über neue. Welche Regeln noch
+    das Auge brauchen, steht am Ende der Liste.
 
 ## Noch offen
 
