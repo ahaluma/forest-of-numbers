@@ -117,6 +117,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | --- | --- | --- | --- | --- |
 | Ergänzen zur 10 | Zwei Teile machen die 10 voll | Zehnerfeld | Brücke aus 10 Brettern | von Anfang an |
 | Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
+| Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 
 Die Welt zeigt jeden Ort als Baum, dazwischen die Wege (Entscheidung 4).
 

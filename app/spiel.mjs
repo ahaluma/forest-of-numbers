@@ -8,10 +8,11 @@ import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse } from './ba
 import { zeigeRaetsel } from './raetsel.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as stellen } from './orte/stellen.mjs';
+import { ort as mal } from './orte/mal.mjs';
 import { leseStand, nachPhase, naechstePhase, bestanden, PHASEN } from '../src/ort.mjs';
 import { ORTE, offen } from '../src/welt.mjs';
 
-const OBERFLAECHE = { zehn, stellen };
+const OBERFLAECHE = { zehn, stellen, mal };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // Ohne localStorage (etwa im privaten Modus mancher Browser) spielt das Spiel, merkt sich aber nichts.

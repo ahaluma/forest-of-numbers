@@ -11,13 +11,14 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
-| `app/orte/zehn.mjs`, `app/orte/stellen.mjs` | die Bilder und das freie Spiel eines Ortes |
+| `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
 | `src/zufall.mjs` | Zufall mit Startwert |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
@@ -42,11 +43,12 @@ Ein neuer Ort bekommt:
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen,
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
-4. seine Dateien in `DATEIEN` in `sw.js`.
+4. seine Dateien in `DATEIEN` in `sw.js`,
+5. seinen Abschnitt in [aufgaben.md](aufgaben.md).
 
 ## Speicher
 
-`localStorage`, je Ort ein Schlüssel (`forest-of-numbers-zehn`, `forest-of-numbers-stellen`): `{ "gewachsen": 0 bis 4 }`,
+`localStorage`, je Ort ein Schlüssel (`forest-of-numbers-zehn`, `forest-of-numbers-stellen`, `forest-of-numbers-mal`): `{ "gewachsen": 0 bis 4 }`,
 die Zahl der geschafften Phasen. Ein
 nicht lesbarer Wert fängt bei 0 an. Ohne `localStorage` spielt das Spiel und merkt sich nichts.
 

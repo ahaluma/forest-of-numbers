@@ -7,6 +7,8 @@ import { neuerStand } from './ort.mjs';
 export const ORTE = [
   { id: 'zehn', braucht: null },
   { id: 'stellen', braucht: { ort: 'zehn', gewachsen: 3 } },
+  // „Malnehmen als Reihen“ hat Ergebnisse bis 50. Dafür braucht das Kind die zweistelligen Zahlen.
+  { id: 'mal', braucht: { ort: 'stellen', gewachsen: 3 } },
 ];
 
 // staende: { zehn: { gewachsen }, … }. Fehlt ein Ort darin, ist sein Baum noch ein Keim.
