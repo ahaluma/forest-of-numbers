@@ -311,6 +311,12 @@ Repository für sich lesbar ist.
     gleich viele Teile, gleich groß (1/2 = 2/4) und knapp daneben (3/4 und 5/8). Paare, bei denen kein Nenner das
     Vielfache des anderen ist (2/3 und 3/5), kommen nicht vor: Sie brauchen das Erweitern auf einen gemeinsamen
     Nenner, das ist ein eigener Ort. → [aufgaben.md](aufgaben.md)
+36. **Ort „Hundertstel“** (28.12.2026): Der dreiundzwanzigste Ort, ab 10 Jahren, nach „Zehntel“. Hauptbild ist das
+    Hunderterquadrat: Eine volle Spalte ist ein Zehntel, ein Kästchen ein Hundertstel. Dazu zwei Quadrate
+    nebeneinander zum Vergleichen und ein Zahlenstrahl, der ein Zehntel vergrößert. Im Mittelpunkt stehen die
+    Fehler mit der Null und der Länge: 0,04 ist nicht 0,4, 0,4 sind 40 Hundertstel, und 0,4 ist mehr als 0,34.
+    Verglichen wird deshalb immer ein volles Zehntel mit einer Zahl, deren Ziffern täuschen. Zahlen über 1 kommen
+    in diesem Ort nicht vor. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

@@ -1400,3 +1400,78 @@ oder 8/10 > 4/5. Deshalb kommen Paare mit gleich vielen Teilen und gleich große
 
 Paare ohne gemeinsame Teilung (2/3 und 3/5), Erweitern und Kürzen als Rechnung (1/2 = ☐/6), Brüche ordnen, Brüche
 größer als ein Ganzes, Vergleich mit 1/2 als Merkhilfe, Vergleich von Bruch und Kommazahl.
+
+## Hundertstel (`hundertstel`)
+
+### Was das Kind lernen soll
+
+Ein Ganzes hat hundert Hundertstel, ein Zehntel hat zehn. Hinter dem Komma steht erst das Zehntel, dann das
+Hundertstel: 0,34 sind 3 Zehntel und 4 Hundertstel, zusammen 34 Hundertstel. Daraus folgt, was oft falsch gemacht
+wird: 0,04 ist nicht 0,4. 0,4 sind 40 Hundertstel. Und 0,4 ist mehr als 0,34, obwohl 34 mehr ist als 4.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Zehntel“.
+
+### Die Bilder
+
+- **Hauptbild: das Hunderterquadrat.** Zehn Spalten mit je zehn Kästchen. Gefärbt wird Spalte für Spalte, von
+  unten nach oben. Eine volle Spalte ist ein Zehntel, ein einzelnes Kästchen ein Hundertstel.
+- **Zweites Bild: zwei Quadrate nebeneinander.** Links die erste Zahl in Blau, rechts die zweite in Gelb. Man sieht
+  ohne Zählen, welche Fläche größer ist.
+- **Drittes Bild: der vergrößerte Zahlenstrahl.** Oben der Strahl von 0 bis 1 mit einem Strich je Zehntel. Ein
+  Zehntel ist hervorgehoben und darunter groß gezeichnet, mit einem Strich je Hundertstel und einem blauen Zeiger.
+- **Komma oder Punkt:** Das Zeichen folgt der Sprache des Geräts, wie bei „Zehntel“. Hier steht das Komma.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das leere Quadrat, oben die Zahl und derselbe Wert als Bruch | mit vier Knöpfen: −0,01, +0,01, −0,1, +0,1, von 0 bis 1. Wird eine Spalte voll, hüpft das Wesen. Nach fünf verschiedenen Zahlen mit Zehnteln und Hundertsteln geht es weiter. | 0,37 = 37/100 |
+| Entdecken 1 | das Quadrat, davor der Bruch | das Hundertstel wählen | 21/100 = 0,2☐ |
+| Entdecken 2 | das Quadrat | das Zehntel wählen | 0,☐6 mit 8, 6, 9 |
+| Entdecken 3 | weniger als eine Spalte | das Zehntel wählen: Es ist die Null | 0,☐8 mit 0, 8, 1 |
+| Entdecken 4 | das Quadrat | alle Hundertstel zählen | 0,78 = ☐/100 mit 87, 78, 15 |
+| Entdecken 5 | nur volle Spalten | alle Hundertstel zählen | 0,2 = ☐/100 mit 2, 20, 200 |
+| Verbinden 1 | der vergrößerte Zahlenstrahl | das Hundertstel wählen | 0,8☐ |
+| Verbinden 2 und 3 | zwei Quadrate | das Zeichen wählen | 0,2 ☐ 0,19 |
+| Verbinden 4 | das Quadrat und die Rechnung | wählen, wie viel zum Ganzen fehlt | 0,41 + 0,☐ = 1 mit 69, 59, 41 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 0,49 = ☐/100, 0,13 + 0,☐ = 1 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 0,36 + 0,☐ = 1, 0,04 = ☐/100 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** immer weniger als ein Ganzes. Erst Zahlen mit Zehnteln und Hundertsteln, dann ohne Zehntel (0,04),
+  dann nur Zehntel ohne die letzte Null geschrieben (0,4).
+- **Frage:** erst eine Ziffer (Hundertstel, dann Zehntel), dann alle Hundertstel zählen, dann vergleichen, dann
+  zum Ganzen ergänzen.
+- **Vergleichen:** immer ein volles Zehntel gegen eine Zahl mit zwei Ziffern hinter dem Komma, die knapp darunter
+  oder darüber liegt. Wer nur die Ziffern liest, liegt bei einem der beiden Vergleiche falsch.
+- **Stützen:** das Quadrat mit dem Bruch davor, das Quadrat allein, der Zahlenstrahl, zwei Quadrate, dann die
+  Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: vier Mal zum Ganzen ergänzen, sechs Mal Hundertstel zählen (zwei
+  gewöhnliche Zahlen, zwei volle Zehntel wie 0,4, zwei ohne Zehntel wie 0,04). Beim Ergänzen hat die Antwort immer
+  zwei Ziffern ohne Null.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Null zu übersehen** (0,4 = 4/100 oder 0,04 = 40/100), **Zehntel und Hundertstel zu
+vertauschen** (87 statt 78), **die längere Zahl für die größere zu halten** (0,19 > 0,2) und beim Ergänzen **jede
+Ziffer einzeln zur 10 zu ergänzen** (0,41 + 0,69 statt 0,59). Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Eine Ziffer gefragt:** Das Bild zählt ab: die vollen Spalten unter dem Quadrat (1, 2, 3) oder die einzelnen
+  Kästchen in der angefangenen Spalte. Ohne volle Spalte steht dort eine 0.
+- **Alle Hundertstel gefragt:** Unter den Spalten steht 10, 20, 30 und am Ende die ganze Zahl.
+- **Vergleichen:** Unter jedem Quadrat steht, wie viele Hundertstel es sind (20 und 19), dazwischen das gewählte
+  Zeichen.
+- **Ergänzen:** Das Bild färbt so viele Kästchen dazu, wie die Antwort sagt. Was fehlt, bleibt leer und rot
+  gestrichelt. Darunter steht, wie viele es wären: 110 ≠ 100.
+- **Am Zahlenstrahl:** Die Striche bis zum Zeiger werden abgezählt, über dem Zeiger steht die Zahl.
+
+### Noch nicht enthalten
+
+Zahlen über 1 (1,34), Plus und Minus mit Hundertsteln außer dem Ergänzen, Vergleiche zweier beliebiger Zahlen,
+Runden, Tausendstel, Geld und Längen als Anwendung, Prozent.
