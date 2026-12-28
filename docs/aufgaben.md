@@ -402,6 +402,116 @@ Die fehlende Zahl (8 + ☐ = 13), Rechnen ohne Zehnerübergang bis 20 (12 + 5), 
 
 ---
 
+## Im Hunderterfeld (`hundert`)
+
+### Was das Kind lernen soll
+
+Die Zahlen bis 100 haben eine Ordnung: Ein Schritt zur Seite ist einer mehr oder weniger, ein Schritt nach unten
+oder oben ist zehn mehr oder weniger. Bei plus 10 und minus 10 ändert sich nur der Zehner, der Einer bleibt. Das
+Kind soll 47 + 10 und 63 − 20 rechnen können, ohne zu zählen.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Zehner und Einer einer zweistelligen Zahl kennen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Über den Zehner“.
+
+### Die Bilder
+
+- **Hauptbild: das Hunderterfeld.** Zehn Zeilen mit je zehn Kästchen, darin die Zahlen 1 bis 100. Das Wesen steht in
+  einem Kästchen. Der Weg einer Rechnung ist hellblau, das gesuchte Kästchen ist gestrichelt und ohne Zahl.
+- **Zweites Bild: Stangen und Würfel.** Die Zahl als blaue Zehnerstangen und einzelne Würfel, wie bei „Zehner und
+  Einer“. Bei plus kommen gelbe Stangen dazu, bei minus sind die letzten Stangen rot durchgestrichen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Hunderterfeld, das Wesen auf der 1, ein gelbes Ziel | mit vier Knöpfen gehen: +1, −1, +10, −10. Die Zahl unter dem Feld zählt mit. Fünf Ziele nacheinander (3, 23, 26, 56, 52), dann geht es weiter. | von der 26 dreimal +10 zur 56 |
+| Entdecken | das Feld mit einem Schritt und die Rechnung | eine von drei Zahlen wählen: fünf einzelne Schritte, +1, +10, −1, +10, −10 | 67 + 10 = ☐, zur Wahl stehen 77, 68 und 57 |
+| Verbinden 1 und 2 | das Feld mit einem Weg über zwei oder drei Zeilen | eine von drei Zahlen wählen | 18 + 20 = ☐ |
+| Verbinden 3 und 4 | Stangen und Würfel mit Rechnung | eine von drei Zahlen wählen | 54 + 10 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 46 − 10 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 68 + 20 = ☐, 38 − 30 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Schritte:** In Entdecken nur ein Schritt (1 oder 10). In Verbinden erst 20 oder 30 im Feld, dann 10 oder 20 an
+  den Stangen. In Anwenden drei Mal +10, drei Mal −10 und je einmal +20, +30, −20 und −30.
+- **Zahlen:** Der Start liegt zwischen 12 und 89 und nie auf einem vollen Zehner oder am Rand einer Zeile. Das
+  Ergebnis liegt zwischen 1 und 99. An den Stangen ist der Start höchstens 69.
+- **Stützen:** das Feld mit Weg, dann Stangen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, nur Zehnerschritte.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **Einer und Zehner zu verwechseln**: 68 statt 77 bei 67 + 10. Diese Zahl steht immer
+unter den falschen Angeboten. Dazu kommt die falsche Richtung: 57 statt 77.
+
+- **Im Feld:** Die falsche Antwort leuchtet rot an ihrer Stelle im Feld. Das Kind sieht, dass sie neben dem Start
+  liegt und nicht darunter. Bei der richtigen Antwort geht das Wesen den Weg Kästchen für Kästchen.
+- **An den Stangen:** Die Antwort steht rot unter dem Bild. Das Bild selbst ändert sich nicht.
+
+### Noch nicht enthalten
+
+Schritte, bei denen sich Zehner und Einer zugleich ändern (47 + 12), der Schritt über den Zehner (29 + 1 kommt vor,
+29 + 2 nicht), die fehlende Zahl (47 + ☐ = 57), Zahlen über 100. An den Stangen spielt das Bild eine falsche Antwort
+noch nicht aus.
+
+## Plus und Minus bis 100 (`bis100`)
+
+### Was das Kind lernen soll
+
+Zweistellige Zahlen rechnet man in zwei Schritten: erst die Zehner, dann die Einer. 34 + 23 ist 34 + 20 + 3. Das
+Kind soll sehen, dass Stangen zu Stangen und Würfel zu Würfeln kommen, und so ohne Zählen rechnen.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Zehner und Einer kennen und plus 10 und minus 10 rechnen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen,
+für jüngere öffnet er sich nach drei Phasen bei „Im Hunderterfeld“.
+
+### Die Bilder
+
+- **Hauptbild: Stangen und Würfel.** Die erste Zahl ist blau. Bei plus liegt die zweite Zahl gelb daneben, erst
+  alle Stangen, dann alle Würfel. Bei minus sind die letzten Stangen und Würfel blass und rot durchgestrichen.
+- **Zweites Bild: der Zahlenstrahl bis 100.** Zwei Sprünge vom Start: ein weiter für die Zehner, ein kurzer für die
+  Einer. Über jedem Sprung steht seine Weite, etwa +40 und +1. Das Ziel ist ein gestrichelter Kreis.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | 32 als blaue Stangen und Würfel, die Rechnung zählt mit | mit vier Knöpfen gelbe Stangen (bis 5) und gelbe Würfel (bis 7) dazulegen oder wegnehmen. Nach fünf verschiedenen Summen mit Stangen und Würfeln geht es weiter. | 32 + 43 = 75 |
+| Entdecken | blaue und gelbe Stangen und Würfel mit Rechnung | eine von drei Zahlen wählen | 55 + 23 = ☐, zur Wahl stehen 78, 88 und 75 |
+| Verbinden 1 und 2 | Stangen und Würfel, ein Teil durchgestrichen | eine von drei Zahlen wählen | 89 − 13 = ☐ |
+| Verbinden 3 und 4 | zwei Sprünge am Zahlenstrahl, einmal vor, einmal zurück | eine von drei Zahlen wählen | 17 + 41 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 54 + 21 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 44 + 35 = ☐, 96 − 24 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Kein Übertrag:** Die Einer bleiben in ihrem Zehner. 37 + 25 und 52 − 25 kommen nicht vor.
+- **Zahlen:** Die zweite Zahl hat immer Zehner und Einer. In Entdecken ist sie erst höchstens 25, dann 35, dann 45.
+  In Verbinden höchstens 45, in Anwenden höchstens 58. Das Ergebnis liegt zwischen 11 und 99.
+- **Stützen:** Stangen und Würfel, dann der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **nur die Zehner zu rechnen und die Einer zu vergessen**: 75 statt 78 bei 55 + 23. Diese
+Zahl steht immer unter den falschen Angeboten. Dazu kommt ein Ergebnis, das um 10 danebenliegt.
+
+- **An den Stangen:** Die Antwort liegt als Stangen und Würfel unter der Rechnung, rot, wenn sie falsch ist. Das
+  Kind kann vergleichen: oben 7 Stangen und 8 Würfel, unten 8 Stangen und 8 Würfel.
+- **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Die Sprünge landen woanders.
+
+### Noch nicht enthalten
+
+Rechnen mit Übertrag (37 + 25, 52 − 25), die fehlende Zahl (34 + ☐ = 57), drei Zahlen, Ergebnisse über 100.
+
 ## Malnehmen als Reihen (`mal`)
 
 ### Was das Kind lernen soll
@@ -456,5 +566,65 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 
 ### Noch nicht enthalten
 
-Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Teilen, Reihen mit 6 bis 9,
-Malnehmen mit 0 und 1.
+Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Reihen mit 6 bis 9, Malnehmen
+mit 0 und 1. Teilen hat einen eigenen Ort.
+
+## Teilen als Verteilen (`teilen`)
+
+### Was das Kind lernen soll
+
+Teilen heißt gerecht verteilen: 12 Punkte auf 3 Teller, und auf jedem liegen gleich viele. Dafür schreibt man
+12 ÷ 3 = 4. Das Kind soll das Geteiltzeichen als „auf so viele Teller verteilen“ verstehen und sehen, dass Teilen
+das Malnehmen rückwärts ist: Die Teller sind dieselben gleichen Reihen.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Malnehmen als gleiche Reihen. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich
+nach drei Phasen bei „Malnehmen als Reihen“.
+
+### Die Bilder
+
+- **Hauptbild: die Teller.** Runde Teller, auf jedem liegen gleich viele Punkte. In 12 ÷ 3 ist die erste Zahl die
+  Menge aller Punkte, die zweite die Zahl der Teller. Punkte, die sich nicht gerecht verteilen lassen, liegen rot
+  unter den Tellern.
+- **Zweites Bild: das Punktefeld.** Dasselbe als gleiche Reihen, wie beim Malnehmen. Jede Reihe ist ein Teller.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Teller mit Punkten, die Rechnung zählt mit | mit vier Knöpfen wählen: ein Punkt dazu oder weg (bis 30), ein Teller dazu oder weg (bis 5). Das Spiel verteilt sofort neu. Was nicht aufgeht, bleibt als rote Punkte übrig. Nach fünf verschiedenen Verteilungen, die aufgehen, geht es weiter. | 13 ÷ 2 = 6 und ein roter Punkt |
+| Entdecken | fertig verteilte Punkte auf zwei oder drei Tellern, dazu eine Plusrechnung mit gleichen Feldern | eine von drei Zahlen wählen. Sie erscheint in allen Feldern zugleich. Das Geteiltzeichen kommt noch nicht vor. | ☐ + ☐ + ☐ = 12 |
+| Verbinden 1 und 2 | dieselben Teller, jetzt mit dem Geteiltzeichen | eine von drei Zahlen wählen | 20 ÷ 5 = ☐, zur Wahl stehen 4, 5 und 15 |
+| Verbinden 3 und 4 | das Punktefeld aus gleichen Reihen mit Rechnung | eine von drei Zahlen wählen | 8 ÷ 4 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 12 ÷ 3 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 30 ÷ 3 = ☐, 15 ÷ 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** In Entdecken erst zwei Teller, dann drei, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5 Teller mit je
+  2 bis 5 (höchstens 25 Punkte). In Anwenden 2 bis 5 Teller mit je 2, 3, 4, 5 oder 10 (höchstens 50 Punkte). Alle
+  Rechnungen gehen auf.
+- **Stützen:** Teller mit Plusrechnung, dann Teller mit Geteiltrechnung, dann Reihen, dann die Rechnung allein.
+- **Schreibweise:** erst gleiche Felder (☐ + ☐ + ☐ = 12), dann die kurze Form 12 ÷ 3.
+- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Tellern höchstens dreimal, das Ergebnis 10 höchstens
+  zweimal.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Zahl der Teller als Ergebnis zu nehmen** (5 bei 20 ÷ 5) oder **abzuziehen statt zu
+teilen** (15 bei 20 ÷ 5). Beide Zahlen stehen unter den falschen Angeboten, dazu das Ergebnis um eins daneben.
+
+Das Bild verteilt die Punkte so, wie die Antwort sagt, Teller für Teller:
+
+- **Zu wenig:** Jeder Teller bekommt so viele wie geantwortet. Der Rest bleibt als rote Punkte unter den Tellern
+  liegen.
+- **Zu viel:** Die ersten Teller bekommen so viele wie geantwortet, dann sind die Punkte aus. Auf den letzten
+  Tellern sind die fehlenden Plätze leer und rot gestrichelt.
+
+### Noch nicht enthalten
+
+Teilen mit Rest als Aufgabe (der Rest kommt nur im freien Spiel vor), Aufteilen (wie viele Teller mit je 4?), die
+fehlende Zahl (12 ÷ ☐ = 4), Teilen durch 6 bis 9 und durch 1, Mal- und Geteiltaufgaben gemischt.

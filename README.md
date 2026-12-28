@@ -11,9 +11,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind sieben Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
-**„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“** und **„Malnehmen als
-Reihen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
+Gebaut sind zehn Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+**„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Plus und Minus bis 100“**, **„Malnehmen als
+Reihen“** und **„Teilen als Verteilen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
@@ -30,6 +30,12 @@ Jedes Kind hat ein Profil mit Name, Alter und einem Wesen in seiner Farbe. Mehre
 spielen. Das Spiel speichert je Kind auf dem Gerät, was geschafft ist und was schwerfällt, und passt sich damit an.
 
 Bei „Malnehmen als Reihen“ baut das Kind Punktefelder aus gleichen Reihen. Aus 4 + 4 + 4 wird 3 × 4.
+
+Bei „Im Hunderterfeld“ geht das Wesen mit +1, −1, +10 und −10 durch die Zahlen bis 100.
+
+Bei „Plus und Minus bis 100“ kommen Stangen zu Stangen und Würfel zu Würfeln: 34 + 23 = ☐.
+
+Bei „Teilen als Verteilen“ verteilt das Spiel Punkte gerecht auf Teller. Was nicht aufgeht, bleibt rot übrig.
 
 Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit
 Kindern.
