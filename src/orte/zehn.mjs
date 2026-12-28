@@ -89,3 +89,11 @@ export function zeile(raetsel) {
   if (raetsel.zeile === '10-a') return [ZIEL, '−', a, '=', null];
   return null;
 }
+
+// Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
+export const schluessel = (raetsel) => `${raetsel.zeile}|${raetsel.da}`;
+export function ausSchluessel(text) {
+  const [form, da] = String(text).split('|'), n = Number(da);
+  if (!FORMEN.includes(form) || !Number.isInteger(n) || n < 1 || n > ZIEL - 1) return null;
+  return { da: n, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten', zeile: form };
+}

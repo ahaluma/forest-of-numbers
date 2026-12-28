@@ -129,3 +129,11 @@ export function zeile(raetsel) {
   if (raetsel.zeile === '_+E') return [null, '+', e, '=', raetsel.n];
   return null;
 }
+
+// Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
+export const schluessel = (raetsel) => `${raetsel.zeile}|${raetsel.n}`;
+export function ausSchluessel(text) {
+  const [form, zahl] = String(text).split('|'), n = Number(zahl);
+  if (!FORMEN.includes(form) || !Number.isInteger(n) || n < BUENDEL + 1 || n > HOECHSTENS || n % BUENDEL === 0) return null;
+  return { n, wahl: null, bild: 'stangen', offen: false, eingabe: 'tasten', zeile: form };
+}

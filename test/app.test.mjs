@@ -28,7 +28,8 @@ test('Ohne Wörter: Die Seite und alles, was das Spiel beschriftet, kommt ohne B
   assert.equal(rumpf, '', 'index.html zeigt Text');
   assert.match(html, /<html lang="und">/, 'die Seite hat keine Sprache');
   // Beschriftungen für Bildschirmleser sind Zeichen oder Zahlen, keine Wörter
-  const spiel = await lies('app/spiel.mjs');
+  const dateien = (await readdir(new URL('app/', wurzel), { recursive: true })).filter((d) => d.endsWith('.mjs'));
+  const spiel = (await Promise.all(dateien.map((d) => lies(`app/${d}`)))).join('\n');
   for (const [, text] of spiel.matchAll(/'aria-label': '([^']*)'/g)) assert.doesNotMatch(text, /\p{L}/u, `Wort in aria-label: ${text}`);
   // Was als Text auf den Bildschirm kommt, ist eine Zahl oder ein Zeichen: Jedes el(…) endet mit einem Kind, das kein
   // fester Text mit Buchstaben ist

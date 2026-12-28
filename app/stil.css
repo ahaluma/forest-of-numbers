@@ -47,7 +47,7 @@ svg { display: block; width: 100%; height: 100%; }
 .wasser { fill: var(--wasser); }
 .welle { fill: none; stroke: #9cc3e6; stroke-width: 2; }
 .wesen { transition: transform .9s linear; }
-.wesen .leib { fill: var(--gelb); stroke: #b7860f; stroke-width: 2; }
+.wesen .leib { fill: var(--gelb); stroke: rgba(0, 0, 0, .28); stroke-width: 2; }
 .wesen .auge { fill: var(--text); }
 .wesen .innen { transform-box: fill-box; transform-origin: center bottom; }
 .wesen.hopp .innen { animation: hopp .5s 2; }
@@ -115,15 +115,44 @@ svg { display: block; width: 100%; height: 100%; }
 .zelle.lockt { animation: locken 1.2s ease-in-out infinite; }
 @keyframes locken { 50% { fill: #dbe7fb; } }
 
-/* Die Welt: jeder Ort ein Baum, dazwischen die Wege (Entscheidung 4) */
-.welt { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 4px; }
-.ortknopf { flex: 0 1 28%; aspect-ratio: 240 / 250; border: 3px solid var(--rand); border-radius: 24px; background: #fff; padding: 8px;
-  box-shadow: 0 4px 0 var(--rand); }
+/* Die Welt: eine Karte zum Schieben, jeder Ort ein Baum am Weg (Entscheidung 8) */
+.karte { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; margin: 0 -14px; }
+.land { position: relative; }
+.wege { position: absolute; inset: 0; }
+.pfad { fill: none; stroke: var(--rand); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 2 12; }
+.pfad.auf { stroke: #b9a98a; stroke-width: 8; stroke-dasharray: none; }
+.ortknopf { position: absolute; width: 132px; height: 138px; margin: -69px 0 0 -66px; border: 3px solid var(--rand); border-radius: 28px; background: #fff;
+  padding: 8px; box-shadow: 0 4px 0 var(--rand); }
 .ortknopf:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--rand); }
-.ortknopf svg { height: auto; }
-.ortknopf.zu { border-style: dashed; background: none; box-shadow: none; opacity: .45; }
-.pfad { flex: none; width: 22px; height: 22px; stroke: var(--rand); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 4 5; }
-.pfad.auf { stroke: var(--gruen); stroke-dasharray: none; }
+.ortknopf.zu { border-style: dashed; background: var(--hell); box-shadow: none; }
+.ortknopf.zu svg { opacity: .4; }
+.rund.ich { padding: 0; }
+.wer { font-size: 1.2rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Wer spielt: die Kinder an diesem Gerät, und ein neues Kind */
+.kinder { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-content: center; }
+.kind { width: 132px; min-height: 150px; border: 3px solid var(--rand); border-radius: 24px; background: #fff; padding: 10px 8px; box-shadow: 0 4px 0 var(--rand);
+  display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.kind svg { width: 76px; height: 76px; }
+.kind b { font-size: 1.15rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kind span { font-size: 1.1rem; color: #5b645f; }
+.kind.dazu { justify-content: center; border-style: dashed; box-shadow: none; background: none; }
+.kind.dazu svg { width: 44px; height: 44px; }
+.kind.fest { box-shadow: none; }
+.kinder.weg .kind:not(.dazu) { border-color: var(--rot); border-style: dashed; }
+.kinder.weg .kind.dazu { visibility: hidden; }
+.rund.an { border-color: var(--rot); background: #fbe5e2; }
+.neben.rot { border-color: var(--rot); background: #fbe5e2; }
+.neu { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+.farben, .jahre { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.farbe { width: 52px; height: 52px; border-radius: 50%; border: 3px solid transparent; background: none; padding: 2px; }
+.farbe.gewaehlt { border-color: var(--text); background: #fff; }
+.name { width: min(100%, 280px); height: 60px; border: 3px dashed var(--blau); border-radius: 14px; background: #fff; text-align: center;
+  font: inherit; font-size: 1.6rem; font-weight: 700; color: inherit; user-select: text; -webkit-user-select: text; }
+.name:focus { outline: none; border-style: solid; }
+.jahr { width: 44px; height: 52px; border-radius: 12px; border: 2px solid var(--rand); background: #fff; font-size: 1.4rem; font-weight: 700; }
+.jahr.gewaehlt { border-color: var(--gruen); background: var(--gruen); color: #fff; }
+.gross:disabled { opacity: .35; box-shadow: none; }
 
 /* Zehner und Einer: Würfel, Stangen, Zehnerfelder */
 .wuerfel.da { fill: var(--blau); }

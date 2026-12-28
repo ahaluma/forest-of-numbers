@@ -19,18 +19,52 @@ export const FRAGEN = STATION.fragen;
 export const bestanden = (antworten) => bewerteStation(antworten) === 'gekonnt';
 
 // ---------- Stand des Ortes ----------
-// gewachsen: wie viele Phasen geschafft sind (0 bis 4). So groß ist der Baum, und dort geht es weiter.
-export const neuerStand = () => ({ gewachsen: 0 });
+// Der Stand gehört einem Kind (src/profile.mjs) und ist das, womit sich das Spiel anpasst (Entscheidung 9):
+//   gewachsen  wie viele Phasen geschafft sind (0 bis 4). So groß ist der Baum, und dort geht es weiter.
+//   zurueck    Das letzte Anwenden war nicht bestanden. Dann führt der Weg zuerst zurück zum Bild (Verbinden).
+//   schwer     Rechnungen, die dem Kind schwerfallen: { Schlüssel: wie oft zuletzt nicht ohne Hilfe gelöst (1 bis 3) }
+export const SCHWER_MAX = 3;
+// So viele schwere Rechnungen kommen höchstens in eine Runde Anwenden. Der Rest bleibt gemischt.
+export const SCHWER_JE_RUNDE = 3;
+export const neuerStand = () => ({ gewachsen: 0, zurueck: false, schwer: {} });
+export function pruefeStand(s) {
+  if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
+  const schwer = Object.fromEntries(Object.entries(s.schwer && typeof s.schwer === 'object' ? s.schwer : {})
+    .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
+  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer };
+}
 export function leseStand(text) {
-  try {
-    const s = JSON.parse(text ?? 'null');
-    return Number.isInteger(s?.gewachsen) && s.gewachsen >= 0 && s.gewachsen <= PHASEN.length ? { gewachsen: s.gewachsen } : neuerStand();
-  } catch { return neuerStand(); }
+  try { return pruefeStand(JSON.parse(text ?? 'null')); } catch { return neuerStand(); }
 }
 // Eine Phase ist geschafft. Der Baum wächst nur, wenn es die nächste offene war: Wiederholen lässt ihn nicht schrumpfen.
+// Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
 export function nachPhase(stand, phase, geschafft = true) {
-  const i = PHASEN.indexOf(phase);
-  return geschafft && i === stand.gewachsen ? { gewachsen: stand.gewachsen + 1 } : stand;
+  const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
+  if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
+  const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
+  return { ...stand, zurueck, gewachsen: geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen };
 }
-// Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden.
-export const naechstePhase = (stand) => PHASEN.at(Math.min(stand.gewachsen, PHASEN.length - 1));
+// Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden. Nach einem nicht bestandenen
+// Anwenden zuerst noch einmal Verbinden.
+export const naechstePhase = (stand) => (stand.zurueck ? 'verbinden' : PHASEN.at(Math.min(stand.gewachsen, PHASEN.length - 1)));
+
+// ---------- Anpassen: was schwerfällt, kommt wieder ----------
+// Nach jeder Rechnung im Anwenden: Ohne Hilfe gelöst macht sie leichter, alles andere schwerer.
+export function merke(stand, schluessel, wert) {
+  const alt = stand.schwer[schluessel] ?? 0, neu = wert === 'ohne' ? alt - 1 : Math.min(alt + 1, SCHWER_MAX);
+  const schwer = { ...stand.schwer };
+  if (neu > 0) schwer[schluessel] = neu; else delete schwer[schluessel];
+  return { ...stand, schwer };
+}
+// Eine Runde Anwenden anpassen: Bis zu drei Rechnungen, die dem Kind schwerfallen, ersetzen andere. Die schwersten
+// zuerst. logik: der Ort, mit schluessel(raetsel) und ausSchluessel(text). z: Zufall zum Mischen.
+export function passeAn(liste, schwer, logik, z) {
+  const drin = new Set(liste.map(logik.schluessel));
+  const dazu = Object.entries(schwer).sort((a, b) => b[1] - a[1]).map(([k]) => k).filter((k) => !drin.has(k))
+    .map(logik.ausSchluessel).filter(Boolean).slice(0, SCHWER_JE_RUNDE);
+  // Ersetzt werden nur Rechnungen, die nicht selbst schwerfallen
+  const frei = liste.map((_, i) => i).filter((i) => !(logik.schluessel(liste.at(i)) in schwer)).reverse();
+  const neu = [...liste];
+  dazu.slice(0, frei.length).forEach((r, k) => { neu[frei.at(k)] = r; });
+  return dazu.length ? z.mische(neu) : liste;
+}

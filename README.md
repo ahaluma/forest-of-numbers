@@ -25,11 +25,20 @@ Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.
 
 Bei „Zehner und Einer“ rasten zehn Würfel zu einer Stange ein. Die Rechnungen heißen 20 + 9 = ☐ und 70 + ☐ = 79.
 
+Jedes Kind hat ein Profil mit Name, Alter und einem Wesen in seiner Farbe. Mehrere Kinder können an einem Gerät
+spielen. Das Spiel speichert je Kind auf dem Gerät, was geschafft ist und was schwerfällt, und passt sich damit an.
+
 Bei „Malnehmen als Reihen“ baut das Kind Punktefelder aus gleichen Reihen. Aus 4 + 4 + 4 wird 3 × 4.
 
-Als Nächstes: die drei Orte mit Kindern prüfen.
+Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit
+Kindern.
 
 ## Loslegen
+
+Auf dem Handy oder Tablet: die Adresse oben im Browser öffnen und „Zum Startbildschirm“ wählen (Android: Menü von
+Chrome, iPhone und iPad: Teilen in Safari). Danach läuft das Spiel ohne Netz.
+
+Zum Entwickeln:
 
 Node.js 20 oder neuer, sonst nichts.
 

@@ -37,15 +37,19 @@ export const ZEICHEN = {
   weg: () => zeichen('#1f2a24', svg('polyline', { points: '20,12 5,12' }), svg('polyline', { points: '11,6 5,12 11,18' })),
   plus: () => zeichen('#1f2a24', svg('line', { x1: 12, y1: 4, x2: 12, y2: 20 }), svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
   minus: () => zeichen('#1f2a24', svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
+  eimer: () => zeichen('#1f2a24', svg('path', { d: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13', 'stroke-width': 2 })),
   feld: () => zeichen('#1f2a24', svg('rect', { x: 2, y: 7, width: 20, height: 10, rx: 1, 'stroke-width': 2 }),
     [6, 10, 14, 18].map((x) => svg('line', { x1: x, y1: 7, x2: x, y2: 17, 'stroke-width': 1.5 })), svg('line', { x1: 2, y1: 12, x2: 22, y2: 12, 'stroke-width': 1.5 })),
 };
 export const leer = () => el('span', { class: 'rund leer' });
 
 // Das Wesen, das dabei ist: ein gelber Kreis mit Augen. Es hüpft, wackelt oder läuft über die Brücke.
-export function wesen(x, y) {
+// Es hat die Farbe, die das Kind für sein Profil gewählt hat (Entscheidung 8).
+let wesenFarbe = null;
+export const setzeWesenFarbe = (farbe) => { wesenFarbe = farbe; };
+export function wesen(x, y, farbe = wesenFarbe) {
   return svg('g', { class: 'wesen sofort' }, svg('g', { class: 'innen' },
-    svg('circle', { class: 'leib', cx: x, cy: y, r: 16 }),
+    svg('circle', { class: 'leib', cx: x, cy: y, r: 16, style: farbe ? `fill:${farbe}` : null }),
     svg('circle', { class: 'auge', cx: x - 6, cy: y - 3, r: 2.6 }), svg('circle', { class: 'auge', cx: x + 6, cy: y - 3, r: 2.6 }),
     svg('path', { d: `M${x - 5} ${y + 5}Q${x} ${y + 10} ${x + 5} ${y + 5}`, fill: 'none', stroke: '#1f2a24', 'stroke-width': 2, 'stroke-linecap': 'round' })));
 }

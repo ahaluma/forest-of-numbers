@@ -119,7 +119,26 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 
-Die Welt zeigt jeden Ort als Baum, dazwischen die Wege (Entscheidung 4).
+Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
+Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
+Jede Aufgabenart steht in einfachen Worten in [aufgaben.md](aufgaben.md).
+
+## Geplante Orte
+
+Das ganze Spiel wird gebaut (Entscheidung 10). Die Liste ist ein Plan und kann sich ändern. Jeder Ort ist eine Idee
+mit einem Hauptbild.
+
+| Alter | Orte |
+| --- | --- |
+| ab 6 | Mengen auf einen Blick, Plus und Minus bis 10, Verdoppeln und Halbieren, Vergleichen (mehr, weniger, gleich) |
+| ab 7 | Plus und Minus über den Zehner bis 20, Zahlenstrahl bis 100, Plus und Minus bis 100, Muster |
+| ab 8 | Tauschaufgaben, Teilen als Verteilen, das ganze Einmaleins, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
+| ab 9 | Schriftlich rechnen, Runden, Brüche als Teile, Fläche und Umfang, Symmetrie |
+| ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Dezimalzahlen |
+| ab 11 | Negative Zahlen, Verhältnis und Prozent, Unbekannte an der Waage, Winkel, Koordinaten, Volumen |
+
+Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
+Nachprüfung nach 30 Tagen und eine Ansicht für Eltern.
 
 ## Reihenfolge
 

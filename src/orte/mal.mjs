@@ -108,3 +108,11 @@ export function zeile(raetsel) {
   if (raetsel.zeile === 'plus') return [...Array.from({ length: r }, (_, i) => (i ? ['+', s] : [s])).flat(), '=', null];
   return null;
 }
+
+// Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
+export const schluessel = (raetsel) => `${raetsel.zeile}|${raetsel.r}|${raetsel.s}`;
+export function ausSchluessel(text) {
+  const [form, a, b] = String(text).split('|'), r = Number(a), s = Number(b);
+  if (form !== 'mal' || !Number.isInteger(r) || !Number.isInteger(s) || r < 2 || r > REIHEN_MAX || !JE_ANWENDEN.includes(s)) return null;
+  return { r, s, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten', zeile: 'mal' };
+}

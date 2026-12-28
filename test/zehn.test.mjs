@@ -111,5 +111,7 @@ test('Ein kaputter Stand fängt neu an', () => {
   assert.deepEqual(leseStand(null), neuerStand());
   assert.deepEqual(leseStand('{'), neuerStand());
   assert.deepEqual(leseStand('{"gewachsen":9}'), neuerStand());
-  assert.deepEqual(leseStand('{"gewachsen":2,"x":1}'), { gewachsen: 2 });
+  assert.deepEqual(leseStand('{"gewachsen":2,"x":1}'), { gewachsen: 2, zurueck: false, schwer: {} });
+  assert.deepEqual(leseStand('{"gewachsen":3,"zurueck":true,"schwer":{"a+_|7":9,"x":0}}'), { gewachsen: 3, zurueck: true, schwer: { 'a+_|7': 3 } });
+  assert.equal(leseStand('{"gewachsen":1,"zurueck":true}').zurueck, false, 'zurück gibt es nur vor dem Anwenden');
 });

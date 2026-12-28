@@ -4,74 +4,131 @@
 // Die Welt zeigt jeden Ort als Baum. Ein Ort führt durch vier Phasen: freies Spiel (app/orte/…), dann Rätsel
 // (app/raetsel.mjs). Was ein Rätsel ist und was richtig ist, entscheidet die Logik unter src/.
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte.
-import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse } from './basis.mjs';
+import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe } from './basis.mjs';
+import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as stellen } from './orte/stellen.mjs';
 import { ort as mal } from './orte/mal.mjs';
-import { leseStand, nachPhase, naechstePhase, bestanden, PHASEN } from '../src/ort.mjs';
-import { ORTE, offen } from '../src/welt.mjs';
+import { leseStand, neuerStand, nachPhase, naechstePhase, bestanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
+import { ORTE, offen, dran } from '../src/welt.mjs';
+import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
+import { zufall } from '../src/zufall.mjs';
 
 const OBERFLAECHE = { zehn, stellen, mal };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
+// ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
 // Ohne localStorage (etwa im privaten Modus mancher Browser) spielt das Spiel, merkt sich aber nichts.
-const schluessel = (id) => `forest-of-numbers-${id}`;
-const ablage = (() => {
+const SCHLUESSEL = 'forest-of-numbers-profile';
+const speicher = (() => {
   try { localStorage.setItem('forest-of-numbers-probe', '1'); localStorage.removeItem('forest-of-numbers-probe'); return localStorage; }
-  catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)) }; }
+  catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
 })();
-const staende = Object.fromEntries(ORTE.map((o) => [o.id, leseStand(ablage.getItem(schluessel(o.id)))]));
-const istOffen = (id) => adresse.has('offen') || offen(id, staende);
+let ablage = leseAblage(speicher.getItem(SCHLUESSEL));
+function sichere(neu) {
+  ablage = neu;
+  try { speicher.setItem(SCHLUESSEL, JSON.stringify(ablage)); } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
+}
+// Vor den Profilen hatte jeder Ort seinen eigenen Eintrag. Das erste Kind, das angelegt wird, bekommt diesen Stand.
+function alterStand() {
+  const alt = Object.fromEntries(ORTE.map((o) => [o.id, speicher.getItem(`forest-of-numbers-${o.id}`)]).filter(([, text]) => text).map(([id, text]) => [id, leseStand(text)]));
+  for (const o of ORTE) speicher.removeItem(`forest-of-numbers-${o.id}`);
+  return alt;
+}
 
-// ---------- Die Welt: jeder Ort ein Baum, dazwischen die Wege ----------
-function zeigeWelt() {
-  // Der Ort, an dem es weitergeht, lockt: der erste offene, dessen Baum noch wächst
-  const dran = ORTE.find((o) => istOffen(o.id) && staende[o.id].gewachsen < PHASEN.length)?.id;
-  const orte = ORTE.flatMap((o, i) => {
-    const auf = istOffen(o.id);
-    const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === dran ? ' puls' : ''}`, disabled: !auf, 'aria-label': String(i + 1),
-      onclick: () => zeigeOrt(o.id) }, baumBild(auf ? staende[o.id].gewachsen : 0, false, auf));
-    const weg = i > 0 && svg('svg', { class: `pfad${auf ? ' auf' : ''}`, viewBox: '0 0 40 24', 'aria-hidden': 'true' },
-      svg('path', { d: 'M2 12H30M24 5l8 7l-8 7', fill: 'none' }));
-    return [weg, knopf];
+const kind = () => aktives(ablage);
+const stand = (id) => kind().staende[id] ?? neuerStand();
+const istOffen = (id) => adresse.has('offen') || offen(id, kind().staende, kind().alter);
+
+// ---------- Wer spielt? ----------
+function zeigeStart() {
+  if (ablage.profile.length === 0) return zeigeNeu({ zurueck: null, fertig: neuesKind });
+  return zeigeProfile(ablage, {
+    waehle: (id) => { sichere(waehle(ablage, id)); zeigeWelt(); },
+    neu: () => zeigeNeu({ zurueck: zeigeStart, fertig: neuesKind }),
+    loesche: (id) => { sichere(entferne(ablage, id)); zeigeStart(); },
   });
-  zeige(el('div', { class: 'kopf' }), el('div', { class: 'welt' }, orte), el('div', { class: 'weiter' }));
+}
+function neuesKind(angaben) {
+  sichere(legeAn(ablage, angaben, ablage.profile.length === 0 ? alterStand() : {}));
+  zeigeWelt();
+}
+
+// ---------- Die Welt: eine Karte, jeder Ort ein Baum an einem Weg ----------
+// Die Karte ist so lang wie nötig und lässt sich schieben. Die Orte liegen abwechselnd links und rechts am Weg.
+const ABSTAND = 170, SEITEN = [30, 70];
+function zeigeWelt() {
+  const k = kind();
+  if (!k) return zeigeStart();
+  setzeWesenFarbe(k.farbe);
+  // Der Ort, an dem es für dieses Kind weitergeht, lockt
+  const lockt = dran(Object.fromEntries(ORTE.map((o) => [o.id, stand(o.id)])), adresse.has('offen') ? 99 : k.alter);
+  const lage = (i) => ({ x: SEITEN.at(i % 2), y: 100 + i * ABSTAND });
+  const hoehe = 100 + (ORTE.length - 1) * ABSTAND + 110;
+  const wege = ORTE.slice(1).map((o, i) => {
+    const a = lage(i), b = lage(i + 1);
+    return svg('path', { class: istOffen(o.id) ? 'pfad auf' : 'pfad', d: `M${a.x} ${a.y}C${a.x} ${a.y + 90} ${b.x} ${b.y - 90} ${b.x} ${b.y}`, 'vector-effect': 'non-scaling-stroke' });
+  });
+  let ziel = null;
+  const orte = ORTE.map((o, i) => {
+    const auf = istOffen(o.id), { x, y } = lage(i);
+    const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, disabled: !auf, 'aria-label': String(i + 1),
+      onclick: () => zeigeOrt(o.id) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt));
+    if (o.id === lockt) ziel = knopf;
+    return knopf;
+  });
+  const ich = el('button', { class: 'rund ich', 'aria-label': '☺', onclick: zeigeStart }, svg('svg', { viewBox: '0 0 44 44', 'aria-hidden': 'true' }, wesen(22, 22)));
+  zeige(
+    el('div', { class: 'kopf' }, ich, el('b', { class: 'wer' }, k.name), leer()),
+    el('div', { class: 'karte' }, el('div', { class: 'land', style: `height:${hoehe}px` },
+      svg('svg', { class: 'wege', viewBox: `0 0 100 ${hoehe}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }, wege), orte)));
+  ziel?.scrollIntoView({ block: 'center' });
 }
 
 // ---------- Ein Ort: sein Baum ----------
 // gewachsen: Der Baum ist gerade größer geworden. letzte: die Wertung der zehn Rechnungen aus Anwenden, als Punkte.
 // neuerWeg: Gerade hat sich ein Weg zu einem anderen Ort geöffnet, der Pfeil zurück zur Welt lockt.
 function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false) {
-  const stand = staende[id];
-  const los = el('button', { class: neuerWeg ? 'gross' : 'gross puls', 'aria-label': '▶', onclick: () => starte(id, naechstePhase(stand)) }, ZEICHEN.los());
+  const s = stand(id);
+  const los = el('button', { class: neuerWeg ? 'gross' : 'gross puls', 'aria-label': '▶', onclick: () => starte(id, naechstePhase(s)) }, ZEICHEN.los());
   // Das freie Spiel bleibt offen, sobald es einmal gespielt ist
-  const frei = stand.gewachsen >= 1 ? el('button', { class: 'neben', 'aria-label': '○', onclick: () => starte(id, 'spielen') }, ZEICHEN.feld()) : el('span', { class: 'neben versteckt' });
+  const frei = s.gewachsen >= 1 ? el('button', { class: 'neben', 'aria-label': '○', onclick: () => starte(id, 'spielen') }, ZEICHEN.feld()) : el('span', { class: 'neben versteckt' });
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: neuerWeg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
       letzte ? schritte(letzte.length, -1, letzte, true) : null, leer()),
-    el('div', { class: 'buehne' }, baumBild(stand.gewachsen, gewachsen)),
+    el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen)),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
 }
 
 function starte(id, phase) {
   seed += 1;
   const ort = OBERFLAECHE[id], zurueck = () => zeigeOrt(id);
-  if (phase === 'spielen') return ort.zeigeSpielen({ erstesMal: staende[id].gewachsen === 0, zurueck, fertig: () => phaseFertig(id, 'spielen') });
-  const rd = { phase, liste: ort.logik.raetselFuer(phase, seed), nr: 0, ergebnis: [] };
-  const fertig = () => (phase === 'anwenden' ? phaseFertig(id, phase, bestanden(rd.ergebnis), rd.ergebnis) : phaseFertig(id, phase));
+  if (phase === 'spielen') return ort.zeigeSpielen({ erstesMal: stand(id).gewachsen === 0, zurueck, fertig: () => phaseFertig(id, 'spielen') });
+  let liste = ort.logik.raetselFuer(phase, seed);
+  // Anwenden passt sich an: Was diesem Kind schwerfällt, kommt wieder (Entscheidung 9)
+  if (phase === 'anwenden') liste = passeAn(liste, stand(id).schwer, ort.logik, zufall(seed + 1));
+  const rd = { phase, liste, nr: 0, ergebnis: [] };
+  const fertig = () => phaseFertig(id, phase, phase !== 'anwenden' || bestanden(rd.ergebnis), rd);
   // Vor den ersten Rätseln macht die Hand stumm ein Beispiel vor
   return zeigeRaetsel(ort, rd, { vormachen: phase === 'entdecken', zurueck, fertig });
 }
 
-function phaseFertig(id, phase, geschafft = true, letzte = null) {
-  const vorher = staende[id].gewachsen, offenVorher = ORTE.filter((o) => istOffen(o.id)).length;
-  staende[id] = nachPhase(staende[id], phase, geschafft);
-  ablage.setItem(schluessel(id), JSON.stringify(staende[id]));
-  zeigeOrt(id, staende[id].gewachsen > vorher, letzte, ORTE.filter((o) => istOffen(o.id)).length > offenVorher);
+// Eine Phase ist zu Ende: Stand und Verlauf des Kindes sichern, dann zurück zum Baum.
+function phaseFertig(id, phase, geschafft = true, rd = null) {
+  const ort = OBERFLAECHE[id], k = kind(), vorher = stand(id).gewachsen, offenVorher = ORTE.filter((o) => istOffen(o.id)).length;
+  let s = stand(id);
+  if (phase === 'anwenden') rd.liste.forEach((r, i) => { s = merke(s, ort.logik.schluessel(r), rd.ergebnis.at(i)); });
+  s = nachPhase(s, phase, geschafft);
+  let neu = mitStand(ablage, k.id, id, s);
+  if (rd) neu = mitRunde(neu, k.id, { ort: id, phase, ergebnis: rd.ergebnis });
+  sichere(neu);
+  zeigeOrt(id, s.gewachsen > vorher, phase === 'anwenden' ? rd.ergebnis : null, ORTE.filter((o) => istOffen(o.id)).length > offenVorher);
 }
 
-zeigeWelt();
+// Ein Kind, das zuletzt gespielt hat, kommt gleich in seine Welt. Bei mehreren Kindern fragt das Spiel, wer spielt.
+if (ablage.profile.length === 1) sichere(waehle(ablage, ablage.profile.at(0).id));
+if (ablage.profile.length === 1) zeigeWelt(); else zeigeStart();
 
 // Installierbar und offline (Entscheidung 3). Dazu bittet das Spiel um dauerhaften Speicher, damit der Browser den
 // Stand nicht von sich aus löscht.
