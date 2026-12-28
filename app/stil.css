@@ -192,7 +192,7 @@ svg .versteckt { visibility: hidden; }
 .ziel { fill: none; stroke-width: 3; transform-box: fill-box; transform-origin: center; }
 .ziel.gut { stroke: var(--gruen); }
 .ziel.schlecht { stroke: var(--rot); stroke-dasharray: 4 3; }
-.vorzeichen { stroke: #1f2a24; stroke-width: 3; stroke-linecap: round; }
+.vorzeichen { stroke: #1f2a24; stroke-width: 4; stroke-linecap: round; }
 .zaehler.rechnung { gap: 14px; }
 .zaehler.rechnung span { color: #5b645f; }
 .regler { display: flex; justify-content: center; gap: 10px; }
@@ -218,6 +218,9 @@ svg .versteckt { visibility: hidden; }
 .vgl.schlecht { fill: var(--rot); }
 .neben.farbe-a { border-color: var(--blau); border-width: 3px; }
 .neben.farbe-b { border-color: var(--gelb); border-width: 3px; }
+/* Plus und Minus haben die Farbe der Punkte, die der Knopf ändert (Entscheidung 23) */
+.neben.farbe-a .vorzeichen-bild { stroke: var(--blau); }
+.neben.farbe-b .vorzeichen-bild { stroke: var(--gelb); }
 .wahl button { font-weight: 700; }
 
 /* Fortschritt sichtbar machen (Entscheidung 14) */
@@ -320,3 +323,20 @@ svg .versteckt { visibility: hidden; }
 .teilnummer { font-size: 17px; font-weight: 700; text-anchor: middle; fill: var(--text); }
 .teilnummer.hell { fill: #fff; }
 .zaehler .bruch, .zaehler .ganzes { color: var(--text); }
+
+/* Fläche (Entscheidung 22) */
+.quadrat { stroke-width: 1.5; }
+.quadrat.da { fill: var(--blau); stroke: #1d4fa3; }
+.quadrat.gut { fill: var(--gruen); stroke: #1f4a37; }
+.quadrat.schlecht { fill: var(--rot); stroke: #8f2a22; }
+.quadrat.loch { fill: #fff; stroke: var(--rot); stroke-dasharray: 4 3; }
+.quadratzahl { font-size: 9.5px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.quadratzahl.hell { fill: #fff; }
+.umriss { fill: #e3ecfb; stroke: #1d4fa3; stroke-width: 3; }
+.seitenzahl { font-size: 15px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.seitenfeld { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 3 2; }
+.flaechenzahl { font-size: 20px; font-weight: 700; text-anchor: middle; fill: #1d4fa3; }
+.flaechenzahl.gut { fill: var(--gruen); }
+.flaechenzahl.schlecht { fill: var(--rot); }
+.pfeil { fill: none; stroke: var(--blau); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.umriss.leer { fill: none; }

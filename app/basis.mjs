@@ -29,14 +29,17 @@ export function zeige(...kinder) {
 // Zeichen statt Wörter. Alle im Kästchen 24 × 24.
 const zeichen = (farbe, ...formen) => svg('svg', { viewBox: '0 0 24 24', fill: 'none', stroke: farbe, 'stroke-width': 3,
   'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }, formen);
+// Plus und Minus auf Knöpfen sind dick gezeichnet. Die Klasse lässt sie die Farbe dessen annehmen, was der Knopf
+// ändert (Entscheidung 23).
+const vorzeichen = (...formen) => { const z = zeichen('#1f2a24', ...formen); z.setAttribute('stroke-width', 4.5); z.setAttribute('class', 'vorzeichen-bild'); return z; };
 export const ZEICHEN = {
   los: () => zeichen('#fff', svg('polygon', { points: '8,4 20,12 8,20', fill: '#fff' })),
   zurueck: () => zeichen('#1f2a24', svg('polyline', { points: '15,4 7,12 15,20' })),
   auge: () => zeichen('#1f2a24', svg('path', { d: 'M2 12Q12 2 22 12Q12 22 2 12Z', 'stroke-width': 2 }), svg('circle', { cx: 12, cy: 12, r: 3, fill: '#1f2a24' })),
   haken: () => zeichen('#fff', svg('polyline', { points: '4,13 10,19 20,6' })),
   weg: () => zeichen('#1f2a24', svg('polyline', { points: '20,12 5,12' }), svg('polyline', { points: '11,6 5,12 11,18' })),
-  plus: () => zeichen('#1f2a24', svg('line', { x1: 12, y1: 4, x2: 12, y2: 20 }), svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
-  minus: () => zeichen('#1f2a24', svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
+  plus: () => vorzeichen(svg('line', { x1: 12, y1: 4, x2: 12, y2: 20 }), svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
+  minus: () => vorzeichen(svg('line', { x1: 4, y1: 12, x2: 20, y2: 12 })),
   schloss: () => zeichen('#1f2a24', svg('rect', { x: 5, y: 11, width: 14, height: 10, rx: 2, fill: '#1f2a24' }), svg('path', { d: 'M8 11V8a4 4 0 0 1 8 0v3', 'stroke-width': 2.5 })),
   eimer: () => zeichen('#1f2a24', svg('path', { d: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13', 'stroke-width': 2 })),
   feld: () => zeichen('#1f2a24', svg('rect', { x: 2, y: 7, width: 20, height: 10, rx: 1, 'stroke-width': 2 }),

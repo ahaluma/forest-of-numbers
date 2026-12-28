@@ -227,6 +227,15 @@ Repository für sich lesbar ist.
     enthalten (ein Paar [oben, unten] in `zeile`), das Feld steht oben oder unten. Angewendet wird ohne Bild das
     Ergänzen zum Ganzen (3/5 + ☐/5 = 1), weil sich Abzählen ohne Bild nicht prüfen lässt. „Die weißen Teile
     gezählt“ steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
+22. **Ort „Fläche“** (28.12.2026): Der dreizehnte Ort, ab 9 Jahren, nach „Das ganze Einmaleins“. Fläche ist die
+    Zahl der Quadrate in einer Form, im Rechteck Breite mal Höhe. Hauptbild ist das Gitter aus Quadraten, auch mit
+    fehlender Ecke, zweites Bild der Umriss mit Seitenlängen. Das Zeichen ▢ steht für „wie viele Quadrate?“.
+    Angewendet werden Fläche und fehlende Seite (8 × ☐ = 48). Der Umfang bekommt einen eigenen Ort, damit dieser
+    bei einer Idee bleibt. Die Suche nach neuen Rechtecken endet nach 500 Versuchen sicher. → [aufgaben.md](aufgaben.md)
+23. **Plus und Minus dick und in der Farbe der Punkte** (28.12.2026): Der Auftraggeber fand die Zeichen auf den
+    Knöpfen am Handy zu dünn. Plus und Minus sind jetzt auf allen Knöpfen dicker gezeichnet. Wo ein Knopfpaar
+    Punkte einer Farbe ändert (blau oder gelb, bei „Vergleichen“ und „Über den Zehner“), hat das Zeichen dieselbe
+    Farbe wie die Punkte und der Rand des Knopfes.
 
 ## Noch offen
 

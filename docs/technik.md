@@ -24,6 +24,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/bis100.mjs` | der Ort „Plus und Minus bis 100“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/bruch.mjs` | der Ort „Brüche als Teile“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/flaeche.mjs` | der Ort „Fläche“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/einmaleins.mjs` | der Ort „Das ganze Einmaleins“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/hundert.mjs` | der Ort „Im Hunderterfeld“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/teilen.mjs` | der Ort „Teilen als Verteilen“: Rätsel und Prüfen. Reine Logik |

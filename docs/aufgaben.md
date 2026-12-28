@@ -23,6 +23,9 @@ nur Bilder, Zahlen und Zeichen.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 
+**Knöpfe mit Plus und Minus** haben dicke Zeichen. Ändert ein Knopf Punkte einer Farbe, hat sein Zeichen diese
+Farbe.
+
 **Zahlen stehen oben.** Was beim Tippen mitzählt, steht über dem Bild und über den Knöpfen, damit der Finger es
 nicht verdeckt.
 
@@ -748,3 +751,65 @@ verwechseln.
 
 Brüche vergleichen und ordnen, gleichwertige Brüche (1/2 = 2/4), Brüche größer als 1, Brüche am Zahlenstrahl,
 Brüche von Mengen (1/4 von 12), Plus und Minus mit Brüchen über das Ergänzen hinaus.
+
+## Fläche (`flaeche`)
+
+### Was das Kind lernen soll
+
+Die Fläche einer Form ist die Zahl der gleichen Quadrate, die hineinpassen. Im Rechteck liegen die Quadrate in
+gleichen Reihen, deshalb ist die Fläche Breite mal Höhe. Das Kind soll die Fläche erst zählen, dann berechnen und
+aus Fläche und einer Seite die andere Seite finden.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Malnehmen bis 8 × 6. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: das Gitter.** Die Form aus einzelnen blauen Quadraten, Reihe für Reihe von unten. Oben rechts kann
+  eine Ecke fehlen.
+- **Zweites Bild: der Umriss.** Nur der Rand des Rechtecks. Unten steht die Breite, links die Höhe. Ist die Höhe
+  gesucht, steht dort ein leeres Feld und im Rechteck seine Fläche.
+- **Das Zeichen ▢** in der Rechnung heißt „wie viele Quadrate?“.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Rechteck aus nummerierten Quadraten, oben zählt die Rechnung mit | mit vier Knöpfen breiter, schmaler, höher und flacher machen (bis 8 breit und 6 hoch). Nach fünf verschiedenen Rechtecken geht es weiter. | 5 × 4 = 20 |
+| Entdecken 1 und 2 | ein Rechteck im Gitter | die Zahl der Quadrate aus drei Zahlen wählen | ▢ = ☐, zur Wahl stehen 7, 14 und 12 |
+| Entdecken 3 | ein Rechteck im Gitter, jetzt mit Malzeichen | eine von drei Zahlen wählen | 6 × 4 = ☐ |
+| Entdecken 4 und 5 | eine Form mit fehlender Ecke | die Zahl der Quadrate wählen | ▢ = ☐ bei 17 Quadraten |
+| Verbinden 1 und 2 | den Umriss mit Breite und Höhe | die Fläche wählen | 6 × 2 = ☐ |
+| Verbinden 3 und 4 | den Umriss mit Breite und Fläche | die Höhe wählen | 3 × ☐ = 12 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 × 5 = ☐, 3 × ☐ = 18 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 × 3 = ☐, 8 × ☐ = 48 |
+
+### Schwierigkeitsstufen
+
+- **Größe:** In Entdecken kleine Rechtecke (2 bis 6 breit, 2 bis 4 hoch), in Verbinden und Anwenden bis 8 breit und
+  6 hoch. Quadrate als Form (gleich breit wie hoch) kommen nicht vor, und kein Rechteck kommt in einer Runde
+  zweimal vor, auch nicht gedreht.
+- **Stützen:** jedes Quadrat sichtbar, dann nur der Umriss mit Zahlen, dann die Rechnung allein.
+- **Frage:** erst zählen, dann berechnen, dann rückwärts die fehlende Seite.
+- **Anwenden:** zehn Rechnungen, fünf Flächen und fünf fehlende Seiten, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Seiten zusammenzuzählen** (8 statt 12 bei 6 × 2), **den Rand statt der Fläche zu nehmen**
+(16 statt 12) und bei einer fehlenden Ecke **das volle Rechteck zu zählen**. Diese Zahlen stehen unter den falschen
+Angeboten.
+
+- **Fläche gefragt:** Das Bild zählt die Quadrate ab, in jedem steht seine Nummer, so weit die Antwort reicht. Was
+  fehlt, bleibt leer und rot gestrichelt. Ist die Antwort zu groß, steht darüber der Vergleich, etwa 10 < 14.
+- **Seite gefragt:** Das Bild baut das Rechteck so hoch, wie die Antwort sagt, und zeigt dessen Fläche. Der
+  richtige Umriss bleibt stehen, so sieht das Kind, ob sein Rechteck zu hoch oder zu flach ist. Mehr als 6 Reihen
+  zeichnet das Bild nicht.
+
+### Noch nicht enthalten
+
+Umfang, Flächen mit Einheiten (cm²), zusammengesetzte Formen berechnen statt zählen, Dreiecke, gleiche Fläche bei
+verschiedener Form, Rechtecke größer als 8 × 6.
