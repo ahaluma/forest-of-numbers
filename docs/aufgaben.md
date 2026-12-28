@@ -459,6 +459,59 @@ Schritte, bei denen sich Zehner und Einer zugleich ändern (47 + 12), der Schrit
 29 + 2 nicht), die fehlende Zahl (47 + ☐ = 57), Zahlen über 100. An den Stangen spielt das Bild eine falsche Antwort
 noch nicht aus.
 
+## Plus und Minus bis 100 (`bis100`)
+
+### Was das Kind lernen soll
+
+Zweistellige Zahlen rechnet man in zwei Schritten: erst die Zehner, dann die Einer. 34 + 23 ist 34 + 20 + 3. Das
+Kind soll sehen, dass Stangen zu Stangen und Würfel zu Würfeln kommen, und so ohne Zählen rechnen.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Zehner und Einer kennen und plus 10 und minus 10 rechnen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen,
+für jüngere öffnet er sich nach drei Phasen bei „Im Hunderterfeld“.
+
+### Die Bilder
+
+- **Hauptbild: Stangen und Würfel.** Die erste Zahl ist blau. Bei plus liegt die zweite Zahl gelb daneben, erst
+  alle Stangen, dann alle Würfel. Bei minus sind die letzten Stangen und Würfel blass und rot durchgestrichen.
+- **Zweites Bild: der Zahlenstrahl bis 100.** Zwei Sprünge vom Start: ein weiter für die Zehner, ein kurzer für die
+  Einer. Über jedem Sprung steht seine Weite, etwa +40 und +1. Das Ziel ist ein gestrichelter Kreis.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | 32 als blaue Stangen und Würfel, die Rechnung zählt mit | mit vier Knöpfen gelbe Stangen (bis 5) und gelbe Würfel (bis 7) dazulegen oder wegnehmen. Nach fünf verschiedenen Summen mit Stangen und Würfeln geht es weiter. | 32 + 43 = 75 |
+| Entdecken | blaue und gelbe Stangen und Würfel mit Rechnung | eine von drei Zahlen wählen | 55 + 23 = ☐, zur Wahl stehen 78, 88 und 75 |
+| Verbinden 1 und 2 | Stangen und Würfel, ein Teil durchgestrichen | eine von drei Zahlen wählen | 89 − 13 = ☐ |
+| Verbinden 3 und 4 | zwei Sprünge am Zahlenstrahl, einmal vor, einmal zurück | eine von drei Zahlen wählen | 17 + 41 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 54 + 21 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 44 + 35 = ☐, 96 − 24 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Kein Übertrag:** Die Einer bleiben in ihrem Zehner. 37 + 25 und 52 − 25 kommen nicht vor.
+- **Zahlen:** Die zweite Zahl hat immer Zehner und Einer. In Entdecken ist sie erst höchstens 25, dann 35, dann 45.
+  In Verbinden höchstens 45, in Anwenden höchstens 58. Das Ergebnis liegt zwischen 11 und 99.
+- **Stützen:** Stangen und Würfel, dann der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **nur die Zehner zu rechnen und die Einer zu vergessen**: 75 statt 78 bei 55 + 23. Diese
+Zahl steht immer unter den falschen Angeboten. Dazu kommt ein Ergebnis, das um 10 danebenliegt.
+
+- **An den Stangen:** Die Antwort liegt als Stangen und Würfel unter der Rechnung, rot, wenn sie falsch ist. Das
+  Kind kann vergleichen: oben 7 Stangen und 8 Würfel, unten 8 Stangen und 8 Würfel.
+- **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Die Sprünge landen woanders.
+
+### Noch nicht enthalten
+
+Rechnen mit Übertrag (37 + 25, 52 − 25), die fehlende Zahl (34 + ☐ = 57), drei Zahlen, Ergebnisse über 100.
+
 ## Malnehmen als Reihen (`mal`)
 
 ### Was das Kind lernen soll

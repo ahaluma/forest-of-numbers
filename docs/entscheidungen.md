@@ -200,6 +200,11 @@ Repository für sich lesbar ist.
     Bild sind Stangen und Würfel. Das freie Spiel hat hier zum ersten Mal Ziele: Das Kind geht mit +1, −1, +10 und
     −10 zu fünf gelben Kästchen. Angewendet werden nur Zehnerschritte (47 + 10, 63 − 20). Die Verwechslung von
     Einer und Zehner steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
+17. **Ort „Plus und Minus bis 100“** (28.12.2026): Der zehnte Ort, ab 7 Jahren, nach „Im Hunderterfeld“.
+    Zweistellig rechnen in zwei Schritten, erst die Zehner, dann die Einer. Hauptbild sind Stangen und Würfel (blau
+    und gelb, bei minus durchgestrichen), zweites Bild der Zahlenstrahl bis 100 mit zwei Sprüngen. Der Ort bleibt
+    ohne Übertrag, der Übertrag bekommt später einen eigenen Ort. Eine falsche Antwort liegt als rote Stangen und
+    Würfel unter der Rechnung, damit das Kind vergleichen kann. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

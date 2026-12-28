@@ -275,3 +275,20 @@ svg .versteckt { visibility: hidden; }
 .zehnerstange.weg rect { opacity: .45; }
 .zehnerstange .strich-weg { stroke: var(--rot); stroke-width: 3; stroke-linecap: round; }
 .marke.gross { font-size: 26px; }
+
+/* Plus und Minus bis 100 (Entscheidung 17) */
+.zehnerstange.schmal rect { stroke-width: 1; }
+.zehnerstange.schmal line { stroke-width: .6; }
+.zehnerstange .strich-weg, .einer .strich-weg { stroke: var(--rot); stroke-width: 2.5; stroke-linecap: round; }
+.einer rect { fill: var(--blau); stroke: #1d4fa3; stroke-width: 1; }
+.einer.dazu rect { fill: var(--gelb); stroke: #b98510; }
+.einer.weg rect { opacity: .45; }
+.zehnerstange.gut rect, .einer.gut rect { fill: var(--gruen); stroke: #1f4a37; }
+.zehnerstange.gut line { stroke: #1f4a37; }
+.zehnerstange.schlecht rect, .einer.schlecht rect { fill: var(--rot); stroke: #8f2a22; }
+.zehnerstange.schlecht line { stroke: #8f2a22; }
+.neben .gelb { fill: var(--gelb); stroke: #b98510; stroke-width: 1.5; }
+.zaehler .gelbzahl { color: #b98510; }
+.marke.blass { fill: #8a918c; }
+.sprung.kurz { stroke-width: 2; }
+.ziel.offen { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 3 2; }

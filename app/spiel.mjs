@@ -14,6 +14,7 @@ import { ort as vergleich } from './orte/vergleich.mjs';
 import { ort as stellen } from './orte/stellen.mjs';
 import { ort as zwanzig } from './orte/zwanzig.mjs';
 import { ort as hundert } from './orte/hundert.mjs';
+import { ort as bis100 } from './orte/bis100.mjs';
 import { ort as mal } from './orte/mal.mjs';
 import { ort as teilen } from './orte/teilen.mjs';
 import { leseStand, neuerStand, nachPhase, naechstePhase, bestanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
@@ -21,7 +22,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, mal, teilen };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, mal, teilen };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
