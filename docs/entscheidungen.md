@@ -283,6 +283,12 @@ Repository für sich lesbar ist.
     die Stellentafel mit gleichen Plättchen in drei Spalten. Die Null bekommt eigene Rätsel (508, 310), weil dort
     die meisten Fehler liegen. Eine falsche Antwort wird Stelle für Stelle neben das Bild gestellt (3 ≠ 5) und
     nicht mit Platten ausgelegt, dafür reicht der Platz auf dem Handy nicht. → [aufgaben.md](aufgaben.md)
+31. **Ort „Uhr“** (28.12.2026): Der neunzehnte Ort, ab 8 Jahren, nach „Malnehmen als Reihen“, weil die Minuten in
+    Fünferschritten gezählt werden. Der große Zeiger zählt die Minuten rund um das Blatt, eine Runde sind 60. Der
+    kleine Zeiger zeigt die Stunde und wandert dabei zur nächsten Zahl. Hauptbild ist das Zifferblatt mit zwölf
+    Zahlen, zweites Bild die Stunde als gerades Band von 0 bis 60. Die Zeit steht als 3:15 da, ohne Wörter wie
+    „Viertel nach“, und nur mit den Stunden 1 bis 12, weil das Zifferblatt keine anderen zeigt. Gerechnet wird
+    innerhalb einer Stunde und bis zur vollen Stunde, in Schritten von 5 Minuten. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

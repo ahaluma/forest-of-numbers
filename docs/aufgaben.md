@@ -1144,3 +1144,70 @@ Diese Zahlen stehen unter den falschen Angeboten.
 Tausender, Zahlen ordnen und vergleichen, Nachbarzahlen und der Zahlenstrahl bis 1000, Plus und Minus mit
 Hundertern, entbündeln (eine Platte in zehn Stangen tauschen), das Auslegen einer falschen Antwort mit Platten und
 Stangen.
+
+## Uhr (`uhr`)
+
+### Was das Kind lernen soll
+
+Die Uhr hat zwei Zeiger. Der große zählt die Minuten: von einer Zahl zur nächsten sind es 5, eine ganze Runde sind
+60. Der kleine zeigt die Stunde und wandert langsam zur nächsten Zahl, während der große seine Runde dreht. Ist die
+Runde voll, beginnt die nächste Stunde: Nach 3:55 kommt 4:00.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Malnehmen als Reihen, vor allem die Fünferreihe, und Plus und Minus bis 100. Für Kinder ab 8 Jahren ist der Ort von
+Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Malnehmen als Reihen“.
+
+### Die Bilder
+
+- **Hauptbild: das Zifferblatt.** Zwölf Zahlen, ein Strich je Minute, ein dicker Strich je 5 Minuten. Der kleine
+  Zeiger ist dick und schwarz, der große lang und blau.
+- **Zweites Bild: das Band.** Die Stunde als gerade Strecke von 0 bis 60 mit einem Strich je 5 Minuten, als wäre
+  der Rand der Uhr aufgebogen. Ein blauer Zeiger steht bei den Minuten.
+
+Die Zeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Uhr auf 2:50, oben die Zeit | mit vier Knöpfen stellen: −5, +5, +15, +60. Geht der große Zeiger über die 12, wächst die Stunde. Nach zwei vollen Stunden geht es weiter. | 4:20 |
+| Entdecken 1 und 2 | eine volle Stunde | die Stunde wählen | ☐:00 mit 3, 4, 12 |
+| Entdecken 3 | halb | die Minuten wählen | 12:☐ mit 30, 6, 35 |
+| Entdecken 4 und 5 | Minuten in Fünferschritten | die Minuten wählen | 10:☐ mit 40, 45, 9 |
+| Verbinden 1 | das Band | die Minuten wählen | 12:☐ mit 5, 10, 2 |
+| Verbinden 2 | die Uhr kurz vor der vollen Stunde | die Stunde wählen | ☐:55 mit 3, 2, 11 |
+| Verbinden 3 | die Uhr und die Rechnung | die Minuten bis zur vollen Stunde wählen | 1:45 + 0:☐ = 2:00 |
+| Verbinden 4 | das Band und die Rechnung | die Minuten bis zur vollen Stunde wählen | 7:40 + 0:☐ = 8:00 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 4:30 + 0:05 = 4:☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 5:15 + 0:10 = 5:☐, 3:30 + 0:☐ = 4:00 |
+
+### Schwierigkeitsstufen
+
+- **Minuten:** erst volle Stunden, dann halb, dann Viertel und Zwanziger, dann alle Fünferschritte.
+- **Stunde lesen:** erst bei vollen Stunden, dann ab halb, wenn der kleine Zeiger schon nah an der nächsten Zahl
+  steht.
+- **Stützen:** das Zifferblatt, dann das Band, dann die Rechnung allein.
+- **Frage:** erst lesen, dann bis zur vollen Stunde ergänzen, dann später innerhalb derselben Stunde.
+- **Anwenden:** fünf Mal „später“ (3:15 + 0:20 = 3:☐) und fünf Mal „bis zur vollen Stunde“ (3:40 + 0:☐ = 4:00). Die
+  Antwort hat immer zwei Ziffern.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Zahl auf dem Zifferblatt als Minuten zu lesen** (4 statt 20), **die nächste Stunde zu
+nennen**, weil der kleine Zeiger schon fast bei ihr steht (4:55 statt 3:55), und beim Ergänzen **die Minuten selbst
+zu nennen** (40 statt 20). Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Minuten gefragt:** Außen am Blatt erscheint ein Bogen von der 12 bis zum großen Zeiger, und an jedem dicken
+  Strich steht, wie weit gezählt ist: 5, 10, 15. Ein roter gestrichelter Zeiger zeigt, wo die Antwort stünde.
+- **Stunde gefragt:** Ein Kreis erscheint um die Zahl der Antwort, rot oder grün. Das Kind sieht, dass der kleine
+  Zeiger die Zahl noch nicht erreicht hat.
+- **Bis zur vollen Stunde, später:** Der Bogen zählt die Fünferschritte vom großen Zeiger bis zum Ziel. Der rote
+  Zeiger zeigt, wohin die Antwort führen würde. Im Band ist es ein gefärbtes Stück mit denselben Zahlen.
+
+### Noch nicht enthalten
+
+Einzelne Minuten (3:17), Zeitspannen über die volle Stunde hinweg (3:40 + 0:30), Stunden und Minuten umrechnen, die
+Stunden 13 bis 24, Sekunden, die Zeiger selbst mit dem Finger drehen, zurückrechnen (4:00 − 0:20).

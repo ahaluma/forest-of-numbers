@@ -406,3 +406,20 @@ svg .versteckt { visibility: hidden; }
 .zaehler .hunderterzahl i { width: 24px; height: 24px; border-radius: 4px; background: #1d4fa3; }
 .zaehler .zehnerzahl.hoch i { width: 8px; height: 24px; border-radius: 3px; }
 .zaehler .einerzahl i { flex: none; }
+
+/* Ort „Uhr“ (Entscheidung 31) */
+.zifferblatt { fill: #fff; stroke: var(--holz); stroke-width: 4; }
+.minutenstrich { stroke: #9aa39d; stroke-width: 1; }
+.minutenstrich.dick { stroke: #1f2a24; stroke-width: 2; }
+.ziffer { font-size: 14px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.stundenzeiger { stroke: #1f2a24; stroke-width: 6; stroke-linecap: round; }
+.minutenzeiger { stroke: var(--blau); stroke-width: 3.5; stroke-linecap: round; }
+.minutenzeiger.gut { stroke: var(--gruen); }
+.minutenzeiger.schlecht { stroke: var(--rot); stroke-dasharray: 5 4; }
+.bogen { fill: none; stroke: var(--blau); stroke-width: 4; stroke-linecap: round; }
+.bogen.gut { stroke: var(--gruen); }
+.marke.winzig.gross { font-size: 10px; fill: var(--blau); }
+.marke.winzig.gross.gut { fill: var(--gruen); }
+.band { fill: #fff; stroke: var(--holz); stroke-width: 3; }
+.bandstueck { fill: #cfe0fb; }
+.bandstueck.gut { fill: #cfe9d6; }

@@ -21,6 +21,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/hunderter.mjs` | der Ort „Hunderter“: Stellen, Rätsel und Prüfen. Reine Logik |
+| `src/orte/uhr.mjs` | der Ort „Uhr“: Zeit stellen, Rätsel und Prüfen. Reine Logik |
 | `src/orte/umfang.mjs` | der Ort „Umfang“: Rätsel, der Weg außen herum und Prüfen. Reine Logik |
 | `src/orte/waage.mjs` | der Ort „Waage“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
