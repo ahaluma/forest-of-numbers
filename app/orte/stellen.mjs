@@ -112,8 +112,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   minus.disabled = true;
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'zaehler' }, el('span', { class: 'zehnerzahl' }, el('i'), zahlZ), el('span', { class: 'einerzahl' }, el('i'), zahlE), zahl),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'weiter' }, minus, plus, weiter));
   if (erstesMal) {
     const meiner = laufNr();

@@ -113,8 +113,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: '0 0 320 250' }, z, rahmen, punkte, w)),
     el('div', { class: 'zaehler' }, el('span', { class: 'voll' }, el('i'), zahlVoll), el('span', { class: 'frei' }, el('i'), zahlFrei)),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: '0 0 320 250' }, z, rahmen, punkte, w)),
     el('div', { class: 'weiter' }, weiter));
   // Beim allerersten Mal zeigt die Hand, dass man tippen kann
   if (erstesMal) {

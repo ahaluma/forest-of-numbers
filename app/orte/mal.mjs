@@ -114,8 +114,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   male();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'zaehler rechnung' }, zahlR, el('span', {}, '×'), zahlS, el('span', {}, '='), zahlN),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));
   if (erstesMal) {

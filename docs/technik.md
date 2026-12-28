@@ -7,6 +7,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 
 | Pfad | Inhalt |
 | --- | --- |
+| `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali, ohne weitere Dateien |
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |

@@ -89,8 +89,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   male();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'buehne' }, svg('svg', { viewBox: '40 0 240 230' }, rahmen(y0), punkte, strahl(y), wo, w)),
     el('div', { class: 'zaehler rechnung' }, teile),
+    el('div', { class: 'buehne' }, svg('svg', { viewBox: '40 0 240 230' }, rahmen(y0), punkte, strahl(y), wo, w)),
     el('div', { class: 'weiter' }, minus, plus, weiter));
   if (erstesMal) {
     const meiner = laufNr();
