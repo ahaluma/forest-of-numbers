@@ -117,12 +117,12 @@ svg { display: block; width: 100%; height: 100%; }
 
 /* Die Welt: jeder Ort ein Baum, dazwischen die Wege (Entscheidung 4) */
 .welt { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 4px; }
-.ortknopf { flex: 0 0 42%; aspect-ratio: 240 / 250; border: 3px solid var(--rand); border-radius: 24px; background: #fff; padding: 8px;
+.ortknopf { flex: 0 1 28%; aspect-ratio: 240 / 250; border: 3px solid var(--rand); border-radius: 24px; background: #fff; padding: 8px;
   box-shadow: 0 4px 0 var(--rand); }
 .ortknopf:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--rand); }
 .ortknopf svg { height: auto; }
 .ortknopf.zu { border-style: dashed; background: none; box-shadow: none; opacity: .45; }
-.pfad { flex: none; width: 36px; height: 22px; stroke: var(--rand); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 4 5; }
+.pfad { flex: none; width: 22px; height: 22px; stroke: var(--rand); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 4 5; }
 .pfad.auf { stroke: var(--gruen); stroke-dasharray: none; }
 
 /* Zehner und Einer: Würfel, Stangen, Zehnerfelder */
@@ -143,3 +143,22 @@ svg .versteckt { visibility: hidden; }
 .zaehler .einerzahl i { width: 16px; height: 16px; border-radius: 4px; background: var(--blau); }
 .zaehler .gesamt { font-size: 3.2rem; min-width: 2ch; text-align: right; }
 .neben:disabled { opacity: .35; }
+
+/* Malnehmen als Reihen: Punktefeld, Zahlenstrahl, Regler im freien Spiel (Entscheidung 5) */
+.reihe { fill: #dfe9fb; }
+.bild.richtig .reihe { fill: #cfe8d8; }
+.strahl { stroke: #1f2a24; stroke-width: 2; stroke-linecap: round; }
+.sprung { fill: none; stroke: var(--blau); stroke-width: 3; stroke-linecap: round; }
+.landung { fill: var(--blau); }
+.marke { font-size: 15px; font-weight: 700; text-anchor: middle; fill: #1f2a24; }
+.marke.gut { fill: var(--gruen); }
+.marke.schlecht { fill: var(--rot); }
+.ziel { fill: none; stroke-width: 3; transform-box: fill-box; transform-origin: center; }
+.ziel.gut { stroke: var(--gruen); }
+.ziel.schlecht { stroke: var(--rot); stroke-dasharray: 4 3; }
+.vorzeichen { stroke: #1f2a24; stroke-width: 3; stroke-linecap: round; }
+.zaehler.rechnung { gap: 14px; }
+.zaehler.rechnung span { color: #5b645f; }
+.regler { display: flex; justify-content: center; gap: 10px; }
+.regler .neben { width: 72px; height: 52px; padding: 8px; }
+.regler .neben:nth-child(2) { margin-right: 14px; }
