@@ -1211,3 +1211,69 @@ zu nennen** (40 statt 20). Diese Zahlen stehen unter den falschen Angeboten.
 
 Einzelne Minuten (3:17), Zeitspannen über die volle Stunde hinweg (3:40 + 0:30), Stunden und Minuten umrechnen, die
 Stunden 13 bis 24, Sekunden, die Zeiger selbst mit dem Finger drehen, zurückrechnen (4:00 − 0:20).
+
+## Tausender (`tausender`)
+
+### Was das Kind lernen soll
+
+Zehn Hunderter sind ein Tausender. Eine Zahl bis 9999 besteht aus Tausendern, Hundertern, Zehnern und Einern, und
+jede Ziffer zählt an ihrer Stelle: 2305 sind 2000 + 300 + 5. Die 0 hält die Stelle frei: 2305 hat keinen Zehner, und
+ohne die 0 wäre es 235.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: Blöcke, Platten, Stangen und Würfel.** Ein Block ist ein Würfel aus zehn Platten und ist 1000 wert,
+  eine Platte 100, eine Stange 10, ein Würfel 1. Oben liegen die Blöcke, darunter die Platten, dann links die
+  Stangen und rechts die Würfel.
+- **Zweites Bild: die Stellentafel mit vier Spalten.** Über jeder Spalte steht klein, was ein Plättchen dort wert
+  ist: ein Block, eine Platte, eine Stange, ein Würfel. Alle Plättchen sehen gleich aus, nur die Spalte entscheidet.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | 8 Platten, oben drei Zähler (Blöcke, Platten, Stangen) und die Zahl | mit vier Knöpfen: −100, +10, +100, +1000, bis 9999. Die zehnte Platte rastet zu einem Block ein. Nach zwei solchen Blöcken geht es weiter. | 2130 |
+| Entdecken 1 und 2 | Blöcke, Platten, Stangen und Würfel | die Zahl wählen | ☐ mit 2789, 2879, 7289 |
+| Entdecken 3 | Blöcke, Stangen und Würfel, keine Platte | die Zahl wählen | ☐ mit 2072, 272, 2702 |
+| Entdecken 4 | keine Stange oder kein Würfel | die Zahl wählen | ☐ mit 5017, 517, 5107 |
+| Entdecken 5 | eine größere Zahl | die Zahl wählen | ☐ mit 3645, 3654, 6345 |
+| Verbinden 1 und 2 | die Stellentafel, beim zweiten Mal mit leerer Spalte für die Hunderter | die Zahl wählen | ☐ mit 276, 2706, 2076 |
+| Verbinden 3 | Blöcke, Platten, Stangen und die Rechnung | die Zahl wählen | 6000 + 600 + 90 = ☐ |
+| Verbinden 4 | die Stellentafel und die Rechnung | den fehlenden Hunderter wählen | 9000 + ☐ + 9 = 9709 mit 7, 70, 700 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 80 + 4 = 9084 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4000 + 40 + 4 = ☐, 2000 + ☐ + 50 = 2350 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst mit einem Block (1000 bis 1999), dann mehr. Ohne Null sind alle vier Ziffern verschieden, damit
+  ein Dreher auffällt.
+- **Die Null:** erst ohne, dann eine Zahl ohne Hunderter (2072), dann eine ohne Zehner oder ohne Einer.
+- **Stützen:** Blöcke, Platten, Stangen und Würfel, dann die Stellentafel, dann die Rechnung allein.
+- **Frage:** erst die ganze Zahl, dann der fehlende Hunderter, dann der fehlende Tausender.
+- **Rechnungen:** Jede Rechnung hat genau eine Null in der Zahl und damit drei Teile. Vier Teile passen nicht in
+  eine Zeile auf dem Handy.
+- **Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (die Null steht mindestens einmal an jeder Stelle), drei
+  fehlende Hunderter, drei fehlende Tausender.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **Nachbarstellen zu vertauschen** (2879 statt 2789), **die Null wegzulassen** (276 statt 2076)
+oder **an die falsche Stelle zu setzen** (2706 statt 2076), und beim fehlenden Teil **nur die Ziffer zu nennen** (7
+statt 700). Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Ganze Zahl gefragt:** Unter Blöcken, Platten, Stangen und Würfeln erscheint, wie viele es sind. Sagt die Antwort
+  an einer Stelle etwas anderes, steht es dort rot: 8 ≠ 7 heißt, die Antwort hat 8 Hunderter, im Bild sind 7.
+- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint der Vergleich, zum Beispiel 7 ≠ 700.
+
+### Noch nicht enthalten
+
+Zahlen über 9999, Rechnungen mit vier Teilen (2000 + 300 + 40 + 5), Zahlen ordnen und vergleichen, der Zahlenstrahl
+bis 10 000, Plus und Minus mit Tausendern, Runden, entbündeln (einen Block in zehn Platten tauschen), das Auslegen
+einer falschen Antwort mit Blöcken und Platten.

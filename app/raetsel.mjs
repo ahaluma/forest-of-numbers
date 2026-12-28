@@ -30,7 +30,9 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     : Array.isArray(t) ? el('span', { class: 'bruch' }, stueck(t[0]), el('i', { class: 'bruchstrich' }), stueck(t[1]))
       // Auch ein Text mit Ziffern ist eine Zahl, etwa „1,3“ oder „0,“ vor dem Feld.
       : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
-  const zeileEl = teile && el('div', { class: teile.length > 5 ? 'zeile lang' : 'zeile' }, teile.map(stueck));
+  // Vierstellige Zahlen brauchen kleinere Schrift, sonst passen Zeile und Angebote nicht auf das Handy.
+  const breit = ort.ziffern >= 4 ? ' breit' : '';
+  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
@@ -95,7 +97,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()),
       vormachen ? null : schritte(rd.liste.length, rd.nr, rd.phase === 'anwenden' ? rd.ergebnis : rd.ergebnis.map(() => 'ohne')), auge),
-    buehne, zeileEl, el('div', { class: 'eingabe' }, eingabe));
+    buehne, zeileEl, el('div', { class: `eingabe${breit}` }, eingabe));
 
   if (vormachen) {
     const meiner = laufNr(), n = loesung(r);

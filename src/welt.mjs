@@ -29,6 +29,7 @@ export const ORTE = [
   // Brüche: ein Ganzes in gleiche Teile teilen.
   { id: 'uhr', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
+  { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
