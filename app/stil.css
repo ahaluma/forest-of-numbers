@@ -375,3 +375,20 @@ svg .versteckt { visibility: hidden; }
 .kistenfeld { display: inline-block; min-width: 1.3em; height: 1.3em; line-height: 1.3em; text-align: center; border: 3px dashed var(--blau); border-radius: 10px; }
 .kistenfeld.gut { border-style: solid; border-color: var(--gruen); color: var(--gruen); }
 @media (prefers-reduced-motion: reduce) { .waagarm, .schale { transition: none; } }
+
+/* Ort „Umfang“ (Entscheidung 27) */
+.quadrat.blass { opacity: .45; }
+.kante { stroke: #1d4fa3; stroke-width: 4; stroke-linecap: round; }
+.kante.gut { stroke: var(--gruen); }
+.kante.schlecht { stroke: var(--rot); }
+.kante.loch { stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 3 3; }
+.kantenzahl { font-size: 9px; font-weight: 700; text-anchor: middle; fill: #1d4fa3; }
+.kantenzahl.gut { fill: var(--gruen); }
+.kantenzahl.schlecht { fill: var(--rot); }
+.umriss.ohnerand { stroke: none; }
+.umriss.blass { stroke: #9aa6b8; stroke-dasharray: 4 3; }
+.zaehler.rechnung.eng { gap: 8px; font-size: 1.6rem; }
+.zaehler.rechnung.eng .gesamt { font-size: 2.6rem; }
+
+/* Die gemischte Runde (Entscheidung 28) */
+.rund.gemischt { border-color: var(--gelb); background: #fff4d2; }

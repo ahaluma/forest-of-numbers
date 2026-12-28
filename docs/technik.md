@@ -16,9 +16,11 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
-| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, Stand, Anpassen |
+| `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit Tag der letzten Übung und Stufe der Pause), Anpassen |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
+| `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
+| `src/orte/umfang.mjs` | der Ort „Umfang“: Rätsel, der Weg außen herum und Prüfen. Reine Logik |
 | `src/orte/waage.mjs` | der Ort „Waage“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |

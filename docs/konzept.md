@@ -79,8 +79,21 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 | Kante | ein Weg, der sich öffnet |
 | Front | Orte, die leuchten. Das Kind wählt |
 | Gekonnt | der Ort ist ausgewachsen |
-| Nachprüfung nach 30 Tagen | ein Wesen kommt zurück und bittet um einen Besuch |
+| Wiederholen nach Tagen | die gemischte Runde: ein Knopf auf der Karte, wenn Orte nach ihrer Pause wieder dran sind |
 | Rückschritt | der Weg führt zuerst zu einem früheren Ort. Nichts wird weggenommen |
+
+## Üben: kurz, gemischt, verteilt
+
+Verstehen kommt zuerst, aber ohne Üben bleibt es nicht. Geübt wird so, wie es am meisten bringt und am wenigsten
+ermüdet (Entscheidung 28):
+
+- **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen. Höchstens sind es zehn.
+- **Gemischt.** Ist ein Ort ausgewachsen, kommt er in gemischten Runden wieder: höchstens drei Orte, je zwei
+  Aufgaben, abwechselnd. Das Kind muss bei jeder Aufgabe neu überlegen, welche Idee gefragt ist.
+- **Verteilt.** Jeder Ort ruht zwischen zwei Besuchen: erst einen Tag, dann 3, 7, 21 und 60 Tage. Gelingt der Besuch
+  ohne Hilfe, wird die Pause länger. Sonst beginnt sie wieder kurz.
+- **Ohne Druck.** Die gemischte Runde ist ein Knopf auf der Karte, der nur da ist, wenn Orte fällig sind. Es gibt
+  keine Serie, die reißt, und keine Erinnerung.
 
 ## Damit Kinder es lieben
 
@@ -130,6 +143,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
+| Umfang | Der Weg einmal außen herum, im Rechteck Breite + Höhe + Breite + Höhe | Gitter mit dem Weg am Rand | Umriss mit Seitenlängen | ab 9 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
@@ -148,12 +162,12 @@ mit einem Hauptbild.
 | ab 6 | Mengen auf einen Blick |
 | ab 7 | Plus und Minus bis 100 mit Übertrag, Muster |
 | ab 8 | Tauschaufgaben, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
-| ab 9 | Schriftlich rechnen, Runden, Umfang, Symmetrie |
+| ab 9 | Schriftlich rechnen, Runden, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Hundertstel |
 | ab 11 | Verhältnis und Prozent, Winkel, Koordinaten, Volumen |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
-Nachprüfung nach 30 Tagen und eine Ansicht für Eltern.
+eine Ansicht für Eltern.
 
 ## Reihenfolge
 

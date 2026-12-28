@@ -46,7 +46,7 @@ function waageBild(r) {
   const s = waage(r.k, r.b);
   s.setzeRechts(summe(r)); s.neige(0);
   return {
-    svg: svg('svg', { viewBox: SICHT, role: 'img' }, s.teile),
+    svg: svg('svg', { viewBox: SICHT, role: 'img' }, svg('g', { class: 'bild' }, s.teile.slice(0, -1)), s.w),
     async spiele(erg) {
       // Die Antwort liegt in jeder Kiste. Stimmt sie nicht, neigt sich die Waage zur schwereren Seite.
       s.fuelle(String(erg.antwort), erg.richtig ? 'gut' : 'schlecht');

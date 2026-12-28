@@ -19,7 +19,18 @@ nur Bilder, Zahlen und Zeichen.
 | 1. Spielen | Das Kind probiert das Bild frei aus. Es gibt keine Frage. | nein |
 | 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
 | 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
-| 4. Anwenden | Zehn Rechnungen ohne Bild. | ja |
+| 4. Anwenden | Höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
+
+**Anwenden ist kurz.** Löst das Kind vier Rechnungen hintereinander beim ersten Versuch und ohne das Bild zu öffnen,
+ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann das Kind sie nicht mehr bestehen,
+endet sie auch früh, und der Weg führt zurück zum Bild. Wo unten bei einem Ort „zehn Rechnungen“ steht, ist das die
+Liste, aus der die Runde nimmt.
+
+**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Nach einem Tag ist er wieder dran, später
+nach 3, 7, 21 und 60 Tagen. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die Runde hat
+höchstens drei Orte mit je zwei Rechnungen ohne Bild, abwechselnd, also höchstens sechs Rechnungen. Rechnungen, die
+dem Kind schwerfallen, kommen zuerst. Löst das Kind beide Rechnungen eines Ortes ohne Hilfe, ruht der Ort länger.
+Sonst ist er am nächsten Tag wieder dran.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 
@@ -1008,3 +1019,62 @@ falschen Angeboten.
 Steine von beiden Seiten wegnehmen als eigener Schritt, Kisten auf beiden Seiten (☐ + ☐ + 1 = ☐ + 5), drei und mehr
 Kisten, die Schreibweise 2 × ☐ und Buchstaben wie x, Minus in der Rechnung (☐ − 3 = 4), wechselnde Waagen im freien
 Spiel.
+
+## Umfang (`umfang`)
+
+### Was das Kind lernen soll
+
+Der Umfang einer Form ist der Weg einmal außen herum. Gezählt wird in Schritten von einer Quadratseite. Im Rechteck
+sind es Breite, Höhe, Breite und Höhe: 5 + 3 + 5 + 3 = 16. Das Kind soll den Umfang als Weg am Rand sehen und ihn
+von der Fläche unterscheiden, die die Quadrate innen zählt.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Den Ort „Fläche“ und Plus bis 100. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er
+sich nach drei Phasen bei „Fläche“.
+
+### Die Bilder
+
+- **Hauptbild: das Gitter mit dem Weg.** Die Quadrate der Form sind blass zu sehen. Außen herum liegt der Weg als
+  dicke blaue Striche, ein Strich je Quadratseite.
+- **Zweites Bild: der Umriss.** Nur der Rand, an allen vier Seiten steht ihre Länge. Ist eine Seite gesucht, steht
+  links und rechts ein leeres Feld.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Rechteck aus Quadraten, jeder Schritt außen herum hat seine Nummer, oben die Rechnung | mit vier Knöpfen breiter, schmaler, höher und flacher machen. Nach fünf verschiedenen Rechtecken geht es weiter. | 5 + 4 + 5 + 4 = 18 |
+| Entdecken 1 und 2 | ein Rechteck mit dem Weg | die Schritte außen herum zählen | ☐ mit 7, 12, 14 |
+| Entdecken 3 | ein Rechteck mit dem Weg und die Rechnung | den Umfang wählen | 6 + 4 + 6 + 4 = ☐ |
+| Entdecken 4 und 5 | eine Form, der oben rechts eine Ecke fehlt | die Schritte zählen. Der Umfang ist derselbe wie beim ganzen Rechteck. | ☐ |
+| Verbinden 1 und 2 | den Umriss mit vier Seitenlängen | den Umfang wählen | 6 + 2 + 6 + 2 = ☐ |
+| Verbinden 3 und 4 | den Umriss, zwei Seiten sind leere Felder | die fehlende Seite wählen | 5 + ☐ + 5 + ☐ = 16 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 + 2 + 7 + 2 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 + 3 + 8 + 3 = ☐, 6 + ☐ + 6 + ☐ = 18 |
+
+### Schwierigkeitsstufen
+
+- **Formen:** erst kleine Rechtecke (bis 4 breit und 3 hoch), dann größere (bis 8 breit und 5 hoch), dann Formen
+  mit fehlender Ecke. Quadrate kommen nicht vor, damit Breite und Höhe verschieden sind.
+- **Frage:** erst die Schritte zählen, dann den Umfang rechnen, dann die fehlende Seite finden.
+- **Stützen:** der Weg am Gitter, dann der Umriss mit Zahlen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: fünf Umfänge, fünf fehlende Seiten.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur zwei Seiten zusammenzuzählen** (bei 6 und 4 die 10), **die Quadrate zu zählen** statt der
+Schritte am Rand (Fläche statt Umfang) und bei der fehlenden Seite **nicht zu halbieren**. Diese Zahlen stehen unter
+den falschen Angeboten.
+
+- **Umfang gefragt:** Das Bild zählt die Schritte außen herum ab, so weit die Antwort reicht. Was fehlt, bleibt rot
+  gestrichelt. Ist die Antwort zu groß, steht oben zum Beispiel 14 < 16.
+- **Seite gefragt:** Das Bild baut das Rechteck so hoch, wie die Antwort sagt, und zeigt dessen Umfang als rote
+  Zahl. Der richtige Umriss bleibt blass gestrichelt stehen.
+
+### Noch nicht enthalten
+
+Quadrate, Formen mit mehreren Ecken und andere Formen als Rechtecke, die Schreibweise 2 × (5 + 3), Einheiten wie
+Zentimeter, Umfang und Fläche im Vergleich (gleiche Fläche, anderer Umfang).

@@ -18,11 +18,31 @@ export function wertung({ versuche, hilfe, gezeigt }) {
 export const FRAGEN = STATION.fragen;
 export const bestanden = (antworten) => bewerteStation(antworten) === 'gekonnt';
 
+// ---------- Anwenden endet früh (Entscheidung 28) ----------
+// Wer so viele Rechnungen hintereinander beim ersten Versuch und ohne Bild löst, kann es: Die Runde ist zu Ende und
+// bestanden. Mehr gleiche Rechnungen am Stück machen müde und bringen wenig.
+export const REIHE = 4;
+// Wie viele 'ohne' am Ende hintereinander stehen
+export const reihe = (antworten) => { let n = 0; while (n < antworten.length && antworten.at(-1 - n) === 'ohne') n += 1; return n; };
+// Das Urteil nach den bisherigen Antworten: 'gekonnt', 'nochmal' oder null (es geht weiter).
+// Die Runde endet auch früh, wenn sie nicht mehr zu bestehen ist: Dann führt der Weg zurück zum Bild.
+export function urteil(antworten) {
+  if (reihe(antworten) >= REIHE) return 'gekonnt';
+  if (antworten.length >= FRAGEN) return bestanden(antworten) ? 'gekonnt' : 'nochmal';
+  const rest = FRAGEN - antworten.length;
+  const reiheMoeglich = reihe(antworten) + rest >= REIHE;
+  const regelMoeglich = bestanden([...antworten, ...Array.from({ length: rest }, () => 'ohne')]);
+  return reiheMoeglich || regelMoeglich ? null : 'nochmal';
+}
+
 // ---------- Stand des Ortes ----------
 // Der Stand gehört einem Kind (src/profile.mjs) und ist das, womit sich das Spiel anpasst (Entscheidung 9):
 //   gewachsen  wie viele Phasen geschafft sind (0 bis 4). So groß ist der Baum, und dort geht es weiter.
 //   zurueck    Das letzte Anwenden war nicht bestanden. Dann führt der Weg zuerst zurück zum Bild (Verbinden).
 //   schwer     Rechnungen, die dem Kind schwerfallen: { Schlüssel: wie oft zuletzt nicht ohne Hilfe gelöst (1 bis 3) }
+//   geuebt     der Tag (Tage seit 1970), an dem der Ort zuletzt im Anwenden oder in einer gemischten Runde dran war.
+//              Fehlt, solange Anwenden noch nie bestanden wurde.
+//   stufe      wie lange der Ort bis zur nächsten gemischten Runde ruht (src/wiederholen.mjs)
 export const SCHWER_MAX = 3;
 // So viele schwere Rechnungen kommen höchstens in eine Runde Anwenden. Der Rest bleibt gemischt.
 export const SCHWER_JE_RUNDE = 3;
@@ -31,18 +51,23 @@ export function pruefeStand(s) {
   if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
   const schwer = Object.fromEntries(Object.entries(s.schwer && typeof s.schwer === 'object' ? s.schwer : {})
     .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
-  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer };
+  const ruhe = Number.isInteger(s.geuebt) && s.gewachsen === PHASEN.length ? { geuebt: s.geuebt, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
+  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe };
 }
 export function leseStand(text) {
   try { return pruefeStand(JSON.parse(text ?? 'null')); } catch { return neuerStand(); }
 }
 // Eine Phase ist geschafft. Der Baum wächst nur, wenn es die nächste offene war: Wiederholen lässt ihn nicht schrumpfen.
 // Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
-export function nachPhase(stand, phase, geschafft = true) {
+// tag: heute, in Tagen seit 1970. Ein bestandenes Anwenden merkt sich den Tag, damit der Ort erst nach einer Pause
+// in einer gemischten Runde wiederkommt.
+export function nachPhase(stand, phase, geschafft = true, tag = null) {
   const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
   if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
   const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
-  return { ...stand, zurueck, gewachsen: geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen };
+  const gewachsen = geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen;
+  const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(tag) ? { geuebt: tag, stufe: stand.stufe ?? 0 } : {};
+  return { ...stand, zurueck, gewachsen, ...ruhe };
 }
 // Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden. Nach einem nicht bestandenen
 // Anwenden zuerst noch einmal Verbinden.
