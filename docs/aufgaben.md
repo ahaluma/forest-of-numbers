@@ -1277,3 +1277,65 @@ statt 700). Diese Zahlen stehen unter den falschen Angeboten.
 Zahlen über 9999, Rechnungen mit vier Teilen (2000 + 300 + 40 + 5), Zahlen ordnen und vergleichen, der Zahlenstrahl
 bis 10 000, Plus und Minus mit Tausendern, Runden, entbündeln (einen Block in zehn Platten tauschen), das Auslegen
 einer falschen Antwort mit Blöcken und Platten.
+
+## Über den Zehner bis 100 (`uebertrag`)
+
+### Was das Kind lernen soll
+
+Werden es beim Plusrechnen zehn Einer oder mehr, entsteht ein neuer Zehner: 37 + 25 sind 5 Zehner und 12 Einer, also
+6 Zehner und 2 Einer. Im Kopf hält man am Zehner an: 37 + 20 = 57, dann 3 bis zur 60, dann noch 2. Minus geht
+genauso zurück: 52 − 20 = 32, dann 2 bis zur 30, dann noch 3.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 100 ohne Übertrag, Über den Zehner bis 20, Ergänzen zur 10. Für Kinder ab 7 Jahren ist der Ort
+von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: Stangen und Würfel.** Die erste Zahl ist blau, die zweite gelb. Die Würfel stehen in einer Säule
+  übereinander, erst die blauen, dann die gelben. Sind es zehn, bekommt die Säule einen dunklen Rahmen: Sie ist
+  eine neue Stange. Was übrig bleibt, steht daneben. Dieses Bild gibt es nur für plus.
+- **Zweites Bild: ein Ausschnitt des Zahlenstrahls.** Er zeigt nur die Zehner, um die es geht, mit einem Strich je
+  Zahl. Ein weiter Sprung für die Zehner, dann ein kurzer bis zum Zehner, dann der Rest. Über jedem Sprung steht
+  seine Weite. Der Zehner, an dem angehalten wird, ist dunkel beschriftet. Das Ziel ist ein gestrichelter Kreis.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | 36 als blaue Stangen und Würfel, oben zählt die Rechnung mit | mit vier Knöpfen gelbe Stangen (bis 4) und gelbe Würfel (bis 9) dazulegen oder wegnehmen. Ab dem vierten gelben Würfel ist die Säule voll und bekommt ihren Rahmen. Nach vier verschiedenen solchen Summen geht es weiter. | 36 + 28 = 64 |
+| Entdecken 1 und 2 | Stangen und Würfel, die zweite Zahl ist einstellig | eine von drei Zahlen wählen | 38 + 9 = ☐ mit 48, 37, 47 |
+| Entdecken 3 bis 5 | Stangen und Würfel, die zweite Zahl hat Zehner und Einer | eine von drei Zahlen wählen | 27 + 35 = ☐ mit 61, 62, 52 |
+| Verbinden 1 | drei Sprünge am Zahlenstrahl | eine von drei Zahlen wählen | 47 + 24 = ☐ |
+| Verbinden 2 | zwei Sprünge zurück | eine von drei Zahlen wählen | 45 − 6 = ☐ |
+| Verbinden 3 und 4 | drei Sprünge zurück | eine von drei Zahlen wählen | 43 − 25 = ☐ mit 28, 18, 22 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 46 + 17 = ☐, 83 − 36 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 45 + 27 = ☐, 33 − 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Immer über den Zehner:** Jede Rechnung geht über einen Zehner und hat danach einen Rest. 37 + 23 = 60 und
+  34 + 23 kommen hier nicht vor.
+- **Zweite Zahl:** erst einstellig (2 bis 9), dann 12 bis 19, dann bis 29, bis 39. In Anwenden bis 49.
+- **Plus vor minus:** Entdecken hat nur plus. Minus kommt erst am Zahlenstrahl dazu.
+- **Stützen:** Stangen und Würfel, dann der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, je zwei davon mit einstelliger zweiter
+  Zahl. Das Ergebnis liegt zwischen 11 und 99.
+
+### Typische Fehler und was das Bild zeigt
+
+Bei plus wird oft **der neue Zehner vergessen**: 52 statt 62 bei 27 + 35. Bei minus wird oft **die kleinere Ziffer
+von der größeren abgezogen**: 22 statt 18 bei 43 − 25, oder **der angebrochene Zehner vergessen**: 28 statt 18. Diese
+Zahlen stehen unter den falschen Angeboten.
+
+- **An den Stangen:** Die Antwort liegt als Stangen und Würfel unter der Rechnung, rot, wenn sie falsch ist. Das Kind
+  kann vergleichen: oben 5 Stangen, die eingerahmte Säule und 2 Würfel, unten nur 5 Stangen und 2 Würfel.
+- **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Die Sprünge landen woanders.
+
+### Noch nicht enthalten
+
+Minus mit Stangen und Würfeln (eine Stange in zehn Würfel tauschen), Rechnungen, die genau am Zehner landen
+(37 + 23), die fehlende Zahl (37 + ☐ = 62), Ergebnisse über 100, drei Zahlen, schriftliches Rechnen untereinander.

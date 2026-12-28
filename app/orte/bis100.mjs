@@ -11,7 +11,7 @@ const SICHT = '40 8 240 236', MITTE = 160;
 // ---------- Stangen und Würfel ----------
 // Eine Menge zeichnen: teile ist eine Liste aus { z, e, klasse }. Erst alle Stangen, dann alle Würfel in zwei Spalten.
 const BREIT = 9, LUECKE = 3, KLEIN = 7.5;
-function menge(y, teile) {
+export function menge(y, teile) {
   const stangen = teile.flatMap((t) => Array.from({ length: t.z }, () => t.klasse)), wuerfel = teile.flatMap((t) => Array.from({ length: t.e }, () => t.klasse));
   const breite = stangen.length * (BREIT + LUECKE) + (wuerfel.length ? 8 + Math.ceil(wuerfel.length / 5) * (KLEIN + 2) : 0), x0 = MITTE - breite / 2;
   const hoch = KLEIN * 10;

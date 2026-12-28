@@ -21,6 +21,7 @@ export const ORTE = [
   { id: 'hundert', ab: 7, braucht: { ort: 'zwanzig', gewachsen: 3 } },
   // Zweistellig rechnen: erst die Zehner, dann die Einer.
   { id: 'bis100', ab: 7, braucht: { ort: 'hundert', gewachsen: 3 } },
+  { id: 'uebertrag', ab: 7, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'mal', ab: 8, braucht: { ort: 'zwanzig', gewachsen: 3 } },
   // Teilen ist Malnehmen rückwärts und nutzt dasselbe Punktefeld.
   { id: 'teilen', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },

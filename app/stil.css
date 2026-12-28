@@ -436,3 +436,7 @@ svg .versteckt { visibility: hidden; }
 .zeile.lang.breit .feld { min-width: 64px; height: 46px; }
 .eingabe.breit .wahl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .eingabe.breit .wahl button { font-size: 1.9rem; }
+
+/* Ort „Über den Zehner bis 100“ (Entscheidung 33) */
+.buendelrahmen { fill: none; stroke: var(--text); stroke-width: 2; }
+.landung.klein { fill: #1f2a24; }

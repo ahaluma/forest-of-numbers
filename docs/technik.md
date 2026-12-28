@@ -22,6 +22,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/hunderter.mjs` | der Ort „Hunderter“: Stellen, Rätsel und Prüfen. Reine Logik |
 | `src/orte/tausender.mjs` | der Ort „Tausender“: Stellen, Rätsel und Prüfen. Reine Logik |
+| `src/orte/uebertrag.mjs` | der Ort „Über den Zehner bis 100“: Sprünge mit Halt am Zehner, Rätsel und Prüfen. Reine Logik |
 | `src/orte/uhr.mjs` | der Ort „Uhr“: Zeit stellen, Rätsel und Prüfen. Reine Logik |
 | `src/orte/umfang.mjs` | der Ort „Umfang“: Rätsel, der Weg außen herum und Prüfen. Reine Logik |
 | `src/orte/waage.mjs` | der Ort „Waage“: Rätsel und Prüfen. Reine Logik |
@@ -93,6 +94,20 @@ das angelegt wird, bekommt diesen Stand, danach werden die alten Schlüssel gel�
 npm test    # alle Tests, laufen auch bei jedem Pull Request
 npm start   # Spiel lokal unter http://localhost:8080
 ```
+
+### Wie Aufgaben entstehen und geprüft werden
+
+- **Erzeugen:** Jeder Ort zieht Zahlen aus festen Bereichen und prüft Bedingungen (etwa „geht über den Zehner“). Passt
+  eine Rechnung nicht oder kam sie in der Runde schon vor, zieht er neu. Derselbe Startwert bringt dieselben Aufgaben.
+- **Lösung:** Sie wird aus den Zahlen der Aufgabe ausgerechnet (`loesung`). Eine Aufgabe ohne Lösung kann so nicht
+  entstehen. `pruefe` vergleicht die Antwort des Kindes mit diesem Ergebnis.
+- **Angebote:** Das richtige Ergebnis kommt immer in die Liste, dazu zwei typische Fehler, die ungleich dem Ergebnis
+  sind.
+- **Tests:** Dass es drei verschiedene Angebote sind, genau eines stimmt, jede Antwort tippbar ist und jede Runde ihre
+  volle Zahl verschiedener Aufgaben hat, prüfen die Tests für einige hundert Startwerte je Ort.
+  `GRUENDLICH=1 npm test` nimmt zehnmal so viele (Entscheidung 34).
+- **Nicht geprüft:** Kein Test vergleicht das gezeichnete Bild mit der Lösung. Die Rechenregel `loesung` hat keine
+  zweite, unabhängige Kontrolle außer den Beispielen in den Tests.
 
 Hinter der Adresse: `?seed=5` bringt immer dieselben Rätsel, `?schnell` kürzt die Wartezeiten (für Tests im Browser),
 `?offen` öffnet alle Orte.

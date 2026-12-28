@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { ORTE } from '../src/welt.mjs';
 import { FRAGEN } from '../src/ort.mjs';
 
-const SEEDS = Array.from({ length: 30 }, (_, i) => i + 1);
+const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 3000 : 300 }, (_, i) => i + 1);
 const logik = Object.fromEntries(await Promise.all(ORTE.map(async ({ id }) => [id, await import(`../src/orte/${id}.mjs`)])));
 const lies = (pfad) => readFileSync(new URL(`../${pfad}`, import.meta.url), 'utf8');
 
