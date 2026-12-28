@@ -21,6 +21,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/zehn.mjs` | der Ort „Ergänzen zur 10“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/stellen.mjs` | der Ort „Zehner und Einer“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/mal.mjs` | der Ort „Malnehmen als Reihen“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/hundert.mjs` | der Ort „Im Hunderterfeld“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/teilen.mjs` | der Ort „Teilen als Verteilen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/plus.mjs`, `src/orte/doppelt.mjs` | die Orte „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“ |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |

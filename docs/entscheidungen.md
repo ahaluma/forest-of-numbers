@@ -195,6 +195,11 @@ Repository für sich lesbar ist.
     rot übrig. In den Rätseln gehen alle Rechnungen auf. Eine falsche Antwort wird ausgeteilt: Entweder bleiben
     Punkte übrig oder die letzten Teller gehen leer aus. Entdecken nutzt höchstens drei Teller, weil mehr gleiche
     Felder nicht in eine Zeile passen. → [aufgaben.md](aufgaben.md)
+16. **Ort „Im Hunderterfeld“** (28.12.2026): Der neunte Ort, ab 7 Jahren, nach „Über den Zehner“. Zur Seite ist
+    einer mehr oder weniger, nach unten oder oben zehn. Hauptbild ist das Hunderterfeld mit allen Zahlen, zweites
+    Bild sind Stangen und Würfel. Das freie Spiel hat hier zum ersten Mal Ziele: Das Kind geht mit +1, −1, +10 und
+    −10 zu fünf gelben Kästchen. Angewendet werden nur Zehnerschritte (47 + 10, 63 − 20). Die Verwechslung von
+    Einer und Zehner steht immer unter den falschen Angeboten. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

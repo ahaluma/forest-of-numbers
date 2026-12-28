@@ -121,6 +121,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Vergleichen | Mehr, weniger, gleich: <, =, > | zwei Reihen, Paar für Paar | zwei Stellen am Zahlenstrahl | ab 6 Jahren |
 | Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
 | Über den Zehner | In zwei Schritten über die 10 | Zwanzigerfeld | zwei Sprünge am Zahlenstrahl bis 20 | ab 7 Jahren |
+| Im Hunderterfeld | Zur Seite einer mehr, nach unten zehn mehr | Hunderterfeld | Stangen und Würfel | ab 7 Jahren |
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 

@@ -11,8 +11,8 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind acht Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
-**„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Malnehmen als
+Gebaut sind neun Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+**„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Malnehmen als
 Reihen“** und **„Teilen als Verteilen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
@@ -30,6 +30,8 @@ Jedes Kind hat ein Profil mit Name, Alter und einem Wesen in seiner Farbe. Mehre
 spielen. Das Spiel speichert je Kind auf dem Gerät, was geschafft ist und was schwerfällt, und passt sich damit an.
 
 Bei „Malnehmen als Reihen“ baut das Kind Punktefelder aus gleichen Reihen. Aus 4 + 4 + 4 wird 3 × 4.
+
+Bei „Im Hunderterfeld“ geht das Wesen mit +1, −1, +10 und −10 durch die Zahlen bis 100.
 
 Bei „Teilen als Verteilen“ verteilt das Spiel Punkte gerecht auf Teller. Was nicht aufgeht, bleibt rot übrig.
 

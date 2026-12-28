@@ -402,6 +402,63 @@ Die fehlende Zahl (8 + ☐ = 13), Rechnen ohne Zehnerübergang bis 20 (12 + 5), 
 
 ---
 
+## Im Hunderterfeld (`hundert`)
+
+### Was das Kind lernen soll
+
+Die Zahlen bis 100 haben eine Ordnung: Ein Schritt zur Seite ist einer mehr oder weniger, ein Schritt nach unten
+oder oben ist zehn mehr oder weniger. Bei plus 10 und minus 10 ändert sich nur der Zehner, der Einer bleibt. Das
+Kind soll 47 + 10 und 63 − 20 rechnen können, ohne zu zählen.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Zehner und Einer einer zweistelligen Zahl kennen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Über den Zehner“.
+
+### Die Bilder
+
+- **Hauptbild: das Hunderterfeld.** Zehn Zeilen mit je zehn Kästchen, darin die Zahlen 1 bis 100. Das Wesen steht in
+  einem Kästchen. Der Weg einer Rechnung ist hellblau, das gesuchte Kästchen ist gestrichelt und ohne Zahl.
+- **Zweites Bild: Stangen und Würfel.** Die Zahl als blaue Zehnerstangen und einzelne Würfel, wie bei „Zehner und
+  Einer“. Bei plus kommen gelbe Stangen dazu, bei minus sind die letzten Stangen rot durchgestrichen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Hunderterfeld, das Wesen auf der 1, ein gelbes Ziel | mit vier Knöpfen gehen: +1, −1, +10, −10. Die Zahl unter dem Feld zählt mit. Fünf Ziele nacheinander (3, 23, 26, 56, 52), dann geht es weiter. | von der 26 dreimal +10 zur 56 |
+| Entdecken | das Feld mit einem Schritt und die Rechnung | eine von drei Zahlen wählen: fünf einzelne Schritte, +1, +10, −1, +10, −10 | 67 + 10 = ☐, zur Wahl stehen 77, 68 und 57 |
+| Verbinden 1 und 2 | das Feld mit einem Weg über zwei oder drei Zeilen | eine von drei Zahlen wählen | 18 + 20 = ☐ |
+| Verbinden 3 und 4 | Stangen und Würfel mit Rechnung | eine von drei Zahlen wählen | 54 + 10 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 46 − 10 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 68 + 20 = ☐, 38 − 30 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Schritte:** In Entdecken nur ein Schritt (1 oder 10). In Verbinden erst 20 oder 30 im Feld, dann 10 oder 20 an
+  den Stangen. In Anwenden drei Mal +10, drei Mal −10 und je einmal +20, +30, −20 und −30.
+- **Zahlen:** Der Start liegt zwischen 12 und 89 und nie auf einem vollen Zehner oder am Rand einer Zeile. Das
+  Ergebnis liegt zwischen 1 und 99. An den Stangen ist der Start höchstens 69.
+- **Stützen:** das Feld mit Weg, dann Stangen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, nur Zehnerschritte.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **Einer und Zehner zu verwechseln**: 68 statt 77 bei 67 + 10. Diese Zahl steht immer
+unter den falschen Angeboten. Dazu kommt die falsche Richtung: 57 statt 77.
+
+- **Im Feld:** Die falsche Antwort leuchtet rot an ihrer Stelle im Feld. Das Kind sieht, dass sie neben dem Start
+  liegt und nicht darunter. Bei der richtigen Antwort geht das Wesen den Weg Kästchen für Kästchen.
+- **An den Stangen:** Die Antwort steht rot unter dem Bild. Das Bild selbst ändert sich nicht.
+
+### Noch nicht enthalten
+
+Schritte, bei denen sich Zehner und Einer zugleich ändern (47 + 12), der Schritt über den Zehner (29 + 1 kommt vor,
+29 + 2 nicht), die fehlende Zahl (47 + ☐ = 57), Zahlen über 100. An den Stangen spielt das Bild eine falsche Antwort
+noch nicht aus.
+
 ## Malnehmen als Reihen (`mal`)
 
 ### Was das Kind lernen soll

@@ -254,3 +254,24 @@ svg .versteckt { visibility: hidden; }
 /* Eine Zeile mit mehr als fünf Teilen (☐ + ☐ + ☐ = 12) rückt zusammen, damit sie auf ein schmales Handy passt. */
 .zeile.lang { gap: 6px; font-size: 2rem; }
 .zeile.lang .feld { min-width: 52px; height: 54px; }
+
+/* Im Hunderterfeld (Entscheidung 16) */
+.kaestchen { fill: #fff; stroke: var(--rand); stroke-width: 1; }
+.kaestchen.unterwegs { fill: #dfe8fb; }
+.kaestchen.start { fill: #dfe8fb; stroke: var(--blau); stroke-width: 2; }
+.kaestchen.gesucht { fill: #fff; stroke: var(--blau); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.kaestchen.ziel { fill: var(--gelb); stroke: #b98510; stroke-width: 2; }
+.kaestchen.gut { fill: var(--gruen); stroke: var(--gruen); }
+.kaestchen.schlecht { fill: var(--rot); stroke: var(--rot); animation: wackeln .4s 2; transform-box: fill-box; transform-origin: center; }
+.feldzahl { font-size: 9.5px; font-weight: 700; text-anchor: middle; fill: #5b645f; }
+.feldzahl.hell { fill: #fff; }
+.feldweg { stroke: var(--blau); stroke-width: 2.5; stroke-linecap: round; opacity: .45; }
+.figur { transition: transform .15s; }
+.schritt-knopf { font-size: 1.25rem; font-weight: 700; padding: 0; color: var(--text); width: 72px; }
+.zehnerstange rect { fill: var(--blau); stroke: #1d4fa3; stroke-width: 1.5; }
+.zehnerstange line { stroke: #1d4fa3; stroke-width: 1; }
+.zehnerstange.dazu rect { fill: var(--gelb); stroke: #b98510; }
+.zehnerstange.dazu line { stroke: #b98510; }
+.zehnerstange.weg rect { opacity: .45; }
+.zehnerstange .strich-weg { stroke: var(--rot); stroke-width: 3; stroke-linecap: round; }
+.marke.gross { font-size: 26px; }
