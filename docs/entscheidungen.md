@@ -172,6 +172,24 @@ Repository für sich lesbar ist.
     - **Ein Tipp auf den geschlossenen Ort** lässt ihn wackeln, dann zeigt die Hand auf den Ort davor.
     - Mit dem Alter im Profil (8) sind die Orte, die zum Alter passen, ohnehin offen.
 
+13. **Zwei weitere Orte: „Vergleichen“ (ab 6) und „Über den Zehner“ (ab 7).** → [aufgaben.md](aufgaben.md)
+    - **Vergleichen:** Hauptbild sind zwei Reihen, Paar für Paar verbunden, zweites Bild zwei Stellen am Zahlenstrahl
+      bis 20. Die Antwort ist eines der drei Zeichen <, = und >, auch im Anwenden. Die erste Zahl ist immer blau, die
+      zweite gelb.
+    - **Über den Zehner:** Hauptbild ist das Zwanzigerfeld, in dem die gelben Punkte erst die obere Reihe füllen,
+      zweites Bild der Zahlenstrahl bis 20 mit zwei beschrifteten Sprüngen über die 10. Plus und Minus.
+    - **Reihenfolge auf der Karte:** Ergänzen zur 10, Plus und Minus, Verdoppeln, Vergleichen, Zehner und Einer, Über
+      den Zehner, Malnehmen.
+
+14. **Das Kind sieht immer, dass es vorangeht.** Auslöser: Beim Ausprobieren war nicht zu erkennen, ob im Spiel etwas
+    weitergeht. → [aufgaben.md](aufgaben.md)
+    - **Freies Spiel:** Oben stehen so viele gestrichelte Punkte, wie es zu entdecken gibt. Jede Entdeckung füllt
+      einen. Vorher erschien der Knopf zum Weitergehen ohne Ankündigung.
+    - **Rätsel:** Die Punkte oben sind größer, der gerade geschaffte springt auf.
+    - **Am Ort:** eine Leiste mit den vier Phasen (Haken für geschafft, gelber Rand für die nächste) und Funken, wenn
+      der Baum wächst.
+    - **Karte:** vier kleine Punkte unter jedem offenen Ort.
+
 ## Noch offen
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).

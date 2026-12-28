@@ -1,6 +1,6 @@
 // Forest of Numbers, Ort „Ergänzen zur 10“ (Entscheidung 2): seine Bilder und sein freies Spiel.
 // Bild 1 ist das Zehnerfeld, Bild 2 die Brücke aus 10 Brettern. Was ein Rätsel ist, steht in src/orte/zehn.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/zehn.mjs';
 
 const { ZIEL, VOLL_FUER_WEITER, leeresFeld, belegt, tippe } = logik;
@@ -92,6 +92,7 @@ function buendel(n, bild) {
 function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let feld = leeresFeld(), voll = 0, getippt = false;
   const w = wesen(160, 48), rahmen = rahmenFeld(), punkte = svg('g'), zahlVoll = el('b', {}, '0'), zahlFrei = el('b', {}, String(ZIEL));
+  const ziel = ziele(VOLL_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const z = zellen((i) => ({ class: 'zelle tippbar lockt', onclick: () => tipp(i) }));
   function tipp(i) {
@@ -106,11 +107,12 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     if (n === ZIEL && vorher < ZIEL) {
       voll += 1;
       bewege(w, 'hopp');
+      ziel.setze(voll);
       if (voll >= VOLL_FUER_WEITER) weiter.classList.replace('versteckt', 'puls');
     }
   }
   zeige(
-    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), null, leer()),
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: '0 0 320 250' }, z, rahmen, punkte, w)),
     el('div', { class: 'zaehler' }, el('span', { class: 'voll' }, el('i'), zahlVoll), el('span', { class: 'frei' }, el('i'), zahlFrei)),
     el('div', { class: 'weiter' }, weiter));

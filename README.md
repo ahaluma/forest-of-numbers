@@ -11,8 +11,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind fünf Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
-**„Verdoppeln und Halbieren“**, **„Zehner und Einer“** und **„Malnehmen als Reihen“**. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
+Gebaut sind sieben Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+**„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“** und **„Malnehmen als
+Reihen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
@@ -52,7 +53,7 @@ npm start   # Spiel lokal unter http://localhost:8080
 | Pfad | Inhalt |
 | --- | --- |
 | `index.html`, `app/` | das Spiel im Browser: Welt und Orte (`spiel.mjs`), Rätsel (`raetsel.mjs`), Bausteine (`basis.mjs`), Bilder je Ort (`orte/`) |
-| `src/orte/` | ein Modul je Ort, reine Logik: `zehn.mjs`, `plus.mjs`, `doppelt.mjs`, `stellen.mjs`, `mal.mjs` |
+| `src/orte/` | ein Modul je Ort, reine Logik: eines je Ort (`zehn.mjs`, `plus.mjs`, …) |
 | `src/ort.mjs`, `src/welt.mjs` | was für jeden Ort gilt, und welche Wege die Orte verbinden |
 | `src/regeln.mjs`, `src/zufall.mjs` | wann Anwenden bestanden ist, Zufall mit Startwert |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |

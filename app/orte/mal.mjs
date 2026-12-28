@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Malnehmen als Reihen“ (Entscheidung 5): seine Bilder und sein freies Spiel.
 // Bild 1 ist das Punktefeld: gleiche Reihen untereinander. Bild 2 ist der Zahlenstrahl: gleiche Sprünge hintereinander.
 // Was ein Rätsel ist, steht in src/orte/mal.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/mal.mjs';
 
 const { REIHEN_MAX, JE_MAX, STRAHL_MAX, FELDER_FUER_WEITER, aendere, zaehlt, produkt } = logik;
@@ -86,6 +86,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let feld = { r: 1, s: 1 }, getippt = false;
   const gesehen = new Set(), w = wesen(MITTE, 34), bild = svg('g');
   const zahlR = el('b', {}, '1'), zahlS = el('b', {}, '1'), zahlN = el('b', { class: 'gesamt' }, '1');
+  const ziel = ziele(FELDER_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const regler = [['r', -1, '↓−'], ['r', 1, '↓+'], ['s', -1, '→−'], ['s', 1, '→+']].map(([was, schritt, name]) =>
     ({ was, schritt, knopf: el('button', { class: 'neben', 'aria-label': name, onclick: () => tipp(was, schritt) }, reglerBild(was, schritt)) }));
@@ -105,13 +106,14 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     if (zaehlt(feld) && !gesehen.has(`${feld.r}×${feld.s}`)) {
       gesehen.add(`${feld.r}×${feld.s}`);
       bewege(w, 'hopp');
+      ziel.setze(gesehen.size);
       if (gesehen.size >= FELDER_FUER_WEITER) weiter.classList.replace('versteckt', 'puls');
     }
   }
   lockt.classList.add('puls');
   male();
   zeige(
-    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), null, leer()),
+    el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'zaehler rechnung' }, zahlR, el('span', {}, '×'), zahlS, el('span', {}, '='), zahlN),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),

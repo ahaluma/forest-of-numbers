@@ -118,7 +118,9 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Ergänzen zur 10 | Zwei Teile machen die 10 voll | Zehnerfeld | Brücke aus 10 Brettern | von Anfang an |
 | Plus und Minus bis 10 | Dazu und weg, Sprung vor und zurück | Zehnerfeld in zwei Farben | Zahlenstrahl bis 10 | ab 6 Jahren |
 | Verdoppeln und Halbieren | Dasselbe noch einmal, zwei gleiche Teile | Spiegel | zwei gleich hohe Türme | ab 6 Jahren |
+| Vergleichen | Mehr, weniger, gleich: <, =, > | zwei Reihen, Paar für Paar | zwei Stellen am Zahlenstrahl | ab 6 Jahren |
 | Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
+| Über den Zehner | In zwei Schritten über die 10 | Zwanzigerfeld | zwei Sprünge am Zahlenstrahl bis 20 | ab 7 Jahren |
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
@@ -132,8 +134,8 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 6 | Mengen auf einen Blick, Vergleichen (mehr, weniger, gleich) |
-| ab 7 | Plus und Minus über den Zehner bis 20, Zahlenstrahl bis 100, Plus und Minus bis 100, Muster |
+| ab 6 | Mengen auf einen Blick |
+| ab 7 | Zahlenstrahl bis 100, Plus und Minus bis 100, Muster |
 | ab 8 | Tauschaufgaben, Teilen als Verteilen, das ganze Einmaleins, Hunderter und Tausender, Uhr, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Runden, Brüche als Teile, Fläche und Umfang, Symmetrie |
 | ab 10 | Große Zahlen, Brüche vergleichen und erweitern, Dezimalzahlen |
