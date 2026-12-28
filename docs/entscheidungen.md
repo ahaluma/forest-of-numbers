@@ -205,8 +205,17 @@ Repository für sich lesbar ist.
     und gelb, bei minus durchgestrichen), zweites Bild der Zahlenstrahl bis 100 mit zwei Sprüngen. Der Ort bleibt
     ohne Übertrag, der Übertrag bekommt später einen eigenen Ort. Eine falsche Antwort liegt als rote Stangen und
     Würfel unter der Rechnung, damit das Kind vergleichen kann. → [aufgaben.md](aufgaben.md)
+18. **Elternseite** (28.12.2026): `eltern.html` ist die einzige Seite mit Text, in Deutsch, Englisch und Nepali.
+    Ihr Kern ist eine Idee des Auftraggebers: Viele Eltern können rechnen, ohne zu wissen, warum es stimmt. Weil
+    das Spiel jede Idee als Bild zeigt, sehen Eltern beim Zusehen das Warum mit. Dazu kurz, wie das Spiel lehrt,
+    was Eltern tun können und dass alle Daten auf dem Gerät bleiben. Das Spiel selbst ändert sich nicht und
+    verlinkt die Seite nicht, sie ist unter ihrer Adresse erreichbar und läuft offline. Die Sprache folgt dem
+    Gerät und lässt sich umschalten. Der nepalische Text ist noch nicht von einer Muttersprachlerin geprüft.
 
 ## Noch offen
+
+- Den nepalischen Text der Elternseite prüfen lassen (18).
+- Entscheiden, wie Eltern die Elternseite finden, ohne dass das Spiel Wörter bekommt (18).
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).

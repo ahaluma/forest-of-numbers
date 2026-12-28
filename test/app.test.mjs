@@ -35,3 +35,18 @@ test('Ohne Wörter: Die Seite und alles, was das Spiel beschriftet, kommt ohne B
   // fester Text mit Buchstaben ist
   for (const [, text] of spiel.matchAll(/el\('[a-z]+', \{[^}]*\}, '([^']*)'\)/g)) assert.doesNotMatch(text, /\p{L}/u, `Wort auf dem Bildschirm: ${text}`);
 });
+
+test('Elternseite: derselbe Aufbau in Deutsch, Englisch und Nepali, offline und ohne fremde Dateien (Entscheidung 18)', async () => {
+  const html = await lies('eltern.html');
+  const teile = [...html.matchAll(/<section lang="([a-z]+)"[^>]*>([\s\S]*?)<\/section>/g)].map((m) => ({ sprache: m[1], text: m[2] }));
+  assert.deepEqual(teile.map((t) => t.sprache), ['de', 'en', 'ne']);
+  const zaehle = (text, marke) => text.split(marke).length - 1;
+  for (const t of teile) for (const marke of ['<h1>', '<h2>', '<li>', '<p>', 'class="kern"', 'href="./"']) {
+    assert.equal(zaehle(t.text, marke), zaehle(teile[0].text, marke), `${t.sprache}: ${marke}`);
+  }
+  assert.equal(zaehle(teile[0].text, 'class="kern"'), 1);
+  assert.doesNotMatch(html, /https?:\/\//, 'die Seite lädt nichts aus dem Netz');
+  assert.match(await lies('sw.js'), /'eltern\.html'/);
+  // Das Spiel verlinkt die Seite nicht: Dort gäbe es sonst ein Wort.
+  assert.doesNotMatch(await lies('index.html'), /eltern/);
+});

@@ -3,6 +3,8 @@
 - Sprache im Code, in Kommentaren und in der Dokumentation: Deutsch.
 - Die Ansicht des Kindes hat keine Wörter: nur Bilder, Zahlen und Zeichen. Ausnahmen: der Name „Forest of Numbers“
   (Titel der Seite) und der Name, den ein Kind für sein Profil selbst tippt. `test/app.test.mjs` prüft das.
+- Text für Erwachsene steht nur auf der Elternseite `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
+  Inhalt. Das Spiel verlinkt sie nicht.
 - Das Konzept in `docs/konzept.md` gilt: Verstehen zuerst, jede Idee in vier Phasen, das Bild spielt die Antwort aus.
 - Jede Entscheidung sofort dokumentieren: `docs/entscheidungen.md` (mit Datum), dazu `docs/konzept.md` oder
   `docs/technik.md` und bei Bedarf das README. Code, Tests und Dokumentation im selben Commit ändern.

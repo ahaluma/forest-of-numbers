@@ -37,6 +37,8 @@ Bei „Plus und Minus bis 100“ kommen Stangen zu Stangen und Würfel zu Würfe
 
 Bei „Teilen als Verteilen“ verteilt das Spiel Punkte gerecht auf Teller. Was nicht aufgeht, bleibt rot übrig.
 
+Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
+
 Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit
 Kindern.
 

@@ -19,7 +19,7 @@ niemand spielt, nützt nichts.
 2. **Jede Rechnung lässt sich als Bild öffnen.** Ein Tipp macht aus 6 · 7 sechs Reihen zu je 7 Punkten.
 3. **Zeigen statt sagen.** Eine Hand löst stumm ein leichtes Beispiel, bevor eine neue Aufgabenform kommt.
 4. **Die Mathematik ist das Spiel.** Keine Punkte, Münzen, Leben. Die Belohnung ist, dass die Welt wächst.
-5. **Geschrieben werden nur Zahlen und Zeichen.** Die Ansicht des Kindes hat keine Wörter. Text hat nur die Elternseite.
+5. **Geschrieben werden nur Zahlen und Zeichen.** Die Ansicht des Kindes hat keine Wörter. Text hat nur die Elternseite (`eltern.html`). Sie sagt Eltern auch, dass die Bilder ihnen selbst das Warum zeigen.
 
 ## Eine Idee in vier Phasen
 
