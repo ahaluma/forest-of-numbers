@@ -469,3 +469,21 @@ svg .versteckt { visibility: hidden; }
 /* Brüche erweitern: feine Striche am Zahlenstrahl (Entscheidung 41) */
 .strahl.fein { stroke-width: 1.5; }
 .teilnummer.blau { fill: var(--blau); }
+
+/* Die Kraft der Fünf: Perlenkette und Würfel (Entscheidung 42) */
+.schnur { stroke: #8a6a3f; stroke-width: 3; stroke-linecap: round; }
+.perle { stroke-width: 2; transition: cx .25s ease; }
+.perle.blau { fill: var(--blau); stroke: #1d4fa3; }
+.perle.gelb { fill: var(--gelb); stroke: #b98510; }
+.perle.blass { opacity: .25; }
+.wuerfelfeld { fill: #fff; stroke: var(--rand); stroke-width: 3; }
+.marke.gelbzahl { fill: #a8760a; }
+@media (prefers-reduced-motion: reduce) { .perle { transition: none; } }
+
+/* Muster: Türme aus Bausteinen und Sprünge (Entscheidung 43) */
+.baustein { stroke-width: 1.5; }
+.baustein.blau { fill: var(--blau); stroke: #1d4fa3; }
+.baustein.gruen { fill: var(--gruen); stroke: #1f4a37; }
+.bauplatz { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
+.sprung { fill: none; stroke: var(--blau); stroke-width: 2.5; stroke-linecap: round; }
+.marke.klein.schrittzahl { fill: var(--blau); font-weight: 700; font-size: 12px; }

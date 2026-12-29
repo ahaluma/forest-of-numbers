@@ -13,6 +13,8 @@ export const ORTE = [
   { id: 'doppelt', ab: 6, braucht: { ort: 'plus', gewachsen: 3 } },
   // Vergleichen braucht nur das Zählen. Es steht hier, weil die Zeichen < und > nach + und − kommen.
   { id: 'vergleich', ab: 6, braucht: { ort: 'doppelt', gewachsen: 3 } },
+  // Die Fünf auf einen Blick: Zahlen von 6 bis 10 als fünf und etwas. Baut auf dem Zehnerfeld auf.
+  { id: 'fuenf', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
   { id: 'stellen', ab: 7, braucht: { ort: 'zehn', gewachsen: 3 } },
   // Über den Zehner rechnet, wer die 10 ergänzen kann und Zahlen bis 20 als Zehner und Einer liest.
   { id: 'zwanzig', ab: 7, braucht: { ort: 'stellen', gewachsen: 3 } },
@@ -22,6 +24,8 @@ export const ORTE = [
   // Zweistellig rechnen: erst die Zehner, dann die Einer.
   { id: 'bis100', ab: 7, braucht: { ort: 'hundert', gewachsen: 3 } },
   { id: 'uebertrag', ab: 7, braucht: { ort: 'bis100', gewachsen: 3 } },
+  // Zahlenfolgen mit festem Schritt. Braucht die Zahlen bis 100.
+  { id: 'muster', ab: 7, braucht: { ort: 'hundert', gewachsen: 3 } },
   { id: 'mal', ab: 8, braucht: { ort: 'zwanzig', gewachsen: 3 } },
   // Teilen ist Malnehmen rückwärts und nutzt dasselbe Punktefeld.
   { id: 'teilen', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },

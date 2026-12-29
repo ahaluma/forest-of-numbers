@@ -1738,3 +1738,124 @@ unter den falschen Angeboten, die unveränderte Zahl immer.
 
 Brüche mit mehr als zwölf Teilen, selbst entscheiden, womit gekürzt wird, vollständig kürzen in mehreren Schritten,
 Brüche mit verschiedenen Nennern addieren, unechte Brüche und gemischte Zahlen.
+
+## Die Kraft der Fünf (`fuenf`)
+
+### Was das Kind lernen soll
+
+Die Zahlen von 6 bis 10 sind „fünf und noch etwas“: 7 ist 5 und 2. Wer die Fünf auf einen Blick sieht, muss nicht
+mehr einzeln zählen. Damit rechnet es: 5 + 3 = 8 und 8 − 5 = 3.
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Ergänzen zur 10. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: die Perlenkette.** Zehn Perlen an einer Schnur, fünf blaue und fünf gelbe. Die gezählten Perlen sind
+  nach links geschoben, die anderen warten rechts hinter einer Lücke. Die blauen sind immer die Fünf.
+- **Zweites Bild: zwei Würfel.** Der linke zeigt die Fünf in Blau, der rechte den Rest in Gelb.
+- **Die Farben** sind in beiden Bildern gleich: Blau ist die Fünf, Gelb ist der Rest.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Kette, oben die Zahl und ab der 6 auch „= 5 + 2“, unter den Perlen die 5 und der Rest | mit zwei Knöpfen eine Perle schieben: −1 und +1, von 0 bis 10. Zu entdecken sind die fünf Zahlen von 6 bis 10 | 7 = 5 + 2 |
+| Entdecken 1 und 2 | die Kette | wählen, wie viele Perlen geschoben sind, erst 6 oder 7, dann 8 bis 10 | ☐ mit 5, 7, 6 |
+| Entdecken 3 und 4 | die Kette und die Rechnung | die ganze Zahl wählen | 5 + 3 = ☐ mit 8, 9, 3 |
+| Entdecken 5 | die Kette und die Rechnung | den Rest wählen | 5 + ☐ = 7 mit 1, 2, 7 |
+| Verbinden 1 und 2 | zwei Würfel | die ganze Zahl, dann den Rest wählen | 5 + 2 = ☐, 5 + ☐ = 6 |
+| Verbinden 3 und 4 | die Kette | wegnehmen: erst die Fünf, dann den Rest | 9 − 5 = ☐, 8 − ☐ = 5 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5 + 1 = ☐, 7 − 5 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5 + 4 = ☐, 7 − ☐ = 5, 10 − 5 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** immer 6 bis 10. Erst nah an der Fünf (6 und 7), dann weiter weg (8 bis 10).
+- **Frage:** erst die Zahl sehen, dann fünf und etwas zusammen, dann den fehlenden Rest, dann wegnehmen.
+- **Stützen:** die Kette, die Würfel, dann die Rechnung allein.
+- **Anwenden:** zehn von zwanzig möglichen Rechnungen: 5 + 2 = ☐, 5 + ☐ = 7, 7 − 5 = ☐ und 7 − ☐ = 5, jede Art
+  mindestens zweimal.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **sich um eins zu verzählen**, **den Rest mit der ganzen Zahl zu verwechseln** (5 + ☐ = 7 mit 7
+beantworten oder 5 + 2 = ☐ mit 2) und **die Fünf selbst zu nennen**. Diese Zahlen stehen unter den falschen
+Angeboten.
+
+- **Jede Antwort:** Unter den blauen Perlen erscheint die 5, unter den gelben der Rest. Bei den Würfeln steht unter
+  jedem Würfel seine Zahl.
+- **Wegnehmen:** Die Perlen, die weggehen, verblassen: bei 9 − 5 die blauen, bei 8 − ☐ = 5 die gelben.
+- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 8 ≠ 3.
+- **Ohne Bild:** Das Auge öffnet die Kette. Nach einer falschen Antwort zeigt sie dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Mengen kurz zeigen und wieder verdecken (Blitzblick), Finger als Bild, andere Zerlegungen als fünf und etwas (4 + 3),
+Zahlen über 10 als zehn und etwas (das steht bei „Zehner und Einer“).
+
+## Muster (`muster`)
+
+### Was das Kind lernen soll
+
+Eine Zahlenfolge hat eine Regel. Hier ist es immer derselbe Schritt: 2, 5, 8, 11 wächst jedes Mal um 3. Wer den
+Schritt findet, kann die Folge fortsetzen, eine Lücke füllen und den Schritt nennen. Das geht auch abwärts.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Im Hunderterfeld. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Im Hunderterfeld“.
+
+### Die Bilder
+
+- **Hauptbild: die Treppe.** Vier Türme aus Bausteinen nebeneinander, jeder um dieselbe Stufe höher oder niedriger
+  als der davor. Unter jedem Turm steht seine Zahl. Wo ein Turm fehlt, ist ein gestrichelter Bauplatz.
+- **Zweites Bild: der Zahlenstrahl mit Sprüngen.** Vier Punkte in gleichem Abstand, dazwischen Bögen. Die Lücke ist
+  ein offener Kreis. Damit gehen auch große Zahlen.
+- **Der Pfeil →** heißt: Von hier geht es weiter zur nächsten Zahl.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine Treppe aus vier Türmen, oben die vier Zahlen mit Pfeilen, über jeder Stufe der Schritt | mit vier Knöpfen: den ersten Turm niedriger oder höher (1 bis 4), die Stufe kleiner oder größer (1 bis 3). Nach fünf verschiedenen Treppen geht es weiter | 3 → 5 → 7 → 9 |
+| Entdecken 1 und 2 | drei Türme und ein Bauplatz, Stufe 2, dann 3 | die nächste Zahl wählen | 1 → 3 → 5 → ☐ mit 6, 7, 9 |
+| Entdecken 3 | der dritte Turm fehlt | die Lücke wählen | 7 → 9 → ☐ → 13 |
+| Entdecken 4 | eine Treppe abwärts | die nächste Zahl wählen | 7 → 5 → 3 → ☐ |
+| Entdecken 5 | eine Treppe mit Stufe 4 | die nächste Zahl wählen | 1 → 5 → 9 → ☐ |
+| Verbinden 1 und 2 | Sprünge am Zahlenstrahl, Schritt 5, dann 10 mit Lücke | die Zahl wählen | 8 → 13 → 18 → ☐, 7 → 17 → ☐ → 37 |
+| Verbinden 3 und 4 | die ganze Treppe, dann der ganze Zahlenstrahl | den Schritt wählen | 5 + ☐ = 7, 24 + ☐ = 30 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 29 → 33 → 37 → ☐, 61 → 51 → ☐ → 31 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 57 → 54 → 51 → ☐, 25 → 28 → ☐ → 34, 45 − ☐ = 43 |
+
+### Schwierigkeitsstufen
+
+- **Schritt:** an der Treppe 2, 3 und 4 aufwärts, 1 und 2 abwärts. Am Zahlenstrahl 5 und 10, dann 4 und 6. Im
+  Anwenden 2, 3, 4, 5 und 10, aufwärts und abwärts.
+- **Zahlen:** an der Treppe bis 13, am Zahlenstrahl und im Anwenden von 0 bis 99.
+- **Frage:** erst die nächste Zahl, dann eine Lücke in der Mitte, dann der Schritt selbst.
+- **Stützen:** die Treppe, der Zahlenstrahl, dann die Folge allein.
+- **Anwenden:** zehn verschiedene Folgen: vier Mal weiter, drei Mal die Lücke, drei Mal der Schritt. Drei davon gehen
+  abwärts.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur um eins weiterzuzählen** (2, 4, 6, 7), **einen Schritt zu weit zu gehen**, **in die
+falsche Richtung zu gehen** und beim Schritt **eine Zahl der Folge zu nennen**. Diese Zahlen stehen unter den
+falschen Angeboten.
+
+- **Jede Antwort:** Zwischen je zwei Zahlen erscheint der Schritt: +3, +3, +3 oder −2, −2, −2.
+- **An der Treppe:** Der fehlende Turm wird in Grün gebaut, in seiner richtigen Höhe, mit seiner Zahl darunter.
+- **Am Zahlenstrahl:** Unter der Lücke erscheint die richtige Zahl in Grün.
+- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 10 ≠ 12.
+- **Ohne Bild:** Das Auge öffnet den Zahlenstrahl. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Folgen mit wachsendem Schritt (1, 2, 4, 7), Verdoppeln als Regel (1, 2, 4, 8), Muster aus Farben und Formen, zwei
+Lücken, die Regel für eine beliebige Stelle der Folge.

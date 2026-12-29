@@ -346,6 +346,16 @@ Repository für sich lesbar ist.
     gleich viele kleinere geschnitten. Eine gestrichelte Linie zeigt, dass beide gleich weit reichen. Zweites Bild
     ist der Zahlenstrahl mit langen und kurzen Strichen. Kürzen ist dieselbe Rechnung rückwärts. Es bleibt bei
     höchstens zwölf Teilen, damit man sie zählen kann. → [aufgaben.md](aufgaben.md)
+42. **Ort „Die Kraft der Fünf“** (29.12.2026): Der achtundzwanzigste Ort, ab 6 Jahren, nach „Ergänzen zur 10“. Die
+    Zahlen von 6 bis 10 als fünf und etwas, damit das Kind nicht einzeln zählt. Hauptbild ist eine Perlenkette mit
+    fünf blauen und fünf gelben Perlen, zweites Bild sind zwei Würfel. Blau ist in beiden Bildern die Fünf, Gelb
+    der Rest. Auf ein kurzes Aufblitzen der Menge verzichtet der Ort, weil das Spiel keinen Zeitdruck kennt.
+    → [aufgaben.md](aufgaben.md)
+43. **Ort „Muster“** (29.12.2026): Der neunundzwanzigste Ort, ab 7 Jahren, nach „Im Hunderterfeld“. Zahlenfolgen
+    mit festem Schritt, aufwärts und abwärts: fortsetzen, eine Lücke füllen, den Schritt nennen. Hauptbild ist eine
+    Treppe aus vier Türmen, zweites Bild sind gleich weite Sprünge am Zahlenstrahl. In der Rechnung stehen die
+    Zahlen mit Pfeilen (2 → 5 → 8 → ☐), weil nebeneinander stehende Ziffern sonst wie eine einzige Zahl aussehen.
+    Folgen mit wachsendem Schritt und Muster aus Formen kommen nicht vor. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
