@@ -367,6 +367,11 @@ Repository für sich lesbar ist.
     Tabelle mit zwei Zeilen. Geschrieben wird 2 : 3 = 6 : ☐. Das Zeichen : ist frei, weil das Spiel Teilen mit ÷
     schreibt. Jede Mischung ist gekürzt und nie 1 : 1. Der typische Fehler, dazuzählen statt malnehmen, ist immer
     unter den Angeboten.
+46. **Ort „Tauschaufgaben“** (29.12.2026): Der zweiunddreißigste Ort, ab 8 Jahren, nach „Das ganze Einmaleins“.
+    Hauptbild ist ein Punktefeld und daneben dasselbe Feld gedreht (3 × 4 = 4 × 3), zweites Bild sind zwei Streifen
+    und darunter dieselben vertauscht (2 + 9 = 9 + 2). Gefragt wird die getauschte Zahl oder das Ergebnis. Beim
+    Ergebnis mit Plus steht die kleine Zahl vorn, damit Tauschen hilft. Gleiche Zahlen kommen nicht vor. Dass Minus
+    und Teilen sich nicht tauschen lassen, ist noch nicht enthalten.
 
 ## Noch offen
 

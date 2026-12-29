@@ -1985,3 +1985,66 @@ für jüngere öffnet er sich nach drei Phasen bei „Brüche erweitern“.
 - Teile vom Ganzen (2 von 5 sind blau) und der Übergang zu Brüchen und Prozent.
 - Maßstab und Rezepte als Anwendungen.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Menge ins Bild gelegt.
+
+## Tauschaufgaben (`tausch`)
+
+### Was das Kind lernen soll
+
+Beim Malnehmen und beim Plusrechnen darf man die Zahlen tauschen. 3 × 4 und 4 × 3 sind dasselbe Feld, nur gedreht.
+2 + 9 und 9 + 2 sind dieselben zwei Streifen, nur andersherum gelegt. Wer tauscht, rechnet leichter: 4 + 57 ist
+57 + 4, und wer 3 × 8 kennt, kennt auch 8 × 3.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Das ganze Einmaleins. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: das Feld und sein Zwilling.** Links ein Feld aus blauen Punkten, rechts dasselbe Feld gedreht aus
+  gelben Punkten. Links neben jedem Feld steht die Zahl der Reihen, darüber die Zahl der Punkte je Reihe. Am
+  Zwilling fehlt die gefragte Zahl.
+- **Zweites Bild: die Streifen.** Oben ein blauer und ein gelber Streifen hintereinander, darunter dieselben zwei
+  vertauscht: erst gelb, dann blau. Über und unter den Streifen stehen ihre Längen. Bei großen Zahlen sind die
+  Streifen Balken ohne einzelne Kästchen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein blaues Feld, daneben gedreht in Gelb, unter beiden dieselbe Zahl, oben die Rechnung | mit vier Knöpfen: weniger oder mehr Reihen (1 bis 5), weniger oder mehr Punkte je Reihe (1 bis 6). Nach fünf verschiedenen Feldern, die keine Quadrate sind, geht es weiter | 4 × 6 = 6 × 4 |
+| Entdecken 1 und 3 | Feld und Zwilling, am Zwilling fehlt die Zahl oben | die Zahl wählen | 2 × 4 = 4 × ☐ mit 4, 2, 8 |
+| Entdecken 2 und 4 | am Zwilling fehlt die Zahl links | die Zahl wählen | 3 × 6 = ☐ × 3 |
+| Entdecken 5 | beide Felder mit allen Zahlen | das Ergebnis wählen | 5 × 2 = 2 × 5 = ☐ |
+| Verbinden 1 und 2 | die Streifen, eine Länge fehlt | die Zahl wählen | 1 + 5 = 5 + ☐, 5 + 6 = ☐ + 5 |
+| Verbinden 3 | die Streifen, klein und groß | das Ergebnis wählen | 1 + 9 = 9 + 1 = ☐ |
+| Verbinden 4 | Feld und Zwilling | das Ergebnis wählen | 4 × 6 = 6 × 4 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5 + 22 = 22 + ☐, 9 × 6 = 6 × ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 × 6 = ☐ × 4, 16 + 31 = 31 + ☐, 3 + 52 = 52 + 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Malnehmen:** im Entdecken Felder bis 6 × 6, ohne Bild bis 9 × 9.
+- **Plus:** erst kleine Zahlen (zusammen höchstens 17), ohne Bild bis 100.
+- **Frage:** erst die hintere Zahl, dann die vordere, dann das Ergebnis.
+- **Ergebnis bei Plus:** Die kleine Zahl steht vorn (3 + 52), damit Tauschen wirklich hilft.
+- Gleiche Zahlen (4 × 4) kommen nicht vor, weil man den Tausch dort nicht sieht.
+- Im Anwenden fünf Rechnungen mit Mal und fünf mit Plus, davon drei mit Ergebnis, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die andere Zahl noch einmal** (3 × 5 = 5 × 5) oder **das Ergebnis statt der Zahl** (3 × 5 = 5 × 15). Beide sind
+  unter den Angeboten. Das Bild schreibt die fehlende Zahl in Grün an den Zwilling und setzt ein = zwischen die
+  Felder.
+- **Bei den Streifen** zeigt eine grüne gestrichelte Linie am Ende, dass beide Reihen gleich lang sind.
+- **Beim Ergebnis:** plus statt mal gerechnet oder eine Reihe zu viel. Unter beiden Feldern erscheint dieselbe Zahl.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 4 ≠ 5.
+
+### Noch nicht enthalten
+
+- Dass Minus und Teilen sich nicht tauschen lassen (7 − 3 ist nicht 3 − 7).
+- Drei Zahlen geschickt ordnen (7 + 8 + 3 = 7 + 3 + 8).
+- Das Feld dreht sich nicht sichtbar, der Zwilling liegt schon gedreht daneben.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsches Feld gelegt.
