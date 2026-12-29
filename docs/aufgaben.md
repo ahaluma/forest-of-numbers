@@ -2351,3 +2351,63 @@ Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jünge
 - Große Zahlen vergleichen, runden und schriftlich rechnen.
 - Länder mit anderer Gruppierung, etwa Lakh und Crore in Nepal und Indien, haben noch keine eigene Fassung.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht ins Bild gesetzt.
+
+## Koordinaten (`koordinaten`)
+
+### Was das Kind lernen soll
+
+Zwei Zahlen sagen genau, wo ein Punkt liegt. Die erste Zahl zählt nach rechts, die zweite nach oben. Wandert der
+Punkt nach rechts oder links, ändert sich nur die erste Zahl. Wandert er hoch oder runter, nur die zweite.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Unter null (dort lernt das Kind den senkrechten Zahlenstrahl kennen). Für Kinder ab 11 Jahren ist der Ort von Anfang
+an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
+
+### Die Bilder
+
+- **Hauptbild: das Gitter mit einem Punkt.** Unten die Zahlen 0 bis 10 in Blau, links die Zahlen 1 bis 8 in Gelb.
+  Ein blauer Punkt liegt auf einer Kreuzung. Bei den ersten Rätseln führen gestrichelte Linien vom Punkt zu beiden
+  Achsen.
+- **Zweites Bild: das Gitter mit einem Pfeil.** Der blaue Punkt wandert entlang eines Pfeils und kommt an einem
+  gelben Ring an.
+- **Farben:** Die erste Zahl und der Weg nach rechts sind überall blau, die zweite Zahl und der Weg nach oben gelb.
+- **Schreibweise:** (3|2). Ein Komma zwischen den Zahlen könnte man in vielen Ländern als Dezimalzahl lesen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Gitter mit fünf gelben Ringen und dem Wesen, oben seine beiden Zahlen in Blau und Gelb | das Wesen mit vier Pfeilen zu allen fünf Ringen führen. Sein Weg vom Nullpunkt ist blau und gelb eingezeichnet | (9\|2) |
+| Entdecken 1 und 2 | ein Punkt mit gestrichelten Linien zu den Achsen | erst die erste Zahl wählen, dann bei einem neuen Punkt die zweite | (☐\|1) mit 1, 3, 4 |
+| Entdecken 3 bis 5 | ein Punkt ohne Hilfslinien, auch weit außen | die gefragte Zahl wählen | (1\|☐) |
+| Verbinden 1 bis 4 | der Pfeil: nach rechts, nach oben, nach links, nach unten | die Zahl wählen, die sich ändert | (3\|1) + (5\|0) = (☐\|1), (7\|6) − (5\|0) = (☐\|6) |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (2\|6) + (2\|0) = (☐\|6) |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (3\|4) + (0\|4) = (3\|☐) |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst mit Hilfslinien, dann ohne.
+- **Lage:** erst nah am Nullpunkt, dann weit außen, wo der Weg zur Achse lang ist.
+- **Richtung:** erst nach rechts und oben (plus), dann nach links und unten (minus).
+- Die beiden Zahlen eines Punktes sind immer verschieden. So zeigt die Antwort, ob das Kind sie vertauscht.
+- Kein Punkt liegt auf einer Achse, und jeder Weg ist mindestens zwei Schritte lang.
+- Im Anwenden drei Wege nach rechts, drei nach oben, zwei nach links und zwei nach unten, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die beiden Zahlen vertauscht** (erst hoch, dann rechts gelesen). Die andere Zahl des Punktes ist beim Lesen immer
+  unter den Angeboten. Das Bild zeichnet den Weg vom Nullpunkt: blau nach rechts, dann gelb nach oben. Die richtige
+  Zahl an der Achse bekommt einen grünen Ring, die falsche einen roten gestrichelten.
+- **Beim Wandern die falsche Zahl geändert** oder nur die Schritte genannt. Das Bild zeichnet den Weg zum neuen Punkt
+  und umringt seine Zahl an der Achse.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 6 ≠ 3.
+
+### Noch nicht enthalten
+
+- Punkte auf den Achsen und Zahlen unter null (die anderen drei Viertel des Gitters).
+- Schräge Wege, bei denen sich beide Zahlen ändern.
+- Einen Punkt selbst ins Gitter setzen: Das Kind tippt bisher nur Zahlen.
+- Die Schreibweise mit Komma, (3, 2), die in vielen Ländern üblich ist.

@@ -552,3 +552,16 @@ svg .versteckt { visibility: hidden; }
 .zeile.eng { gap: 5px; font-size: 1.5rem; white-space: nowrap; }
 .zeile.lang.eng { gap: 3px; font-size: 1.02rem; }
 .zeile.lang.eng .feld { min-width: 46px; height: 40px; }
+/* Ort „Koordinaten“ (Entscheidung 52): die erste Zahl ist blau (nach rechts), die zweite gelb (nach oben) */
+.koordlinie { stroke: #ddd6c4; stroke-width: 1; }
+.marke.klein.achse-x { fill: #1d4fa3; font-weight: 700; }
+.marke.klein.achse-y { fill: #a8760a; font-weight: 700; }
+.kx { stroke: var(--blau); stroke-width: 5; stroke-linecap: round; }
+.ky { stroke: var(--gelb); stroke-width: 5; stroke-linecap: round; }
+.gleichlinie.duenn { stroke-width: 1.5; }
+.zielring { fill: #fff; stroke: var(--gelb); stroke-width: 3; }
+.zielring.geschafft { fill: var(--gruen); stroke: var(--gruen); }
+.gutring { fill: none; stroke: var(--gruen); stroke-width: 2.5; }
+.falschring { fill: none; stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.pfeilspitze { fill: var(--blau); }
+.zaehler .blauzahl { color: #1d4fa3; }

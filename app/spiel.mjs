@@ -35,6 +35,7 @@ import { ort as erweitern } from './orte/erweitern.mjs';
 import { ort as fuenf } from './orte/fuenf.mjs';
 import { ort as muster } from './orte/muster.mjs';
 import { ort as winkel } from './orte/winkel.mjs';
+import { ort as koordinaten } from './orte/koordinaten.mjs';
 import { ort as verhaeltnis } from './orte/verhaeltnis.mjs';
 import { ort as tausch } from './orte/tausch.mjs';
 import { ort as schriftlich } from './orte/schriftlich.mjs';
@@ -51,7 +52,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, waage };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------

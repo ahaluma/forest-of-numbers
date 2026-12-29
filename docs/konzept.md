@@ -169,6 +169,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 | Verhältnis | Eine Mischung aus gleichen Gruppen: 2 : 3 = 6 : 9 | Kästen mit blauen und gelben Punkten | Tabelle mit zwei Zeilen | ab 11 Jahren |
 | Winkel | Ein Winkel ist eine Drehung. Zwei Winkel ergänzen sich zu 90°, 180° oder 360° | Scheibe mit Zeiger | Ecke, Gerade und Kreis, in zwei Winkel geteilt | ab 11 Jahren |
+| Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
 Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
@@ -182,7 +183,6 @@ mit einem Hauptbild.
 | Alter | Orte |
 | --- | --- |
 | ab 9 | Schriftlich minus, mal und geteilt |
-| ab 11 | Koordinaten |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.

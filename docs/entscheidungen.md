@@ -399,6 +399,13 @@ Repository für sich lesbar ist.
     kleinen Zahl: 47 000 = ☐ × 1 000. Zwischen den Dreiergruppen steht ein schmaler Abstand, weil Punkt und Komma je
     nach Land Verschiedenes bedeuten. Für sehr lange Rechnungen gibt es eine noch kleinere Schrift (`eng` am Ort).
     Die Gruppierung in Lakh und Crore, wie in Nepal und Indien üblich, ist offen.
+52. **Ort „Koordinaten“** (29.12.2026): Der achtunddreißigste Ort, ab 11 Jahren, nach „Unter null“. Hauptbild ist ein
+    Gitter mit einem Punkt, zweites Bild dasselbe Gitter mit einem Pfeil, an dem der Punkt wandert. Die erste Zahl
+    ist überall blau, die zweite gelb. Einen Punkt lesen kann man nicht ohne Bild fragen. Darum rechnet das Anwenden
+    mit Wegen: (2|3) + (4|0) = (☐|3). So bleibt die Regel, dass Anwenden ohne Bild auskommt. Geschrieben wird (3|2),
+    weil ein Komma zwischen den Zahlen in vielen Ländern wie eine Dezimalzahl aussieht. Das freie Spiel hat fünf
+    feste Ziele im Gitter. Damit sind alle Orte gebaut, die am 29.12.2026 geplant waren, außer schriftlich minus, mal
+    und geteilt.
 
 ## Noch offen
 
