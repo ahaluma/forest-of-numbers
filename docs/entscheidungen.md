@@ -421,6 +421,15 @@ Repository für sich lesbar ist.
     gesucht. Geschrieben wird Stück für Stück abgezogen. Diese Schreibweise ist in jedem Land lesbar, während die
     kurze Form der schriftlichen Division überall anders aussieht. Jede Rechnung geht ohne Rest auf. Damit sind alle
     Orte aus der Liste „Geplante Orte“ gebaut.
+56. **Drei Fassungen: Deutsch, Englisch, Nepali** (29.12.2026): Statt Einstellungen für jedes Land gibt es genau drei
+    Fassungen. Das Spiel bleibt ohne Wörter, aber Zahlen und Zeichen schreibt man nicht überall gleich. Deutsch:
+    2 · 3, 6 : 2, 0,5. Englisch: 2 × 3, 6 ÷ 2, 0.5. Nepali: Devanagari-Ziffern, २ × ३, ६ ÷ २, ०.५. Beim ersten Start
+    wählt die Sprache des Geräts die Fassung, alles Unbekannte bekommt Englisch. Ein Zahnrad auf der Seite mit den
+    Kindern führt zu drei Karten, die ihre Schreibweise zeigen. Die Wahl gilt für das Gerät, nicht für ein Kind.
+    Technisch schreibt jeder Ort weiter in der Grundform, und ein Beobachter übersetzt jeden Text, der erscheint
+    (`app/land.mjs`). So ändert sich an den 41 Orten nichts. Das Komma richtet sich nicht mehr nach dem Gerät, sondern
+    nach der Fassung. Die Münzen bleiben 1, 2, 5, 10, 20, 50: Das passt zu Euro und Rupie. Offen: die Gruppierung
+    großer Zahlen in Lakh und Crore für Nepali und die Schreibweise von Koordinaten mit Komma für Englisch.
 
 ## Noch offen
 

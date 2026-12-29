@@ -573,3 +573,8 @@ svg .versteckt { visibility: hidden; }
 .teil.gruenteil { fill: #dcefe4; stroke: #a9cfba; }
 .reihenlinie { stroke: rgba(31, 42, 36, .14); stroke-width: 1; }
 .fragefeld { fill: #fff; stroke: var(--blau); stroke-width: 2.5; stroke-dasharray: 5 4; }
+/* Die drei Fassungen (Entscheidung 56): jede Karte zeigt ihre Schreibweise */
+.fassungen { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.fassung { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; padding: 14px 16px; border-radius: 18px; border: 3px solid var(--rand); background: #fff;
+  font-size: 1.35rem; font-weight: 700; color: var(--text); text-align: center; }
+.fassung.gewaehlt { border-color: var(--gruen); background: #e6f2ea; }

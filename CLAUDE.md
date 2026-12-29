@@ -9,6 +9,8 @@
   was sich ändert. Im freien Spiel stehen die Zähler deshalb über dem Bild. `test/app.test.mjs` prüft das.
 - Die Regeln für jeden Ort stehen in `docs/regeln.md`: vor jedem neuen oder geänderten Ort durchgehen. Ändert sich
   eine Regel, die Datei im selben Commit ändern. `test/regeln.test.mjs` prüft viele davon für alle Orte.
+- Drei Fassungen (Entscheidung 56): Deutsch, Englisch, Nepali. Jeder Ort schreibt in der Grundform (Ziffern 0–9, ×, ÷,
+  Komma), `app/land.mjs` übersetzt die Anzeige. Kein Ort fragt das Gerät nach der Sprache. `test/land.test.mjs` prüft das.
 - Fortschritt ist immer sichtbar: Punkte im freien Spiel, in den Rätseln, am Ort und auf der Karte.
 - Üben ist kurz, gemischt und verteilt (Entscheidung 28): Anwenden endet nach vier richtigen hintereinander, fertige
   Orte kommen nach einigen gespielten Runden (nicht nach Tagen, Entscheidung 38) in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und

@@ -7,7 +7,7 @@ import { FRAGEN } from '../src/ort.mjs';
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
 test('Komma oder Punkt, je nach Gerät, und nie ein Buchstabe', () => {
-  assert.match(KOMMA, /^[.,٫]$/);
+  assert.equal(KOMMA, ',', 'die Grundform, die Anzeige übersetzt');
   assert.equal(schreibe(1, 3), `1${KOMMA}3`);
 });
 
