@@ -1674,3 +1674,67 @@ falschen Angeboten.
 
 Einheiten (cm³, Liter), Körper, die keine Quader sind, die fehlende Länge oder Breite, Quader mit mehr als 60
 Würfeln, die Oberfläche, Netze von Körpern.
+
+## Brüche erweitern (`erweitern`)
+
+### Was das Kind lernen soll
+
+Schneidet man jeden Teil eines Bruchs in gleich viele kleinere Teile, bleibt der Bruch gleich groß. Es werden nur
+mehr Teile, oben und unten gleich oft so viele: 1/2 = 2/4 = 3/6. Rückwärts heißt das Kürzen: 6/8 = 3/4.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Brüche vergleichen. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Brüche vergleichen“.
+
+### Die Bilder
+
+- **Hauptbild: zwei Streifen untereinander.** Oben der Bruch in Blau mit wenigen großen Teilen. Darunter derselbe
+  Streifen in Gelb, jeder Teil feiner geschnitten. Beide sind gleich weit gefärbt.
+- **Zweites Bild: der Zahlenstrahl von 0 bis 1.** Lange Striche für die großen Teile, kurze für die feinen. Ein
+  blauer Punkt und das Wesen stehen beim Bruch.
+- **Die gestrichelte Linie:** Sie geht am Ende des gefärbten Teils durch beide Streifen und zeigt: gleich weit.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | zwei Streifen, oben die beiden Brüche mit einem Gleichheitszeichen | mit vier Knöpfen: gröber schneiden, feiner schneiden (bis zwölf Teile), der vorige und der nächste Bruch (1/2, 1/3, 2/3, 3/4). Nach fünf verschiedenen Schnitten geht es weiter | 3/4 = 6/8 |
+| Entdecken 1 | ein Halbes, darunter in Sechstel geschnitten | den Zähler wählen | 1/2 = ☐/6 mit 3, 1, 5 |
+| Entdecken 2 | ein Drittel, Viertel oder Fünftel | den Zähler wählen | 1/4 = ☐/12 |
+| Entdecken 3 | ein Bruch mit mehreren Teilen | den Zähler wählen | 3/4 = ☐/12 |
+| Entdecken 4 | zwei Streifen | den Nenner wählen | 2/3 = 4/☐ |
+| Entdecken 5 | zwei Streifen, die Rechnung beginnt beim feinen | kürzen: den Zähler wählen | 6/10 = ☐/5 |
+| Verbinden 1 und 2 | der Zahlenstrahl | Zähler, dann Nenner wählen | 2/3 = ☐/6, 3/4 = 9/☐ |
+| Verbinden 3 und 4 | die Streifen, dann der Zahlenstrahl | kürzen | 4/10 = ☐/5, 4/12 = ☐/3 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1/4 = ☐/8, 2/10 = ☐/5 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1/3 = ☐/9, 1/2 = 6/☐, 6/8 = ☐/4 |
+
+### Schwierigkeitsstufen
+
+- **Brüche:** Halbe, Drittel, Viertel und Fünftel, immer gekürzt: 1/2, 1/3, 2/3, 1/4, 3/4, 1/5, 2/5, 3/5. Erst ein
+  einzelner Teil (1/2, 1/4), dann mehrere (3/4).
+- **Schnitt:** Jeder Teil wird in 2 bis 6 Teile geschnitten. Zusammen sind es höchstens zwölf, damit man sie noch
+  zählen kann.
+- **Frage:** erst der neue Zähler, dann der neue Nenner, dann rückwärts kürzen.
+- **Stützen:** zwei Streifen, der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: vier Mal der Zähler, drei Mal der Nenner, drei Mal kürzen.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Zahl unverändert zu übernehmen** (1/2 = 1/6), **dazuzuzählen statt malzunehmen** (1/2 =
+5/6, weil 2 + 4 = 6 und 1 + 4 = 5) und **nur die Zahl zu nennen, mit der geschnitten wurde**. Diese Zahlen stehen
+unter den falschen Angeboten, die unveränderte Zahl immer.
+
+- **An den Streifen:** Beide Streifen zählen ihre gefärbten Teile ab, oben 1, unten 1, 2, 3. Die gestrichelte Linie
+  zeigt, dass beide gleich weit reichen. Bei der Frage nach dem Nenner zählt der untere Streifen alle seine Teile.
+- **Am Zahlenstrahl:** Über dem Strahl stehen die großen Schritte, darunter die feinen.
+- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 1 ≠ 3.
+- **Ohne Bild:** Das Auge öffnet die Streifen. Nach einer falschen Antwort zeigen sie dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Brüche mit mehr als zwölf Teilen, selbst entscheiden, womit gekürzt wird, vollständig kürzen in mehreren Schritten,
+Brüche mit verschiedenen Nennern addieren, unechte Brüche und gemischte Zahlen.

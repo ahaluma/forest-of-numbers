@@ -31,6 +31,7 @@ import { ort as flaeche } from './orte/flaeche.mjs';
 import { ort as umfang } from './orte/umfang.mjs';
 import { ort as runden } from './orte/runden.mjs';
 import { ort as volumen } from './orte/volumen.mjs';
+import { ort as erweitern } from './orte/erweitern.mjs';
 import { ort as dezimal } from './orte/dezimal.mjs';
 import { ort as negativ } from './orte/negativ.mjs';
 import { ort as waage } from './orte/waage.mjs';
@@ -40,7 +41,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, uebertrag, mal, teilen, einmaleins, uhr, hunderter, tausender, bruch, flaeche, umfang, runden, bruchvgl, dezimal, hundertstel, negativ, prozent, volumen, waage };
+const OBERFLAECHE = { zehn, plus, doppelt, vergleich, stellen, zwanzig, hundert, bis100, uebertrag, mal, teilen, einmaleins, uhr, hunderter, tausender, bruch, flaeche, umfang, runden, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------

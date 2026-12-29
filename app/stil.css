@@ -465,3 +465,7 @@ svg .versteckt { visibility: hidden; }
 .wuerfel { stroke: #1d4fa3; stroke-width: 1; stroke-linejoin: round; }
 .wuerfel.vorn.schicht0 { fill: #3b78e0; } .wuerfel.oben.schicht0 { fill: #7fa9f0; } .wuerfel.seite.schicht0 { fill: #2a5fc0; }
 .wuerfel.vorn.schicht1 { fill: #6fa0ee; } .wuerfel.oben.schicht1 { fill: #a9c6f6; } .wuerfel.seite.schicht1 { fill: #5587d8; }
+
+/* Brüche erweitern: feine Striche am Zahlenstrahl (Entscheidung 41) */
+.strahl.fein { stroke-width: 1.5; }
+.teilnummer.blau { fill: var(--blau); }
