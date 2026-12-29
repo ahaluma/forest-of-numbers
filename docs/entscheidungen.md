@@ -406,6 +406,11 @@ Repository für sich lesbar ist.
     weil ein Komma zwischen den Zahlen in vielen Ländern wie eine Dezimalzahl aussieht. Das freie Spiel hat fünf
     feste Ziele im Gitter. Damit sind alle Orte gebaut, die am 29.12.2026 geplant waren, außer schriftlich minus, mal
     und geteilt.
+53. **Ort „Schriftlich minus“** (29.12.2026): Der neununddreißigste Ort, ab 9 Jahren, nach „Schriftlich plus“ und mit
+    denselben zwei Bildern. Gerechnet wird mit Entbündeln: Reicht es in einer Stelle nicht, wird links ein Plättchen
+    zu einem leeren Ring, und rechts kommen zehn grüne dazu. Dieses Verfahren lässt sich mit Plättchen zeigen und ist
+    weltweit am häufigsten. Das Ergänzungsverfahren ist offen. Über eine Null hinweg (304 − 128) wird noch nicht
+    geholt, weil das zwei Schritte auf einmal sind.
 
 ## Noch offen
 

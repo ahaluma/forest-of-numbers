@@ -2105,10 +2105,71 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Noch nicht enthalten
 
-- Schriftlich minus, mal und geteilt.
+- Schriftlich mal und geteilt.
 - Summen über 999 und mehr als zwei Zahlen.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
+
+## Schriftlich minus (`schriftminus`)
+
+### Was das Kind lernen soll
+
+Große Zahlen zieht man Stelle für Stelle ab, von rechts nach links. Reicht es in einer Stelle nicht, holt man sich
+eins aus der Stelle links daneben und macht daraus zehn. Das heißt entbündeln. Bei 352 − 178 gehen 8 Einer nicht von
+2 Einern weg: Ein Zehner wird zu zehn Einern, dann sind es 12 − 8 = 4.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich plus. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen
+bei „Schriftlich plus“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel.** Drei Spalten für Hunderter, Zehner und Einer, wie bei „Schriftlich plus“. In jeder
+  Spalte liegen die blauen Plättchen der ersten Zahl. Darunter steht in Gelb, wie viele weggehen, zum Beispiel − 8.
+- **Zweites Bild: die Rechnung untereinander.** Die zwei Zahlen stehen Ziffer unter Ziffer, davor das Minus, darunter
+  ein Strich.
+- **Entbündeln im Bild:** In der Spalte links wird ein Plättchen zu einem leeren gestrichelten Ring. In der Spalte
+  rechts erscheinen dafür zehn grüne Plättchen. Was weggeht, verblasst. In der geschriebenen Rechnung wird die
+  Ziffer durchgestrichen, und der neue Wert steht klein und grün darüber.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Tafel mit 352 in Blau, oben die Rechnung. Das Bild rechnet immer mit und entbündelt | mit −10, −1, +1 und +10 die gelbe Zahl ändern, die weggeht. Nach fünf verschiedenen Rechnungen mit Entbündeln geht es weiter | 352 − 59 = 293 |
+| Entdecken 1 | zwei zweistellige Zahlen, die Einer reichen nicht | das Ergebnis wählen | 51 − 39 = ☐ mit 2, 12, 28 |
+| Entdecken 2 | zwei dreistellige Zahlen ohne Entbündeln | das Ergebnis wählen | 559 − 449 = ☐ |
+| Entdecken 3 und 4 | Entbündeln bei den Einern, dann bei den Zehnern | das Ergebnis wählen | 264 − 149 = ☐, 509 − 374 = ☐ |
+| Entdecken 5 | zweimal entbündeln | das Ergebnis wählen | 340 − 264 = ☐ |
+| Verbinden 1 bis 3 | die Rechnung untereinander: Entbündeln bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 296 − 129 = ☐ |
+| Verbinden 4 | noch einmal die Tafel, zweimal entbündeln | das Ergebnis wählen | 512 − 397 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 243 − 208 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 649 − 273 = ☐, 711 − 368 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst zweistellig, dann dreistellig bis 999.
+- **Entbündeln:** erst keines, dann bei den Einern, dann bei den Zehnern, dann bei beiden.
+- Die zweite Zahl endet nie auf 0, und es bleiben immer mindestens 11 übrig.
+- Über eine Null hinweg wird noch nicht geholt (304 − 128 kommt nicht vor).
+- Im Anwenden wird in jeder Rechnung entbündelt: dreimal bei den Einern, dreimal bei den Zehnern, viermal bei beiden.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die kleinere Ziffer von der größeren abgezogen**, egal welche oben steht (352 − 178 = 226). Dieser Fehler ist bei
+  jeder Rechnung mit Entbündeln unter den Angeboten. Das Bild rechnet von rechts nach links vor: Es holt zehn grüne
+  Plättchen, lässt die weggehenden verblassen und schreibt die kleine Rechnung (12 − 8 = 4) und die Ziffer darunter.
+- **Vergessen, dass links eins fehlt.** Der leere Ring in der linken Spalte zeigt es.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 226 ≠ 174.
+
+### Noch nicht enthalten
+
+- Über eine Null hinweg holen (304 − 128) und Zahlen über 999.
+- Das Ergänzungsverfahren, das in manchen Ländern und Schulen statt des Entbündelns gelehrt wird.
+- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 
 ## Spielmünzen (`muenzen`)
 
