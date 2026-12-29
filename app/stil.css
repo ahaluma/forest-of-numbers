@@ -499,3 +499,11 @@ svg .versteckt { visibility: hidden; }
 .eckzeichen { fill: none; stroke: #1f2a24; stroke-width: 2; }
 .marke.hellzahl { fill: #123a86; }
 .marke.gutzahl { fill: var(--gruen); font-weight: 700; }
+
+/* Verhältnis: Kästen mit Punkten und die Tabelle (Entscheidung 45) */
+.mischkasten { fill: #fff; stroke: var(--rand); stroke-width: 2; }
+.mischkasten.gut { fill: none; stroke: var(--gruen); stroke-width: 4; }
+.tabfeld { stroke: var(--rand); stroke-width: 2; }
+.tabfeld.blau { fill: #dbe7fb; }
+.tabfeld.gelb { fill: #fdf0c8; }
+.tabfeld.frei { fill: #fff; stroke: var(--blau); stroke-width: 3; stroke-dasharray: 6 4; }

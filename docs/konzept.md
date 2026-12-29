@@ -161,6 +161,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Muster | Eine Zahlenfolge hat eine Regel: immer derselbe Schritt | Treppe aus vier Türmen | Sprünge am Zahlenstrahl | ab 7 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
+| Verhältnis | Eine Mischung aus gleichen Gruppen: 2 : 3 = 6 : 9 | Kästen mit blauen und gelben Punkten | Tabelle mit zwei Zeilen | ab 11 Jahren |
 | Winkel | Ein Winkel ist eine Drehung. Zwei Winkel ergänzen sich zu 90°, 180° oder 360° | Scheibe mit Zeiger | Ecke, Gerade und Kreis, in zwei Winkel geteilt | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
@@ -177,7 +178,7 @@ mit einem Hauptbild.
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Symmetrie |
 | ab 10 | Große Zahlen |
-| ab 11 | Verhältnis, Koordinaten |
+| ab 11 | Koordinaten |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.
