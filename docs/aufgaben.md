@@ -2109,3 +2109,62 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 - Summen über 999 und mehr als zwei Zahlen.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
+
+## Spielmünzen (`muenzen`)
+
+### Was das Kind lernen soll
+
+Ein Betrag setzt sich aus Münzen zusammen, und jede Münze zählt so viel, wie auf ihr steht. Drei Münzen können 7 sein
+oder 80. Wer weiß, was schon da ist, weiß auch, was bis zum Ziel fehlt: 65 + ☐ = 100.
+
+Die Münzen sind Spielmünzen ohne Währung, damit das Spiel in jedem Land passt: 1, 2, 5, 10, 20 und 50.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 100. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: die Münzen.** Kreise mit ihrer Zahl. 10, 20 und 50 sind golden und größer, 1, 2 und 5 kupfern und
+  kleiner. Beim Ergänzen steht rechts ein gestricheltes Schild mit dem Ziel.
+- **Zweites Bild: der Streifen.** Jede Münze ist ein Stück, so lang wie ihr Wert. Das fehlende Stück bis zum Ziel ist
+  gestrichelt. Unter dem Streifen stehen 0, der Betrag und das Ziel.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein leerer Beutel, oben die Rechnung | mit drei Knöpfen eine 1, 5 oder 10 hineinlegen, mit dem Minus die letzte Münze herausnehmen. Höchstens acht Münzen. Nach fünf verschiedenen Beträgen aus gemischten Münzen geht es weiter | 10 + 5 + 1 = 16 |
+| Entdecken 1 bis 3 | zwei Münzen, dann drei kleine, dann drei große | den Betrag wählen | 10 + 2 + 2 = ☐ mit 3, 14, 24 |
+| Entdecken 4 | ein paar Münzen und das Schild mit 10 | wählen, was fehlt | 4 + ☐ = 10 |
+| Entdecken 5 | vier gemischte Münzen | den Betrag wählen | 50 + 10 + 1 + 1 = ☐ |
+| Verbinden 1 und 2 | der Streifen bis 20, dann bis 50 | wählen, was fehlt | 8 + ☐ = 20, 15 + ☐ = 50 |
+| Verbinden 3 | vier Münzen als Streifen | den Betrag wählen | 10 + 10 + 10 + 1 = ☐ |
+| Verbinden 4 | Münzen und das Schild mit 100 | wählen, was fehlt | 65 + ☐ = 100 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 50 + 2 + 1 = ☐, 80 + ☐ = 100 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 20 + 20 + 20 + 10 = ☐, 23 + ☐ = 50, 55 + ☐ = 100 |
+
+### Schwierigkeitsstufen
+
+- **Zusammenzählen:** erst zwei Münzen, dann drei, dann vier. Erst nur kleine oder nur große, dann gemischt. Der
+  Betrag ist höchstens 100, und es sind immer mindestens zwei verschiedene Münzen.
+- **Ergänzen:** erst bis 10, dann bis 20, 50 und 100. Bis 100 nur Fünfer und Zehner, bis 50 im Anwenden jede Zahl.
+- Im Anwenden fünf Rechnungen zum Zusammenzählen und fünf zum Ergänzen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Münzen gezählt statt ihren Wert** (10 + 2 + 2 = 3). Dieser Fehler ist beim Zusammenzählen immer unter den
+  Angeboten. Das Bild zählt der Reihe nach mit: Über jeder Münze steht, wie viel es bis dahin ist (10, 12, 14).
+- **Beim Ergänzen einen Zehner zu viel** (65 + 45 = 100) oder den Betrag wiederholt. Beide sind unter den Angeboten.
+  Das Bild legt die fehlenden Münzen grün umrandet unter das Schild, im Streifen steht + 35 über dem fehlenden Stück.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 3 ≠ 14.
+
+### Noch nicht enthalten
+
+- Echtes Geld mit Währung, Scheine und Kommabeträge.
+- Einen Betrag mit möglichst wenigen Münzen legen und Wechselgeld.
+- Im freien Spiel gibt es nur 1, 5 und 10, weil mehr Knöpfe nicht nebeneinander passen.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Münzen gelegt.

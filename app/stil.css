@@ -514,3 +514,15 @@ svg .versteckt { visibility: hidden; }
 
 /* Schriftlich plus: die grüne Eins des Übertrags (Entscheidung 47) */
 .punkt.gutpunkt { fill: var(--gruen); stroke: #1f4a37; stroke-width: 1; }
+
+/* Spielmünzen: Münzen, Schild, Beutel und Streifen (Entscheidung 48) */
+.muenze, .muenzstueck { stroke-width: 2; }
+.muenze.gold, .muenzstueck.gold { fill: #f6cf5a; stroke: #b98510; }
+.muenze.kupfer, .muenzstueck.kupfer { fill: #e9a876; stroke: #a85f2c; }
+.muenze.gut { stroke: var(--gruen); stroke-width: 3.5; }
+.marke.muenzzahl { font-size: 13px; fill: #3d2a05; }
+.zielschild { fill: #fff; stroke: var(--blau); stroke-width: 3; stroke-dasharray: 7 4; }
+.beutel { fill: #fff; stroke: var(--rand); stroke-width: 2; }
+.regler .neben.muenzknopf { padding: 3px; }
+.zaehler.rechnung.winzig { font-size: 1.05rem; gap: 3px; }
+.zaehler.rechnung.winzig .gesamt { font-size: 1.5rem; }

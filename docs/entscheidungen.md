@@ -377,6 +377,11 @@ Repository für sich lesbar ist.
     rechts nach links vor und zeigt den Übertrag als grüne Eins. Die Summe bleibt bis 999, keine Zahl endet auf 0.
     Der vergessene Übertrag ist immer unter den Angeboten. Das Kind tippt das Ergebnis als ganze Zahl. Ziffer für
     Ziffer von rechts einzugeben wäre näher am Verfahren, braucht aber eine neue Eingabe und ist offen.
+48. **Ort „Spielmünzen“** (29.12.2026): Der vierunddreißigste Ort, ab 8 Jahren, nach „Plus und Minus bis 100“. Die
+    Münzen sind Spielmünzen ohne Währung (1, 2, 5, 10, 20, 50), damit das Spiel in jedem Land passt. Hauptbild sind
+    die Münzen selbst, zweites Bild ist ein Streifen, in dem jede Münze so lang ist wie ihr Wert. Gefragt wird der
+    Betrag (20 + 5 + 2 = ☐) oder was bis 10, 20, 50 oder 100 fehlt (65 + ☐ = 100). Der Fehler, Münzen zu zählen statt
+    ihren Wert, ist immer unter den Angeboten.
 
 ## Noch offen
 

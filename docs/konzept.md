@@ -144,6 +144,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
+| Spielmünzen | Jede Münze zählt so viel, wie auf ihr steht. Was fehlt bis zum Ziel? | Münzen mit Zahl | Streifen, jede Münze so lang wie ihr Wert | ab 8 Jahren |
 | Tauschaufgaben | Bei Mal und Plus darf man tauschen: 3 × 4 = 4 × 3 | Punktefeld und sein gedrehter Zwilling | zwei Streifen, vertauscht | ab 8 Jahren |
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 | Schriftlich plus | Stelle für Stelle zusammenzählen, bei zehn wandert eine Eins weiter | Stellentafel mit Plättchen | die Rechnung untereinander | ab 9 Jahren |
@@ -177,7 +178,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 8 | Spielmünzen, Längen |
+| ab 8 | Längen |
 | ab 9 | Schriftlich minus, mal und geteilt, Symmetrie |
 | ab 10 | Große Zahlen |
 | ab 11 | Koordinaten |

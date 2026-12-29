@@ -32,6 +32,7 @@ export const ORTE = [
   // Schwere Malaufgaben aus leichten: fünf Reihen und der Rest.
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Brüche: ein Ganzes in gleiche Teile teilen.
+  { id: 'muenzen', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'tausch', ab: 8, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'uhr', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
