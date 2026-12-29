@@ -2291,3 +2291,63 @@ Phasen bei „Plus und Minus bis 100“.
 - Symmetrische Figuren erkennen oder selbst zeichnen.
 - Achsen zwischen zwei Zahlen (bei 4,5).
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Punkt gesetzt.
+
+## Große Zahlen (`grosszahl`)
+
+### Was das Kind lernen soll
+
+Tausender zählt man wie Einer. 47 000 sind 47 Tausender. In der Stellentafel wiederholen sich Einer, Zehner und
+Hunderter eine Gruppe weiter links, und 1 000 Tausender sind eine Million.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Tausender“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel mit zwei Gruppen.** Links die Tausender, blau hinterlegt, darüber steht „× 1 000“.
+  Rechts die Einer. In beiden Gruppen heißen die Spalten 100, 10 und 1. Die Tausender haben noch eine Spalte 1 000
+  für die Million. Ist eine einzelne Stelle gefragt, ist ihre Ziffer umrandet.
+- **Zweites Bild: der Zahlenstrahl.** Bis 100 000 oder bis 1 000 000, in zehn Abschnitten. Beim Zusammenzählen zwei
+  Bögen mit ihren Zahlen.
+- **Schreibweise:** Zwischen den Dreiergruppen steht ein schmaler Abstand (47 000). Punkt und Komma bedeuten je nach
+  Land etwas anderes und kommen nicht vor.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Stellentafel mit einer Klammer unter den Tausendern, oben die Rechnung | mit −10 000, +1 000, +10 000 und +100 000 die Zahl ändern. Nach fünf verschiedenen Zahlen ab 10 000 geht es weiter | 223 000 = 223 × 1 000 |
+| Entdecken 1 bis 3 | eine Zahl mit einem, zwei, dann drei Tausender-Stellen | wählen, wie viele Tausender es sind | 15 000 = ☐ × 1 000 mit 15, 150, 1500 |
+| Entdecken 4 und 5 | eine Ziffer ist umrandet: erst die Zehntausender, dann die Hunderttausender | die Ziffer wählen | 94 000 = 4 000 + ☐ × 10 000 |
+| Verbinden 1 und 2 | zwei Bögen am Zahlenstrahl, erst bis 100 000, dann bis zur Million | zusammenzählen | 20 000 + 10 000 = ☐ × 1 000 |
+| Verbinden 3 | der Punkt am Ende des Zahlenstrahls | wählen, wie viele Tausender eine Million sind | 1 000 000 = ☐ × 1 000 |
+| Verbinden 4 | die Stellentafel, eine Ziffer umrandet | die Ziffer wählen | 720 000 = 700 000 + ☐ × 10 000 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 390 000 = ☐ × 1 000 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 341 000 = ☐ × 1 000, 360 000 + 150 000 = ☐ × 1 000, 273 000 = 73 000 + ☐ × 100 000 |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst Tausender (5 000), dann Zehntausender, dann Hunderttausender, einmal die Million.
+- **Frage:** Tausender zählen, dann eine einzelne Stelle, dann zusammenzählen.
+- **Einzelne Stelle:** Die gefragte Ziffer ist mindestens 2 und kommt in der Zahl nur einmal vor.
+- Die Antwort ist nie größer als 1 000, obwohl die Zahlen in der Rechnung bis zur Million gehen.
+- Im Anwenden vier Rechnungen zum Zählen, drei zum Zusammenzählen und drei mit einer Stelle, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Eine Null zu viel oder zu wenig gezählt** (15 000 = 150 × 1 000). Dieser Fehler ist beim Zählen immer unter den
+  Angeboten. Das Bild setzt eine grüne Klammer unter die Tausender-Gruppe und schreibt 15 × 1 000 darunter.
+- **Eine andere Ziffer derselben Zahl genannt.** Unter der Spalte steht dann 9 × 10 000 = 90 000.
+- **Beim Zusammenzählen:** Unter dem Punkt am Zahlenstrahl steht 900 000 = 900 × 1 000.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 150 ≠ 15.
+
+### Noch nicht enthalten
+
+- Zahlen, die keine vollen Tausender sind (47 250), und Zahlen über einer Million.
+- Große Zahlen vergleichen, runden und schriftlich rechnen.
+- Länder mit anderer Gruppierung, etwa Lakh und Crore in Nepal und Indien, haben noch keine eigene Fassung.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht ins Bild gesetzt.

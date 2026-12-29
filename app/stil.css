@@ -542,3 +542,13 @@ svg .versteckt { visibility: hidden; }
 .ring.blauring { stroke: #123a86; }
 .ring.gelbring { stroke: #8a6105; }
 .marke.klein.fett { font-weight: 800; font-size: 13px; }
+
+/* Große Zahlen: Stellentafel mit zwei Gruppen (Entscheidung 51) */
+.tabfeld.weiss { fill: #fff; }
+.tafelstrich.duenn { stroke-width: 1; }
+.tafelstrich.dick { stroke: #1f2a24; stroke-width: 3; }
+.gleichlinie.fest { fill: none; stroke-dasharray: none; }
+.regler .neben.schritt-knopf.schmal { font-size: .78rem; width: 78px; letter-spacing: -.02em; }
+.zeile.eng { gap: 5px; font-size: 1.5rem; white-space: nowrap; }
+.zeile.lang.eng { gap: 3px; font-size: 1.02rem; }
+.zeile.lang.eng .feld { min-width: 46px; height: 40px; }

@@ -393,6 +393,12 @@ Repository für sich lesbar ist.
     Figur. Damit es im Anwenden eine Rechnung ohne Bild gibt, schreibt die Zeile beide Abstände zur Achse hin:
     10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld zweimal da (☐ − 4 = 12 − ☐). Die Achse ist immer
     senkrecht und liegt auf einer ganzen Zahl.
+51. **Ort „Große Zahlen“** (29.12.2026): Der siebenunddreißigste Ort, ab 10 Jahren, nach „Tausender“. Die Idee ist,
+    dass man Tausender wie Einer zählt. Hauptbild ist eine Stellentafel mit zwei Gruppen, zweites Bild ein
+    Zahlenstrahl bis zur Million. Damit die Antwort auf den Ziffernblock passt, fragt jede Rechnung nach einer
+    kleinen Zahl: 47 000 = ☐ × 1 000. Zwischen den Dreiergruppen steht ein schmaler Abstand, weil Punkt und Komma je
+    nach Land Verschiedenes bedeuten. Für sehr lange Rechnungen gibt es eine noch kleinere Schrift (`eng` am Ort).
+    Die Gruppierung in Lakh und Crore, wie in Nepal und Indien üblich, ist offen.
 
 ## Noch offen
 

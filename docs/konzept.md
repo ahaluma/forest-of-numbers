@@ -155,6 +155,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Hunderter | Zehn Zehner sind ein Hunderter, jede Ziffer zählt an ihrer Stelle | Platten, Stangen und Würfel | Stellentafel | ab 8 Jahren |
 | Tausender | Zehn Hunderter sind ein Tausender, auch die Null hält ihre Stelle | Blöcke, Platten, Stangen und Würfel | Stellentafel mit vier Spalten | ab 8 Jahren |
 | Umfang | Der Weg einmal außen herum, im Rechteck Breite + Höhe + Breite + Höhe | Gitter mit dem Weg am Rand | Umriss mit Seitenlängen | ab 9 Jahren |
+| Große Zahlen | Tausender zählt man wie Einer: 47 000 = 47 × 1 000 | Stellentafel mit zwei Gruppen | Zahlenstrahl bis zur Million | ab 10 Jahren |
 | Brüche vergleichen | Gleiche Teile: mehr Teile sind mehr. Gleich viele Teile: kleinere Teile sind weniger. Verschiedene Brüche können gleich groß sein | zwei gleich lange Streifen | Zahlenstrahl von 0 bis 1 | ab 10 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
 | Hundertstel | Ein Zehntel hat zehn Hundertstel, die Stelle hinter dem Komma entscheidet: 0,4 ist mehr als 0,34 | Hunderterquadrat | zwei Quadrate zum Vergleichen, vergrößerter Zahlenstrahl | ab 10 Jahren |
@@ -181,7 +182,6 @@ mit einem Hauptbild.
 | Alter | Orte |
 | --- | --- |
 | ab 9 | Schriftlich minus, mal und geteilt |
-| ab 10 | Große Zahlen |
 | ab 11 | Koordinaten |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die

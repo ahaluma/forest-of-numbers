@@ -11,9 +11,9 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Gebaut sind sechsunddreißig Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
+Gebaut sind siebenunddreißig Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
 **„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Plus und Minus bis 100“**, **„Malnehmen als
-Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“**, **„Waage“**, **„Umfang“**, **„Hunderter“**, **„Uhr“**, **„Tausender“**, **„Über den Zehner bis 100“**, **„Brüche vergleichen“**, **„Hundertstel“**, **„Prozent“**, **„Runden“**, **„Volumen“**, **„Brüche erweitern“**, **„Die Kraft der Fünf“** und **„Muster“**, **„Winkel“**, **„Verhältnis“**, **„Tauschaufgaben“**, **„Schriftlich plus“**, **„Spielmünzen“**, **„Längen“**, **„Symmetrie“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
+Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“**, **„Waage“**, **„Umfang“**, **„Hunderter“**, **„Uhr“**, **„Tausender“**, **„Über den Zehner bis 100“**, **„Brüche vergleichen“**, **„Hundertstel“**, **„Prozent“**, **„Runden“**, **„Volumen“**, **„Brüche erweitern“**, **„Die Kraft der Fünf“** und **„Muster“**, **„Winkel“**, **„Verhältnis“**, **„Tauschaufgaben“**, **„Schriftlich plus“**, **„Spielmünzen“**, **„Längen“**, **„Symmetrie“**, **„Große Zahlen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
 am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier Phasen, hier am ersten Ort:
 
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.

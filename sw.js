@@ -5,7 +5,7 @@
 // Auf derselben Domain (ahaluma.github.io) liegen noch andere Seiten mit eigenen Vorräten. Dieser Service Worker
 // räumt nur Vorräte mit seinem eigenen Vorsatz weg.
 const VORSATZ = 'forest-of-numbers-';
-const SPEICHER = `${VORSATZ}40`;
+const SPEICHER = `${VORSATZ}41`;
 // So lange wartet das Spiel auf das Netz, bevor es den Vorrat nimmt. Bei sehr schlechtem Netz hinge es sonst, bis
 // der Browser aufgibt.
 const GEDULD_MS = 3000;
@@ -56,6 +56,7 @@ const DATEIEN = [
   'app/orte/muenzen.mjs',
   'app/orte/laengen.mjs',
   'app/orte/symmetrie.mjs',
+  'app/orte/grosszahl.mjs',
   'app/orte/vergleich.mjs',
   'app/orte/zehn.mjs',
   'app/orte/zwanzig.mjs',
@@ -97,6 +98,7 @@ const DATEIEN = [
   'src/orte/muenzen.mjs',
   'src/orte/laengen.mjs',
   'src/orte/symmetrie.mjs',
+  'src/orte/grosszahl.mjs',
   'src/orte/vergleich.mjs',
   'src/orte/zehn.mjs',
   'src/orte/zwanzig.mjs',
