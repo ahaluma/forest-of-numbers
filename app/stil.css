@@ -487,3 +487,15 @@ svg .versteckt { visibility: hidden; }
 .bauplatz { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
 .sprung { fill: none; stroke: var(--blau); stroke-width: 2.5; stroke-linecap: round; }
 .marke.klein.schrittzahl { fill: var(--blau); font-weight: 700; font-size: 12px; }
+
+/* Winkel: Scheibe, Schenkel und Ausschnitte (Entscheidung 44) */
+.scheibe { fill: #fff; stroke: var(--rand); stroke-width: 2; }
+.winkel { stroke: none; }
+.winkel.blau { fill: #9dbdf4; }
+.winkel.gelb { fill: #fbe3a0; }
+.schenkel { stroke: #1f2a24; stroke-width: 3; stroke-linecap: round; }
+.schenkel.zeigerarm { stroke: var(--blau); stroke-width: 4; }
+.strahl.duennstrich { stroke-width: 1.5; }
+.eckzeichen { fill: none; stroke: #1f2a24; stroke-width: 2; }
+.marke.hellzahl { fill: #123a86; }
+.marke.gutzahl { fill: var(--gruen); font-weight: 700; }

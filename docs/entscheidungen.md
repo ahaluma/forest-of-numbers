@@ -356,6 +356,12 @@ Repository für sich lesbar ist.
     Treppe aus vier Türmen, zweites Bild sind gleich weite Sprünge am Zahlenstrahl. In der Rechnung stehen die
     Zahlen mit Pfeilen (2 → 5 → 8 → ☐), weil nebeneinander stehende Ziffern sonst wie eine einzige Zahl aussehen.
     Folgen mit wachsendem Schritt und Muster aus Formen kommen nicht vor. → [aufgaben.md](aufgaben.md)
+44. **Ort „Winkel“** (29.12.2026): Der dreißigste Ort, ab 11 Jahren, nach „Uhr“. Ein Winkel ist eine Drehung:
+    Hauptbild ist eine Scheibe mit einem Strich alle 30°, an der ein Zeiger gegen den Uhrzeigersinn dreht. Zweites
+    Bild sind Ecke, Gerade und Kreis, geteilt in zwei Winkel, die sich zu 90°, 180° oder 360° ergänzen. Das Anwenden
+    sind Ergänzungsrechnungen wie 110° + ☐° = 180°, weil Lesen ohne Bild nicht geht. Gelesen werden nur Vielfache von
+    30°, ergänzt werden Zehner. Die Hälfte kommt nicht vor, weil die Antwort dort schon in der Rechnung steht.
+    Der Ort „Koordinaten“ ist zurückgestellt: Dort fehlt eine Rechnung ohne Bild für das Anwenden.
 
 ## Noch offen
 
