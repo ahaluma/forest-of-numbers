@@ -2048,3 +2048,64 @@ Phasen bei „Das ganze Einmaleins“.
 - Drei Zahlen geschickt ordnen (7 + 8 + 3 = 7 + 3 + 8).
 - Das Feld dreht sich nicht sichtbar, der Zwilling liegt schon gedreht daneben.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsches Feld gelegt.
+
+## Schriftlich plus (`schriftlich`)
+
+### Was das Kind lernen soll
+
+Große Zahlen zählt man Stelle für Stelle zusammen, von rechts nach links: erst die Einer, dann die Zehner, dann die
+Hunderter. Sind es in einer Stelle zehn oder mehr, wandert eine Eins in die nächste Stelle. Das ist der Übertrag.
+Bei 347 + 285 sind es 7 + 5 = 12 Einer: 2 bleiben, 1 Zehner geht nach links.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel.** Drei Spalten. Oben zeigt eine Platte, eine Stange und ein Würfel, was die Spalte
+  zählt: Hunderter, Zehner, Einer. In jeder Spalte liegen oben die blauen Plättchen der ersten Zahl und darunter die
+  gelben der zweiten.
+- **Zweites Bild: die Rechnung untereinander.** Die zwei Zahlen stehen Ziffer unter Ziffer, davor das Plus, darunter
+  ein Strich.
+- **Die grüne Eins** ist der Übertrag: in der Tafel ein grünes Plättchen in der nächsten Spalte, in der
+  geschriebenen Rechnung eine kleine 1 über der nächsten Ziffer.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Tafel mit 158 in Blau, oben die Rechnung. Das Bild rechnet immer mit: unter jeder Spalte die kleine Rechnung und die Ziffer | mit −10, −1, +1 und +10 gelbe Plättchen wegnehmen oder dazulegen. Nach fünf verschiedenen Rechnungen mit Übertrag geht es weiter | 158 + 47 = 205 |
+| Entdecken 1 | zwei zweistellige Zahlen, die Einer laufen über | das Ergebnis wählen | 28 + 69 = ☐ mit 107, 97, 87 |
+| Entdecken 2 | zwei dreistellige Zahlen ohne Übertrag | das Ergebnis wählen | 612 + 126 = ☐ |
+| Entdecken 3 und 4 | ein Übertrag bei den Einern, dann einer bei den Zehnern | das Ergebnis wählen | 227 + 116 = ☐, 293 + 655 = ☐ |
+| Entdecken 5 | zwei Überträge | das Ergebnis wählen | 178 + 563 = ☐ |
+| Verbinden 1 bis 3 | die Rechnung untereinander: Übertrag bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 708 + 274 = ☐ |
+| Verbinden 4 | noch einmal die Tafel, zwei Überträge | das Ergebnis wählen | 186 + 796 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 183 + 508 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 362 + 381 = ☐, 486 + 235 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst zweistellig, dann dreistellig. Die Summe ist höchstens 999.
+- **Übertrag:** erst keiner, dann einer bei den Einern, dann einer bei den Zehnern, dann beide.
+- Keine Zahl endet auf 0, damit in jeder Rechnung wirklich Einer zu zählen sind.
+- Im Anwenden hat jede Rechnung einen Übertrag: drei bei den Einern, drei bei den Zehnern, vier mit beiden, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Den Übertrag vergessen** (347 + 285 = 522). Dieser Fehler ist bei jeder Rechnung mit Übertrag unter den
+  Angeboten. Das Bild rechnet von rechts nach links vor: unter jeder Spalte die kleine Rechnung (7 + 5 = 12), die
+  Ziffer in Grün und die grüne Eins in der nächsten Spalte.
+- **Einen Zehner oder Hunderter daneben.** Auch das ist unter den Angeboten.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 522 ≠ 632.
+
+### Noch nicht enthalten
+
+- Schriftlich minus, mal und geteilt.
+- Summen über 999 und mehr als zwei Zahlen.
+- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
+- Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.

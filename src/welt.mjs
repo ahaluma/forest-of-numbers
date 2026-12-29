@@ -38,6 +38,7 @@ export const ORTE = [
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
+  { id: 'schriftlich', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },

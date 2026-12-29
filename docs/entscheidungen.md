@@ -372,6 +372,11 @@ Repository für sich lesbar ist.
     und darunter dieselben vertauscht (2 + 9 = 9 + 2). Gefragt wird die getauschte Zahl oder das Ergebnis. Beim
     Ergebnis mit Plus steht die kleine Zahl vorn, damit Tauschen hilft. Gleiche Zahlen kommen nicht vor. Dass Minus
     und Teilen sich nicht tauschen lassen, ist noch nicht enthalten.
+47. **Ort „Schriftlich plus“** (29.12.2026): Der dreiunddreißigste Ort, ab 9 Jahren, nach „Hunderter“. Hauptbild ist
+    eine Stellentafel mit blauen und gelben Plättchen, zweites Bild die Rechnung untereinander. Das Bild rechnet von
+    rechts nach links vor und zeigt den Übertrag als grüne Eins. Die Summe bleibt bis 999, keine Zahl endet auf 0.
+    Der vergessene Übertrag ist immer unter den Angeboten. Das Kind tippt das Ergebnis als ganze Zahl. Ziffer für
+    Ziffer von rechts einzugeben wäre näher am Verfahren, braucht aber eine neue Eingabe und ist offen.
 
 ## Noch offen
 

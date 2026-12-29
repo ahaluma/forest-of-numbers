@@ -511,3 +511,6 @@ svg .versteckt { visibility: hidden; }
 /* Tauschaufgaben: gelbe Streifen und die Linie, die gleiche Länge zeigt (Entscheidung 46) */
 .baustein.gelbstein { fill: var(--gelb); stroke: #b98510; }
 .gleichlinie { stroke: var(--gruen); stroke-width: 2.5; stroke-dasharray: 5 4; stroke-linecap: round; }
+
+/* Schriftlich plus: die grüne Eins des Übertrags (Entscheidung 47) */
+.punkt.gutpunkt { fill: var(--gruen); stroke: #1f4a37; stroke-width: 1; }
