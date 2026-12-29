@@ -533,3 +533,12 @@ svg .versteckt { visibility: hidden; }
 .marke.einheit { fill: #7a5a10; }
 .endpunkt { fill: var(--gelb); stroke: #1f2a24; stroke-width: 1.5; }
 .zaehler .einheit { font-size: .8em; }
+
+/* Symmetrie: Kästchengitter und Ringe (Entscheidung 50) */
+.gitterfeld.leer { fill: #fff; stroke: var(--rand); stroke-width: 1; }
+.gitterfeld.blau { fill: var(--blau); stroke: #1d4fa3; stroke-width: 1.5; }
+.gitterfeld.gelb { fill: var(--gelb); stroke: #b98510; stroke-width: 1.5; }
+.ring { fill: none; stroke-width: 3.5; }
+.ring.blauring { stroke: #123a86; }
+.ring.gelbring { stroke: #8a6105; }
+.marke.klein.fett { font-weight: 800; font-size: 13px; }

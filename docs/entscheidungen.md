@@ -388,6 +388,11 @@ Repository für sich lesbar ist.
     1 m. Dafür gilt neu: Die Einheitenzeichen cm und m sind Zeichen wie ° und %, keine Wörter. Sie sind
     international festgelegt und in jeder Sprache gleich. Regel 1 in `docs/regeln.md` nennt sie jetzt. Eine Fassung
     für Länder mit Zoll und Fuß ist offen.
+50. **Ort „Symmetrie“** (29.12.2026): Der sechsunddreißigste Ort, ab 9 Jahren, nach „Plus und Minus bis 100“.
+    Hauptbild ist ein Zahlenstrahl mit Spiegelachse, Punkt und Spiegelbild, zweites Bild ein Kästchengitter mit einer
+    Figur. Damit es im Anwenden eine Rechnung ohne Bild gibt, schreibt die Zeile beide Abstände zur Achse hin:
+    10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld zweimal da (☐ − 4 = 12 − ☐). Die Achse ist immer
+    senkrecht und liegt auf einer ganzen Zahl.
 
 ## Noch offen
 

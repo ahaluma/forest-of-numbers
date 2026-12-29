@@ -2228,3 +2228,66 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 - Schätzen und echte Dinge messen.
 - Länder, die mit Zoll und Fuß messen, haben noch keine eigene Fassung.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Stab gelegt.
+
+## Symmetrie (`symmetrie`)
+
+### Was das Kind lernen soll
+
+Ein Spiegelbild liegt auf der anderen Seite der Spiegelachse, genauso weit weg. Liegt die Achse bei 10 und der Punkt
+bei 7, dann liegt das Spiegelbild bei 13, weil beide 3 von der Achse entfernt sind: 10 − 7 = 13 − 10.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 100. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: der Zahlenstrahl mit Achse.** Die Spiegelachse ist eine grüne gestrichelte Linie. Der Punkt ist blau,
+  sein Spiegelbild gelb.
+- **Zweites Bild: das Kästchengitter.** Vier Reihen, die Spalten sind unten von 0 bis 10 nummeriert. Auf einer Seite
+  der Achse liegt eine blaue Figur, ein Kästchen davon ist dick umrandet. Gefragt ist die Spalte seines
+  Spiegelbilds.
+- **Die Rechnung** schreibt beide Abstände zur Achse hin: 10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld
+  zweimal da und bekommt beide Male dieselbe Zahl: ☐ − 4 = 12 − ☐.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Zahlenstrahl von 0 bis 12 mit Achse, Punkt und Spiegelbild, zwei Bögen mit dem Abstand, oben die Rechnung | mit vier Knöpfen den Punkt oder die Achse um 1 verschieben. Das Spiegelbild wandert mit. Nach fünf verschiedenen Lagen mit Abstand 2 oder mehr geht es weiter | 6 − 2 = 10 − 6 |
+| Entdecken 1 und 2 | Achse und Punkt, der Punkt liegt links | wählen, wo das Spiegelbild liegt | 7 − 4 = ☐ − 7 mit 9, 10, 11 |
+| Entdecken 3 und 5 | der Punkt liegt rechts von der Achse | das Spiegelbild wählen | 12 − 9 = 9 − ☐ |
+| Entdecken 4 | die Achse liegt bei 10 | das Spiegelbild wählen | 10 − 2 = ☐ − 10 |
+| Verbinden 1 und 2 | das Gitter mit Figur und Achse, einmal links, einmal rechts | die Spalte des Spiegelbilds wählen | 4 − 2 = ☐ − 4 |
+| Verbinden 3 | der Zahlenstrahl mit Punkt und Spiegelbild, ohne Achse | wählen, wo die Achse liegt | ☐ − 1 = 9 − ☐ |
+| Verbinden 4 | das Gitter mit beiden Figuren, ohne Achse | die Spalte der Achse wählen | ☐ − 2 = 8 − ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 − 18 = 18 − ☐, ☐ − 10 = 16 − ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 11 − 3 = ☐ − 11, 17 − 11 = 11 − ☐, ☐ − 2 = 16 − ☐ |
+
+### Schwierigkeitsstufen
+
+- **Seite:** erst liegt der Punkt links von der Achse, dann rechts.
+- **Zahlen:** erst Achsen bei 5 bis 9 und kleine Abstände, dann die Achse bei 10, im Anwenden Achsen bis 20 und
+  Abstände bis 12. Alle Zahlen liegen zwischen 1 und 40.
+- **Frage:** erst das Spiegelbild, dann die Achse.
+- Der Abstand ist immer mindestens 2, sonst wäre „eins weiter“ schon richtig.
+- Im Anwenden sieben Spiegelbilder (vier links, drei rechts) und drei Achsen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Verschoben statt gespiegelt:** den Abstand vom Punkt aus gezählt oder falsch herum abgetragen. Das Bild zeigt
+  die Achse, das gelbe Spiegelbild und zwei gleich große Bögen, an denen der Abstand steht.
+- **Knapp daneben** (9 statt 10): Einer der beiden Nachbarn ist immer unter den Angeboten.
+- **Bei der Achse:** den Abstand statt der Mitte genannt. Das Bild setzt die Achse und zeigt beide Bögen.
+- Im Gitter erscheint die ganze Figur gespiegelt in Gelb.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 9 ≠ 10.
+
+### Noch nicht enthalten
+
+- Waagerechte und schräge Achsen, Drehen und Verschieben.
+- Symmetrische Figuren erkennen oder selbst zeichnen.
+- Achsen zwischen zwei Zahlen (bei 4,5).
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Punkt gesetzt.

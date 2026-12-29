@@ -149,6 +149,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Tauschaufgaben | Bei Mal und Plus darf man tauschen: 3 × 4 = 4 × 3 | Punktefeld und sein gedrehter Zwilling | zwei Streifen, vertauscht | ab 8 Jahren |
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
 | Schriftlich plus | Stelle für Stelle zusammenzählen, bei zehn wandert eine Eins weiter | Stellentafel mit Plättchen | die Rechnung untereinander | ab 9 Jahren |
+| Symmetrie | Das Spiegelbild liegt genauso weit von der Achse weg: 10 − 7 = 13 − 10 | Zahlenstrahl mit Spiegelachse | Kästchengitter mit Figur | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
 | Uhr | Der große Zeiger zählt die Minuten in Fünferschritten, eine Runde sind 60 | Zifferblatt mit zwei Zeigern | die Stunde als Band von 0 bis 60 | ab 8 Jahren |
 | Hunderter | Zehn Zehner sind ein Hunderter, jede Ziffer zählt an ihrer Stelle | Platten, Stangen und Würfel | Stellentafel | ab 8 Jahren |
@@ -179,7 +180,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 9 | Schriftlich minus, mal und geteilt, Symmetrie |
+| ab 9 | Schriftlich minus, mal und geteilt |
 | ab 10 | Große Zahlen |
 | ab 11 | Koordinaten |
 
