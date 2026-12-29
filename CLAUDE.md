@@ -2,15 +2,17 @@
 
 - Sprache im Code, in Kommentaren und in der Dokumentation: Deutsch.
 - Die Ansicht des Kindes hat keine Wörter: nur Bilder, Zahlen und Zeichen. Ausnahmen: der Name „Forest of Numbers“
-  (Titel der Seite) und der Name, den ein Kind für sein Profil selbst tippt. `test/app.test.mjs` prüft das.
+  (Titel der Seite), der Name, den ein Kind für sein Profil selbst tippt, und das Kürzel auf dem Sprachknopf (DE, EN,
+  ने). `test/app.test.mjs` prüft das.
 - Text für Erwachsene steht nur auf der Elternseite `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
-  Inhalt. Das Spiel verlinkt sie nicht.
+  Inhalt. Das Spiel verlinkt sie nur mit dem Elternknopf (Entscheidung 58), ohne Wort.
 - Zahlen, die sich beim Tippen ändern, stehen über dem, was getippt wird, nie darunter: Der Finger verdeckt sonst,
   was sich ändert. Im freien Spiel stehen die Zähler deshalb über dem Bild. `test/app.test.mjs` prüft das.
 - Die Regeln für jeden Ort stehen in `docs/regeln.md`: vor jedem neuen oder geänderten Ort durchgehen. Ändert sich
   eine Regel, die Datei im selben Commit ändern. `test/regeln.test.mjs` prüft viele davon für alle Orte.
 - Drei Fassungen (Entscheidung 56): Deutsch, Englisch, Nepali. Jeder Ort schreibt in der Grundform (Ziffern 0–9, ×, ÷,
-  Komma), `app/land.mjs` übersetzt die Anzeige. Kein Ort fragt das Gerät nach der Sprache. `test/land.test.mjs` prüft das.
+  Komma), `app/land.mjs` übersetzt die Anzeige. Ein Sprachknopf auf der Karte schaltet
+  reihum um und gilt auch für die Elternseite. Kein Ort fragt das Gerät nach der Sprache. `test/land.test.mjs` prüft das.
 - Fortschritt ist immer sichtbar: Punkte im freien Spiel, in den Rätseln, am Ort und auf der Karte.
 - Üben ist kurz, gemischt und verteilt (Entscheidung 28): Anwenden endet nach vier richtigen hintereinander, fertige
   Orte kommen nach einigen gespielten Runden (nicht nach Tagen, Entscheidung 38) in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und

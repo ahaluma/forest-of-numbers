@@ -74,3 +74,24 @@ test('Jeder Ort schreibt in der Grundform: Die Logik kennt keine Fassung', async
     assert(!/[०-९·]/.test(code), `${d} schreibt nicht in der Grundform`);
   }
 });
+
+test('Der Sprachknopf schaltet reihum und zeigt ein Kürzel je Fassung (Entscheidung 58)', async () => {
+  const { SCHILD, naechste, KUERZEL } = await import('../src/land.mjs');
+  assert.deepEqual(KUERZEL.map(naechste), ['en', 'ne', 'de']);
+  assert.deepEqual(Object.keys(SCHILD), KUERZEL);
+  assert.equal(new Set(Object.values(SCHILD)).size, 3);
+  for (const schild of Object.values(SCHILD)) assert(schild.length <= 2, `zu lang für den runden Knopf: ${schild}`);
+});
+
+test('Sprachknopf und Elternknopf stehen auf der Karte und auf den Seiten mit den Kindern (Entscheidungen 57 und 58)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const lies = (datei) => readFile(new URL(`../${datei}`, import.meta.url), 'utf8');
+  const spiel = await lies('app/spiel.mjs'), profile = await lies('app/profile.mjs');
+  const welt = spiel.slice(spiel.indexOf('function zeigeWelt'), spiel.indexOf('function zeigeOrt'));
+  assert.match(welt, /sprachknopf\(\), elternknopf\(\)/, 'Die Karte braucht beide Knöpfe');
+  assert.equal(profile.split('sprachknopf(), elternknopf()').length - 1, 2, 'Wer spielt und neues Kind brauchen beide Knöpfe');
+  // Die Elternseite liest dieselbe Wahl wie das Spiel
+  const schluessel = /'forest-of-numbers-fassung'/;
+  assert.match(await lies('app/land.mjs'), schluessel);
+  assert.match(await lies('eltern.html'), schluessel);
+});

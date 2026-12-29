@@ -425,16 +425,28 @@ Repository für sich lesbar ist.
     Fassungen. Das Spiel bleibt ohne Wörter, aber Zahlen und Zeichen schreibt man nicht überall gleich. Deutsch:
     2 · 3, 6 : 2, 0,5. Englisch: 2 × 3, 6 ÷ 2, 0.5. Nepali: Devanagari-Ziffern, २ × ३, ६ ÷ २, ०.५. Beim ersten Start
     wählt die Sprache des Geräts die Fassung, alles Unbekannte bekommt Englisch. Ein Zahnrad auf der Seite mit den
-    Kindern führt zu drei Karten, die ihre Schreibweise zeigen. Die Wahl gilt für das Gerät, nicht für ein Kind.
+    Kindern (seit Entscheidung 57 auch auf der Karte) führt zu drei Karten, die ihre Schreibweise zeigen. Die Wahl gilt für das Gerät, nicht für ein Kind.
     Technisch schreibt jeder Ort weiter in der Grundform, und ein Beobachter übersetzt jeden Text, der erscheint
     (`app/land.mjs`). So ändert sich an den 41 Orten nichts. Das Komma richtet sich nicht mehr nach dem Gerät, sondern
     nach der Fassung. Die Münzen bleiben 1, 2, 5, 10, 20, 50: Das passt zu Euro und Rupie. Offen: die Gruppierung
     großer Zahlen in Lakh und Crore für Nepali und die Schreibweise von Koordinaten mit Komma für Englisch.
+57. **Das Zahnrad steht auch auf der Karte** (29.12.2026): Die Wahl der Fassung war nur auf der Seite mit den Kindern
+    zu finden. Spielt an einem Gerät nur ein Kind, kommt es gleich in seine Welt und sieht diese Seite nie. Das Zahnrad
+    steht deshalb auch oben rechts auf der Karte, neben der gemischten Runde. Von dort führt der Pfeil zurück auf die
+    Karte. `test/land.test.mjs` prüft, dass alle drei Seiten das Zahnrad haben.
+58. **Ein Sprachknopf und ein Elternknopf** (29.12.2026): Der Auftraggeber hat die Wahl der Fassung nicht gefunden und
+    will einen einfachen Knopf zum Umschalten und einen Weg zur Elternseite. Das Zahnrad und seine Seite mit drei
+    Karten entfallen. Stattdessen zeigt ein runder Knopf das Kürzel der Sprache: DE, EN oder ने. Ein Tipp schaltet
+    reihum weiter, und alles auf dem Bildschirm wechselt sofort mit. Daneben führt ein Knopf mit einem großen und
+    einem kleinen Menschen zur Elternseite. Beide stehen auf der Karte und auf den Seiten mit den Kindern. Die
+    Elternseite nutzt dieselbe Wahl: Wer dort die Sprache wechselt, wechselt auch die Schreibweise im Spiel. Das
+    ändert zwei frühere Festlegungen. Das Kürzel auf dem Sprachknopf ist eine neue Ausnahme von „keine Wörter“, und
+    das Spiel verlinkt die Elternseite jetzt doch (anders als in Entscheidung 18). Ein Kind, das den Elternknopf
+    tippt, kommt mit dem Pfeil oben oder dem großen Knopf am Ende der Seite zurück ins Spiel.
 
 ## Noch offen
 
 - Den nepalischen Text der Elternseite prüfen lassen (18).
-- Entscheiden, wie Eltern die Elternseite finden, ohne dass das Spiel Wörter bekommt (18).
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).

@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Die Seite für Eltern (Entscheidung 18). Nur hier steht Text, in Deutsch, Englisch und Nepali. Das Spiel selbst
-     bleibt ohne Wörter. Die Seite braucht kein Netz und speichert nur die gewählte Sprache. -->
+     bleibt ohne Wörter. Die Seite braucht kein Netz und speichert nur die gewählte Sprache, dieselbe wie im Spiel. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -12,6 +12,7 @@
   main { max-width: 34rem; margin: 0 auto; padding: 20px 20px 48px; }
   nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
   nav button { font: inherit; padding: 8px 14px; border-radius: 999px; border: 2px solid #d8d2c2; background: #fff; color: inherit; }
+  nav a.zurueck { padding: 8px 14px; border-radius: 999px; border: 2px solid #d8d2c2; background: #fff; color: inherit; text-decoration: none; font-weight: 700; }
   nav button[aria-pressed="true"] { background: #2e6b4f; border-color: #2e6b4f; color: #fff; }
   h1 { font-size: 1.5rem; line-height: 1.25; margin: 20px 0 8px; }
   h2 { font-size: 1.1rem; margin: 28px 0 4px; color: #2e6b4f; }
@@ -26,6 +27,7 @@
 <body>
 <main>
 <nav aria-label="Sprache / Language / भाषा">
+  <a class="zurueck" href="./" aria-label="←">←</a>
   <button type="button" data-sprache="de">Deutsch</button>
   <button type="button" data-sprache="en">English</button>
   <button type="button" data-sprache="ne">नेपाली</button>
@@ -50,7 +52,7 @@
 <li>Fragen Sie: „Zeig mir im Bild, warum das so ist.“ Wer erklärt, versteht besser.</li>
 <li>Sagen Sie die Lösung nicht vor. Das Auge im Spiel öffnet das Bild zu jeder Rechnung.</li>
 <li>Kurz und oft ist besser als lang und selten.</li>
-<li>Das Zahnrad auf der Seite, auf der man das Kind wählt, stellt die Schreibweise ein: deutsch (2 · 3, 6 : 2, 0,5), englisch (2 × 3, 6 ÷ 2, 0.5) oder nepalisch (२ × ३, ६ ÷ २, ०.५).</li>
+<li>Der Knopf DE / EN / ने oben auf der Karte schaltet die Sprache um. Er gilt für diese Seite und für die Schreibweise der Zahlen im Spiel: deutsch (2 · 3, 6 : 2, 0,5), englisch (2 × 3, 6 ÷ 2, 0.5) oder nepalisch (२ × ३, ६ ÷ २, ०.५).</li>
 </ul>
 <h2>Ihre Daten</h2>
 <p>Alles bleibt auf diesem Gerät: kein Konto, keine Werbung, keine Daten im Netz. Auf dem iPhone und iPad legen Sie das Spiel am besten auf den Home-Bildschirm, damit der Spielstand erhalten bleibt.</p>
@@ -76,7 +78,7 @@
 <li>Ask: “Show me in the picture why that is true.” Explaining deepens understanding.</li>
 <li>Do not give the answer. The eye button in the game opens the picture for any calculation.</li>
 <li>Short and often is better than long and rarely.</li>
-<li>The gear button on the page where you pick the child sets how numbers are written: German (2 · 3, 6 : 2, 0,5), English (2 × 3, 6 ÷ 2, 0.5) or Nepali (२ × ३, ६ ÷ २, ०.५).</li>
+<li>The button DE / EN / ने at the top of the map switches the language. It applies to this page and to how numbers are written in the game: German (2 · 3, 6 : 2, 0,5), English (2 × 3, 6 ÷ 2, 0.5) or Nepali (२ × ३, ६ ÷ २, ०.५).</li>
 </ul>
 <h2>Your data</h2>
 <p>Everything stays on this device: no account, no ads, no data sent anywhere. On iPhone and iPad, add the game to the Home Screen so that progress is kept.</p>
@@ -102,7 +104,7 @@
 <li>सोध्नुहोस्: “यो किन यस्तो हुन्छ, मलाई चित्रमा देखाऊ त।” बुझाउँदा अझ राम्ररी बुझिन्छ।</li>
 <li>उत्तर नभन्नुहोस्। खेलको आँखाको बटनले हरेक हिसाबको चित्र खोल्छ।</li>
 <li>लामो समय कहिलेकाहीँ भन्दा छोटो समय धेरै पटक राम्रो हुन्छ।</li>
-<li>बच्चा छान्ने पानाको गियर बटनले अङ्क लेख्ने तरिका छान्छ: जर्मन (2 · 3, 6 : 2, 0,5), अङ्ग्रेजी (2 × 3, 6 ÷ 2, 0.5) वा नेपाली (२ × ३, ६ ÷ २, ०.५)।</li>
+<li>नक्साको माथि रहेको DE / EN / ने बटनले भाषा बदल्छ। यो यस पाना र खेलमा अङ्क लेख्ने तरिका दुवैमा लागू हुन्छ: जर्मन (2 · 3, 6 : 2, 0,5), अङ्ग्रेजी (2 × 3, 6 ÷ 2, 0.5) वा नेपाली (२ × ३, ६ ÷ २, ०.५)।</li>
 </ul>
 <h2>तपाईंको डाटा</h2>
 <p>सबै कुरा यही उपकरणमा रहन्छ: खाता छैन, विज्ञापन छैन, डाटा कतै पठाइँदैन। iPhone र iPad मा खेललाई Home Screen मा राख्नुहोस्, ताकि खेलको प्रगति नहराओस्।</p>
@@ -110,8 +112,9 @@
 </section>
 </main>
 <script>
-  // Sprache wählen: zuletzt gewählt, sonst die Sprache des Geräts, sonst Englisch.
-  const SCHLUESSEL = 'forest-of-numbers-elternsprache', SPRACHEN = ['de', 'en', 'ne'];
+  // Sprache wählen (Entscheidung 58): Es gilt dieselbe Wahl wie im Spiel. Ohne Wahl gilt die Sprache des Geräts,
+  // sonst Englisch. Wer hier umschaltet, schaltet auch die Schreibweise der Zahlen im Spiel um.
+  const SCHLUESSEL = 'forest-of-numbers-fassung', SPRACHEN = ['de', 'en', 'ne'];
   function zeige(sprache) {
     for (const s of document.querySelectorAll('section')) s.hidden = s.lang !== sprache;
     for (const k of document.querySelectorAll('nav button')) k.setAttribute('aria-pressed', String(k.dataset.sprache === sprache));

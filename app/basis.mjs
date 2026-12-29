@@ -33,9 +33,9 @@ const zeichen = (farbe, ...formen) => svg('svg', { viewBox: '0 0 24 24', fill: '
 // ändert (Entscheidung 23).
 const vorzeichen = (...formen) => { const z = zeichen('#1f2a24', ...formen); z.setAttribute('stroke-width', 4.5); z.setAttribute('class', 'vorzeichen-bild'); return z; };
 export const ZEICHEN = {
-  // Einstellen: ein Zahnrad
-  rad: () => zeichen('#1f2a24', svg('circle', { cx: 12, cy: 12, r: 3.4 }),
-    [0, 45, 90, 135, 180, 225, 270, 315].map((g) => svg('line', { x1: 12, y1: 3.2, x2: 12, y2: 5.4, transform: `rotate(${g} 12 12)` })), svg('circle', { cx: 12, cy: 12, r: 6.6 })),
+  // Zur Elternseite: ein großer und ein kleiner Mensch
+  eltern: () => zeichen('#1f2a24', svg('circle', { cx: 8.5, cy: 6, r: 2.8 }), svg('path', { d: 'M3 20c0-6.5 11-6.5 11 0' }),
+    svg('circle', { cx: 18, cy: 11.5, r: 2 }), svg('path', { d: 'M14.5 20c0-4.4 7-4.4 7 0' })),
   los: () => zeichen('#fff', svg('polygon', { points: '8,4 20,12 8,20', fill: '#fff' })),
   zurueck: () => zeichen('#1f2a24', svg('polyline', { points: '15,4 7,12 15,20' })),
   // Noch einmal: ein Pfeil im Kreis, für die gemischte Runde

@@ -12,6 +12,10 @@ export const FASSUNGEN = {
   ne: { ziffern: '०१२३४५६७८९', mal: '×', geteilt: '÷', komma: '.' },
 };
 export const KUERZEL = Object.keys(FASSUNGEN);
+// Was auf dem Sprachknopf steht (Entscheidung 58): das übliche Kürzel der Sprache, Nepali in eigener Schrift.
+export const SCHILD = { de: 'DE', en: 'EN', ne: 'ने' };
+// Der Sprachknopf schaltet reihum weiter: Deutsch, Englisch, Nepali und wieder Deutsch.
+export const naechste = (kuerzel) => KUERZEL.at((KUERZEL.indexOf(kuerzel) + 1) % KUERZEL.length);
 
 // Welche Fassung passt zur Sprache des Geräts? Deutsch und Nepali haben ihre eigene, alles andere bekommt Englisch.
 export function fassungFuer(sprachen) {

@@ -13,14 +13,16 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
    in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm und m (Entscheidung 49). Ausnahmen sind der Name
    des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
 2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
-   Inhalt. Das Spiel verlinkt sie nicht. Test: `test/app.test.mjs`.
+   Inhalt. Das Spiel verlinkt sie nur mit dem Elternknopf (ein großer und ein kleiner Mensch), ohne Wort. Er steht auf
+   der Karte und auf den Seiten mit den Kindern. Test: `test/app.test.mjs`.
 3. **Schreibweisen folgen dem Gerät**, wo sie sich zwischen Ländern unterscheiden, zum Beispiel Komma oder Punkt.
    Zahlen unter null stehen mit dem Minuszeichen (−3), nicht mit dem Bindestrich.
 
-37. **Jeder Ort schreibt in der Grundform:** Ziffern 0 bis 9, × für mal, ÷ für geteilt und ein Komma vor den
-    Zehnteln. Die Anzeige übersetzt das in die gewählte Fassung (Deutsch, Englisch oder Nepali). Kein Ort fragt das
-    Gerät nach Sprache oder Land, und kein Ort liest Text vom Bildschirm zurück. Beschriftungen für Bildschirmleser
-    (`aria-label`) bleiben in der Grundform. `test/land.test.mjs` prüft das.
+37. **Jeder Ort schreibt in der Grundform:** Ziffern 0 bis 9, × für mal, ÷ für geteilt und ein Komma vor den Zehnteln.
+    Die Anzeige übersetzt das in die gewählte Fassung (Deutsch, Englisch oder Nepali). Der Sprachknopf (DE, EN, ने) steht
+    auf der Karte und auf den Seiten mit den Kindern, schaltet reihum um und gilt auch für die Elternseite. Kein Ort fragt das Gerät nach Sprache oder Land, und kein Ort liest
+    Text vom Bildschirm zurück. Beschriftungen für Bildschirmleser (`aria-label`) bleiben in der Grundform.
+    `test/land.test.mjs` prüft das.
 
 ## Eine Idee, vier Phasen
 
