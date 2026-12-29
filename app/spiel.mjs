@@ -7,7 +7,7 @@
 // ?runde=40 tut so, als hätte das Kind schon 40 Runden gespielt (für Tests der gemischten Runde).
 import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
-import { starteFassung, zeigeFassungen } from './land.mjs';
+import { starteFassung, sprachknopf, elternknopf } from './land.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as plus } from './orte/plus.mjs';
@@ -89,13 +89,10 @@ const istOffen = (id) => adresse.has('offen') || offen(id, kind().staende, kind(
 
 // ---------- Wer spielt? ----------
 function zeigeStart() {
-  // Das Zahnrad führt zur Wahl der Fassung (Entscheidung 56) und wieder hierher.
-  const einstellen = () => zeigeFassungen({ zurueck: zeigeStart });
-  if (ablage.profile.length === 0) return zeigeNeu({ zurueck: null, fertig: neuesKind, einstellen });
+  if (ablage.profile.length === 0) return zeigeNeu({ zurueck: null, fertig: neuesKind });
   return zeigeProfile(ablage, {
     waehle: (id) => { sichere(waehle(ablage, id)); zeigeWelt(); },
-    neu: () => zeigeNeu({ zurueck: zeigeStart, fertig: neuesKind, einstellen }),
-    einstellen,
+    neu: () => zeigeNeu({ zurueck: zeigeStart, fertig: neuesKind }),
     loesche: (id) => { sichere(entferne(ablage, id)); zeigeStart(); },
   });
 }
@@ -144,11 +141,10 @@ function zeigeWelt() {
   // Sind Orte nach ihrer Pause wieder dran, lockt oben rechts die gemischte Runde (Entscheidung 28). Sonst fehlt der Knopf.
   const gemischt = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), gespielt()).length
     ? el('button', { class: 'rund gemischt puls', 'aria-label': '↻', onclick: starteGemischt }, ZEICHEN.wieder()) : null;
-  // Das Zahnrad zur Wahl der Fassung steht auch hier (Entscheidung 57): Ein einzelnes Kind kommt gleich in seine Welt
-  // und sieht die Seite mit den Kindern sonst nie.
-  const rad = el('button', { class: 'rund', 'aria-label': '⚙', onclick: () => zeigeFassungen({ zurueck: zeigeWelt }) }, ZEICHEN.rad());
+  // Der Sprachknopf und der Weg zur Elternseite stehen auch hier (Entscheidungen 57 und 58): Ein einzelnes Kind kommt
+  // gleich in seine Welt und sieht die Seite mit den Kindern sonst nie.
   zeige(
-    el('div', { class: 'kopf' }, ich, el('b', { class: 'wer', 'data-roh': '' }, k.name), el('span', { class: 'rechts' }, gemischt, rad)),
+    el('div', { class: 'kopf' }, ich, el('b', { class: 'wer', 'data-roh': '' }, k.name), el('span', { class: 'rechts' }, gemischt, sprachknopf(), elternknopf())),
     el('div', { class: 'karte' }, el('div', { class: 'land', style: `height:${hoehe}px` },
       svg('svg', { class: 'wege', viewBox: `0 0 100 ${hoehe}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }, wege), orte)));
   ziel?.scrollIntoView({ block: 'center' });

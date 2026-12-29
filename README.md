@@ -55,9 +55,10 @@ Runden in einer gemischten Runde mit wenigen Aufgaben aus mehreren Orten wieder.
 
 Das Spiel gibt es in drei Fassungen, die sich nur in der Schreibweise der Zahlen und Zeichen unterscheiden: Deutsch
 (2 · 3, 6 : 2, 0,5), Englisch (2 × 3, 6 ÷ 2, 0.5) und Nepali (२ × ३, ६ ÷ २, ०.५). Die Sprache des Geräts wählt die
-Fassung, das Zahnrad oben rechts auf der Karte und auf der Seite mit den Kindern ändert sie.
+Fassung, der Sprachknopf (DE, EN, ने) oben auf der Karte schaltet um. Er gilt auch für die Elternseite.
 
-Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
+Für Eltern gibt es eine eigene Seite mit Text. Der Knopf mit dem großen und dem kleinen Menschen führt aus dem Spiel
+dorthin: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 
 Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit
 Kindern.

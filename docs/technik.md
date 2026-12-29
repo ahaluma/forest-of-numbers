@@ -11,7 +11,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
-| `app/land.mjs` | die drei Fassungen in der Oberfläche: merken, wählen, jeden Text übersetzen (Entscheidung 56) |
+| `app/land.mjs` | die drei Fassungen in der Oberfläche: merken, jeden Text übersetzen, der Sprachknopf und der Elternknopf (Entscheidungen 56 und 58) |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
@@ -91,7 +91,8 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 ## Speicher
 
 `localStorage`, ein Schlüssel für alle Kinder: `forest-of-numbers-profile`. Dazu `forest-of-numbers-fassung` mit `de`,
-`en` oder `ne` für das ganze Gerät (Entscheidung 56). Der Wert ist die Ablage aus `src/profile.mjs`:
+`en` oder `ne` für das ganze Gerät (Entscheidung 56). Die Elternseite liest und schreibt denselben Schlüssel
+(Entscheidung 58). Der Wert ist die Ablage aus `src/profile.mjs`:
 
 ```json
 { "aktiv": 1, "profile": [ { "id": 1, "name": "Mira", "alter": 7, "farbe": "#f28b6f",

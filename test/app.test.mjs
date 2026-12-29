@@ -47,8 +47,11 @@ test('Elternseite: derselbe Aufbau in Deutsch, Englisch und Nepali, offline und 
   assert.equal(zaehle(teile[0].text, 'class="kern"'), 1);
   assert.doesNotMatch(html, /https?:\/\//, 'die Seite lädt nichts aus dem Netz');
   assert.match(await lies('sw.js'), /'eltern\.html'/);
-  // Das Spiel verlinkt die Seite nicht: Dort gäbe es sonst ein Wort.
+  // Das Spiel verlinkt die Seite an genau einer Stelle und ohne Wort: mit dem Elternknopf (Entscheidung 58).
   assert.doesNotMatch(await lies('index.html'), /eltern/);
+  const dateien = (await readdir(new URL('app/', wurzel), { recursive: true })).filter((d) => d.endsWith('.mjs'));
+  const verweise = (await Promise.all(dateien.map((d) => lies(`app/${d}`)))).join('\n').split("href: 'eltern.html'").length - 1;
+  assert.equal(verweise, 1);
 });
 
 test('Zahlen stehen oben: Im freien Spiel jedes Ortes kommt der Zähler vor dem Bild, im Rätsel die Rechnung vor der Eingabe (Entscheidung 19)', async () => {

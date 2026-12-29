@@ -434,11 +434,19 @@ Repository für sich lesbar ist.
     zu finden. Spielt an einem Gerät nur ein Kind, kommt es gleich in seine Welt und sieht diese Seite nie. Das Zahnrad
     steht deshalb auch oben rechts auf der Karte, neben der gemischten Runde. Von dort führt der Pfeil zurück auf die
     Karte. `test/land.test.mjs` prüft, dass alle drei Seiten das Zahnrad haben.
+58. **Ein Sprachknopf und ein Elternknopf** (29.12.2026): Der Auftraggeber hat die Wahl der Fassung nicht gefunden und
+    will einen einfachen Knopf zum Umschalten und einen Weg zur Elternseite. Das Zahnrad und seine Seite mit drei
+    Karten entfallen. Stattdessen zeigt ein runder Knopf das Kürzel der Sprache: DE, EN oder ने. Ein Tipp schaltet
+    reihum weiter, und alles auf dem Bildschirm wechselt sofort mit. Daneben führt ein Knopf mit einem großen und
+    einem kleinen Menschen zur Elternseite. Beide stehen auf der Karte und auf den Seiten mit den Kindern. Die
+    Elternseite nutzt dieselbe Wahl: Wer dort die Sprache wechselt, wechselt auch die Schreibweise im Spiel. Das
+    ändert zwei frühere Festlegungen. Das Kürzel auf dem Sprachknopf ist eine neue Ausnahme von „keine Wörter“, und
+    das Spiel verlinkt die Elternseite jetzt doch (anders als in Entscheidung 18). Ein Kind, das den Elternknopf
+    tippt, kommt mit dem Pfeil oben oder dem großen Knopf am Ende der Seite zurück ins Spiel.
 
 ## Noch offen
 
 - Den nepalischen Text der Elternseite prüfen lassen (18).
-- Entscheiden, wie Eltern die Elternseite finden, ohne dass das Spiel Wörter bekommt (18).
 
 - Die drei Orte mit Kindern prüfen (2, 4, 5).
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).
