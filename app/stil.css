@@ -526,3 +526,10 @@ svg .versteckt { visibility: hidden; }
 .regler .neben.muenzknopf { padding: 3px; }
 .zaehler.rechnung.winzig { font-size: 1.05rem; gap: 3px; }
 .zaehler.rechnung.winzig .gesamt { font-size: 1.5rem; }
+
+/* Längen: Lineal und Meterstab (Entscheidung 49) */
+.linealholz { fill: #fbf1d3; stroke: #b98510; stroke-width: 2; }
+.marke.klein.hell { fill: #fff; font-weight: 700; }
+.marke.einheit { fill: #7a5a10; }
+.endpunkt { fill: var(--gelb); stroke: #1f2a24; stroke-width: 1.5; }
+.zaehler .einheit { font-size: .8em; }

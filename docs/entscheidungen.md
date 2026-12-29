@@ -382,6 +382,12 @@ Repository für sich lesbar ist.
     die Münzen selbst, zweites Bild ist ein Streifen, in dem jede Münze so lang ist wie ihr Wert. Gefragt wird der
     Betrag (20 + 5 + 2 = ☐) oder was bis 10, 20, 50 oder 100 fehlt (65 + ☐ = 100). Der Fehler, Münzen zu zählen statt
     ihren Wert, ist immer unter den Angeboten.
+49. **Ort „Längen“ und Einheitenzeichen** (29.12.2026): Der fünfunddreißigste Ort, ab 8 Jahren, nach „Hunderter“.
+    Hauptbild ist ein Lineal bis 12 cm mit einem Stab, der auch versetzt liegt, zweites Bild ein Meterstab bis 3 m.
+    Gefragt wird die Länge am Lineal, dann das Umwandeln (1 m 30 cm = ☐ cm, 150 cm = 1 m ☐ cm) und das Ergänzen bis
+    1 m. Dafür gilt neu: Die Einheitenzeichen cm und m sind Zeichen wie ° und %, keine Wörter. Sie sind
+    international festgelegt und in jeder Sprache gleich. Regel 1 in `docs/regeln.md` nennt sie jetzt. Eine Fassung
+    für Länder mit Zoll und Fuß ist offen.
 
 ## Noch offen
 

@@ -2168,3 +2168,63 @@ Phasen bei „Plus und Minus bis 100“.
 - Einen Betrag mit möglichst wenigen Münzen legen und Wechselgeld.
 - Im freien Spiel gibt es nur 1, 5 und 10, weil mehr Knöpfe nicht nebeneinander passen.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Münzen gelegt.
+
+## Längen (`laengen`)
+
+### Was das Kind lernen soll
+
+Eine Länge ist der Abstand vom Anfang bis zum Ende, nicht die Zahl am Ende. Ein Stab von der 2 bis zur 9 ist 7 cm
+lang. Und 100 cm sind 1 m: 1 m 30 cm sind 130 cm.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: das Lineal.** Von 0 bis 12 cm, darüber ein blauer Stab.
+- **Zweites Bild: der Meterstab.** Von 0 bis 3 m, ein Strich alle 10 cm, bei jedem Meter ein langer Strich mit
+  „1 m“, „2 m“, „3 m“. Darüber der blaue Stab. Beim Ergänzen ist das Stück bis 1 m gestrichelt.
+- **Die Zeichen cm und m** sind Einheitenzeichen wie ° und %. Sie gelten nicht als Wörter (Regel 1).
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Lineal mit einem Stab, in jedem Zentimeter des Stabs steht seine Nummer, oben die Rechnung | mit vier Knöpfen den Anfang oder das Ende des Stabs um 1 verschieben. Nach fünf verschiedenen Stäben, die nicht bei 0 anfangen, geht es weiter | 8 − 3 = 5 cm |
+| Entdecken 1 und 2 | ein Stab ab der 0 | die Länge wählen | ☐ cm mit 5, 6, 7 |
+| Entdecken 3 bis 5 | der Stab liegt versetzt, zum Beispiel von 5 bis 12 | die Länge wählen | ☐ cm mit 5, 7, 12 |
+| Verbinden 1 | der Meterstab mit einem Stab über 1 m | in cm umwandeln | 1 m 15 cm = ☐ cm |
+| Verbinden 2 | ein kurzer Stab, der Rest bis 1 m gestrichelt | wählen, was fehlt | 25 cm + ☐ cm = 1 m |
+| Verbinden 3 | ein Stab über 1 m, seine Länge in cm steht darüber | in m und cm umwandeln | 185 cm = 1 m ☐ cm |
+| Verbinden 4 | ein Stab über 2 m | in cm umwandeln | 2 m 10 cm = ☐ cm |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2 m 60 cm = ☐ cm, 85 cm + ☐ cm = 1 m |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1 m 60 cm = ☐ cm, 140 cm = 1 m ☐ cm, 45 cm + ☐ cm = 1 m |
+
+### Schwierigkeitsstufen
+
+- **Lineal:** erst ab der 0, dann versetzt. Versetzt ist die Länge nie gleich dem Anfang, damit der Fehler sichtbar
+  wird.
+- **Meterstab:** erst 1 m und etwas, dann 2 m und etwas. Die cm sind immer Fünfer oder Zehner von 5 bis 95.
+- **Frage:** in cm umwandeln, bis 1 m ergänzen, in m und cm umwandeln.
+- Im Anwenden vier Rechnungen in cm, drei in m und cm und drei zum Ergänzen, gemischt. Ablesen am Lineal geht nicht
+  ohne Bild und kommt im Anwenden nicht vor.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Zahl am Ende gelesen** (12 cm statt 7 cm). Dieser Fehler ist beim versetzten Stab immer unter den Angeboten.
+  Das Bild zieht zwei Linien vom Stab zum Lineal, zählt die Zentimeter im Stab ab und schreibt 12 − 5 = 7 darüber.
+- **m und cm einfach zusammengezählt** (1 m 15 cm = 16 cm). Immer unter den Angeboten. Das Bild schreibt unter jeden
+  Meter, wie viele cm es sind, und über den Stab 100 + 15 = 115 cm.
+- **Beim Ergänzen einen Zehner daneben.** Über dem gestrichelten Stück steht + 75.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 5 ≠ 7.
+
+### Noch nicht enthalten
+
+- Millimeter und Kilometer, Längen mit Komma (1,30 m).
+- Schätzen und echte Dinge messen.
+- Länder, die mit Zoll und Fuß messen, haben noch keine eigene Fassung.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Stab gelegt.
