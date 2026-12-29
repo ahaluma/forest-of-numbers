@@ -13,6 +13,8 @@ export const ORTE = [
   { id: 'doppelt', ab: 6, braucht: { ort: 'plus', gewachsen: 3 } },
   // Vergleichen braucht nur das Zählen. Es steht hier, weil die Zeichen < und > nach + und − kommen.
   { id: 'vergleich', ab: 6, braucht: { ort: 'doppelt', gewachsen: 3 } },
+  // Die Fünf auf einen Blick: Zahlen von 6 bis 10 als fünf und etwas. Baut auf dem Zehnerfeld auf.
+  { id: 'fuenf', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
   { id: 'stellen', ab: 7, braucht: { ort: 'zehn', gewachsen: 3 } },
   // Über den Zehner rechnet, wer die 10 ergänzen kann und Zahlen bis 20 als Zehner und Einer liest.
   { id: 'zwanzig', ab: 7, braucht: { ort: 'stellen', gewachsen: 3 } },

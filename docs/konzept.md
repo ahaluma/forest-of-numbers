@@ -157,6 +157,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Runden | Runden heißt, zum nächsten Zehner oder Hunderter zu gehen, ab der Mitte nach vorn | Hügel zwischen zwei Nachbarn | gerader Zahlenstrahl | ab 9 Jahren |
 | Volumen | Ein Quader besteht aus gleichen Schichten: Länge mal Breite mal Höhe | Quader aus Würfeln | die Schichten einzeln | ab 11 Jahren |
 | Brüche erweitern | Feiner schneiden ändert den Bruch nicht: 1/2 = 2/4 = 3/6 | zwei Streifen, der untere feiner geschnitten | Zahlenstrahl mit langen und kurzen Strichen | ab 10 Jahren |
+| Die Kraft der Fünf | Die Zahlen von 6 bis 10 sind fünf und etwas | Perlenkette mit fünf blauen und fünf gelben Perlen | zwei Würfel | ab 6 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 
@@ -171,7 +172,6 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 6 | Mengen auf einen Blick |
 | ab 7 | Muster |
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Symmetrie |

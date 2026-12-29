@@ -346,6 +346,11 @@ Repository für sich lesbar ist.
     gleich viele kleinere geschnitten. Eine gestrichelte Linie zeigt, dass beide gleich weit reichen. Zweites Bild
     ist der Zahlenstrahl mit langen und kurzen Strichen. Kürzen ist dieselbe Rechnung rückwärts. Es bleibt bei
     höchstens zwölf Teilen, damit man sie zählen kann. → [aufgaben.md](aufgaben.md)
+42. **Ort „Die Kraft der Fünf“** (29.12.2026): Der achtundzwanzigste Ort, ab 6 Jahren, nach „Ergänzen zur 10“. Die
+    Zahlen von 6 bis 10 als fünf und etwas, damit das Kind nicht einzeln zählt. Hauptbild ist eine Perlenkette mit
+    fünf blauen und fünf gelben Perlen, zweites Bild sind zwei Würfel. Blau ist in beiden Bildern die Fünf, Gelb
+    der Rest. Auf ein kurzes Aufblitzen der Menge verzichtet der Ort, weil das Spiel keinen Zeitdruck kennt.
+    → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
