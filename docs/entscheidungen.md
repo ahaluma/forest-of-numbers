@@ -362,6 +362,11 @@ Repository für sich lesbar ist.
     sind Ergänzungsrechnungen wie 110° + ☐° = 180°, weil Lesen ohne Bild nicht geht. Gelesen werden nur Vielfache von
     30°, ergänzt werden Zehner. Die Hälfte kommt nicht vor, weil die Antwort dort schon in der Rechnung steht.
     Der Ort „Koordinaten“ ist zurückgestellt: Dort fehlt eine Rechnung ohne Bild für das Anwenden.
+45. **Ort „Verhältnis“** (29.12.2026): Der einunddreißigste Ort, ab 11 Jahren, nach „Brüche erweitern“. Ein Verhältnis
+    ist eine Mischung aus gleichen Gruppen: Hauptbild sind Kästen mit blauen und gelben Punkten, zweites Bild ist eine
+    Tabelle mit zwei Zeilen. Geschrieben wird 2 : 3 = 6 : ☐. Das Zeichen : ist frei, weil das Spiel Teilen mit ÷
+    schreibt. Jede Mischung ist gekürzt und nie 1 : 1. Der typische Fehler, dazuzählen statt malnehmen, ist immer
+    unter den Angeboten.
 
 ## Noch offen
 

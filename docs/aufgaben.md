@@ -1923,3 +1923,65 @@ jüngere öffnet er sich nach drei Phasen bei „Uhr“.
 - Winkel im Dreieck (zusammen 180°) und Scheitelwinkel.
 - Spitz, recht und stumpf als Namen. Das Spiel hat keine Wörter.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als eigener Winkel ins Bild gezeichnet.
+
+## Verhältnis (`verhaeltnis`)
+
+### Was das Kind lernen soll
+
+Ein Verhältnis ist eine Mischung aus gleichen Gruppen. Auf 2 blaue kommen immer 3 gelbe. Mit drei Gruppen sind es
+6 blaue und 9 gelbe: 2 : 3 = 6 : 9. Beide Zahlen wachsen mit derselben Zahl von Gruppen, also durch Malnehmen und
+nicht durch Dazuzählen.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Brüche erweitern, weil dort dieselbe Idee schon vorkommt. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen,
+für jüngere öffnet er sich nach drei Phasen bei „Brüche erweitern“.
+
+### Die Bilder
+
+- **Hauptbild: die Gruppen.** Kästen nebeneinander. In jedem liegen oben die blauen und unten die gelben Punkte. Die
+  gefragte Farbe ist nur im ersten Kasten zu sehen, in den anderen ist ihr Platz gestrichelt.
+- **Zweites Bild: die Tabelle.** Zwei Zeilen, vor jeder ein Punkt in ihrer Farbe. Oben stehen die blauen Zahlen
+  (2, 4, 6), unten die gelben (3, 6, 9). Das gefragte Feld ist leer und gestrichelt.
+- **Das Zeichen :** steht zwischen Blau und Gelb. Geteilt wird im Spiel mit ÷ geschrieben, damit es keine
+  Verwechslung gibt.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Kästen mit je 2 blauen und einigen gelben Punkten, über und unter jedem Kasten zählt eine Zahl mit, oben die Rechnung | mit vier Knöpfen: weniger oder mehr gelbe Punkte je Kasten (1 bis 5), weniger oder mehr Kästen (1 bis 5). Nach fünf verschiedenen Mischungen geht es weiter | 2 : 3 = 6 : 9 |
+| Entdecken 1 und 2 | zwei, dann drei Kästen, Gelb nur im ersten | wählen, wie viele gelbe es sind | 2 : 3 = 6 : ☐ mit 7, 6, 9 |
+| Entdecken 3 | drei Kästen, Blau nur im ersten | wählen, wie viele blaue es sind | 3 : 2 = ☐ : 6 |
+| Entdecken 4 und 5 | vier oder fünf Kästen | die Zahl wählen | 3 : 4 = 12 : ☐ |
+| Verbinden 1 und 2 | die Tabelle, das letzte Feld ist leer | die Zahl wählen | 1 : 4 = 3 : ☐, 4 : 3 = ☐ : 15 |
+| Verbinden 3 und 4 | alle Kästen gefüllt, dann die Tabelle mit leerem ersten Feld | rückwärts: wählen, wie viele gelbe in einer Gruppe sind | 6 : 9 = 2 : ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 : 5 = 16 : ☐, 15 : 6 = 5 : ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2 : 3 = 6 : ☐, 3 : 2 = ☐ : 4, 12 : 15 = 4 : ☐ |
+
+### Schwierigkeitsstufen
+
+- **Gruppen:** erst zwei, dann drei, dann vier und fünf.
+- **Zahlen je Gruppe:** im Entdecken erst 1 bis 3, dann bis 5. Jede Mischung ist so klein wie möglich (2 : 3, nie
+  4 : 6) und nie 1 : 1.
+- **Frage:** erst nach Gelb (die hintere Zahl), dann nach Blau (die vordere Zahl), im Verbinden auch rückwärts.
+- Im Anwenden vier Rechnungen nach Gelb, drei nach Blau und drei rückwärts, gemischt. Die größte Antwort ist 25.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Dazugezählt statt malgenommen** (2 : 3 = 6 : 7, weil 2 + 4 = 6 und 3 + 4 = 7). Dieser Fehler ist immer unter den
+  Angeboten. Das Bild legt in jeden Kasten die fehlenden Punkte und zählt darunter mit: 3, 6, 9.
+- **Die andere Farbe genommen** (6 statt 9) oder eine Gruppe zu viel oder zu wenig. In der Tabelle steht über jeder
+  Spalte ×1, ×2, ×3, und das leere Feld bekommt seine Zahl in Grün.
+- **Rückwärts:** die Zahl der Gruppen statt der Punkte genannt. Das Bild umrandet die erste Gruppe grün und schreibt
+  sie darunter: 2 : 3.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 7 ≠ 9.
+
+### Noch nicht enthalten
+
+- Verhältnisse, die nicht aufgehen (2 : 3 = 5 : ☐).
+- Teile vom Ganzen (2 von 5 sind blau) und der Übergang zu Brüchen und Prozent.
+- Maßstab und Rezepte als Anwendungen.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Menge ins Bild gelegt.
