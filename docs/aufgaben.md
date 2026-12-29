@@ -2105,10 +2105,193 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Noch nicht enthalten
 
-- Schriftlich minus, mal und geteilt.
 - Summen über 999 und mehr als zwei Zahlen.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
+
+## Schriftlich minus (`schriftminus`)
+
+### Was das Kind lernen soll
+
+Große Zahlen zieht man Stelle für Stelle ab, von rechts nach links. Reicht es in einer Stelle nicht, holt man sich
+eins aus der Stelle links daneben und macht daraus zehn. Das heißt entbündeln. Bei 352 − 178 gehen 8 Einer nicht von
+2 Einern weg: Ein Zehner wird zu zehn Einern, dann sind es 12 − 8 = 4.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich plus. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen
+bei „Schriftlich plus“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel.** Drei Spalten für Hunderter, Zehner und Einer, wie bei „Schriftlich plus“. In jeder
+  Spalte liegen die blauen Plättchen der ersten Zahl. Darunter steht in Gelb, wie viele weggehen, zum Beispiel − 8.
+- **Zweites Bild: die Rechnung untereinander.** Die zwei Zahlen stehen Ziffer unter Ziffer, davor das Minus, darunter
+  ein Strich.
+- **Entbündeln im Bild:** In der Spalte links wird ein Plättchen zu einem leeren gestrichelten Ring. In der Spalte
+  rechts erscheinen dafür zehn grüne Plättchen. Was weggeht, verblasst. In der geschriebenen Rechnung wird die
+  Ziffer durchgestrichen, und der neue Wert steht klein und grün darüber.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Tafel mit 352 in Blau, oben die Rechnung. Das Bild rechnet immer mit und entbündelt | mit −10, −1, +1 und +10 die gelbe Zahl ändern, die weggeht. Nach fünf verschiedenen Rechnungen mit Entbündeln geht es weiter | 352 − 59 = 293 |
+| Entdecken 1 | zwei zweistellige Zahlen, die Einer reichen nicht | das Ergebnis wählen | 51 − 39 = ☐ mit 2, 12, 28 |
+| Entdecken 2 | zwei dreistellige Zahlen ohne Entbündeln | das Ergebnis wählen | 559 − 449 = ☐ |
+| Entdecken 3 und 4 | Entbündeln bei den Einern, dann bei den Zehnern | das Ergebnis wählen | 264 − 149 = ☐, 509 − 374 = ☐ |
+| Entdecken 5 | zweimal entbündeln | das Ergebnis wählen | 340 − 264 = ☐ |
+| Verbinden 1 bis 3 | die Rechnung untereinander: Entbündeln bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 296 − 129 = ☐ |
+| Verbinden 4 | noch einmal die Tafel, zweimal entbündeln | das Ergebnis wählen | 512 − 397 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 243 − 208 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 649 − 273 = ☐, 711 − 368 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst zweistellig, dann dreistellig bis 999.
+- **Entbündeln:** erst keines, dann bei den Einern, dann bei den Zehnern, dann bei beiden.
+- Die zweite Zahl endet nie auf 0, und es bleiben immer mindestens 11 übrig.
+- Über eine Null hinweg wird noch nicht geholt (304 − 128 kommt nicht vor).
+- Im Anwenden wird in jeder Rechnung entbündelt: dreimal bei den Einern, dreimal bei den Zehnern, viermal bei beiden.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die kleinere Ziffer von der größeren abgezogen**, egal welche oben steht (352 − 178 = 226). Dieser Fehler ist bei
+  jeder Rechnung mit Entbündeln unter den Angeboten. Das Bild rechnet von rechts nach links vor: Es holt zehn grüne
+  Plättchen, lässt die weggehenden verblassen und schreibt die kleine Rechnung (12 − 8 = 4) und die Ziffer darunter.
+- **Vergessen, dass links eins fehlt.** Der leere Ring in der linken Spalte zeigt es.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 226 ≠ 174.
+
+### Noch nicht enthalten
+
+- Über eine Null hinweg holen (304 − 128) und Zahlen über 999.
+- Das Ergänzungsverfahren, das in manchen Ländern und Schulen statt des Entbündelns gelehrt wird.
+- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
+
+## Schriftlich mal (`schriftmal`)
+
+### Was das Kind lernen soll
+
+Eine große Zahl nimmt man mal, indem man jede Stelle einzeln malnimmt und die Teile zusammenzählt.
+34 × 6 sind 30 × 6 und 4 × 6, also 180 + 24 = 204.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Schriftlich plus“.
+
+### Die Bilder
+
+- **Hauptbild: das geteilte Rechteck.** Ein Rechteck, nach Stellen geteilt: die Zehner blau, die Einer gelb, bei
+  dreistelligen Zahlen die Hunderter grün. Über jedem Teil steht, wie breit er ist (30 und 4), links, wie viele
+  Reihen es sind (6). In jedem Teil kann sein Ergebnis stehen (180 und 24).
+- **Zweites Bild: die Rechnung untereinander.** Oben die Zahl, darunter × und die zweite Zahl, dann ein Strich.
+  Unter dem Strich bekommt jeder Teil eine eigene Zeile, von den Einern an. Rechts daneben steht klein, was
+  gerechnet wurde (4 × 6, 30 × 6). Darunter ein Strich und die Summe.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Rechteck mit vier Reihen, oben die Rechnung mit beiden Teilen | mit −10 und +10 den blauen Teil, mit −1 und +1 den gelben Teil ändern. Nach fünf verschiedenen Rechnungen, in denen der gelbe Teil über zehn geht, geht es weiter | 39 × 4 = 120 + 36 = 156 |
+| Entdecken 1 und 2 | beide Teile stehen im Rechteck | zusammenzählen | 22 × 6 = ☐ mit 122, 142, 132 |
+| Entdecken 3 | der gelbe Teil steht da, im blauen ist ein leeres Feld | den blauen Teil wählen | 58 × 7 = ☐ + 56 |
+| Entdecken 4 und 5 | nur die Seiten stehen da | das Ergebnis wählen | 14 × 3 = ☐, 68 × 8 = ☐ |
+| Verbinden 1 und 2 | die Rechnung untereinander | das Ergebnis wählen | 93 × 4 = ☐ |
+| Verbinden 3 | das Rechteck mit drei Teilen | das Ergebnis wählen | 123 × 3 = ☐ |
+| Verbinden 4 | die Rechnung untereinander, dreistellig | das Ergebnis wählen | 164 × 3 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 16 × 8 = ☐, 235 × 4 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 42 × 7 = ☐, 281 × 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst stehen beide Teile da, dann einer, dann keiner.
+- **Größe:** erst zweistellig mit kleinem Einer-Teil, dann mit Einer-Teil über zehn, dann dreistellig.
+- Malgenommen wird immer mit einer einstelligen Zahl von 2 bis 9. Das Ergebnis ist höchstens 999.
+- Die große Zahl hat keine Null.
+- Im Anwenden sechs Rechnungen mit zweistelligen und vier mit dreistelligen Zahlen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Null vergessen:** 30 × 6 als 18 gerechnet, also 34 × 6 = 18 + 24 = 42. Dieser Fehler ist immer unter den
+  Angeboten, auch beim einzelnen Teil (18 statt 180). Das Bild schreibt in jeden Teil sein Ergebnis und darunter die
+  Summe: 180 + 24 = 204.
+- **Nur Ziffer mal Ziffer hingeschrieben**, ohne die Teile zusammenzuzählen. Auch das ist unter den Angeboten.
+- In der geschriebenen Rechnung erscheint Zeile für Zeile jeder Teil, dann die Summe.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 42 ≠ 204.
+
+### Noch nicht enthalten
+
+- Mal eine zweistellige Zahl (34 × 26) und Ergebnisse über 999.
+- Zahlen mit einer Null (305 × 3).
+- Die kurze Schreibweise in einer Zeile mit gemerkten Ziffern. Sie ist je nach Land verschieden.
+- Bei dreistelligen Zahlen sind die Teile im Rechteck nicht maßstäblich.
+
+## Schriftlich geteilt (`schriftgeteilt`)
+
+### Was das Kind lernen soll
+
+Eine große Zahl teilt man in Stücken. Erst nimmt man das größte Stück weg, das sich leicht teilen lässt, dann den
+Rest. Bei 72 ÷ 3 sind das 60 und 12: 60 ÷ 3 = 20 und 12 ÷ 3 = 4, zusammen 24. Teilen ist Malnehmen rückwärts.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich mal, Teilen. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach
+drei Phasen bei „Schriftlich mal“.
+
+### Die Bilder
+
+- **Hauptbild: das geteilte Rechteck**, dasselbe wie bei „Schriftlich mal“, nur andersherum gelesen. Links steht,
+  durch wie viel geteilt wird (die Reihen). In jedem Stück steht seine Fläche (60 und 12). Über jedem Stück steht
+  in Grün seine Breite (20 und 4): Das ist sein Teil vom Ergebnis.
+- **Zweites Bild: die Rechnung untereinander.** Oben steht 72 ÷ 3. Darunter wird Stück für Stück abgezogen: − 60,
+  es bleiben 12, − 12, es bleibt 0. Rechts neben jedem Stück steht klein und grün, was es ist (20 × 3, 4 × 3).
+  Links steht am Ende die Summe: 20 + 4 = 24.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Rechteck mit drei Reihen, oben die Rechnung | mit −30 und +30 ein großes Stück, mit −3 und +3 ein kleines Stück nehmen oder geben. Nach fünf verschiedenen Rechnungen, in denen das kleine Stück über zehn geht, geht es weiter | 117 ÷ 3 = 30 + 9 = 39 |
+| Entdecken 1 und 2 | über beiden Stücken steht die Breite | zusammenzählen | 204 ÷ 6 = ☐ mit 34, 44, 24 |
+| Entdecken 3 | über dem kleinen Stück steht die Breite, über dem großen ein leeres Feld | die Breite des großen Stücks wählen | 224 ÷ 7 = ☐ + 2 |
+| Entdecken 4 und 5 | nur die Flächen stehen in den Stücken | das Ergebnis wählen | 228 ÷ 6 = ☐ |
+| Verbinden 1 und 2 | die Rechnung untereinander | das Ergebnis wählen | 414 ÷ 9 = ☐ |
+| Verbinden 3 | das Rechteck mit drei Stücken | das Ergebnis wählen | 346 ÷ 2 = ☐ |
+| Verbinden 4 | die Rechnung untereinander, das Ergebnis ist dreistellig | das Ergebnis wählen | 635 ÷ 5 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 343 ÷ 7 = ☐, 870 ÷ 2 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 315 ÷ 5 = ☐, 873 ÷ 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst stehen beide Breiten da, dann eine, dann keine.
+- **Stücke:** erst gehen Zehner und Einer einzeln auf (69 ÷ 3: 60 und 9), dann muss getauscht werden (72 ÷ 3: 60
+  und 12), dann sind es drei Stücke.
+- Geteilt wird immer durch eine einstellige Zahl von 2 bis 9. Jede Rechnung geht ohne Rest auf.
+- Die große Zahl ist höchstens 999, das Ergebnis hat keine Null.
+- Im Anwenden sechs Rechnungen mit zweistelligem und vier mit dreistelligem Ergebnis, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Null vergessen:** 72 ÷ 3 = 2 + 4 = 6. Dieser Fehler ist immer unter den Angeboten, auch beim einzelnen
+  Stück (2 statt 20). Das Bild schreibt über jedes Stück seine Breite und darunter die Summe: 20 + 4 = 24.
+- **Jede Ziffer für sich geteilt und den Rest weggelassen** (72 ÷ 3 = 20). Auch das ist unter den Angeboten. Die
+  geschriebene Rechnung zeigt, dass nach dem ersten Stück noch 12 bleiben.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 6 ≠ 24.
+
+### Noch nicht enthalten
+
+- Teilen mit Rest und Teilen durch zweistellige Zahlen.
+- Ergebnisse mit einer Null (618 ÷ 6 = 103).
+- Die kurze Schreibweise der schriftlichen Division. Sie ist je nach Land sehr verschieden.
+- Das Kind wählt die Stücke nicht selbst. Das Spiel nimmt immer das größte Stück zuerst.
+- Bei drei Stücken sind die Teile im Rechteck nicht maßstäblich.
 
 ## Spielmünzen (`muenzen`)
 

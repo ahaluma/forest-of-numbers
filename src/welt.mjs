@@ -41,11 +41,14 @@ export const ORTE = [
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
   { id: 'schriftlich', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  { id: 'schriftminus', ab: 9, braucht: { ort: 'schriftlich', gewachsen: 3 } },
+  { id: 'schriftmal', ab: 9, braucht: { ort: 'schriftlich', gewachsen: 3 } },
   { id: 'symmetrie', ab: 9, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  { id: 'schriftgeteilt', ab: 10, braucht: { ort: 'schriftmal', gewachsen: 3 } },
   { id: 'grosszahl', ab: 10, braucht: { ort: 'tausender', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },

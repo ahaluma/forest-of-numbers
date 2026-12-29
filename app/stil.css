@@ -565,3 +565,11 @@ svg .versteckt { visibility: hidden; }
 .falschring { fill: none; stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 4 3; }
 .pfeilspitze { fill: var(--blau); }
 .zaehler .blauzahl { color: #1d4fa3; }
+/* Ort „Schriftlich minus“ (Entscheidung 53): was weggeht, verblasst. Ein leerer Ring: Dieses Plättchen ging nach rechts */
+.punkt.fort { opacity: .2; }
+.punkt.hohl { fill: none; stroke: var(--blau); stroke-width: 1.5; stroke-dasharray: 2.5 2; }
+.durch { stroke: var(--gruen); stroke-width: 2.5; stroke-linecap: round; }
+/* Ort „Schriftlich mal“ (Entscheidung 54): das Rechteck, nach Stellen geteilt */
+.teil.gruenteil { fill: #dcefe4; stroke: #a9cfba; }
+.reihenlinie { stroke: rgba(31, 42, 36, .14); stroke-width: 1; }
+.fragefeld { fill: #fff; stroke: var(--blau); stroke-width: 2.5; stroke-dasharray: 5 4; }
