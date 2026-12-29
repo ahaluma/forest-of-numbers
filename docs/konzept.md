@@ -155,6 +155,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Hundertstel | Ein Zehntel hat zehn Hundertstel, die Stelle hinter dem Komma entscheidet: 0,4 ist mehr als 0,34 | Hunderterquadrat | zwei Quadrate zum Vergleichen, vergrößerter Zahlenstrahl | ab 10 Jahren |
 | Prozent | Prozent heißt von hundert, und 50 %, 25 %, 10 % sind einfache Teile einer Zahl | Doppelstreifen (oben Prozent, unten die Zahl) | Hunderterquadrat, Streifen aus gleichen Teilen | ab 11 Jahren |
 | Runden | Runden heißt, zum nächsten Zehner oder Hunderter zu gehen, ab der Mitte nach vorn | Hügel zwischen zwei Nachbarn | gerader Zahlenstrahl | ab 9 Jahren |
+| Volumen | Ein Quader besteht aus gleichen Schichten: Länge mal Breite mal Höhe | Quader aus Würfeln | die Schichten einzeln | ab 11 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 
@@ -174,7 +175,7 @@ mit einem Hauptbild.
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Symmetrie |
 | ab 10 | Große Zahlen, Brüche erweitern |
-| ab 11 | Verhältnis, Winkel, Koordinaten, Volumen |
+| ab 11 | Verhältnis, Winkel, Koordinaten |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.

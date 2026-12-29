@@ -336,6 +336,11 @@ Repository für sich lesbar ist.
     Feld steht vor den Nullen (347 ≈ ☐0 oder 347 ≈ ☐00): So sagt die Rechnung ohne Wort, auf welche Stelle
     gerundet wird. Beim Hunderter gibt es immer eine Zahl zwischen 45 und 49, weil dort doppeltes Runden falsch
     endet. → [aufgaben.md](aufgaben.md)
+40. **Ort „Volumen“** (28.12.2026): Der sechsundzwanzigste Ort, ab 11 Jahren, nach „Fläche“. Ein Quader besteht
+    aus gleichen Schichten: Länge mal Breite ist eine Schicht, mal Höhe sind alle Würfel. Hauptbild ist der Quader
+    aus Würfeln, schräg gesehen, jede zweite Schicht heller. Zweites Bild sind dieselben Schichten mit Luft
+    dazwischen. Das Bild zählt Schicht für Schicht (6, 12, 18), damit auch die verdeckten Würfel mitzählen.
+    Einheiten wie cm³ kommen nicht vor. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 
