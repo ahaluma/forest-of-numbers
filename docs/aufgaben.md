@@ -2105,7 +2105,7 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Noch nicht enthalten
 
-- Schriftlich mal und geteilt.
+- Schriftlich geteilt.
 - Summen über 999 und mehr als zwei Zahlen.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
@@ -2170,6 +2170,67 @@ bei „Schriftlich plus“.
 - Über eine Null hinweg holen (304 − 128) und Zahlen über 999.
 - Das Ergänzungsverfahren, das in manchen Ländern und Schulen statt des Entbündelns gelehrt wird.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
+
+## Schriftlich mal (`schriftmal`)
+
+### Was das Kind lernen soll
+
+Eine große Zahl nimmt man mal, indem man jede Stelle einzeln malnimmt und die Teile zusammenzählt.
+34 × 6 sind 30 × 6 und 4 × 6, also 180 + 24 = 204.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Schriftlich plus“.
+
+### Die Bilder
+
+- **Hauptbild: das geteilte Rechteck.** Ein Rechteck, nach Stellen geteilt: die Zehner blau, die Einer gelb, bei
+  dreistelligen Zahlen die Hunderter grün. Über jedem Teil steht, wie breit er ist (30 und 4), links, wie viele
+  Reihen es sind (6). In jedem Teil kann sein Ergebnis stehen (180 und 24).
+- **Zweites Bild: die Rechnung untereinander.** Oben die Zahl, darunter × und die zweite Zahl, dann ein Strich.
+  Unter dem Strich bekommt jeder Teil eine eigene Zeile, von den Einern an. Rechts daneben steht klein, was
+  gerechnet wurde (4 × 6, 30 × 6). Darunter ein Strich und die Summe.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Rechteck mit vier Reihen, oben die Rechnung mit beiden Teilen | mit −10 und +10 den blauen Teil, mit −1 und +1 den gelben Teil ändern. Nach fünf verschiedenen Rechnungen, in denen der gelbe Teil über zehn geht, geht es weiter | 39 × 4 = 120 + 36 = 156 |
+| Entdecken 1 und 2 | beide Teile stehen im Rechteck | zusammenzählen | 22 × 6 = ☐ mit 122, 142, 132 |
+| Entdecken 3 | der gelbe Teil steht da, im blauen ist ein leeres Feld | den blauen Teil wählen | 58 × 7 = ☐ + 56 |
+| Entdecken 4 und 5 | nur die Seiten stehen da | das Ergebnis wählen | 14 × 3 = ☐, 68 × 8 = ☐ |
+| Verbinden 1 und 2 | die Rechnung untereinander | das Ergebnis wählen | 93 × 4 = ☐ |
+| Verbinden 3 | das Rechteck mit drei Teilen | das Ergebnis wählen | 123 × 3 = ☐ |
+| Verbinden 4 | die Rechnung untereinander, dreistellig | das Ergebnis wählen | 164 × 3 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 16 × 8 = ☐, 235 × 4 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 42 × 7 = ☐, 281 × 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst stehen beide Teile da, dann einer, dann keiner.
+- **Größe:** erst zweistellig mit kleinem Einer-Teil, dann mit Einer-Teil über zehn, dann dreistellig.
+- Malgenommen wird immer mit einer einstelligen Zahl von 2 bis 9. Das Ergebnis ist höchstens 999.
+- Die große Zahl hat keine Null.
+- Im Anwenden sechs Rechnungen mit zweistelligen und vier mit dreistelligen Zahlen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Null vergessen:** 30 × 6 als 18 gerechnet, also 34 × 6 = 18 + 24 = 42. Dieser Fehler ist immer unter den
+  Angeboten, auch beim einzelnen Teil (18 statt 180). Das Bild schreibt in jeden Teil sein Ergebnis und darunter die
+  Summe: 180 + 24 = 204.
+- **Nur Ziffer mal Ziffer hingeschrieben**, ohne die Teile zusammenzuzählen. Auch das ist unter den Angeboten.
+- In der geschriebenen Rechnung erscheint Zeile für Zeile jeder Teil, dann die Summe.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 42 ≠ 204.
+
+### Noch nicht enthalten
+
+- Mal eine zweistellige Zahl (34 × 26) und Ergebnisse über 999.
+- Zahlen mit einer Null (305 × 3).
+- Die kurze Schreibweise in einer Zeile mit gemerkten Ziffern. Sie ist je nach Land verschieden.
+- Bei dreistelligen Zahlen sind die Teile im Rechteck nicht maßstäblich.
 
 ## Spielmünzen (`muenzen`)
 

@@ -411,6 +411,11 @@ Repository für sich lesbar ist.
     zu einem leeren Ring, und rechts kommen zehn grüne dazu. Dieses Verfahren lässt sich mit Plättchen zeigen und ist
     weltweit am häufigsten. Das Ergänzungsverfahren ist offen. Über eine Null hinweg (304 − 128) wird noch nicht
     geholt, weil das zwei Schritte auf einmal sind.
+54. **Ort „Schriftlich mal“** (29.12.2026): Der vierzigste Ort, ab 9 Jahren, nach „Schriftlich plus“. Hauptbild ist
+    ein Rechteck, nach Stellen geteilt, zweites Bild die Rechnung untereinander mit einer Zeile für jeden Teil.
+    Diese lange Schreibweise zeigt, woher jede Zahl kommt, und sieht in jedem Land gleich aus. Die kurze Schreibweise
+    mit gemerkten Ziffern ist je nach Land verschieden und bleibt offen. Malgenommen wird mit einer einstelligen
+    Zahl, das Ergebnis ist höchstens 999. Im freien Spiel ist die zweite Zahl fest 4, damit vier Knöpfe reichen.
 
 ## Noch offen
 
