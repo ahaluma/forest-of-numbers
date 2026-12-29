@@ -341,6 +341,11 @@ Repository für sich lesbar ist.
     aus Würfeln, schräg gesehen, jede zweite Schicht heller. Zweites Bild sind dieselben Schichten mit Luft
     dazwischen. Das Bild zählt Schicht für Schicht (6, 12, 18), damit auch die verdeckten Würfel mitzählen.
     Einheiten wie cm³ kommen nicht vor. → [aufgaben.md](aufgaben.md)
+41. **Ort „Brüche erweitern“** (29.12.2026): Der siebenundzwanzigste Ort, ab 10 Jahren, nach „Brüche vergleichen“.
+    Erweitern ist feiner schneiden: Oben liegt der Bruch als Streifen, darunter derselbe Streifen, jeder Teil in
+    gleich viele kleinere geschnitten. Eine gestrichelte Linie zeigt, dass beide gleich weit reichen. Zweites Bild
+    ist der Zahlenstrahl mit langen und kurzen Strichen. Kürzen ist dieselbe Rechnung rückwärts. Es bleibt bei
+    höchstens zwölf Teilen, damit man sie zählen kann. → [aufgaben.md](aufgaben.md)
 
 ## Noch offen
 

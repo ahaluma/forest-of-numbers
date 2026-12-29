@@ -38,6 +38,7 @@ export const ORTE = [
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
+  { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },

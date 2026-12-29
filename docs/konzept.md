@@ -156,6 +156,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Prozent | Prozent heißt von hundert, und 50 %, 25 %, 10 % sind einfache Teile einer Zahl | Doppelstreifen (oben Prozent, unten die Zahl) | Hunderterquadrat, Streifen aus gleichen Teilen | ab 11 Jahren |
 | Runden | Runden heißt, zum nächsten Zehner oder Hunderter zu gehen, ab der Mitte nach vorn | Hügel zwischen zwei Nachbarn | gerader Zahlenstrahl | ab 9 Jahren |
 | Volumen | Ein Quader besteht aus gleichen Schichten: Länge mal Breite mal Höhe | Quader aus Würfeln | die Schichten einzeln | ab 11 Jahren |
+| Brüche erweitern | Feiner schneiden ändert den Bruch nicht: 1/2 = 2/4 = 3/6 | zwei Streifen, der untere feiner geschnitten | Zahlenstrahl mit langen und kurzen Strichen | ab 10 Jahren |
 | Unter null | Die Zahlen gehen unter null weiter, 3 − 5 = −2 | senkrechter Zahlenstrahl mit Wasser unter der Null | waagerechter Zahlenstrahl | ab 11 Jahren |
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 
@@ -174,7 +175,7 @@ mit einem Hauptbild.
 | ab 7 | Muster |
 | ab 8 | Tauschaufgaben, Spielmünzen, Längen |
 | ab 9 | Schriftlich rechnen, Symmetrie |
-| ab 10 | Große Zahlen, Brüche erweitern |
+| ab 10 | Große Zahlen |
 | ab 11 | Verhältnis, Winkel, Koordinaten |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
