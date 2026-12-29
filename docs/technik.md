@@ -33,6 +33,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/schriftlich.mjs` | der Ort „Schriftlich plus“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/schriftminus.mjs` | der Ort „Schriftlich minus“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/schriftmal.mjs` | der Ort „Schriftlich mal“: Rätsel und Prüfen. Reine Logik |
+| `src/orte/schriftgeteilt.mjs` | der Ort „Schriftlich geteilt“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/muenzen.mjs` | der Ort „Spielmünzen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/laengen.mjs` | der Ort „Längen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/symmetrie.mjs` | der Ort „Symmetrie“: Rätsel und Prüfen. Reine Logik |

@@ -416,6 +416,11 @@ Repository für sich lesbar ist.
     Diese lange Schreibweise zeigt, woher jede Zahl kommt, und sieht in jedem Land gleich aus. Die kurze Schreibweise
     mit gemerkten Ziffern ist je nach Land verschieden und bleibt offen. Malgenommen wird mit einer einstelligen
     Zahl, das Ergebnis ist höchstens 999. Im freien Spiel ist die zweite Zahl fest 4, damit vier Knöpfe reichen.
+55. **Ort „Schriftlich geteilt“** (29.12.2026): Der einundvierzigste Ort, ab 10 Jahren, nach „Schriftlich mal“. Er
+    benutzt dasselbe geteilte Rechteck, nur rückwärts: Die Fläche und eine Seite sind bekannt, die andere Seite ist
+    gesucht. Geschrieben wird Stück für Stück abgezogen. Diese Schreibweise ist in jedem Land lesbar, während die
+    kurze Form der schriftlichen Division überall anders aussieht. Jede Rechnung geht ohne Rest auf. Damit sind alle
+    Orte aus der Liste „Geplante Orte“ gebaut.
 
 ## Noch offen
 

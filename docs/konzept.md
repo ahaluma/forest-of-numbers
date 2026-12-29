@@ -151,6 +151,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Schriftlich plus | Stelle für Stelle zusammenzählen, bei zehn wandert eine Eins weiter | Stellentafel mit Plättchen | die Rechnung untereinander | ab 9 Jahren |
 | Schriftlich minus | Stelle für Stelle abziehen, wenn es nicht reicht, links eins holen und zu zehn machen | Stellentafel mit Plättchen | Rechnung untereinander | ab 9 Jahren |
 | Schriftlich mal | Jede Stelle einzeln malnehmen und die Teile zusammenzählen: 34 × 6 = 180 + 24 | Rechteck, nach Stellen geteilt | Rechnung untereinander | ab 9 Jahren |
+| Schriftlich geteilt | In Stücken teilen: 72 ÷ 3 = 60 ÷ 3 + 12 ÷ 3 = 20 + 4 | Rechteck, in Stücke geteilt | Rechnung untereinander, Stück für Stück abziehen | ab 10 Jahren |
 | Symmetrie | Das Spiegelbild liegt genauso weit von der Achse weg: 10 − 7 = 13 − 10 | Zahlenstrahl mit Spiegelachse | Kästchengitter mit Figur | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
 | Uhr | Der große Zeiger zählt die Minuten in Fünferschritten, eine Runde sind 60 | Zifferblatt mit zwei Zeigern | die Stunde als Band von 0 bis 60 | ab 8 Jahren |
@@ -184,7 +185,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 10 | Schriftlich geteilt |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidung 55). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.

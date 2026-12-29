@@ -2105,7 +2105,6 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Noch nicht enthalten
 
-- Schriftlich geteilt.
 - Summen über 999 und mehr als zwei Zahlen.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
@@ -2231,6 +2230,68 @@ Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort v
 - Zahlen mit einer Null (305 × 3).
 - Die kurze Schreibweise in einer Zeile mit gemerkten Ziffern. Sie ist je nach Land verschieden.
 - Bei dreistelligen Zahlen sind die Teile im Rechteck nicht maßstäblich.
+
+## Schriftlich geteilt (`schriftgeteilt`)
+
+### Was das Kind lernen soll
+
+Eine große Zahl teilt man in Stücken. Erst nimmt man das größte Stück weg, das sich leicht teilen lässt, dann den
+Rest. Bei 72 ÷ 3 sind das 60 und 12: 60 ÷ 3 = 20 und 12 ÷ 3 = 4, zusammen 24. Teilen ist Malnehmen rückwärts.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich mal, Teilen. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach
+drei Phasen bei „Schriftlich mal“.
+
+### Die Bilder
+
+- **Hauptbild: das geteilte Rechteck**, dasselbe wie bei „Schriftlich mal“, nur andersherum gelesen. Links steht,
+  durch wie viel geteilt wird (die Reihen). In jedem Stück steht seine Fläche (60 und 12). Über jedem Stück steht
+  in Grün seine Breite (20 und 4): Das ist sein Teil vom Ergebnis.
+- **Zweites Bild: die Rechnung untereinander.** Oben steht 72 ÷ 3. Darunter wird Stück für Stück abgezogen: − 60,
+  es bleiben 12, − 12, es bleibt 0. Rechts neben jedem Stück steht klein und grün, was es ist (20 × 3, 4 × 3).
+  Links steht am Ende die Summe: 20 + 4 = 24.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Rechteck mit drei Reihen, oben die Rechnung | mit −30 und +30 ein großes Stück, mit −3 und +3 ein kleines Stück nehmen oder geben. Nach fünf verschiedenen Rechnungen, in denen das kleine Stück über zehn geht, geht es weiter | 117 ÷ 3 = 30 + 9 = 39 |
+| Entdecken 1 und 2 | über beiden Stücken steht die Breite | zusammenzählen | 204 ÷ 6 = ☐ mit 34, 44, 24 |
+| Entdecken 3 | über dem kleinen Stück steht die Breite, über dem großen ein leeres Feld | die Breite des großen Stücks wählen | 224 ÷ 7 = ☐ + 2 |
+| Entdecken 4 und 5 | nur die Flächen stehen in den Stücken | das Ergebnis wählen | 228 ÷ 6 = ☐ |
+| Verbinden 1 und 2 | die Rechnung untereinander | das Ergebnis wählen | 414 ÷ 9 = ☐ |
+| Verbinden 3 | das Rechteck mit drei Stücken | das Ergebnis wählen | 346 ÷ 2 = ☐ |
+| Verbinden 4 | die Rechnung untereinander, das Ergebnis ist dreistellig | das Ergebnis wählen | 635 ÷ 5 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 343 ÷ 7 = ☐, 870 ÷ 2 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 315 ÷ 5 = ☐, 873 ÷ 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst stehen beide Breiten da, dann eine, dann keine.
+- **Stücke:** erst gehen Zehner und Einer einzeln auf (69 ÷ 3: 60 und 9), dann muss getauscht werden (72 ÷ 3: 60
+  und 12), dann sind es drei Stücke.
+- Geteilt wird immer durch eine einstellige Zahl von 2 bis 9. Jede Rechnung geht ohne Rest auf.
+- Die große Zahl ist höchstens 999, das Ergebnis hat keine Null.
+- Im Anwenden sechs Rechnungen mit zweistelligem und vier mit dreistelligem Ergebnis, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Null vergessen:** 72 ÷ 3 = 2 + 4 = 6. Dieser Fehler ist immer unter den Angeboten, auch beim einzelnen
+  Stück (2 statt 20). Das Bild schreibt über jedes Stück seine Breite und darunter die Summe: 20 + 4 = 24.
+- **Jede Ziffer für sich geteilt und den Rest weggelassen** (72 ÷ 3 = 20). Auch das ist unter den Angeboten. Die
+  geschriebene Rechnung zeigt, dass nach dem ersten Stück noch 12 bleiben.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 6 ≠ 24.
+
+### Noch nicht enthalten
+
+- Teilen mit Rest und Teilen durch zweistellige Zahlen.
+- Ergebnisse mit einer Null (618 ÷ 6 = 103).
+- Die kurze Schreibweise der schriftlichen Division. Sie ist je nach Land sehr verschieden.
+- Das Kind wählt die Stücke nicht selbst. Das Spiel nimmt immer das größte Stück zuerst.
+- Bei drei Stücken sind die Teile im Rechteck nicht maßstäblich.
 
 ## Spielmünzen (`muenzen`)
 
