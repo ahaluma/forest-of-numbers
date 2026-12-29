@@ -578,3 +578,6 @@ svg .versteckt { visibility: hidden; }
 .fassung { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; padding: 14px 16px; border-radius: 18px; border: 3px solid var(--rand); background: #fff;
   font-size: 1.35rem; font-weight: 700; color: var(--text); text-align: center; }
 .fassung.gewaehlt { border-color: var(--gruen); background: #e6f2ea; }
+
+/* Karte: rechts im Kopf stehen die gemischte Runde und das Zahnrad nebeneinander (Entscheidung 57) */
+.kopf .rechts { display: flex; gap: 8px; flex: none; }

@@ -74,3 +74,12 @@ test('Jeder Ort schreibt in der Grundform: Die Logik kennt keine Fassung', async
     assert(!/[०-९·]/.test(code), `${d} schreibt nicht in der Grundform`);
   }
 });
+
+test('Das Zahnrad zur Wahl der Fassung steht auf der Karte und auf den Seiten mit den Kindern (Entscheidung 57)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const spiel = await readFile(new URL('../app/spiel.mjs', import.meta.url), 'utf8');
+  const profile = await readFile(new URL('../app/profile.mjs', import.meta.url), 'utf8');
+  const welt = spiel.slice(spiel.indexOf('function zeigeWelt'), spiel.indexOf('function zeigeOrt'));
+  assert.match(welt, /'aria-label': '⚙'[^\n]*zeigeFassungen\(\{ zurueck: zeigeWelt \}\)/, 'Die Karte hat kein Zahnrad');
+  assert.equal(profile.split("'aria-label': '⚙'").length - 1, 2, 'Wer spielt und neues Kind brauchen je ein Zahnrad');
+});

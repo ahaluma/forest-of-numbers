@@ -143,9 +143,12 @@ function zeigeWelt() {
   const ich = el('button', { class: 'rund ich', 'aria-label': '☺', onclick: zeigeStart }, svg('svg', { viewBox: '0 0 44 44', 'aria-hidden': 'true' }, wesen(22, 22)));
   // Sind Orte nach ihrer Pause wieder dran, lockt oben rechts die gemischte Runde (Entscheidung 28). Sonst fehlt der Knopf.
   const gemischt = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), gespielt()).length
-    ? el('button', { class: 'rund gemischt puls', 'aria-label': '↻', onclick: starteGemischt }, ZEICHEN.wieder()) : leer();
+    ? el('button', { class: 'rund gemischt puls', 'aria-label': '↻', onclick: starteGemischt }, ZEICHEN.wieder()) : null;
+  // Das Zahnrad zur Wahl der Fassung steht auch hier (Entscheidung 57): Ein einzelnes Kind kommt gleich in seine Welt
+  // und sieht die Seite mit den Kindern sonst nie.
+  const rad = el('button', { class: 'rund', 'aria-label': '⚙', onclick: () => zeigeFassungen({ zurueck: zeigeWelt }) }, ZEICHEN.rad());
   zeige(
-    el('div', { class: 'kopf' }, ich, el('b', { class: 'wer', 'data-roh': '' }, k.name), gemischt),
+    el('div', { class: 'kopf' }, ich, el('b', { class: 'wer', 'data-roh': '' }, k.name), el('span', { class: 'rechts' }, gemischt, rad)),
     el('div', { class: 'karte' }, el('div', { class: 'land', style: `height:${hoehe}px` },
       svg('svg', { class: 'wege', viewBox: `0 0 100 ${hoehe}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }, wege), orte)));
   ziel?.scrollIntoView({ block: 'center' });

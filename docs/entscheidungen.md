@@ -425,11 +425,15 @@ Repository für sich lesbar ist.
     Fassungen. Das Spiel bleibt ohne Wörter, aber Zahlen und Zeichen schreibt man nicht überall gleich. Deutsch:
     2 · 3, 6 : 2, 0,5. Englisch: 2 × 3, 6 ÷ 2, 0.5. Nepali: Devanagari-Ziffern, २ × ३, ६ ÷ २, ०.५. Beim ersten Start
     wählt die Sprache des Geräts die Fassung, alles Unbekannte bekommt Englisch. Ein Zahnrad auf der Seite mit den
-    Kindern führt zu drei Karten, die ihre Schreibweise zeigen. Die Wahl gilt für das Gerät, nicht für ein Kind.
+    Kindern (seit Entscheidung 57 auch auf der Karte) führt zu drei Karten, die ihre Schreibweise zeigen. Die Wahl gilt für das Gerät, nicht für ein Kind.
     Technisch schreibt jeder Ort weiter in der Grundform, und ein Beobachter übersetzt jeden Text, der erscheint
     (`app/land.mjs`). So ändert sich an den 41 Orten nichts. Das Komma richtet sich nicht mehr nach dem Gerät, sondern
     nach der Fassung. Die Münzen bleiben 1, 2, 5, 10, 20, 50: Das passt zu Euro und Rupie. Offen: die Gruppierung
     großer Zahlen in Lakh und Crore für Nepali und die Schreibweise von Koordinaten mit Komma für Englisch.
+57. **Das Zahnrad steht auch auf der Karte** (29.12.2026): Die Wahl der Fassung war nur auf der Seite mit den Kindern
+    zu finden. Spielt an einem Gerät nur ein Kind, kommt es gleich in seine Welt und sieht diese Seite nie. Das Zahnrad
+    steht deshalb auch oben rechts auf der Karte, neben der gemischten Runde. Von dort führt der Pfeil zurück auf die
+    Karte. `test/land.test.mjs` prüft, dass alle drei Seiten das Zahnrad haben.
 
 ## Noch offen
 

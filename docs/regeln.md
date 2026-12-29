@@ -17,10 +17,11 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 3. **Schreibweisen folgen dem Gerät**, wo sie sich zwischen Ländern unterscheiden, zum Beispiel Komma oder Punkt.
    Zahlen unter null stehen mit dem Minuszeichen (−3), nicht mit dem Bindestrich.
 
-37. **Jeder Ort schreibt in der Grundform:** Ziffern 0 bis 9, × für mal, ÷ für geteilt und ein Komma vor den
-    Zehnteln. Die Anzeige übersetzt das in die gewählte Fassung (Deutsch, Englisch oder Nepali). Kein Ort fragt das
-    Gerät nach Sprache oder Land, und kein Ort liest Text vom Bildschirm zurück. Beschriftungen für Bildschirmleser
-    (`aria-label`) bleiben in der Grundform. `test/land.test.mjs` prüft das.
+37. **Jeder Ort schreibt in der Grundform:** Ziffern 0 bis 9, × für mal, ÷ für geteilt und ein Komma vor den Zehnteln.
+    Die Anzeige übersetzt das in die gewählte Fassung (Deutsch, Englisch oder Nepali). Das Zahnrad zur Wahl steht auf
+    der Karte und auf der Seite mit den Kindern. Kein Ort fragt das Gerät nach Sprache oder Land, und kein Ort liest
+    Text vom Bildschirm zurück. Beschriftungen für Bildschirmleser (`aria-label`) bleiben in der Grundform.
+    `test/land.test.mjs` prüft das.
 
 ## Eine Idee, vier Phasen
 
