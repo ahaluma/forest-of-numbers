@@ -1859,3 +1859,67 @@ falschen Angeboten.
 
 Folgen mit wachsendem Schritt (1, 2, 4, 7), Verdoppeln als Regel (1, 2, 4, 8), Muster aus Farben und Formen, zwei
 Lücken, die Regel für eine beliebige Stelle der Folge.
+
+## Winkel (`winkel`)
+
+### Was das Kind lernen soll
+
+Ein Winkel ist eine Drehung, und man misst sie in Grad. Eine ganze Drehung sind 360°, eine halbe 180° (eine Gerade),
+eine Vierteldrehung 90° (eine Ecke). Zwei Winkel, die zusammen eine Ecke, eine Gerade oder einen ganzen Kreis füllen,
+ergänzen sich zu 90°, 180° oder 360°.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Die Uhr, weil dort schon ein Zeiger im Kreis dreht. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Uhr“.
+
+### Die Bilder
+
+- **Hauptbild: die Scheibe.** Ein Kreis mit einem Strich alle 30°, bei 90°, 180° und 270° ist der Strich länger. Ein
+  schwarzer Strich nach rechts ist der Anfang. Der blaue Zeiger ist gegen den Uhrzeigersinn gedreht, die Drehung ist
+  blau gefüllt.
+- **Zweites Bild: Ecke, Gerade und Kreis.** Ein rechter Winkel (mit dem kleinen Quadrat als Zeichen), eine Gerade
+  oder ein ganzer Kreis, geteilt in einen blauen Winkel mit seiner Zahl und einen gelben ohne Zahl.
+- **Das Zeichen °** steht hinter jeder Zahl, auch hinter dem Feld für die Antwort.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Scheibe, oben der Winkel als Zahl | mit −30° und +30° den Zeiger drehen. Bei 90° erscheint das Zeichen der Ecke. Wer 90°, 180°, 270° und 360° gefunden hat, kann weiter | 120° |
+| Entdecken 1 | die halbe Drehung | den Winkel wählen | ☐° mit 150, 180, 210 |
+| Entdecken 2 und 3 | ein Winkel unter 90°, dann zwischen 90° und 180° | den Winkel wählen | ☐° mit 30, 150, 330 |
+| Entdecken 4 und 5 | die Dreivierteldrehung, dann ein anderer Winkel über 180° | den Winkel wählen | ☐° mit 90, 240, 270 |
+| Verbinden 1 | eine Gerade, geteilt in Blau und Gelb | den gelben Winkel wählen | 30° + ☐° = 180° |
+| Verbinden 2 | eine Ecke, geteilt | den gelben Winkel wählen | 30° + ☐° = 90° |
+| Verbinden 3 | ein ganzer Kreis, geteilt | den gelben Winkel wählen | 90° + ☐° = 360° |
+| Verbinden 4 | eine Gerade mit einem Winkel, der kein Vielfaches von 30° sein muss | den gelben Winkel wählen | 40° + ☐° = 180° |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 10° + ☐° = 90°, 150° + ☐° = 180° |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 110° + ☐° = 180°, 20° + ☐° = 90°, 300° + ☐° = 360° |
+
+### Schwierigkeitsstufen
+
+- **Lesen:** erst 90° (das Beispiel) und 180°, dann Winkel unter 90°, zwischen 90° und 180°, zuletzt über 180°.
+  Immer Vielfache von 30°, damit das Kind die Striche zählen kann.
+- **Ergänzen:** erst mit Bild und Vielfachen von 30°, dann beliebige Zehner, dann ohne Bild.
+- **Das Ganze:** die Gerade (180°) zuerst und am häufigsten, dann die Ecke (90°), dann der Kreis (360°). Im Anwenden
+  vier Geraden, drei Ecken und drei Kreise, gemischt.
+- Die Hälfte (45° + 45°, 90° + 90°, 180° + 180°) kommt nicht vor, weil dort die Antwort schon in der Rechnung steht.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Von der falschen Seite gelesen** (150° statt 30°, 300° statt 60°). Dieser Fehler ist immer unter den Angeboten.
+  Das Bild zählt die Striche vom Anfang an ab: 30, 60, 90 und so weiter, die letzte Zahl ist grün.
+- **Zum falschen Ganzen ergänzt** (zu 90° statt zu 180°) oder den blauen Winkel wiederholt. Beide sind unter den
+  Angeboten. Das Bild schreibt die Zahl in den gelben Winkel und darunter die ganze Rechnung, zum Beispiel
+  30° + 150° = 180°.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 150° ≠ 60°.
+
+### Noch nicht enthalten
+
+- Winkel mit dem Geodreieck messen oder zeichnen. Gelesen werden nur Vielfache von 30°.
+- Winkel im Dreieck (zusammen 180°) und Scheitelwinkel.
+- Spitz, recht und stumpf als Namen. Das Spiel hat keine Wörter.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als eigener Winkel ins Bild gezeichnet.
