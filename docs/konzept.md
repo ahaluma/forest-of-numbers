@@ -144,13 +144,18 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
+| Spielmünzen | Jede Münze zählt so viel, wie auf ihr steht. Was fehlt bis zum Ziel? | Münzen mit Zahl | Streifen, jede Münze so lang wie ihr Wert | ab 8 Jahren |
+| Längen | Eine Länge ist der Abstand vom Anfang bis zum Ende. 100 cm sind 1 m | Lineal mit Stab | Meterstab bis 3 m | ab 8 Jahren |
 | Tauschaufgaben | Bei Mal und Plus darf man tauschen: 3 × 4 = 4 × 3 | Punktefeld und sein gedrehter Zwilling | zwei Streifen, vertauscht | ab 8 Jahren |
 | Brüche als Teile | Ein Ganzes in gleiche Teile: unten alle, oben die gemeinten | Streifen | Kreis | ab 9 Jahren |
+| Schriftlich plus | Stelle für Stelle zusammenzählen, bei zehn wandert eine Eins weiter | Stellentafel mit Plättchen | die Rechnung untereinander | ab 9 Jahren |
+| Symmetrie | Das Spiegelbild liegt genauso weit von der Achse weg: 10 − 7 = 13 − 10 | Zahlenstrahl mit Spiegelachse | Kästchengitter mit Figur | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
 | Uhr | Der große Zeiger zählt die Minuten in Fünferschritten, eine Runde sind 60 | Zifferblatt mit zwei Zeigern | die Stunde als Band von 0 bis 60 | ab 8 Jahren |
 | Hunderter | Zehn Zehner sind ein Hunderter, jede Ziffer zählt an ihrer Stelle | Platten, Stangen und Würfel | Stellentafel | ab 8 Jahren |
 | Tausender | Zehn Hunderter sind ein Tausender, auch die Null hält ihre Stelle | Blöcke, Platten, Stangen und Würfel | Stellentafel mit vier Spalten | ab 8 Jahren |
 | Umfang | Der Weg einmal außen herum, im Rechteck Breite + Höhe + Breite + Höhe | Gitter mit dem Weg am Rand | Umriss mit Seitenlängen | ab 9 Jahren |
+| Große Zahlen | Tausender zählt man wie Einer: 47 000 = 47 × 1 000 | Stellentafel mit zwei Gruppen | Zahlenstrahl bis zur Million | ab 10 Jahren |
 | Brüche vergleichen | Gleiche Teile: mehr Teile sind mehr. Gleich viele Teile: kleinere Teile sind weniger. Verschiedene Brüche können gleich groß sein | zwei gleich lange Streifen | Zahlenstrahl von 0 bis 1 | ab 10 Jahren |
 | Zehntel | Ein Ganzes hat zehn Zehntel, 1,3 sind 13 Zehntel | Streifen aus zehn Teilen | Zahlenstrahl von 0 bis 3 | ab 10 Jahren |
 | Hundertstel | Ein Zehntel hat zehn Hundertstel, die Stelle hinter dem Komma entscheidet: 0,4 ist mehr als 0,34 | Hunderterquadrat | zwei Quadrate zum Vergleichen, vergrößerter Zahlenstrahl | ab 10 Jahren |
@@ -164,6 +169,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 | Verhältnis | Eine Mischung aus gleichen Gruppen: 2 : 3 = 6 : 9 | Kästen mit blauen und gelben Punkten | Tabelle mit zwei Zeilen | ab 11 Jahren |
 | Winkel | Ein Winkel ist eine Drehung. Zwei Winkel ergänzen sich zu 90°, 180° oder 360° | Scheibe mit Zeiger | Ecke, Gerade und Kreis, in zwei Winkel geteilt | ab 11 Jahren |
+| Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
 Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
@@ -176,10 +182,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| ab 8 | Spielmünzen, Längen |
-| ab 9 | Schriftlich rechnen, Symmetrie |
-| ab 10 | Große Zahlen |
-| ab 11 | Koordinaten |
+| ab 9 | Schriftlich minus, mal und geteilt |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
 eine Ansicht für Eltern.

@@ -9,7 +9,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Ohne Wörter
 
-1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, <, >, ☐). Ausnahmen sind der Name
+1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, <, >, ☐). Einheitenzeichen, die
+   in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm und m (Entscheidung 49). Ausnahmen sind der Name
    des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
 2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
    Inhalt. Das Spiel verlinkt sie nicht. Test: `test/app.test.mjs`.

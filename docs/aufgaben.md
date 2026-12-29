@@ -2048,3 +2048,366 @@ Phasen bei „Das ganze Einmaleins“.
 - Drei Zahlen geschickt ordnen (7 + 8 + 3 = 7 + 3 + 8).
 - Das Feld dreht sich nicht sichtbar, der Zwilling liegt schon gedreht daneben.
 - Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsches Feld gelegt.
+
+## Schriftlich plus (`schriftlich`)
+
+### Was das Kind lernen soll
+
+Große Zahlen zählt man Stelle für Stelle zusammen, von rechts nach links: erst die Einer, dann die Zehner, dann die
+Hunderter. Sind es in einer Stelle zehn oder mehr, wandert eine Eins in die nächste Stelle. Das ist der Übertrag.
+Bei 347 + 285 sind es 7 + 5 = 12 Einer: 2 bleiben, 1 Zehner geht nach links.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel.** Drei Spalten. Oben zeigt eine Platte, eine Stange und ein Würfel, was die Spalte
+  zählt: Hunderter, Zehner, Einer. In jeder Spalte liegen oben die blauen Plättchen der ersten Zahl und darunter die
+  gelben der zweiten.
+- **Zweites Bild: die Rechnung untereinander.** Die zwei Zahlen stehen Ziffer unter Ziffer, davor das Plus, darunter
+  ein Strich.
+- **Die grüne Eins** ist der Übertrag: in der Tafel ein grünes Plättchen in der nächsten Spalte, in der
+  geschriebenen Rechnung eine kleine 1 über der nächsten Ziffer.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Tafel mit 158 in Blau, oben die Rechnung. Das Bild rechnet immer mit: unter jeder Spalte die kleine Rechnung und die Ziffer | mit −10, −1, +1 und +10 gelbe Plättchen wegnehmen oder dazulegen. Nach fünf verschiedenen Rechnungen mit Übertrag geht es weiter | 158 + 47 = 205 |
+| Entdecken 1 | zwei zweistellige Zahlen, die Einer laufen über | das Ergebnis wählen | 28 + 69 = ☐ mit 107, 97, 87 |
+| Entdecken 2 | zwei dreistellige Zahlen ohne Übertrag | das Ergebnis wählen | 612 + 126 = ☐ |
+| Entdecken 3 und 4 | ein Übertrag bei den Einern, dann einer bei den Zehnern | das Ergebnis wählen | 227 + 116 = ☐, 293 + 655 = ☐ |
+| Entdecken 5 | zwei Überträge | das Ergebnis wählen | 178 + 563 = ☐ |
+| Verbinden 1 bis 3 | die Rechnung untereinander: Übertrag bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 708 + 274 = ☐ |
+| Verbinden 4 | noch einmal die Tafel, zwei Überträge | das Ergebnis wählen | 186 + 796 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 183 + 508 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 362 + 381 = ☐, 486 + 235 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst zweistellig, dann dreistellig. Die Summe ist höchstens 999.
+- **Übertrag:** erst keiner, dann einer bei den Einern, dann einer bei den Zehnern, dann beide.
+- Keine Zahl endet auf 0, damit in jeder Rechnung wirklich Einer zu zählen sind.
+- Im Anwenden hat jede Rechnung einen Übertrag: drei bei den Einern, drei bei den Zehnern, vier mit beiden, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Den Übertrag vergessen** (347 + 285 = 522). Dieser Fehler ist bei jeder Rechnung mit Übertrag unter den
+  Angeboten. Das Bild rechnet von rechts nach links vor: unter jeder Spalte die kleine Rechnung (7 + 5 = 12), die
+  Ziffer in Grün und die grüne Eins in der nächsten Spalte.
+- **Einen Zehner oder Hunderter daneben.** Auch das ist unter den Angeboten.
+- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 522 ≠ 632.
+
+### Noch nicht enthalten
+
+- Schriftlich minus, mal und geteilt.
+- Summen über 999 und mehr als zwei Zahlen.
+- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
+- Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
+
+## Spielmünzen (`muenzen`)
+
+### Was das Kind lernen soll
+
+Ein Betrag setzt sich aus Münzen zusammen, und jede Münze zählt so viel, wie auf ihr steht. Drei Münzen können 7 sein
+oder 80. Wer weiß, was schon da ist, weiß auch, was bis zum Ziel fehlt: 65 + ☐ = 100.
+
+Die Münzen sind Spielmünzen ohne Währung, damit das Spiel in jedem Land passt: 1, 2, 5, 10, 20 und 50.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 100. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: die Münzen.** Kreise mit ihrer Zahl. 10, 20 und 50 sind golden und größer, 1, 2 und 5 kupfern und
+  kleiner. Beim Ergänzen steht rechts ein gestricheltes Schild mit dem Ziel.
+- **Zweites Bild: der Streifen.** Jede Münze ist ein Stück, so lang wie ihr Wert. Das fehlende Stück bis zum Ziel ist
+  gestrichelt. Unter dem Streifen stehen 0, der Betrag und das Ziel.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein leerer Beutel, oben die Rechnung | mit drei Knöpfen eine 1, 5 oder 10 hineinlegen, mit dem Minus die letzte Münze herausnehmen. Höchstens acht Münzen. Nach fünf verschiedenen Beträgen aus gemischten Münzen geht es weiter | 10 + 5 + 1 = 16 |
+| Entdecken 1 bis 3 | zwei Münzen, dann drei kleine, dann drei große | den Betrag wählen | 10 + 2 + 2 = ☐ mit 3, 14, 24 |
+| Entdecken 4 | ein paar Münzen und das Schild mit 10 | wählen, was fehlt | 4 + ☐ = 10 |
+| Entdecken 5 | vier gemischte Münzen | den Betrag wählen | 50 + 10 + 1 + 1 = ☐ |
+| Verbinden 1 und 2 | der Streifen bis 20, dann bis 50 | wählen, was fehlt | 8 + ☐ = 20, 15 + ☐ = 50 |
+| Verbinden 3 | vier Münzen als Streifen | den Betrag wählen | 10 + 10 + 10 + 1 = ☐ |
+| Verbinden 4 | Münzen und das Schild mit 100 | wählen, was fehlt | 65 + ☐ = 100 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 50 + 2 + 1 = ☐, 80 + ☐ = 100 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 20 + 20 + 20 + 10 = ☐, 23 + ☐ = 50, 55 + ☐ = 100 |
+
+### Schwierigkeitsstufen
+
+- **Zusammenzählen:** erst zwei Münzen, dann drei, dann vier. Erst nur kleine oder nur große, dann gemischt. Der
+  Betrag ist höchstens 100, und es sind immer mindestens zwei verschiedene Münzen.
+- **Ergänzen:** erst bis 10, dann bis 20, 50 und 100. Bis 100 nur Fünfer und Zehner, bis 50 im Anwenden jede Zahl.
+- Im Anwenden fünf Rechnungen zum Zusammenzählen und fünf zum Ergänzen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Münzen gezählt statt ihren Wert** (10 + 2 + 2 = 3). Dieser Fehler ist beim Zusammenzählen immer unter den
+  Angeboten. Das Bild zählt der Reihe nach mit: Über jeder Münze steht, wie viel es bis dahin ist (10, 12, 14).
+- **Beim Ergänzen einen Zehner zu viel** (65 + 45 = 100) oder den Betrag wiederholt. Beide sind unter den Angeboten.
+  Das Bild legt die fehlenden Münzen grün umrandet unter das Schild, im Streifen steht + 35 über dem fehlenden Stück.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 3 ≠ 14.
+
+### Noch nicht enthalten
+
+- Echtes Geld mit Währung, Scheine und Kommabeträge.
+- Einen Betrag mit möglichst wenigen Münzen legen und Wechselgeld.
+- Im freien Spiel gibt es nur 1, 5 und 10, weil mehr Knöpfe nicht nebeneinander passen.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Münzen gelegt.
+
+## Längen (`laengen`)
+
+### Was das Kind lernen soll
+
+Eine Länge ist der Abstand vom Anfang bis zum Ende, nicht die Zahl am Ende. Ein Stab von der 2 bis zur 9 ist 7 cm
+lang. Und 100 cm sind 1 m: 1 m 30 cm sind 130 cm.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Hunderter“.
+
+### Die Bilder
+
+- **Hauptbild: das Lineal.** Von 0 bis 12 cm, darüber ein blauer Stab.
+- **Zweites Bild: der Meterstab.** Von 0 bis 3 m, ein Strich alle 10 cm, bei jedem Meter ein langer Strich mit
+  „1 m“, „2 m“, „3 m“. Darüber der blaue Stab. Beim Ergänzen ist das Stück bis 1 m gestrichelt.
+- **Die Zeichen cm und m** sind Einheitenzeichen wie ° und %. Sie gelten nicht als Wörter (Regel 1).
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Lineal mit einem Stab, in jedem Zentimeter des Stabs steht seine Nummer, oben die Rechnung | mit vier Knöpfen den Anfang oder das Ende des Stabs um 1 verschieben. Nach fünf verschiedenen Stäben, die nicht bei 0 anfangen, geht es weiter | 8 − 3 = 5 cm |
+| Entdecken 1 und 2 | ein Stab ab der 0 | die Länge wählen | ☐ cm mit 5, 6, 7 |
+| Entdecken 3 bis 5 | der Stab liegt versetzt, zum Beispiel von 5 bis 12 | die Länge wählen | ☐ cm mit 5, 7, 12 |
+| Verbinden 1 | der Meterstab mit einem Stab über 1 m | in cm umwandeln | 1 m 15 cm = ☐ cm |
+| Verbinden 2 | ein kurzer Stab, der Rest bis 1 m gestrichelt | wählen, was fehlt | 25 cm + ☐ cm = 1 m |
+| Verbinden 3 | ein Stab über 1 m, seine Länge in cm steht darüber | in m und cm umwandeln | 185 cm = 1 m ☐ cm |
+| Verbinden 4 | ein Stab über 2 m | in cm umwandeln | 2 m 10 cm = ☐ cm |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2 m 60 cm = ☐ cm, 85 cm + ☐ cm = 1 m |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1 m 60 cm = ☐ cm, 140 cm = 1 m ☐ cm, 45 cm + ☐ cm = 1 m |
+
+### Schwierigkeitsstufen
+
+- **Lineal:** erst ab der 0, dann versetzt. Versetzt ist die Länge nie gleich dem Anfang, damit der Fehler sichtbar
+  wird.
+- **Meterstab:** erst 1 m und etwas, dann 2 m und etwas. Die cm sind immer Fünfer oder Zehner von 5 bis 95.
+- **Frage:** in cm umwandeln, bis 1 m ergänzen, in m und cm umwandeln.
+- Im Anwenden vier Rechnungen in cm, drei in m und cm und drei zum Ergänzen, gemischt. Ablesen am Lineal geht nicht
+  ohne Bild und kommt im Anwenden nicht vor.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die Zahl am Ende gelesen** (12 cm statt 7 cm). Dieser Fehler ist beim versetzten Stab immer unter den Angeboten.
+  Das Bild zieht zwei Linien vom Stab zum Lineal, zählt die Zentimeter im Stab ab und schreibt 12 − 5 = 7 darüber.
+- **m und cm einfach zusammengezählt** (1 m 15 cm = 16 cm). Immer unter den Angeboten. Das Bild schreibt unter jeden
+  Meter, wie viele cm es sind, und über den Stab 100 + 15 = 115 cm.
+- **Beim Ergänzen einen Zehner daneben.** Über dem gestrichelten Stück steht + 75.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 5 ≠ 7.
+
+### Noch nicht enthalten
+
+- Millimeter und Kilometer, Längen mit Komma (1,30 m).
+- Schätzen und echte Dinge messen.
+- Länder, die mit Zoll und Fuß messen, haben noch keine eigene Fassung.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Stab gelegt.
+
+## Symmetrie (`symmetrie`)
+
+### Was das Kind lernen soll
+
+Ein Spiegelbild liegt auf der anderen Seite der Spiegelachse, genauso weit weg. Liegt die Achse bei 10 und der Punkt
+bei 7, dann liegt das Spiegelbild bei 13, weil beide 3 von der Achse entfernt sind: 10 − 7 = 13 − 10.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 100. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Plus und Minus bis 100“.
+
+### Die Bilder
+
+- **Hauptbild: der Zahlenstrahl mit Achse.** Die Spiegelachse ist eine grüne gestrichelte Linie. Der Punkt ist blau,
+  sein Spiegelbild gelb.
+- **Zweites Bild: das Kästchengitter.** Vier Reihen, die Spalten sind unten von 0 bis 10 nummeriert. Auf einer Seite
+  der Achse liegt eine blaue Figur, ein Kästchen davon ist dick umrandet. Gefragt ist die Spalte seines
+  Spiegelbilds.
+- **Die Rechnung** schreibt beide Abstände zur Achse hin: 10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld
+  zweimal da und bekommt beide Male dieselbe Zahl: ☐ − 4 = 12 − ☐.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Zahlenstrahl von 0 bis 12 mit Achse, Punkt und Spiegelbild, zwei Bögen mit dem Abstand, oben die Rechnung | mit vier Knöpfen den Punkt oder die Achse um 1 verschieben. Das Spiegelbild wandert mit. Nach fünf verschiedenen Lagen mit Abstand 2 oder mehr geht es weiter | 6 − 2 = 10 − 6 |
+| Entdecken 1 und 2 | Achse und Punkt, der Punkt liegt links | wählen, wo das Spiegelbild liegt | 7 − 4 = ☐ − 7 mit 9, 10, 11 |
+| Entdecken 3 und 5 | der Punkt liegt rechts von der Achse | das Spiegelbild wählen | 12 − 9 = 9 − ☐ |
+| Entdecken 4 | die Achse liegt bei 10 | das Spiegelbild wählen | 10 − 2 = ☐ − 10 |
+| Verbinden 1 und 2 | das Gitter mit Figur und Achse, einmal links, einmal rechts | die Spalte des Spiegelbilds wählen | 4 − 2 = ☐ − 4 |
+| Verbinden 3 | der Zahlenstrahl mit Punkt und Spiegelbild, ohne Achse | wählen, wo die Achse liegt | ☐ − 1 = 9 − ☐ |
+| Verbinden 4 | das Gitter mit beiden Figuren, ohne Achse | die Spalte der Achse wählen | ☐ − 2 = 8 − ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 − 18 = 18 − ☐, ☐ − 10 = 16 − ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 11 − 3 = ☐ − 11, 17 − 11 = 11 − ☐, ☐ − 2 = 16 − ☐ |
+
+### Schwierigkeitsstufen
+
+- **Seite:** erst liegt der Punkt links von der Achse, dann rechts.
+- **Zahlen:** erst Achsen bei 5 bis 9 und kleine Abstände, dann die Achse bei 10, im Anwenden Achsen bis 20 und
+  Abstände bis 12. Alle Zahlen liegen zwischen 1 und 40.
+- **Frage:** erst das Spiegelbild, dann die Achse.
+- Der Abstand ist immer mindestens 2, sonst wäre „eins weiter“ schon richtig.
+- Im Anwenden sieben Spiegelbilder (vier links, drei rechts) und drei Achsen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Verschoben statt gespiegelt:** den Abstand vom Punkt aus gezählt oder falsch herum abgetragen. Das Bild zeigt
+  die Achse, das gelbe Spiegelbild und zwei gleich große Bögen, an denen der Abstand steht.
+- **Knapp daneben** (9 statt 10): Einer der beiden Nachbarn ist immer unter den Angeboten.
+- **Bei der Achse:** den Abstand statt der Mitte genannt. Das Bild setzt die Achse und zeigt beide Bögen.
+- Im Gitter erscheint die ganze Figur gespiegelt in Gelb.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 9 ≠ 10.
+
+### Noch nicht enthalten
+
+- Waagerechte und schräge Achsen, Drehen und Verschieben.
+- Symmetrische Figuren erkennen oder selbst zeichnen.
+- Achsen zwischen zwei Zahlen (bei 4,5).
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Punkt gesetzt.
+
+## Große Zahlen (`grosszahl`)
+
+### Was das Kind lernen soll
+
+Tausender zählt man wie Einer. 47 000 sind 47 Tausender. In der Stellentafel wiederholen sich Einer, Zehner und
+Hunderter eine Gruppe weiter links, und 1 000 Tausender sind eine Million.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Tausender“.
+
+### Die Bilder
+
+- **Hauptbild: die Stellentafel mit zwei Gruppen.** Links die Tausender, blau hinterlegt, darüber steht „× 1 000“.
+  Rechts die Einer. In beiden Gruppen heißen die Spalten 100, 10 und 1. Die Tausender haben noch eine Spalte 1 000
+  für die Million. Ist eine einzelne Stelle gefragt, ist ihre Ziffer umrandet.
+- **Zweites Bild: der Zahlenstrahl.** Bis 100 000 oder bis 1 000 000, in zehn Abschnitten. Beim Zusammenzählen zwei
+  Bögen mit ihren Zahlen.
+- **Schreibweise:** Zwischen den Dreiergruppen steht ein schmaler Abstand (47 000). Punkt und Komma bedeuten je nach
+  Land etwas anderes und kommen nicht vor.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Stellentafel mit einer Klammer unter den Tausendern, oben die Rechnung | mit −10 000, +1 000, +10 000 und +100 000 die Zahl ändern. Nach fünf verschiedenen Zahlen ab 10 000 geht es weiter | 223 000 = 223 × 1 000 |
+| Entdecken 1 bis 3 | eine Zahl mit einem, zwei, dann drei Tausender-Stellen | wählen, wie viele Tausender es sind | 15 000 = ☐ × 1 000 mit 15, 150, 1500 |
+| Entdecken 4 und 5 | eine Ziffer ist umrandet: erst die Zehntausender, dann die Hunderttausender | die Ziffer wählen | 94 000 = 4 000 + ☐ × 10 000 |
+| Verbinden 1 und 2 | zwei Bögen am Zahlenstrahl, erst bis 100 000, dann bis zur Million | zusammenzählen | 20 000 + 10 000 = ☐ × 1 000 |
+| Verbinden 3 | der Punkt am Ende des Zahlenstrahls | wählen, wie viele Tausender eine Million sind | 1 000 000 = ☐ × 1 000 |
+| Verbinden 4 | die Stellentafel, eine Ziffer umrandet | die Ziffer wählen | 720 000 = 700 000 + ☐ × 10 000 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 390 000 = ☐ × 1 000 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 341 000 = ☐ × 1 000, 360 000 + 150 000 = ☐ × 1 000, 273 000 = 73 000 + ☐ × 100 000 |
+
+### Schwierigkeitsstufen
+
+- **Größe:** erst Tausender (5 000), dann Zehntausender, dann Hunderttausender, einmal die Million.
+- **Frage:** Tausender zählen, dann eine einzelne Stelle, dann zusammenzählen.
+- **Einzelne Stelle:** Die gefragte Ziffer ist mindestens 2 und kommt in der Zahl nur einmal vor.
+- Die Antwort ist nie größer als 1 000, obwohl die Zahlen in der Rechnung bis zur Million gehen.
+- Im Anwenden vier Rechnungen zum Zählen, drei zum Zusammenzählen und drei mit einer Stelle, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Eine Null zu viel oder zu wenig gezählt** (15 000 = 150 × 1 000). Dieser Fehler ist beim Zählen immer unter den
+  Angeboten. Das Bild setzt eine grüne Klammer unter die Tausender-Gruppe und schreibt 15 × 1 000 darunter.
+- **Eine andere Ziffer derselben Zahl genannt.** Unter der Spalte steht dann 9 × 10 000 = 90 000.
+- **Beim Zusammenzählen:** Unter dem Punkt am Zahlenstrahl steht 900 000 = 900 × 1 000.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 150 ≠ 15.
+
+### Noch nicht enthalten
+
+- Zahlen, die keine vollen Tausender sind (47 250), und Zahlen über einer Million.
+- Große Zahlen vergleichen, runden und schriftlich rechnen.
+- Länder mit anderer Gruppierung, etwa Lakh und Crore in Nepal und Indien, haben noch keine eigene Fassung.
+- Die falsche Antwort wird als Zahl gezeigt, aber nicht ins Bild gesetzt.
+
+## Koordinaten (`koordinaten`)
+
+### Was das Kind lernen soll
+
+Zwei Zahlen sagen genau, wo ein Punkt liegt. Die erste Zahl zählt nach rechts, die zweite nach oben. Wandert der
+Punkt nach rechts oder links, ändert sich nur die erste Zahl. Wandert er hoch oder runter, nur die zweite.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Unter null (dort lernt das Kind den senkrechten Zahlenstrahl kennen). Für Kinder ab 11 Jahren ist der Ort von Anfang
+an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
+
+### Die Bilder
+
+- **Hauptbild: das Gitter mit einem Punkt.** Unten die Zahlen 0 bis 10 in Blau, links die Zahlen 1 bis 8 in Gelb.
+  Ein blauer Punkt liegt auf einer Kreuzung. Bei den ersten Rätseln führen gestrichelte Linien vom Punkt zu beiden
+  Achsen.
+- **Zweites Bild: das Gitter mit einem Pfeil.** Der blaue Punkt wandert entlang eines Pfeils und kommt an einem
+  gelben Ring an.
+- **Farben:** Die erste Zahl und der Weg nach rechts sind überall blau, die zweite Zahl und der Weg nach oben gelb.
+- **Schreibweise:** (3|2). Ein Komma zwischen den Zahlen könnte man in vielen Ländern als Dezimalzahl lesen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Gitter mit fünf gelben Ringen und dem Wesen, oben seine beiden Zahlen in Blau und Gelb | das Wesen mit vier Pfeilen zu allen fünf Ringen führen. Sein Weg vom Nullpunkt ist blau und gelb eingezeichnet | (9\|2) |
+| Entdecken 1 und 2 | ein Punkt mit gestrichelten Linien zu den Achsen | erst die erste Zahl wählen, dann bei einem neuen Punkt die zweite | (☐\|1) mit 1, 3, 4 |
+| Entdecken 3 bis 5 | ein Punkt ohne Hilfslinien, auch weit außen | die gefragte Zahl wählen | (1\|☐) |
+| Verbinden 1 bis 4 | der Pfeil: nach rechts, nach oben, nach links, nach unten | die Zahl wählen, die sich ändert | (3\|1) + (5\|0) = (☐\|1), (7\|6) − (5\|0) = (☐\|6) |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (2\|6) + (2\|0) = (☐\|6) |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (3\|4) + (0\|4) = (3\|☐) |
+
+### Schwierigkeitsstufen
+
+- **Hilfe:** erst mit Hilfslinien, dann ohne.
+- **Lage:** erst nah am Nullpunkt, dann weit außen, wo der Weg zur Achse lang ist.
+- **Richtung:** erst nach rechts und oben (plus), dann nach links und unten (minus).
+- Die beiden Zahlen eines Punktes sind immer verschieden. So zeigt die Antwort, ob das Kind sie vertauscht.
+- Kein Punkt liegt auf einer Achse, und jeder Weg ist mindestens zwei Schritte lang.
+- Im Anwenden drei Wege nach rechts, drei nach oben, zwei nach links und zwei nach unten, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+- **Die beiden Zahlen vertauscht** (erst hoch, dann rechts gelesen). Die andere Zahl des Punktes ist beim Lesen immer
+  unter den Angeboten. Das Bild zeichnet den Weg vom Nullpunkt: blau nach rechts, dann gelb nach oben. Die richtige
+  Zahl an der Achse bekommt einen grünen Ring, die falsche einen roten gestrichelten.
+- **Beim Wandern die falsche Zahl geändert** oder nur die Schritte genannt. Das Bild zeichnet den Weg zum neuen Punkt
+  und umringt seine Zahl an der Achse.
+- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 6 ≠ 3.
+
+### Noch nicht enthalten
+
+- Punkte auf den Achsen und Zahlen unter null (die anderen drei Viertel des Gitters).
+- Schräge Wege, bei denen sich beide Zahlen ändern.
+- Einen Punkt selbst ins Gitter setzen: Das Kind tippt bisher nur Zahlen.
+- Die Schreibweise mit Komma, (3, 2), die in vielen Ländern üblich ist.

@@ -372,6 +372,40 @@ Repository für sich lesbar ist.
     und darunter dieselben vertauscht (2 + 9 = 9 + 2). Gefragt wird die getauschte Zahl oder das Ergebnis. Beim
     Ergebnis mit Plus steht die kleine Zahl vorn, damit Tauschen hilft. Gleiche Zahlen kommen nicht vor. Dass Minus
     und Teilen sich nicht tauschen lassen, ist noch nicht enthalten.
+47. **Ort „Schriftlich plus“** (29.12.2026): Der dreiunddreißigste Ort, ab 9 Jahren, nach „Hunderter“. Hauptbild ist
+    eine Stellentafel mit blauen und gelben Plättchen, zweites Bild die Rechnung untereinander. Das Bild rechnet von
+    rechts nach links vor und zeigt den Übertrag als grüne Eins. Die Summe bleibt bis 999, keine Zahl endet auf 0.
+    Der vergessene Übertrag ist immer unter den Angeboten. Das Kind tippt das Ergebnis als ganze Zahl. Ziffer für
+    Ziffer von rechts einzugeben wäre näher am Verfahren, braucht aber eine neue Eingabe und ist offen.
+48. **Ort „Spielmünzen“** (29.12.2026): Der vierunddreißigste Ort, ab 8 Jahren, nach „Plus und Minus bis 100“. Die
+    Münzen sind Spielmünzen ohne Währung (1, 2, 5, 10, 20, 50), damit das Spiel in jedem Land passt. Hauptbild sind
+    die Münzen selbst, zweites Bild ist ein Streifen, in dem jede Münze so lang ist wie ihr Wert. Gefragt wird der
+    Betrag (20 + 5 + 2 = ☐) oder was bis 10, 20, 50 oder 100 fehlt (65 + ☐ = 100). Der Fehler, Münzen zu zählen statt
+    ihren Wert, ist immer unter den Angeboten.
+49. **Ort „Längen“ und Einheitenzeichen** (29.12.2026): Der fünfunddreißigste Ort, ab 8 Jahren, nach „Hunderter“.
+    Hauptbild ist ein Lineal bis 12 cm mit einem Stab, der auch versetzt liegt, zweites Bild ein Meterstab bis 3 m.
+    Gefragt wird die Länge am Lineal, dann das Umwandeln (1 m 30 cm = ☐ cm, 150 cm = 1 m ☐ cm) und das Ergänzen bis
+    1 m. Dafür gilt neu: Die Einheitenzeichen cm und m sind Zeichen wie ° und %, keine Wörter. Sie sind
+    international festgelegt und in jeder Sprache gleich. Regel 1 in `docs/regeln.md` nennt sie jetzt. Eine Fassung
+    für Länder mit Zoll und Fuß ist offen.
+50. **Ort „Symmetrie“** (29.12.2026): Der sechsunddreißigste Ort, ab 9 Jahren, nach „Plus und Minus bis 100“.
+    Hauptbild ist ein Zahlenstrahl mit Spiegelachse, Punkt und Spiegelbild, zweites Bild ein Kästchengitter mit einer
+    Figur. Damit es im Anwenden eine Rechnung ohne Bild gibt, schreibt die Zeile beide Abstände zur Achse hin:
+    10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld zweimal da (☐ − 4 = 12 − ☐). Die Achse ist immer
+    senkrecht und liegt auf einer ganzen Zahl.
+51. **Ort „Große Zahlen“** (29.12.2026): Der siebenunddreißigste Ort, ab 10 Jahren, nach „Tausender“. Die Idee ist,
+    dass man Tausender wie Einer zählt. Hauptbild ist eine Stellentafel mit zwei Gruppen, zweites Bild ein
+    Zahlenstrahl bis zur Million. Damit die Antwort auf den Ziffernblock passt, fragt jede Rechnung nach einer
+    kleinen Zahl: 47 000 = ☐ × 1 000. Zwischen den Dreiergruppen steht ein schmaler Abstand, weil Punkt und Komma je
+    nach Land Verschiedenes bedeuten. Für sehr lange Rechnungen gibt es eine noch kleinere Schrift (`eng` am Ort).
+    Die Gruppierung in Lakh und Crore, wie in Nepal und Indien üblich, ist offen.
+52. **Ort „Koordinaten“** (29.12.2026): Der achtunddreißigste Ort, ab 11 Jahren, nach „Unter null“. Hauptbild ist ein
+    Gitter mit einem Punkt, zweites Bild dasselbe Gitter mit einem Pfeil, an dem der Punkt wandert. Die erste Zahl
+    ist überall blau, die zweite gelb. Einen Punkt lesen kann man nicht ohne Bild fragen. Darum rechnet das Anwenden
+    mit Wegen: (2|3) + (4|0) = (☐|3). So bleibt die Regel, dass Anwenden ohne Bild auskommt. Geschrieben wird (3|2),
+    weil ein Komma zwischen den Zahlen in vielen Ländern wie eine Dezimalzahl aussieht. Das freie Spiel hat fünf
+    feste Ziele im Gitter. Damit sind alle Orte gebaut, die am 29.12.2026 geplant waren, außer schriftlich minus, mal
+    und geteilt.
 
 ## Noch offen
 

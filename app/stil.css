@@ -511,3 +511,57 @@ svg .versteckt { visibility: hidden; }
 /* Tauschaufgaben: gelbe Streifen und die Linie, die gleiche Länge zeigt (Entscheidung 46) */
 .baustein.gelbstein { fill: var(--gelb); stroke: #b98510; }
 .gleichlinie { stroke: var(--gruen); stroke-width: 2.5; stroke-dasharray: 5 4; stroke-linecap: round; }
+
+/* Schriftlich plus: die grüne Eins des Übertrags (Entscheidung 47) */
+.punkt.gutpunkt { fill: var(--gruen); stroke: #1f4a37; stroke-width: 1; }
+
+/* Spielmünzen: Münzen, Schild, Beutel und Streifen (Entscheidung 48) */
+.muenze, .muenzstueck { stroke-width: 2; }
+.muenze.gold, .muenzstueck.gold { fill: #f6cf5a; stroke: #b98510; }
+.muenze.kupfer, .muenzstueck.kupfer { fill: #e9a876; stroke: #a85f2c; }
+.muenze.gut { stroke: var(--gruen); stroke-width: 3.5; }
+.marke.muenzzahl { font-size: 13px; fill: #3d2a05; }
+.zielschild { fill: #fff; stroke: var(--blau); stroke-width: 3; stroke-dasharray: 7 4; }
+.beutel { fill: #fff; stroke: var(--rand); stroke-width: 2; }
+.regler .neben.muenzknopf { padding: 3px; }
+.zaehler.rechnung.winzig { font-size: 1.05rem; gap: 3px; }
+.zaehler.rechnung.winzig .gesamt { font-size: 1.5rem; }
+
+/* Längen: Lineal und Meterstab (Entscheidung 49) */
+.linealholz { fill: #fbf1d3; stroke: #b98510; stroke-width: 2; }
+.marke.klein.hell { fill: #fff; font-weight: 700; }
+.marke.einheit { fill: #7a5a10; }
+.endpunkt { fill: var(--gelb); stroke: #1f2a24; stroke-width: 1.5; }
+.zaehler .einheit { font-size: .8em; }
+
+/* Symmetrie: Kästchengitter und Ringe (Entscheidung 50) */
+.gitterfeld.leer { fill: #fff; stroke: var(--rand); stroke-width: 1; }
+.gitterfeld.blau { fill: var(--blau); stroke: #1d4fa3; stroke-width: 1.5; }
+.gitterfeld.gelb { fill: var(--gelb); stroke: #b98510; stroke-width: 1.5; }
+.ring { fill: none; stroke-width: 3.5; }
+.ring.blauring { stroke: #123a86; }
+.ring.gelbring { stroke: #8a6105; }
+.marke.klein.fett { font-weight: 800; font-size: 13px; }
+
+/* Große Zahlen: Stellentafel mit zwei Gruppen (Entscheidung 51) */
+.tabfeld.weiss { fill: #fff; }
+.tafelstrich.duenn { stroke-width: 1; }
+.tafelstrich.dick { stroke: #1f2a24; stroke-width: 3; }
+.gleichlinie.fest { fill: none; stroke-dasharray: none; }
+.regler .neben.schritt-knopf.schmal { font-size: .78rem; width: 78px; letter-spacing: -.02em; }
+.zeile.eng { gap: 5px; font-size: 1.5rem; white-space: nowrap; }
+.zeile.lang.eng { gap: 3px; font-size: 1.02rem; }
+.zeile.lang.eng .feld { min-width: 46px; height: 40px; }
+/* Ort „Koordinaten“ (Entscheidung 52): die erste Zahl ist blau (nach rechts), die zweite gelb (nach oben) */
+.koordlinie { stroke: #ddd6c4; stroke-width: 1; }
+.marke.klein.achse-x { fill: #1d4fa3; font-weight: 700; }
+.marke.klein.achse-y { fill: #a8760a; font-weight: 700; }
+.kx { stroke: var(--blau); stroke-width: 5; stroke-linecap: round; }
+.ky { stroke: var(--gelb); stroke-width: 5; stroke-linecap: round; }
+.gleichlinie.duenn { stroke-width: 1.5; }
+.zielring { fill: #fff; stroke: var(--gelb); stroke-width: 3; }
+.zielring.geschafft { fill: var(--gruen); stroke: var(--gruen); }
+.gutring { fill: none; stroke: var(--gruen); stroke-width: 2.5; }
+.falschring { fill: none; stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 4 3; }
+.pfeilspitze { fill: var(--blau); }
+.zaehler .blauzahl { color: #1d4fa3; }

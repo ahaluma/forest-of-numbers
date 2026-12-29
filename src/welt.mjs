@@ -32,16 +32,21 @@ export const ORTE = [
   // Schwere Malaufgaben aus leichten: fünf Reihen und der Rest.
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Brüche: ein Ganzes in gleiche Teile teilen.
+  { id: 'muenzen', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
+  { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausch', ab: 8, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'uhr', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
+  { id: 'schriftlich', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  { id: 'symmetrie', ab: 9, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  { id: 'grosszahl', ab: 10, braucht: { ort: 'tausender', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
@@ -51,6 +56,7 @@ export const ORTE = [
   { id: 'volumen', ab: 11, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'verhaeltnis', ab: 11, braucht: { ort: 'erweitern', gewachsen: 3 } },
   { id: 'winkel', ab: 11, braucht: { ort: 'uhr', gewachsen: 3 } },
+  { id: 'koordinaten', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
   { id: 'waage', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
 ];
 
