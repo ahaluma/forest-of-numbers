@@ -1796,3 +1796,66 @@ Angeboten.
 
 Mengen kurz zeigen und wieder verdecken (Blitzblick), Finger als Bild, andere Zerlegungen als fünf und etwas (4 + 3),
 Zahlen über 10 als zehn und etwas (das steht bei „Zehner und Einer“).
+
+## Muster (`muster`)
+
+### Was das Kind lernen soll
+
+Eine Zahlenfolge hat eine Regel. Hier ist es immer derselbe Schritt: 2, 5, 8, 11 wächst jedes Mal um 3. Wer den
+Schritt findet, kann die Folge fortsetzen, eine Lücke füllen und den Schritt nennen. Das geht auch abwärts.
+
+Alter: ab 7 Jahren.
+
+### Was es vorher können muss
+
+Im Hunderterfeld. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Im Hunderterfeld“.
+
+### Die Bilder
+
+- **Hauptbild: die Treppe.** Vier Türme aus Bausteinen nebeneinander, jeder um dieselbe Stufe höher oder niedriger
+  als der davor. Unter jedem Turm steht seine Zahl. Wo ein Turm fehlt, ist ein gestrichelter Bauplatz.
+- **Zweites Bild: der Zahlenstrahl mit Sprüngen.** Vier Punkte in gleichem Abstand, dazwischen Bögen. Die Lücke ist
+  ein offener Kreis. Damit gehen auch große Zahlen.
+- **Der Pfeil →** heißt: Von hier geht es weiter zur nächsten Zahl.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine Treppe aus vier Türmen, oben die vier Zahlen mit Pfeilen, über jeder Stufe der Schritt | mit vier Knöpfen: den ersten Turm niedriger oder höher (1 bis 4), die Stufe kleiner oder größer (1 bis 3). Nach fünf verschiedenen Treppen geht es weiter | 3 → 5 → 7 → 9 |
+| Entdecken 1 und 2 | drei Türme und ein Bauplatz, Stufe 2, dann 3 | die nächste Zahl wählen | 1 → 3 → 5 → ☐ mit 6, 7, 9 |
+| Entdecken 3 | der dritte Turm fehlt | die Lücke wählen | 7 → 9 → ☐ → 13 |
+| Entdecken 4 | eine Treppe abwärts | die nächste Zahl wählen | 7 → 5 → 3 → ☐ |
+| Entdecken 5 | eine Treppe mit Stufe 4 | die nächste Zahl wählen | 1 → 5 → 9 → ☐ |
+| Verbinden 1 und 2 | Sprünge am Zahlenstrahl, Schritt 5, dann 10 mit Lücke | die Zahl wählen | 8 → 13 → 18 → ☐, 7 → 17 → ☐ → 37 |
+| Verbinden 3 und 4 | die ganze Treppe, dann der ganze Zahlenstrahl | den Schritt wählen | 5 + ☐ = 7, 24 + ☐ = 30 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 29 → 33 → 37 → ☐, 61 → 51 → ☐ → 31 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 57 → 54 → 51 → ☐, 25 → 28 → ☐ → 34, 45 − ☐ = 43 |
+
+### Schwierigkeitsstufen
+
+- **Schritt:** an der Treppe 2, 3 und 4 aufwärts, 1 und 2 abwärts. Am Zahlenstrahl 5 und 10, dann 4 und 6. Im
+  Anwenden 2, 3, 4, 5 und 10, aufwärts und abwärts.
+- **Zahlen:** an der Treppe bis 13, am Zahlenstrahl und im Anwenden von 0 bis 99.
+- **Frage:** erst die nächste Zahl, dann eine Lücke in der Mitte, dann der Schritt selbst.
+- **Stützen:** die Treppe, der Zahlenstrahl, dann die Folge allein.
+- **Anwenden:** zehn verschiedene Folgen: vier Mal weiter, drei Mal die Lücke, drei Mal der Schritt. Drei davon gehen
+  abwärts.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur um eins weiterzuzählen** (2, 4, 6, 7), **einen Schritt zu weit zu gehen**, **in die
+falsche Richtung zu gehen** und beim Schritt **eine Zahl der Folge zu nennen**. Diese Zahlen stehen unter den
+falschen Angeboten.
+
+- **Jede Antwort:** Zwischen je zwei Zahlen erscheint der Schritt: +3, +3, +3 oder −2, −2, −2.
+- **An der Treppe:** Der fehlende Turm wird in Grün gebaut, in seiner richtigen Höhe, mit seiner Zahl darunter.
+- **Am Zahlenstrahl:** Unter der Lücke erscheint die richtige Zahl in Grün.
+- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 10 ≠ 12.
+- **Ohne Bild:** Das Auge öffnet den Zahlenstrahl. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Folgen mit wachsendem Schritt (1, 2, 4, 7), Verdoppeln als Regel (1, 2, 4, 8), Muster aus Farben und Formen, zwei
+Lücken, die Regel für eine beliebige Stelle der Folge.
