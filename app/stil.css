@@ -507,3 +507,7 @@ svg .versteckt { visibility: hidden; }
 .tabfeld.blau { fill: #dbe7fb; }
 .tabfeld.gelb { fill: #fdf0c8; }
 .tabfeld.frei { fill: #fff; stroke: var(--blau); stroke-width: 3; stroke-dasharray: 6 4; }
+
+/* Tauschaufgaben: gelbe Streifen und die Linie, die gleiche Länge zeigt (Entscheidung 46) */
+.baustein.gelbstein { fill: var(--gelb); stroke: #b98510; }
+.gleichlinie { stroke: var(--gruen); stroke-width: 2.5; stroke-dasharray: 5 4; stroke-linecap: round; }
