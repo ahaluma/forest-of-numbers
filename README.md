@@ -53,6 +53,10 @@ Bei „Waage“ versteckt eine Kiste eine Zahl: Die Waage steht gerade, wenn bei
 Geübt wird kurz, gemischt und verteilt: Ein fertiger Ort kommt nach 3 gespielten Runden, dann nach 6, 12, 24 und 48
 Runden in einer gemischten Runde mit wenigen Aufgaben aus mehreren Orten wieder.
 
+Das Spiel gibt es in drei Fassungen, die sich nur in der Schreibweise der Zahlen und Zeichen unterscheiden: Deutsch
+(2 · 3, 6 : 2, 0,5), Englisch (2 × 3, 6 ÷ 2, 0.5) und Nepali (२ × ३, ६ ÷ २, ०.५). Die Sprache des Geräts wählt die
+Fassung, das Zahnrad auf der Seite mit den Kindern ändert sie.
+
 Für Eltern gibt es eine eigene Seite mit Text: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 
 Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit

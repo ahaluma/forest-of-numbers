@@ -187,7 +187,7 @@ mit einem Hauptbild.
 | --- | --- |
 | – | Alle Orte dieser Liste sind gebaut (Entscheidung 55). Neue Ideen kommen hier dazu. |
 
-Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, Einstellungen je Land (Ziffern, Zeichen, Münzen), die
+Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, die
 eine Ansicht für Eltern.
 
 ## Reihenfolge
@@ -198,7 +198,7 @@ eine Ansicht für Eltern.
 2. **Die Waldwelt:** Die Karte wird der Startbildschirm.
 3. **Alle gebauten Aufgabenarten** bekommen ihr Hauptbild und die vier Phasen. Danach wird das Spiel mit Text abgelöst.
 4. **11 und 12 Jahre:** die neuen Aufgabenarten.
-5. **Einstellungen je Land:** Ziffern, Zeichen, Münzen.
+5. **Drei Fassungen** statt Einstellungen je Land: Deutsch, Englisch, Nepali (Entscheidung 56). Gebaut.
 
 ## Prüfung mit Kindern
 

@@ -15,6 +15,11 @@ aussehen.
 Eine Aufgabenart heißt im Spiel **Ort**. Ein Ort lehrt genau eine mathematische Idee. Das Kind sieht keine Wörter,
 nur Bilder, Zahlen und Zeichen.
 
+**Drei Fassungen:** Das Spiel gibt es in deutscher, englischer und nepalischer Schreibweise. Die Beispiele in diesem
+Dokument stehen in der Grundform (2 × 3, 6 ÷ 2, 0,5). Im Spiel sieht das Kind je nach Fassung 2 · 3, 6 : 2 und 0,5
+(Deutsch), 2 × 3, 6 ÷ 2 und 0.5 (Englisch) oder २ × ३, ६ ÷ २ und ०.५ (Nepali). Die Aufgaben selbst sind in allen
+Fassungen gleich.
+
 **Jeder Ort hat vier Phasen, immer in dieser Reihenfolge:**
 
 | Phase | Was passiert | Zählt richtig und falsch? |
@@ -851,7 +856,7 @@ nach drei Phasen bei „Brüche als Teile“.
   Streifen stehen untereinander.
 - **Zweites Bild: der Zahlenstrahl von 0 bis 3.** Ein kleiner Strich je Zehntel, ein großer je Ganzes. Ein blauer
   Zeiger steht auf der Zahl.
-- **Komma oder Punkt:** Das Zeichen zwischen Ganzen und Zehnteln folgt der Sprache des Geräts. Hier steht das Komma.
+- **Komma oder Punkt:** Das Zeichen zwischen Ganzen und Zehnteln folgt der gewählten Fassung. Hier steht das Komma.
 
 ### Ablauf
 
@@ -891,7 +896,7 @@ die 7 hinter dem Komma zu nehmen**. Diese Zahlen stehen unter den falschen Angeb
 ### Noch nicht enthalten
 
 Hundertstel, Dezimalzahlen vergleichen und ordnen, Plus und Minus mit Dezimalzahlen über das Ergänzen hinaus,
-Zahlen ab 3, Geld und Längen als Dezimalzahlen, die Wahl von Komma oder Punkt je Land von Hand.
+Zahlen ab 3, Geld und Längen als Dezimalzahlen.
 
 ## Unter null (`negativ`)
 
@@ -1425,7 +1430,7 @@ Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere
   ohne Zählen, welche Fläche größer ist.
 - **Drittes Bild: der vergrößerte Zahlenstrahl.** Oben der Strahl von 0 bis 1 mit einem Strich je Zehntel. Ein
   Zehntel ist hervorgehoben und darunter groß gezeichnet, mit einem Strich je Hundertstel und einem blauen Zeiger.
-- **Komma oder Punkt:** Das Zeichen folgt der Sprache des Geräts, wie bei „Zehntel“. Hier steht das Komma.
+- **Komma oder Punkt:** Das Zeichen folgt der gewählten Fassung, wie bei „Zehntel“. Hier steht das Komma.
 
 ### Ablauf
 

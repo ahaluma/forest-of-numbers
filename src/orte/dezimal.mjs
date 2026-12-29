@@ -9,8 +9,9 @@
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/dezimal.mjs.
 import { zufall } from '../zufall.mjs';
 
-// Das Zeichen zwischen Ganzen und Zehnteln folgt der Sprache des Geräts: Komma oder Punkt.
-export const KOMMA = new Intl.NumberFormat().format(1.5).replace(/[0-9]/g, '').charAt(0) || ',';
+// Das Zeichen zwischen Ganzen und Zehnteln. Hier steht immer die Grundform, das Komma. Ob ein Komma oder ein Punkt
+// zu sehen ist, entscheidet die Fassung in der Anzeige (src/land.mjs, Entscheidung 56).
+export const KOMMA = ',';
 export const schreibe = (g, t) => `${g}${KOMMA}${t}`;
 
 // Freies Spiel: von 0 bis 2,9 in Schritten von einem Zehntel oder einem Ganzen

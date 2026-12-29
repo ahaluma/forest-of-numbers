@@ -11,6 +11,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
+| `app/land.mjs` | die drei Fassungen in der Oberfläche: merken, wählen, jeden Text übersetzen (Entscheidung 56) |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
@@ -18,6 +19,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/bilder/` | Symbole für die Installation |
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
+| `src/land.mjs` | die drei Fassungen Deutsch, Englisch, Nepali: Ziffern und Zeichen, Wahl nach Gerätesprache, Übersetzen. Reine Logik |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/hundertstel.mjs` | der Ort „Hundertstel“: Rätsel und Prüfen. Reine Logik |
@@ -88,7 +90,8 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 
 ## Speicher
 
-`localStorage`, ein Schlüssel für alles: `forest-of-numbers-profile`. Der Wert ist die Ablage aus `src/profile.mjs`:
+`localStorage`, ein Schlüssel für alle Kinder: `forest-of-numbers-profile`. Dazu `forest-of-numbers-fassung` mit `de`,
+`en` oder `ne` für das ganze Gerät (Entscheidung 56). Der Wert ist die Ablage aus `src/profile.mjs`:
 
 ```json
 { "aktiv": 1, "profile": [ { "id": 1, "name": "Mira", "alter": 7, "farbe": "#f28b6f",
