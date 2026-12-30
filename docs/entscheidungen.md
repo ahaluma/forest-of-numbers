@@ -501,6 +501,17 @@ Repository für sich lesbar ist.
 70. **Ort „Säulen ablesen“** (30.12.2026): Der fünfundvierzigste Ort, ab 8 Jahren, nach „Uhr“, der erste mit Daten. Das
     Diagramm ist die Aufgabe selbst und bleibt deshalb auch im Anwenden zu sehen. Zugedeckt sind nur die Hilfslinien,
     das Auge öffnet sie. Unter gestapelten Dingen steht kein Bild auf der Grundlinie, sonst zählt das Kind es mit.
+71. **Ort „Bruchteil einer Menge“** (30.12.2026): Der Auftraggeber hat nach den vier neuen Orten die nächste Lücke
+    bestellt, für ältere Kinder (71 bis 73). Dies ist der sechsundvierzigste Ort, ab 9 Jahren, nach „Brüche als Teile“.
+    Für „von“ steht das Malzeichen, weil das Spiel keine Wörter hat und man es später genauso schreibt. Was es heißt,
+    zeigt das Bild. Rückwärts zum Ganzen geht es nur von einem Teil aus.
+72. **Ort „Brüche addieren und abziehen“** (30.12.2026): Der siebenundvierzigste Ort, ab 10 Jahren, nach „Brüche
+    erweitern“. Das Bild misst: Die Stücke liegen aneinander, ein Streifen im gemeinsamen Schnitt misst nach. So sieht
+    das Kind, warum 1/2 + 1/3 nicht 2/5 ist. Der Nenner ist manchmal selbst gefragt, weil genau dort der häufigste Fehler
+    liegt. Das Ergebnis bleibt ungekürzt.
+73. **Ort „Plus und Minus mit Komma“** (30.12.2026): Der achtundvierzigste Ort, ab 10 Jahren, nach „Zehntel“, nur mit
+    Zehnteln. Gefragt ist die ganze Zahl, nicht nur eine Ziffer: Stünde das Ganze schon da, wäre der Übergang verraten.
+    Deshalb steht im Feld das Komma, und das Kind tippt die Ziffern davor und dahinter (Regel 17).
 
 ## Noch offen
 

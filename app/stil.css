@@ -689,3 +689,12 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .unterschied.gut { stroke: var(--gruen); }
 .unterschied.schlecht { stroke: var(--rot); stroke-dasharray: 8 6; }
 .umrandet { paint-order: stroke; stroke: #fff; stroke-width: 5px; }
+
+/* Bruchteil einer Menge, Brüche addieren, Plus und Minus mit Komma (Entscheidungen 71 bis 73) */
+.punkt.leise { fill: #fff; stroke: #8a918c; stroke-width: 2; }
+.zeiger.schlecht { stroke: var(--rot); stroke-dasharray: 5 4; }
+.teil.weg { fill: #fdf1cf; stroke: #b98510; stroke-dasharray: 4 3; }
+.ganzrahmen.gut { stroke: var(--gruen); stroke-width: 3; }
+.kommafeld { display: inline-flex; align-items: baseline; gap: 1px; padding: 0 8px; }
+.kommafeld .platzhalter { width: 20px; height: 4px; border-radius: 2px; background: #9db8e6; display: inline-block; margin: 0 2px; }
+@media (orientation: landscape) and (max-height: 500px) { .zaehler.kommazeile { gap: 8px; font-size: 2rem; } .zaehler.kommazeile .gesamt { font-size: 2.4rem; } }

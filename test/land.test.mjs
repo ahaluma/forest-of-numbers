@@ -50,6 +50,8 @@ test('Übersetzen: Englisch mit ×, ÷ und Punkt', () => {
 });
 
 test('Übersetzen: Nepali mit Devanagari-Ziffern', () => {
+  assert.equal(uebersetze(',', 'en'), '.', 'das Komma allein im Feld');
+  assert.equal(uebersetze(',', 'de'), ',');
   assert.equal(uebersetze('0123456789', 'ne'), '०१२३४५६७८९');
   assert.equal(uebersetze('34 × 6 = 204', 'ne'), '३४ × ६ = २०४');
   assert.equal(uebersetze('0,5', 'ne'), '०.५');

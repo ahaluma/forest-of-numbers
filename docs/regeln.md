@@ -65,7 +65,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 16. **Plus und Minus auf Knöpfen sind dick gezeichnet.** Ändert ein Knopf Dinge einer Farbe, hat sein Zeichen diese
     Farbe, zum Beispiel Blau und Gelb wie die Punkte.
 17. **Der Ziffernblock hat nur Ziffern.** Braucht eine Antwort ein Minus oder ein Komma, steht es schon in der
-    Rechnung (3 − 5 = −☐). Sind Zeichen oder Formen gefragt (<, =, >, ●, ▲, ■), wählt das Kind aus. Test: `test/regeln.test.mjs`.
+    Rechnung (3 − 5 = −☐) oder im Feld selbst (☐,☐, Entscheidung 73). Sind Zeichen oder Formen gefragt (<, =, >, ●, ▲, ■), wählt das Kind aus. Test: `test/regeln.test.mjs`.
 18. **Farbe ist nie das einzige Merkmal.** Richtig und falsch unterscheiden sich auch durch Form: durchgezogen oder
     gestrichelt, voll oder leer.
 19. **Alles passt auf ein Handy** mit 360 × 640 Punkten, ohne Scrollen innerhalb eines Ortes. Knöpfe sind groß

@@ -177,6 +177,9 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Formen erkennen | Eine Form erkennt man an Ecken und Seiten, nicht an Größe oder Lage | gefüllte Form | dieselbe Form aus Stäben | ab 6 Jahren |
 | Säulen ablesen | Die Höhe einer Säule ist eine Zahl, die Leiter sagt, was ein Strich zählt | gestapelte Dinge | glatte Säulen mit Leiter | ab 8 Jahren |
 | Wachsende Folgen | Der Schritt hat selbst eine Regel: Er wächst, oder die Zahl verdoppelt sich | Treppe, das Neue ist gelb | immer weitere Sprünge am Zahlenstrahl | ab 9 Jahren |
+| Bruchteil einer Menge | 3/4 von 12: in vier gleiche Teile teilen, drei davon nehmen | Punkte in gleichen Kästen | Streifen mit Klammern | ab 9 Jahren |
+| Brüche addieren und abziehen | Nur gleich große Teile lassen sich zusammenzählen | zwei Stücke und ein Streifen zum Messen | Sprünge von 0 bis 1 | ab 10 Jahren |
+| Plus und Minus mit Komma | Zehntel mit Zehnteln, zehn davon sind ein Ganzes | Streifen aus zehn Teilen | Sprünge am Zahlenstrahl | ab 10 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
@@ -191,7 +194,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 70). Neue Ideen kommen hier dazu. |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 73). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.

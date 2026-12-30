@@ -71,6 +71,9 @@ export const SCHILDER = {
   formen: () => [svg('path', { d: 'M13 4L23 21H3Z', fill: G, ...RAND }), eck(28, 5, 16, 16, '#5fa36e', RAND), kreis(13, 35, 9, B, RAND), svg('path', { d: 'M36 26L45 32.5L41.5 43H30.5L27 32.5Z', fill: '#e98b80', ...RAND })],
   wachsen: () => [1, 2, 4, 7].map((n, i) => [stange(4 + i * 11, 44, i ? [0, 1, 2, 4][i] : 1, B), i > 0 && stange(4 + i * 11, 44 - [0, 1, 2, 4][i] * 6, [0, 1, 2, 3][i], G)]),
   balken: () => [linie('M6 5V42H45', T, 2.5), eck(11, 24, 8, 17, B), eck(23, 10, 8, 31, B), eck(35, 30, 8, 11, B)],
+  anteil: () => [reihe(3, (i) => eck(3 + i * 14.5, 9, 13, 30, i < 2 ? H : W, { ...RAND, rx: 2 })), ...reihe(3, (i) => punkte(9.5 + i * 14.5, 16, 1, 3, 8, 3, () => (i < 2 ? B : L)))],
+  bruchplus: () => [eck(4, 7, 20, 10, B, RAND), eck(24, 7, 10, 10, G, RAND), eck(4, 29, 40, 12, W, RAND), eck(4, 29, 30, 12, H, RAND), linie('M14 29V41M24 29V41M34 29V41', T, 1.5), linie('M34 4V45', R, 2, STRICHEL)],
+  dezimalplus: () => [eck(4, 8, 28, 12, B), eck(32, 8, 12, 12, G), eck(4, 27, 8, 12, G), eck(4, 8, 40, 12, 'none', RAND), eck(4, 27, 40, 12, 'none', RAND), linie(reihe(9, (i) => `M${8 + i * 4} 8V20M${8 + i * 4} 27V39`).join(''), T, 1)],
   waage: () => [linie('M24 12V40M14 41H34', T, 3), linie('M7 18L41 9', T, 3), linie('M7 18L2 29H13ZM41 9L36 20H47Z', T, 1.5), eck(3, 21, 8, 8, W, { stroke: B, 'stroke-width': 1.5, 'stroke-dasharray': '2 1.5' }), kreis(41.5, 17, 3, G)],
 };
 // Das Schild eines Ortes als kleines Bild
