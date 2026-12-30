@@ -10,9 +10,13 @@ export const ORTE = [
   { id: 'zehn', ab: 6, braucht: null },
   // Plus und Minus bauen auf dem Zehnerfeld auf, Verdoppeln auf dem Plus.
   { id: 'plus', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
+  // Muster aus Farben und Formen braucht keine Zahlen und bringt früh Abwechslung (Entscheidung 67).
+  { id: 'kette', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
   { id: 'doppelt', ab: 6, braucht: { ort: 'plus', gewachsen: 3 } },
   // Vergleichen braucht nur das Zählen. Es steht hier, weil die Zeichen < und > nach + und − kommen.
   { id: 'vergleich', ab: 6, braucht: { ort: 'doppelt', gewachsen: 3 } },
+  // Formen an ihren Ecken erkennen: die erste Geometrie.
+  { id: 'formen', ab: 6, braucht: { ort: 'kette', gewachsen: 3 } },
   // Die Fünf auf einen Blick: Zahlen von 6 bis 10 als fünf und etwas. Baut auf dem Zehnerfeld auf.
   { id: 'fuenf', ab: 6, braucht: { ort: 'zehn', gewachsen: 3 } },
   { id: 'stellen', ab: 7, braucht: { ort: 'zehn', gewachsen: 3 } },
@@ -35,6 +39,8 @@ export const ORTE = [
   { id: 'muenzen', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
   { id: 'tausch', ab: 8, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'uhr', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
+  // Säulen ablesen braucht Zahlen bis 60 und Schritte von 2, 5 und 10.
+  { id: 'balken', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
   // Längen brauchen die Hunderter (1 m = 100 cm) und stehen deshalb dahinter.
   { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
@@ -45,6 +51,8 @@ export const ORTE = [
   { id: 'schriftminus', ab: 9, braucht: { ort: 'schriftlich', gewachsen: 3 } },
   { id: 'schriftmal', ab: 9, braucht: { ort: 'schriftlich', gewachsen: 3 } },
   { id: 'symmetrie', ab: 9, braucht: { ort: 'bis100', gewachsen: 3 } },
+  // Folgen, deren Schritt wächst: Baut auf „Muster“ mit festem Schritt auf.
+  { id: 'wachsen', ab: 9, braucht: { ort: 'muster', gewachsen: 3 } },
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },

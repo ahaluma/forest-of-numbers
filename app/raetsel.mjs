@@ -27,6 +27,8 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   const teile = zeile(r);
   // Ein Teil ist das Feld (null), eine Zahl, ein Zeichen oder ein Bruch: ein Paar [oben, unten] mit Bruchstrich.
   const stueck = (t) => (t === null ? neuesFeld()
+    // Ein Objekt ist ein kleines Bild, das der Ort zeichnet: eine Form, eine Perle, ein Ding (Entscheidungen 67 bis 70)
+    : typeof t === 'object' && !Array.isArray(t) ? ort.stueck(t)
     : Array.isArray(t) ? el('span', { class: 'bruch' }, stueck(t[0]), el('i', { class: 'bruchstrich' }), stueck(t[1]))
       // Auch ein Text mit Ziffern ist eine Zahl, etwa „1,3“ oder „0,“ vor dem Feld.
       : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
@@ -34,10 +36,11 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   const breit = ort.ziffern >= 4 ? ' breit' : '';
   // Ein Ort mit sehr langen Zahlen in der Rechnung (ort.eng) bekommt noch kleinere Schrift, einer mit vielen kurzen
   // Teilen (ort.knapp) weniger Abstand.
-  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
+  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
-  const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };
+  // Ist die Antwort eine Form, zeichnet der Ort sie ins Feld (ort.feldbild).
+  const schreibe = (text, klasse = '') => { for (const f of felder) { const b = text !== '' && ort.feldbild?.(text, r); if (b) f.replaceChildren(b); else f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
   const knoepfe = new Map();

@@ -485,6 +485,22 @@ Repository für sich lesbar ist.
     eine einzige Art von Ton, weil sie etwas über die Mathematik sagt: ein Ton, der mitzählt, wenn das Bild zählt
     (ein Klick je Punkt, ein anderer Klang, wenn zehn zu einer Stange einrasten). Ob das hilft, ist nicht belegt.
     Es wird erst gebaut, wenn Kinder das Spiel ausprobiert haben, und dann mit einem Knopf zum Stummschalten.
+67. **Ort „Muster aus Farben und Formen“** (30.12.2026): Der Auftraggeber hat gefragt, was noch fehlt, und vier neue
+    Orte bestellt (67 bis 70). Dies ist der zweiundvierzigste Ort, ab 6 Jahren, nach „Plus und Minus bis 10“. Er gibt
+    den Jüngsten früh etwas anderes als Zahlen. Erst wiederholt sich eine Gruppe aus Formen, dann dieselbe Art Gruppe
+    aus Zahlen: So merkt das Kind, dass die Regel zählt und nicht das Aussehen. Zur Wahl stehen immer alle drei Perlen.
+    Jede hat ihre eigene Form und Farbe, damit Farbe nicht das einzige Merkmal ist.
+68. **Ort „Formen erkennen“** (30.12.2026): Der dreiundvierzigste Ort, ab 6 Jahren, die erste Geometrie. Formen haben im
+    Spiel keine Namen, deshalb fragt der Ort nach Ecken, nach derselben Form und nach der Form aus einer Zahl von
+    Stäben. Gedrehte und schiefe Formen kommen von Anfang an vor, weil viele Kinder ein Quadrat auf der Spitze nicht
+    als Quadrat erkennen. Quadrat und Rechteck stehen nie zusammen zur Wahl, denn jedes Quadrat ist auch ein Rechteck.
+69. **Ort „Wachsende Folgen“** (30.12.2026): Der vierundvierzigste Ort, ab 9 Jahren, nach „Symmetrie“. „Muster“ behält
+    den festen Schritt, hier hat der Schritt selbst eine Regel: Er wächst, oder die Zahl verdoppelt oder halbiert
+    sich. Fünf Zahlen statt vier, weil man den wachsenden Schritt sonst zu selten sieht. An der Treppe ist gelb, was
+    neu dazukommt.
+70. **Ort „Säulen ablesen“** (30.12.2026): Der fünfundvierzigste Ort, ab 8 Jahren, nach „Uhr“, der erste mit Daten. Das
+    Diagramm ist die Aufgabe selbst und bleibt deshalb auch im Anwenden zu sehen. Zugedeckt sind nur die Hilfslinien,
+    das Auge öffnet sie. Unter gestapelten Dingen steht kein Bild auf der Grundlinie, sonst zählt das Kind es mit.
 
 ## Noch offen
 

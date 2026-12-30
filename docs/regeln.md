@@ -49,7 +49,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     typischer Fehler steht deshalb nicht immer dabei, aber mindestens in jeder zweiten Auswahl. Dafür sorgt
     `src/angebote.mjs`. Test: `test/regeln.test.mjs` und der Test des Ortes.
 12. **Jede Rechnung lässt sich als Bild öffnen.** Im Anwenden ist das Bild zugedeckt, der Knopf mit dem Auge öffnet
-    es. Das zählt als Hilfe. Dafür liegt jedes Rätselbild in einer Gruppe `bild`. Test: `test/app.test.mjs`.
+    es. Das zählt als Hilfe. Ist das Bild selbst die Aufgabe, etwa ein Diagramm, bleibt es zu sehen, und das Auge
+    öffnet nur die Hilfslinien (Entscheidung 70). Dafür liegt jedes Rätselbild in einer Gruppe `bild`. Test: `test/app.test.mjs`.
 13. **Nach zwei falschen Versuchen zeigt die Hand die Lösung**, und das Bild spielt sie aus.
 14. **Das unbekannte Ding im Bild sieht aus wie das Feld in der Rechnung:** weiß mit blauem, gestricheltem Rand.
 38. **Ton nur, wenn er etwas über die Mathematik sagt** (Entscheidung 66). Keine Hintergrundmusik und kein Ton für
@@ -64,7 +65,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 16. **Plus und Minus auf Knöpfen sind dick gezeichnet.** Ändert ein Knopf Dinge einer Farbe, hat sein Zeichen diese
     Farbe, zum Beispiel Blau und Gelb wie die Punkte.
 17. **Der Ziffernblock hat nur Ziffern.** Braucht eine Antwort ein Minus oder ein Komma, steht es schon in der
-    Rechnung (3 − 5 = −☐). Sind Zeichen gefragt (<, =, >), wählt das Kind aus. Test: `test/regeln.test.mjs`.
+    Rechnung (3 − 5 = −☐). Sind Zeichen oder Formen gefragt (<, =, >, ●, ▲, ■), wählt das Kind aus. Test: `test/regeln.test.mjs`.
 18. **Farbe ist nie das einzige Merkmal.** Richtig und falsch unterscheiden sich auch durch Form: durchgezogen oder
     gestrichelt, voll oder leer.
 19. **Alles passt auf ein Handy** mit 360 × 640 Punkten, ohne Scrollen innerhalb eines Ortes. Knöpfe sind groß
