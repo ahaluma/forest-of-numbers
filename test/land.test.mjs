@@ -75,12 +75,12 @@ test('Jeder Ort schreibt in der Grundform: Die Logik kennt keine Fassung', async
   }
 });
 
-test('Der Sprachknopf schaltet reihum und zeigt ein Kürzel je Fassung (Entscheidung 58)', async () => {
+test('Der Sprachknopf schaltet reihum und zeigt den Namen der Sprache (Entscheidungen 58 und 59)', async () => {
   const { SCHILD, naechste, KUERZEL } = await import('../src/land.mjs');
   assert.deepEqual(KUERZEL.map(naechste), ['en', 'ne', 'de']);
   assert.deepEqual(Object.keys(SCHILD), KUERZEL);
   assert.equal(new Set(Object.values(SCHILD)).size, 3);
-  for (const schild of Object.values(SCHILD)) assert(schild.length <= 2, `zu lang für den runden Knopf: ${schild}`);
+  assert.deepEqual(SCHILD, { de: 'Deutsch', en: 'English', ne: 'नेपाली' });
 });
 
 test('Sprachknopf und Elternknopf stehen auf der Karte und auf den Seiten mit den Kindern (Entscheidungen 57 und 58)', async () => {

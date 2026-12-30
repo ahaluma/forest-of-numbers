@@ -443,6 +443,10 @@ Repository für sich lesbar ist.
     ändert zwei frühere Festlegungen. Das Kürzel auf dem Sprachknopf ist eine neue Ausnahme von „keine Wörter“, und
     das Spiel verlinkt die Elternseite jetzt doch (anders als in Entscheidung 18). Ein Kind, das den Elternknopf
     tippt, kommt mit dem Pfeil oben oder dem großen Knopf am Ende der Seite zurück ins Spiel.
+59. **Der Sprachknopf zeigt das ganze Wort** (30.12.2026): Der Auftraggeber will statt DE, EN und ने den Namen der
+    Sprache lesen: Deutsch, English, नेपाली. Der Knopf ist deshalb länglich statt rund. Wird es im Kopf der Karte eng,
+    gibt der Name des Kindes Platz ab und endet mit drei Punkten. Die Ausnahme von „keine Wörter“ gilt jetzt für
+    dieses eine Wort.
 
 ## Noch offen
 
