@@ -562,6 +562,22 @@ Repository für sich lesbar ist.
 91. **Zurück zur ursprünglichen Fassung** (30.12.2026): Der Auftraggeber möchte das Abenteuer wieder entfernt haben. Es
     bleibt das Spiel mit der Karte und allen dreiundsechzig Orten, ohne Sterne und ohne Ton. Der Code des Versuchs
     steht noch in der Geschichte des Repositorys (Pull Request 39).
+92. **Übungsstufen im Anwenden** (30.12.2026): Der Auftraggeber bat, jeden Ort zu prüfen: Reichen die Beispiele, um das
+    Können zu üben? Die Prüfung aller dreiundsechzig Orte ergab: nein. Eine Runde endete nach vier richtigen aus einer
+    zufälligen Mischung, und der Baum war ausgewachsen. „Das ganze Einmaleins“ war mit vier von vierundzwanzig Aufgaben
+    geschafft, vielleicht alle leicht, und ganze Arten konnten ausfallen. Deshalb hat das Anwenden an jedem Ort zwei oder
+    drei Stufen. Jede bleibt kurz (Entscheidung 28). Unter den ersten vier Rechnungen einer späteren Stufe sind drei neue
+    und eine frühere. Nach einer bestandenen Stufe ruht der Ort zwei Runden, und die Karte lockt woanders hin. Der Baum ist nach
+    der letzten Stufe ausgewachsen. Bäume, die es schon sind, bleiben es, die weiteren Stufen stehen ihnen offen.
+    Verworfen: eine einzige längere Runde, denn sie ermüdet und übt alles an einem Stück.
+93. **Mehr vorgemachte Beispiele** (30.12.2026): Die Hand machte nur vor dem Entdecken etwas vor. Beim zweiten Bild und bei
+    einer neuen Art Rechnung stand das Kind ohne Beispiel da. Jetzt macht sie auch vor dem Verbinden und vor jeder neuen
+    Übungsstufe eine Aufgabe mit offenem Bild vor. Wer einen ganz geschafften Ort noch einmal spielt, sieht diese beiden
+    nicht mehr.
+94. **Neue Rechnungen an zehn Orten** (30.12.2026): Einige Arten übte kein Ort. Sie kommen als letzte Übungsstufe dazu: die
+    fehlende Zahl (3 + ☐ = 7, 8 + ☐ = 13, 7 × ☐ = 42), 2 bis 5 Reihen mit je 6 bis 9 und das Teilen dazu (4 × 7, 28 ÷ 4),
+    Rechnungen ganz unter null (−2 − 3), drei Kisten auf der Waage, und die Null beim schriftlichen Rechnen (304 − 128,
+    305 × 3, 618 ÷ 6). Dabei behoben: Die Zahlen in den Kisten der Waage waren kaum lesbar, weil ihr Rand zu dick war.
 
 ## Noch offen
 

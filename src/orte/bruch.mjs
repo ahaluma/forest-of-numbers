@@ -111,3 +111,6 @@ export function ausSchluessel(text) {
   if (!((frage === 'rest' && k >= 1 && k < n) || (frage === 'ganz' && k === n))) return null;
   return { n, k, wahl: null, bild: 'streifen', offen: false, eingabe: 'tasten', frage };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'ganz' || r.n <= 6 ? 0 : 1;

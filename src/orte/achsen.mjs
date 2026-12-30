@@ -91,3 +91,6 @@ export function ausSchluessel(text) {
   const n = Number(t);
   return frage === 'figur' && t !== '' && ZAHLEN.includes(n) && wahl.every((f) => NAMEN.includes(f)) && wahl.filter((f) => achsenVon(f).length === n).length === 1 ? { ...grund, eingabe: 'bild', t: n, wahl } : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'zahl' ? 0 : r.frage === 'welche' ? 1 : 2;

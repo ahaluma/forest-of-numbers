@@ -61,7 +61,7 @@ function feldBild(r) {
 
 // ---------- Die Rechnung untereinander ----------
 function schriftBild(r) {
-  const neu = svg('g'), w = wesen(34, 30), X = [152, 182, 212], t = stuecke(r.a, r.b);
+  const neu = svg('g'), w = wesen(34, 30), X = [152, 182, 212], t = stuecke(r.a, r.b).filter((x) => x.wert); // 618 ÷ 6: Bei den Zehnern gibt es kein Stück
   // Eine Zahl rechtsbündig in die drei Spalten schreiben
   const zahl = (n, y, klasse = '') => String(n).split('').reverse().map((d, i) => svg('text', { class: `marke gross ${klasse}`, x: X[2 - i], y }, d));
   const bild = svg('g', { class: 'bild' }, zahl(r.a, 34), svg('text', { class: 'marke gross', x: 244, y: 34 }, '÷'), svg('text', { class: 'marke gross', x: 272, y: 34 }, String(r.b)), neu);

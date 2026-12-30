@@ -87,3 +87,6 @@ export function ausSchluessel(text) {
   const [frage, ...zahlen] = String(text).split('|'), [a, b] = zahlen.map(Number);
   return zahlen.length === 2 && frage === 'ganz' && passt(frage, a, b) ? { frage, a, b, wahl: null, bild: 'schrift', offen: false, eingabe: 'tasten' } : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.b < 20 ? 0 : 1;

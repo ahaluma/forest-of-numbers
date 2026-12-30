@@ -31,7 +31,8 @@ export function aendere(feld, was, schritt) {
 // Ein Rätsel: { bild, offen, eingabe, r, s, zahlen, wahl }
 //   bild     'feld' (das geteilte Punktefeld) oder 'strahl' (ein weiter Sprung für 5 × s, dann kurze Sprünge)
 //   zahlen   true: An den zwei Teilen des Feldes stehen ihre Zahlen (30 und 12).
-export const loesung = (r) => r.r * r.s;
+//   frage    fehlt, oder 'je': Das Ergebnis steht da, gesucht ist die zweite Zahl (7 × ☐ = 42). Nur im Anwenden.
+export const loesung = (r) => (r.frage === 'je' ? r.s : r.r * r.s);
 
 // Drei Angebote: das richtige und typische Fehler: nur der blaue Teil, eine Reihe zu viel oder zu wenig.
 function angebote(z, r) {
@@ -42,7 +43,7 @@ function angebote(z, r) {
 // Das Beispiel, das die Hand stumm vormacht: 6 × 3 sind 15 und 3.
 export const beispiel = () => ({ bild: 'feld', offen: true, eingabe: 'zahl', r: 6, s: 3, zahlen: true, wahl: [15, 18, 21] });
 
-export const schluessel = (r) => `${r.r}|${r.s}`;
+export const schluessel = (r) => `${r.frage === 'je' ? 'je|' : ''}${r.r}|${r.s}`;
 const alle = (z, reihen, je) => z.mische(reihen.flatMap((r) => je.map((s) => ({ r, s }))));
 
 // Die Rätsel einer Phase, immer dieselben für denselben seed.
@@ -87,11 +88,16 @@ export function pruefe(raetsel, antwort) {
 }
 
 // Die Rechnung als Teile für die Zeile
-export const zeile = (r) => [r.r, '×', r.s, '=', null];
+export const zeile = (r) => (r.frage === 'je' ? [r.r, '×', null, '=', r.r * r.s] : [r.r, '×', r.s, '=', null]);
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
-  const [x, y] = String(text).split('|'), r = Number(x), s = Number(y);
+  const t = String(text), je = t.startsWith('je|'), [x, y] = (je ? t.slice(3) : t).split('|'), r = Number(x), s = Number(y);
   if (!REIHEN.includes(r) || !Number.isInteger(s) || s < JE_MIN || s > JE_MAX) return null;
-  return { r, s, zahlen: false, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten' };
+  return { r, s, zahlen: false, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten', ...(je ? { frage: 'je' } : {}) };
 }
+
+// Rechnungen, die es nur auf der letzten Stufe gibt: die fehlende Zahl, der Schritt vom Mal zum Geteilt
+export const dazu = (z) => alle(z, REIHEN, [3, 4, 6, 7, 8, 9]).map((r) => ausSchluessel(`je|${r.r}|${r.s}`));
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'je' ? 2 : r.r === 6 || r.s <= 4 ? 0 : 1;

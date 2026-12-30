@@ -19,8 +19,8 @@ am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier
 1. **Spielen:** Punkte frei ins Zehnerfeld tippen, zwei Zahlen zählen mit.
 2. **Entdecken:** Eine Hand macht ein Beispiel vor, dann Rätsel: Welches Bündel Punkte macht die 10 voll?
 3. **Verbinden:** dieselbe Idee an einer Brücke aus 10 Brettern, dann mit der Rechnung 7 + ☐ = 10.
-4. **Anwenden:** höchstens 10 Rechnungen. Vier hintereinander sofort richtig beenden die Runde. Nur hier zählt
-   richtig und falsch.
+4. **Anwenden:** zwei oder drei Übungsstufen, vom Leichten zum Schweren. Jede ist eine kurze Runde mit höchstens 10
+   Rechnungen, vier hintereinander sofort richtig beenden sie. Nur hier zählt richtig und falsch.
 
 Eine falsche Antwort bekommt kein Kreuz. Das Bild spielt sie aus: Plätze bleiben leer, Punkte passen nicht hinein, das
 Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.
@@ -84,6 +84,7 @@ npm start   # Spiel lokal unter http://localhost:8080
 | `index.html`, `app/` | das Spiel im Browser: Welt und Orte (`spiel.mjs`), Rätsel (`raetsel.mjs`), Bausteine (`basis.mjs`), Bilder je Ort (`orte/`) |
 | `src/orte/` | ein Modul je Ort, reine Logik: eines je Ort (`zehn.mjs`, `plus.mjs`, …) |
 | `src/ort.mjs`, `src/welt.mjs` | was für jeden Ort gilt, und welche Wege die Orte verbinden |
+| `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens und die vorgemachten Beispiele |
 | `src/regeln.mjs`, `src/zufall.mjs` | wann Anwenden bestanden ist, Zufall mit Startwert |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |

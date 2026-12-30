@@ -27,7 +27,8 @@ export const zaehlt = (lage) => lage < 0;
 //   frage   'lage' (das Wesen steht bei −a), 'ab' (a − b, mit b größer als a) oder 'auf' (−a + b, mit b größer als a)
 // start: wo das Wesen zuerst steht. wert: wo es am Ende steht.
 export const start = (r) => (r.frage === 'ab' ? r.a : -r.a);
-export const wert = (r) => (r.frage === 'lage' ? -r.a : r.frage === 'ab' ? r.a - r.b : r.b - r.a);
+// 'unten' gibt es nur auf der letzten Stufe des Anwendens: −2 − 3 = −5, der ganze Weg liegt unter der Null.
+export const wert = (r) => (r.frage === 'unten' ? -r.a - r.b : r.frage === 'lage' ? -r.a : r.frage === 'ab' ? r.a - r.b : r.b - r.a);
 // Der Ziffernblock hat kein Minus. Dort steht das Minus schon in der Rechnung (3 − 5 = −☐), getippt wird die 2.
 export const loesung = (r) => (r.eingabe === 'tasten' ? Math.abs(wert(r)) : wert(r));
 
@@ -75,7 +76,7 @@ export function raetselFuer(phase, seed) {
 // Die Antwort prüfen. antwort im Ergebnis ist der Ort am Zahlenstrahl, den die Antwort meint, mit Vorzeichen.
 export function pruefe(raetsel, antwort) {
   const a = Number(antwort), gueltig = Number.isInteger(a) && antwort !== '' && antwort !== null;
-  const gemeint = raetsel.eingabe === 'tasten' && raetsel.frage === 'ab' ? -a : a;
+  const gemeint = raetsel.eingabe === 'tasten' && raetsel.frage !== 'auf' ? -a : a;
   return { richtig: gueltig && a === loesung(raetsel), antwort: gueltig ? gemeint : 0 };
 }
 
@@ -83,13 +84,25 @@ export function pruefe(raetsel, antwort) {
 export function zeile(r) {
   if (r.frage === 'lage') return [null];
   if (r.frage === 'ab') return r.eingabe === 'tasten' ? [r.a, MINUS, r.b, '=', MINUS, null] : [r.a, MINUS, r.b, '=', null];
+  if (r.frage === 'unten') return [schreibe(-r.a), MINUS, r.b, '=', MINUS, null];
   return [schreibe(-r.a), '+', r.b, '=', null];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
   const [frage, x, y] = String(text).split('|'), a = Number(x), b = Number(y);
-  if (frage !== 'ab' && frage !== 'auf') return null;
+  if (!['ab', 'auf', 'unten'].includes(frage)) return null;
+  if (frage === 'unten') return passtUnten(a, b) ? { a, b, frage, wahl: null, bild: 'strahl', offen: false, eingabe: 'tasten' } : null;
   if (!Number.isInteger(a) || !Number.isInteger(b) || a < 1 || a > 9 || b <= a || b - a > 9) return null;
   return { a, b, frage, wahl: null, bild: 'strahl', offen: false, eingabe: 'tasten' };
 }
+
+// Ganz unter null: Start und Ende liegen zwischen −1 und −9, damit eine Ziffer genügt.
+const passtUnten = (a, b) => [a, b].every(Number.isInteger) && a >= 1 && b >= 2 && a + b < RAND;
+export function dazu(z) {
+  const liste = [];
+  for (let a = 1; a < RAND; a++) for (let b = 2; a + b < RAND; b++) liste.push(ausSchluessel(`unten|${a}|${b}`));
+  return z.mische(liste);
+}
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['ab', 'auf', 'unten'].indexOf(r.frage);

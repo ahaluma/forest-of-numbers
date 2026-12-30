@@ -26,7 +26,8 @@ export function aendere(paar, seite, schritt) {
 //   zeile    'plus' (a + b = ☐, beide 2 bis 9, zusammen mehr als 10) oder 'minus' (a − b = ☐, a von 11 bis 18, b von
 //            2 bis 9, das Ergebnis unter 10)
 export const FORMEN = ['plus', 'minus'];
-export const loesung = (r) => (r.zeile === 'minus' ? r.a - r.b : r.a + r.b);
+// 'fehlt' gibt es nur auf der letzten Stufe des Anwendens: 8 + ☐ = 13. Gesucht ist, was dazukam.
+export const loesung = (r) => (r.zeile === 'fehlt' ? r.b : r.zeile === 'minus' ? r.a - r.b : r.a + r.b);
 // Die zwei Schritte über die 10: erst bis zur 10, dann der Rest. Bei 8 + 5 sind das 2 und 3, bei 13 − 5 sind es 3 und 2.
 export const schritte = (r) => { const bisZehn = Math.abs(ZEHN - r.a); return [bisZehn, r.b - bisZehn]; };
 
@@ -89,10 +90,14 @@ export function pruefe(raetsel, antwort) {
 }
 
 // Die Rechnung als Teile für die Zeile: Zahlen, Zeichen und genau ein Feld (null).
-export const zeile = (r) => [r.a, r.zeile === 'minus' ? '−' : '+', r.b, '=', null];
+export const zeile = (r) => (r.zeile === 'fehlt' ? [r.a, '+', null, '=', r.a + r.b] : [r.a, r.zeile === 'minus' ? '−' : '+', r.b, '=', null]);
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
   const [form, x, y] = String(text).split('|'), r = { a: Number(x), b: Number(y), zeile: form };
-  return passt(r) ? { ...r, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten' } : null;
+  return passt(form === 'fehlt' ? { ...r, zeile: 'plus' } : r) ? { ...r, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten' } : null;
 }
+
+export const dazu = (z) => z.mische(alle('plus')).map((r) => ausSchluessel(`fehlt|${r.a}|${r.b}`));
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['plus', 'minus', 'fehlt'].indexOf(r.zeile);

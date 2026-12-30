@@ -95,3 +95,6 @@ export function ausSchluessel(text) {
   if (!FRAGEN_ARTEN.includes(frage) || !passt(werte)) return null;
   return { werte, frage, wahl: null, bild: 'tuerme', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'fehlt' ? 2 : r.werte.length === 2 ? 0 : 1;

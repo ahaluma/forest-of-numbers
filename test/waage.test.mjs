@@ -68,7 +68,7 @@ test('Anwenden: fünf Mal eine Kiste, fünf Mal zwei, lauter verschiedene Rechnu
     assert.equal(new Set(r.map(schluessel)).size, 10);
     for (const x of r) assert.deepEqual(ausSchluessel(schluessel(x)), x);
   }
-  assert.equal(ausSchluessel('3|2|1'), null);
+  assert.equal(ausSchluessel('3|5|1'), null);
   assert.equal(ausSchluessel('1|9|5'), null);
   assert.equal(ausSchluessel('2|5|5'), null);
 });

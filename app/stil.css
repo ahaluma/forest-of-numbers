@@ -370,7 +370,7 @@ svg .versteckt { visibility: hidden; }
 .kiste { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
 .kiste.gut { stroke: var(--gruen); stroke-dasharray: none; }
 .kiste.schlecht { stroke: var(--rot); }
-.kistenzahl { font-size: 16px; font-weight: 700; text-anchor: middle; fill: #1f2a24; }
+.kistenzahl { stroke: none; font-size: 16px; font-weight: 700; text-anchor: middle; fill: #1f2a24; }
 .kistenzahl.gut { fill: var(--gruen); }
 .kistenzahl.schlecht { fill: var(--rot); }
 .gestell { stroke: var(--holz); stroke-width: 6; stroke-linecap: round; }
@@ -835,3 +835,12 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .zeile.gradzeile { gap: 10px; font-size: 1.6rem; white-space: nowrap; }
 .zeile.gradzeile .feld { min-width: 52px; height: 52px; }
 .zeile.gradzeile .zahl + .zahl { margin-left: 4px; }
+
+/* Die Stufen des Anwendens: kleine Punkte unter der letzten Phase (Entscheidung 92) */
+.phasen { margin-bottom: 16px; }
+.phase .stufen { position: absolute; top: calc(100% + 7px); left: 50%; transform: translateX(-50%); display: flex; gap: 5px; }
+.phase .stufen i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--rand); background: #fff; }
+.phase .stufen i.voll { background: var(--gruen); border-color: var(--gruen); }
+.phase .stufen i.frisch { animation: frisch .7s ease-out; }
+/* Was gesucht ist, sieht aus wie das Feld in der Rechnung (Regel 14) */
+.wuerfel.gesucht { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }

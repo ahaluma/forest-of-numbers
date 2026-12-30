@@ -116,3 +116,6 @@ export function ausSchluessel(text) {
   if ((form !== 'voll' && (z === 0 || e === 0)) || (z === 0 && e === 0)) return null;
   return { n, wahl: null, bild: 'platten', offen: false, eingabe: 'tasten', form };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => String(r.n).includes('0') ? 2 : r.form === 'voll' ? 0 : 1;

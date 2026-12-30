@@ -61,7 +61,7 @@ function feldBild(r) {
 
 // ---------- Die Rechnung untereinander ----------
 function schriftBild(r) {
-  const neu = svg('g'), w = wesen(34, 30), X = [150, 182, 214], t = teile(r.a, r.b).reverse();
+  const neu = svg('g'), w = wesen(34, 30), X = [150, 182, 214], t = teile(r.a, r.b).filter((x) => x.wert).reverse(); // 305 × 3: Die Null bringt keinen Teil
   // Eine Zahl rechtsbündig in die drei Spalten schreiben
   const zahl = (n, y, klasse = '') => String(n).split('').reverse().map((d, i) => svg('text', { class: `marke gross ${klasse}`, x: X[2 - i], y }, d));
   const bild = svg('g', { class: 'bild' }, zahl(r.a, 36), zahl(r.b, 66), svg('text', { class: 'marke gross', x: 108, y: 66 }, '×'),

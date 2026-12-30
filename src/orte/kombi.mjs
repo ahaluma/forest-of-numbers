@@ -95,3 +95,6 @@ export function ausSchluessel(text) {
   const [frage, ...zahlen] = String(text).split('|'), [a, b, c] = zahlen.map(Number), x = { frage, a, b, c };
   return zahlen.length === 3 && passt(x) ? { ...x, wahl: null, bild: 'baum', offen: false, eingabe: 'tasten' } : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'paare' ? 0 : 1;

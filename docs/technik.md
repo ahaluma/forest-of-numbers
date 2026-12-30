@@ -18,6 +18,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
+| `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens: wie viele ein Ort hat, welche Rechnungen in eine Stufe kommen, was die Hand vormacht |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/land.mjs` | die drei Fassungen Deutsch, Englisch, Nepali: Ziffern und Zeichen, Wahl nach Gerätesprache, Übersetzen. Reine Logik |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
@@ -94,7 +95,8 @@ oder zu viel ist. Damit spielt die Oberfläche die Antwort im Bild aus.
 Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 
 1. eine Datei unter `src/orte/` mit `beispiel()`, `raetselFuer(phase, seed)`, `loesung(raetsel)`, `pruefe(raetsel,
-   antwort)`, `zeile(raetsel)` (ein Feld oder zwei gleiche), `schluessel(raetsel)` und `ausSchluessel(text)`,
+   antwort)`, `zeile(raetsel)` (ein Feld oder zwei gleiche), `schluessel(raetsel)`, `ausSchluessel(text)` und
+   `uebungsstufe(raetsel)` (0, 1 oder 2). `dazu(z)` darf Rechnungen liefern, die es nur auf einer späteren Stufe gibt,
 2. eine Datei unter `app/orte/`, die `ort = { id, logik, ziffern, zeigeSpielen, bild, knopf }` liefert: `bild(raetsel)`
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen.
    Stehen in der Zeile Bilder statt Zahlen, liefert die Logik dafür Objekte, und `stueck(teil)` zeichnet sie.
@@ -119,10 +121,13 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 ```
 
 - `gewachsen`: Zahl der geschafften Phasen (0 bis 4). `zurueck`: Das letzte Anwenden war nicht bestanden.
+- `uebung`: Zahl der geschafften Übungsstufen. Fehlt sie, gilt ein ausgewachsener Ort als eine Stufe weit.
+- `ruht`: die Runde, in der zuletzt eine Übungsstufe geschafft wurde. Zwei Runden lang lockt die Karte woanders hin.
 - `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
   (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).
 - `mitten`: eine angefangene Runde, `{ phase, seed, von, ergebnis }`. Aus `phase` und `seed` entstehen dieselben Rätsel
-  noch einmal, `von` ist ihre Anzahl. Fehlt, wenn keine Runde angefangen ist (Entscheidung 65).
+  noch einmal, `von` ist ihre Anzahl. Im Anwenden steht
+  in `uebung` die Stufe. Fehlt, wenn keine Runde angefangen ist (Entscheidung 65).
 - `gemischt` (am Kind): eine angefangene gemischte Runde, `{ folge, ergebnis }`. `folge` nennt je Aufgabe den Ort und
   den Schlüssel der Rechnung.
 - `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970 und dient nur der Auskunft.

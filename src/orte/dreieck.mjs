@@ -83,3 +83,6 @@ export function ausSchluessel(text) {
   if (zahlen.length !== 3 || !FRAGEN_ARTEN.includes(frage) || !passt(x)) return null;
   return { ...x, frage, wahl: null, bild: 'gitter', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'flaeche' ? 0 : 1;

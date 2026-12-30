@@ -45,6 +45,9 @@ export function urteil(antworten) {
 //              bestanden wurde. Früher stand hier ein Tag (geuebt): Solche Stände gelten als sofort fällig.
 //   mitten     eine angefangene Runde (Entscheidung 65): { phase, seed, von, ergebnis }. von: wie viele Rätsel sie hat.
 //              Aus phase und seed entstehen dieselben Rätsel noch einmal. Fehlt, wenn keine Runde angefangen ist.
+//   uebung     wie viele Stufen des Anwendens geschafft sind (src/uebungsstufen.mjs). Erst nach der letzten ist der Baum
+//              ausgewachsen. Fehlt es an einem ausgewachsenen Baum, stammt er aus der Zeit mit nur einer Stufe.
+//   ruht       die Runde, in der zuletzt eine Stufe geschafft wurde: Der Ort lockt erst nach einer kurzen Pause wieder.
 //   stufe      wie lange der Ort bis zur nächsten gemischten Runde ruht (src/wiederholen.mjs)
 export const SCHWER_MAX = 3;
 // So viele schwere Rechnungen kommen höchstens in eine Runde Anwenden. Der Rest bleibt gemischt.
@@ -52,16 +55,20 @@ export const SCHWER_JE_RUNDE = 3;
 export const neuerStand = () => ({ gewachsen: 0, zurueck: false, schwer: {} });
 const WERTE = ['ohne', 'mit', 'falsch'];
 export const istErgebnis = (e, von) => Array.isArray(e) && e.length >= 1 && e.length < von && e.every((w) => WERTE.includes(w));
+const istStufe = (n) => Number.isInteger(n) && n >= 0;
 function pruefeMitten(m) {
   const gut = PHASEN.indexOf(m?.phase) >= 1 && Number.isInteger(m.seed) && Number.isInteger(m.von) && m.von <= FRAGEN && istErgebnis(m.ergebnis, m.von);
-  return gut ? { mitten: { phase: m.phase, seed: m.seed, von: m.von, ergebnis: [...m.ergebnis] } } : {};
+  // Ein Anwenden ohne Stufe stammt aus der Zeit davor: Seine Rechnungen gibt es so nicht mehr.
+  if (gut && m.phase === 'anwenden' && !istStufe(m.uebung)) return {};
+  return gut ? { mitten: { ...(m.phase === 'anwenden' ? { uebung: m.uebung } : {}), phase: m.phase, seed: m.seed, von: m.von, ergebnis: [...m.ergebnis] } } : {};
 }
 export function pruefeStand(s) {
   if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
   const schwer = Object.fromEntries(Object.entries(s.schwer && typeof s.schwer === 'object' ? s.schwer : {})
     .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
   const ruhe = Number.isInteger(s.runde) && s.runde >= 0 && s.gewachsen === PHASEN.length ? { runde: s.runde, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
-  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe, ...pruefeMitten(s.mitten) };
+  const uebung = s.gewachsen >= PHASEN.length - 1 && istStufe(s.uebung) && s.uebung > 0 ? { uebung: s.uebung, ...(istStufe(s.ruht) && s.gewachsen < PHASEN.length ? { ruht: s.ruht } : {}) } : {};
+  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe, ...uebung, ...pruefeMitten(s.mitten) };
 }
 // Die angefangene Runde, wenn es die Phase ist, die gerade gespielt werden soll
 export const angefangen = (stand, phase) => (stand.mitten?.phase === phase ? stand.mitten : null);
@@ -72,16 +79,29 @@ export function leseStand(text) {
 // Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
 // runde: die wievielte gespielte Runde des Kindes das war. Ein bestandenes Anwenden merkt sie sich, damit der Ort erst
 // nach einer Pause von einigen Runden in einer gemischten Runde wiederkommt.
-export function nachPhase(alt, phase, geschafft = true, runde = null) {
+// stufen: so viele Stufen hat das Anwenden an diesem Ort. Der Baum wächst erst nach der letzten.
+export function nachPhase(alt, phase, geschafft = true, runde = null, stufen = 1) {
   // Die Runde ist zu Ende gespielt, also nicht mehr angefangen
   const { mitten, ...ohne } = alt, stand = angefangen(alt, phase) ? ohne : alt;
   const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
   if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
+  if (phase === 'anwenden' && stufen > 1 && stand.gewachsen >= PHASEN.length - 1) {
+    const { ruht, ...rest } = stand, uebung = Math.min(stufen, uebungVon(stand) + 1);
+    if (offen && uebung < stufen) return { ...rest, zurueck: false, uebung, ...(Number.isInteger(runde) ? { ruht: runde } : {}) };
+    return { ...nachPhase(rest, phase, true, runde), uebung };
+  }
   const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
   const gewachsen = geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen;
   const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(runde) ? { runde, stufe: stand.stufe ?? 0 } : {};
   return { ...stand, zurueck, gewachsen, ...ruhe };
 }
+// Wie viele Stufen des Anwendens geschafft sind
+export const uebungVon = (stand) => stand.uebung ?? (stand.gewachsen === PHASEN.length ? 1 : 0);
+// Welche Stufe als Nächstes geübt wird, ab 0. Sind alle geschafft, bleibt es die letzte.
+export const naechsteUebung = (stand, stufen) => Math.min(uebungVon(stand), stufen - 1);
+// Nach einer geschafften Stufe ruht der Ort so viele Runden, bevor die Karte wieder zu ihm lockt.
+export const RUHE_NACH_STUFE = 2;
+export const ruhtNoch = (stand, gespielt) => Number.isInteger(stand.ruht) && gespielt < stand.ruht + RUHE_NACH_STUFE;
 // Was als Nächstes dran ist: die erste offene Phase, danach immer wieder Anwenden. Nach einem nicht bestandenen
 // Anwenden zuerst noch einmal Verbinden.
 export const naechstePhase = (stand) => (stand.zurueck ? 'verbinden' : PHASEN.at(Math.min(stand.gewachsen, PHASEN.length - 1)));

@@ -93,3 +93,6 @@ export function ausSchluessel(text) {
   if (!['+', '−'].includes(op) || !Number.isInteger(a) || !Number.isInteger(b) || !passt(a, op, b)) return null;
   return { a, op, b, wahl: null, bild: 'stangen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.op === '+' ? 0 : 1;

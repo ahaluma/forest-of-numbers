@@ -104,3 +104,6 @@ export function ausSchluessel(text) {
   if (teile.length !== 3 || !FRAGEN_ARTEN.includes(frage) || !passt(frage, n, b)) return null;
   return { frage, n, b, wahl: null, bild: frage === 'plus' ? 'strahl' : 'tafel', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['tausend', 'stelle', 'plus'].indexOf(r.frage);

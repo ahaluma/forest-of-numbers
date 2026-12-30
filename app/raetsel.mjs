@@ -7,11 +7,12 @@ import { VERSUCHE, wertung } from '../src/ort.mjs';
 
 // rd: { phase, liste, nr, ergebnis }. vormachen: Die Hand löst das Beispiel, das Kind schaut zu, danach kommt das
 // erste Rätsel der Runde. zurueck(): zum Ort. fertig(rd): Die Runde ist zu Ende.
+// rd.beispiel: was die Hand vormacht. Fehlt es, ist es das Beispiel des Ortes.
 // rd.orte: In einer gemischten Runde hat jedes Rätsel seinen eigenen Ort. rd.genug(ergebnis): Die Runde endet früh.
 export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig }) {
   const ort = (!vormachen && rd.orte?.at(rd.nr)) || einOrt;
-  const { beispiel, loesung, pruefe, zeile } = ort.logik;
-  const r = vormachen ? beispiel() : rd.liste.at(rd.nr);
+  const { loesung, pruefe, zeile } = ort.logik;
+  const r = vormachen ? rd.beispiel ?? ort.logik.beispiel() : rd.liste.at(rd.nr);
   const bild = ort.bild(r);
   let versuche = 0, hilfe = false, wert = '', gesperrt = vormachen;
   const buehne = el('div', { class: r.offen ? 'buehne' : 'buehne zu' }, bild.svg);
@@ -87,15 +88,21 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   }
   // Nach zwei falschen Versuchen zeigt die Hand die Lösung. Die Frage zählt dann als falsch.
   async function zeigeLoesung() {
+    const meiner = laufNr();
+    if (!await machVor()) return;
+    if (meiner === laufNr()) weiter('falsch');
+  }
+  // Die Hand löst das Rätsel, das Bild spielt die Lösung aus. false: Das Kind ist inzwischen woanders.
+  async function machVor() {
     const meiner = laufNr(), n = loesung(r);
     schreibe('');
     // Bei einer Zahl mit zwei Ziffern tippt die Hand auf die erste und schreibt dann die ganze Zahl
     const erste = knoepfe.get(Number(volle(n).at(0)));
-    if (!await handZu(stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return;
+    if (!await handZu(stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return false;
     if (r.eingabe !== 'tasten') markiere(n);
     schreibe(volle(n), 'gezeigt');
     await bild.spiele(pruefe(r, n));
-    if (meiner === laufNr()) weiter('falsch');
+    return meiner === laufNr();
   }
   function weiter(wert) {
     if (vormachen) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
@@ -112,12 +119,9 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     buehne, zeileEl, el('div', { class: `eingabe${breit}` }, eingabe));
 
   if (vormachen) {
-    const meiner = laufNr(), n = loesung(r);
-    warte(700).then(() => meiner === laufNr() && handZu(knoepfe.get(n))).then(async (da) => {
-      if (!da || meiner !== laufNr()) return;
-      markiere(n);
-      await bild.spiele(pruefe(r, n));
-      if (meiner !== laufNr()) return;
+    const meiner = laufNr();
+    warte(700).then(() => meiner === laufNr() && machVor()).then(async (da) => {
+      if (!da) return;
       await warte(500);
       if (meiner === laufNr()) weiter();
     });

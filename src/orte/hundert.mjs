@@ -89,3 +89,6 @@ export function ausSchluessel(text) {
   if (!Number.isInteger(n) || ![10, 20, 30, -10, -20, -30].includes(d) || !passt(n, d) || n > 69) return null;
   return { n, d, wahl: null, bild: 'stangen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => Math.abs(r.d) === 10 ? 0 : 1;

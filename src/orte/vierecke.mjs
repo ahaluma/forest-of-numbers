@@ -79,3 +79,6 @@ export function ausSchluessel(text) {
   if (frage === 'finde') return STECKBRIEFE.includes(t) && wahl.length === 3 && wahl.every((n) => NAMEN.includes(n)) && wahl.filter((n) => passtZu(n, t)).length === 1 ? { bild: 'karten', offen: false, eingabe: 'bild', frage, t, wahl } : null;
   return !wahl.length && ['recht', 'paare'].includes(frage) && NAMEN.includes(t) ? { bild: 'papier', offen: false, eingabe: 'zahl', frage, t, wahl: WAHL[frage] } : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'finde' ? 1 : 0;

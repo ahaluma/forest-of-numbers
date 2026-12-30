@@ -18,6 +18,8 @@ export const STRAHL_MAX = 25;
 export const FELDER_FUER_WEITER = 5;
 // Je Reihe im Anwenden: das kleine Einmaleins bis 5 × 5, dazu die 10, die das Kind vom Zehner kennt.
 export const JE_ANWENDEN = [2, 3, 4, 5, 10];
+// Nur auf der letzten Stufe des Anwendens: 4 × 7. Sonst übt kein Ort die kleinen Reihen mit 6 bis 9.
+export const JE_WEIT = [6, 7, 8, 9];
 
 export const produkt = ({ r, s }) => r * s;
 
@@ -112,6 +114,11 @@ export function zeile(raetsel) {
 export const schluessel = (raetsel) => `${raetsel.zeile}|${raetsel.r}|${raetsel.s}`;
 export function ausSchluessel(text) {
   const [form, a, b] = String(text).split('|'), r = Number(a), s = Number(b);
-  if (form !== 'mal' || !Number.isInteger(r) || !Number.isInteger(s) || r < 2 || r > REIHEN_MAX || !JE_ANWENDEN.includes(s)) return null;
+  if (form !== 'mal' || !Number.isInteger(r) || !Number.isInteger(s) || r < 2 || r > REIHEN_MAX || ![...JE_ANWENDEN, ...JE_WEIT].includes(s)) return null;
   return { r, s, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten', zeile: 'mal' };
 }
+
+// Rechnungen, die es nur auf der letzten Stufe gibt: 2 bis 5 Reihen mit je 6 bis 9
+export const dazu = (z) => felder(z, [2, 3, 4, 5], JE_WEIT).map((f) => ausSchluessel(`mal|${f.r}|${f.s}`));
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.s >= 6 && r.s <= 9 ? 2 : r.s === 3 || r.s === 4 ? 1 : 0;

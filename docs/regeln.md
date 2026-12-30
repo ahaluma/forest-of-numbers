@@ -32,8 +32,10 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
    Satz in seinem Abschnitt in aufgaben.md.
 5. **Jeder Ort hat vier Phasen in fester Reihenfolge:** Spielen (frei, ohne Frage), Entdecken (fünf Rätsel im
    Hauptbild), Verbinden (sechs Rätsel: zweites Bild, dann Zeichen, zuletzt ohne Bild), Anwenden (Rechnungen ohne
-   Bild). Richtig und falsch zählen nur im Anwenden. Test: `test/regeln.test.mjs`.
-6. **Vor dem ersten Rätsel macht die Hand stumm ein Beispiel vor.** Das Beispiel kommt in der Runde nicht noch einmal.
+   Bild, in Übungsstufen nach Regel 39). Richtig und falsch zählen nur im Anwenden. Test: `test/regeln.test.mjs`.
+6. **Vor allem Neuen macht die Hand stumm ein Beispiel vor:** vor dem Entdecken, vor dem Verbinden (zweites Bild) und vor
+   jeder neuen Übungsstufe, immer mit offenem Bild. Das Beispiel kommt in der Runde nicht noch einmal. Ist ein Ort ganz
+   geschafft, entfällt es vor dem Verbinden und Anwenden (Entscheidung 93). Test: `test/uebungsstufen.test.mjs`.
 7. **Von Stufe zu Stufe fällt eine Stütze weg:** erst das Bild mit Auswahl, dann Bild und Rechnung, dann nur die
    Rechnung mit Ziffernblock. Die Zahlen wachsen von klein nach groß.
 8. **Jeder Ort hat ein passendes Alter** (`ab`) und einen Ort, der vorher gewachsen sein muss (`braucht`). Kinder ab
@@ -79,7 +81,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     gibt. Sind alle voll, erscheint der Knopf zum Weitergehen. Er erscheint nie ohne Ankündigung. Test:
     `test/regeln.test.mjs`.
 21. **In den Rätseln** zeigen Punkte oben, das wievielte Rätsel dran ist. **Am Ort** zeigt eine Leiste die vier
-    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte
+    Phasen, und der Baum wächst mit jeder Phase. Kleine Punkte unter dem letzten Kreis zeigen die Übungsstufen. **Auf der Karte** hat jeder offene Ort vier kleine Punkte
     und jeder Ort sein eigenes Schild, ein kleines Bild seines Hauptbilds (`app/schilder.mjs`). Test:
     `test/schilder.test.mjs`.
 22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
@@ -90,8 +92,13 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Üben
 
-24. **Kurz.** Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen. Die
+24. **Kurz.** Eine Runde Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen. Die
     Liste hat zehn verschiedene Rechnungen, mehr werden es nie. Test: `test/wiederholen.test.mjs`.
+39. **In Übungsstufen.** Vier richtige Rechnungen zeigen eine Art, nicht die ganze Idee. Jeder Ort teilt sein Anwenden in
+    zwei oder drei Stufen, vom Leichten zum Schweren. Jede ist eine eigene kurze Runde nach Regel 24. Zusammen decken sie
+    jede Art ab, die der Ort lehrt. Unter den ersten vier Rechnungen einer späteren Stufe sind drei neue und eine frühere.
+    Nach einer bestandenen Stufe ruht der Ort zwei Runden, damit das Kind dazwischen etwas anderes übt. Es darf trotzdem
+    gleich weiterspielen. Eine geschaffte Stufe bleibt geschafft (Entscheidung 92). Test: `test/uebungsstufen.test.mjs`.
 25. **Gemischt.** Ein ausgewachsener Ort kommt in gemischten Runden wieder: höchstens drei Orte, je zwei Rechnungen,
     abwechselnd. Dafür muss sich jede Rechnung aus dem Anwenden an ihrem Schlüssel wiedererkennen lassen
     (`schluessel` und `ausSchluessel`). Test: `test/regeln.test.mjs`.
@@ -108,7 +115,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 ## Dokumentation
 
 29. **Jeder Ort steht in aufgaben.md**, in einfachen Worten und ohne Code, mit denselben Überschriften: Was das Kind
-    lernen soll, Was es vorher können muss, Die Bilder, Ablauf, Schwierigkeitsstufen, Typische Fehler und was das
+    lernen soll, Was es vorher können muss, Die Bilder, Ablauf, Schwierigkeitsstufen (mit den Übungsstufen), Typische Fehler und was das
     Bild zeigt, Noch nicht enthalten. Test: `test/doku.test.mjs`.
 30. **Jede Entscheidung steht sofort in entscheidungen.md**, mit Datum und Grund. Dazu konzept.md oder technik.md
     und bei Bedarf das README.
@@ -121,7 +128,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     eigenen Test für Phasen, Angebote und Lösungen.
 34. **Jede Datei unter `app/` und `src/` steht in `DATEIEN` in `sw.js`**, damit das Spiel offline läuft. Ändert sich
     eine, wird `SPEICHER` hochgezählt. Test: `test/regeln.test.mjs` und `test/app.test.mjs`.
-35. **Jeder neue Ort wird im Browser bei 360 × 640 durch alle vier Phasen gespielt**, mit richtigen und falschen
+35. **Jeder neue Ort wird im Browser bei 360 × 640 durch alle vier Phasen und alle Übungsstufen gespielt**, mit richtigen und falschen
     Antworten, bevor er in einen Pull Request kommt.
 36. **Keine Abhängigkeiten, kein Bauschritt, kein Server, kein Konto.** Alles läuft auf dem Gerät, alle Daten bleiben
     dort.

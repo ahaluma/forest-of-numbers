@@ -90,3 +90,6 @@ export function ausSchluessel(text) {
   if (frage !== 'prim' || zahlen.length !== 3 || new Set(zahlen).size !== 3 || zahlen.some((x) => x < 2 || x > 36) || zahlen.filter(istPrim).length !== 1) return null;
   return { frage, n: zahlen.find(istPrim), t: 0, wahl: zahlen, bild: 'felder', offen: false, eingabe: 'zahl' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'prim' ? 2 : r.n <= 20 ? 0 : 1;

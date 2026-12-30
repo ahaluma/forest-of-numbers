@@ -92,3 +92,6 @@ export function ausSchluessel(text) {
   const r = { art, a, d, e, frage, wahl: null, bild: 'strahl', offen: false, eingabe: 'tasten' };
   return zahlen.length === 3 && FRAGEN_ARTEN.includes(frage) && passt(r) ? r : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'luecke' ? 2 : r.art === 'plus' ? 0 : 1;

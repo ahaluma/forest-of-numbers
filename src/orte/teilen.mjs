@@ -17,6 +17,8 @@ export const PUNKTE_MAX = 30;
 export const GLATT_FUER_WEITER = 5;
 // Je Teller im Anwenden: wie beim Malnehmen bis 5, dazu die 10.
 export const JE_ANWENDEN = [2, 3, 4, 5, 10];
+// Nur auf der letzten Stufe des Anwendens: 28 ÷ 4 = 7
+export const JE_WEIT = [6, 7, 8, 9];
 
 // n Punkte auf k Teller: je so viele auf jedem, rest bleiben übrig.
 export const verteile = (n, k) => ({ je: Math.floor(n / k), rest: n % k });
@@ -108,6 +110,11 @@ export function zeile(r) {
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
   const [form, x, y] = String(text).split('|'), n = Number(x), k = Number(y);
-  if (form !== 'geteilt' || !Number.isInteger(n) || !Number.isInteger(k) || k < 2 || k > TELLER_MAX || !JE_ANWENDEN.includes(n / k)) return null;
+  if (form !== 'geteilt' || !Number.isInteger(n) || !Number.isInteger(k) || k < 2 || k > TELLER_MAX || ![...JE_ANWENDEN, ...JE_WEIT].includes(n / k)) return null;
   return { n, k, wahl: null, bild: 'teller', offen: false, eingabe: 'tasten', zeile: 'geteilt' };
 }
+
+// Rechnungen, die es nur auf der letzten Stufe gibt: 6 bis 9 auf jedem Teller
+export const dazu = (z) => alle(z, [2, 3, 4, 5], JE_WEIT).map((r) => ausSchluessel(`geteilt|${r.n}|${r.k}`));
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.n / r.k >= 6 && r.n / r.k <= 9 ? 2 : [3, 4].includes(r.n / r.k) ? 1 : 0;

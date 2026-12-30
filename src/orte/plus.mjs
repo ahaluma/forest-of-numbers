@@ -27,7 +27,8 @@ export function schritt(n, richtung) {
 //   zeile    'plus' (a + b = ☐) oder 'minus' (a − b = ☐)
 //   a, b     bei plus: a + b ≤ 10. Bei minus: b ≤ a ≤ 10. Beide mindestens 1.
 export const FORMEN = ['plus', 'minus'];
-export const loesung = (r) => (r.zeile === 'minus' ? r.a - r.b : r.a + r.b);
+// 'fehlt' gibt es nur auf der letzten Stufe des Anwendens: 3 + ☐ = 7. Gesucht ist, was dazukam.
+export const loesung = (r) => (r.zeile === 'fehlt' ? r.b : r.zeile === 'minus' ? r.a - r.b : r.a + r.b);
 
 // Drei Angebote: das richtige, das Ergebnis der anderen Rechenart (Zeichen verwechselt) und ein Nachbar.
 function angebote(z, r) {
@@ -97,12 +98,18 @@ export function pruefe(raetsel, antwort) {
 }
 
 // Die Rechnung als Teile für die Zeile: Zahlen, Zeichen und genau ein Feld (null).
-export const zeile = (r) => [r.a, r.zeile === 'minus' ? '−' : '+', r.b, '=', null];
+export const zeile = (r) => (r.zeile === 'fehlt' ? [r.a, '+', null, '=', r.a + r.b] : [r.a, r.zeile === 'minus' ? '−' : '+', r.b, '=', null]);
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export const schluessel = (r) => `${r.zeile}|${r.a}|${r.b}`;
 export function ausSchluessel(text) {
   const [form, x, y] = String(text).split('|'), a = Number(x), b = Number(y);
-  if (!alle(form === 'minus' ? 'minus' : 'plus').some((r) => gleich(r, { a, b, zeile: form }))) return null;
+  if (form === 'fehlt' ? !fehlende().some((r) => gleich(r, { a, b, zeile: form })) : !alle(form === 'minus' ? 'minus' : 'plus').some((r) => gleich(r, { a, b, zeile: form }))) return null;
   return { a, b, zeile: form, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten' };
 }
+
+// Die fehlende Zahl: 3 + ☐ = 7, zusammen höchstens 9. Bis zur 10 ergänzt schon der Ort „Ergänzen zur 10“.
+const fehlende = () => alle('plus').filter((r) => r.a + r.b < MAX).map((r) => ({ ...r, zeile: 'fehlt' }));
+export const dazu = (z) => z.mische(fehlende()).map((r) => ausSchluessel(schluessel(r)));
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.zeile === 'fehlt' ? 2 : Math.max(r.a, r.zeile === 'plus' ? r.a + r.b : 0) <= 5 ? 0 : 1;

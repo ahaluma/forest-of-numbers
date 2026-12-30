@@ -113,3 +113,6 @@ export function ausSchluessel(text) {
   if (zahlen.length !== 4 || !FRAGEN_ARTEN.includes(frage) || !passt(x)) return null;
   return { ...x, frage, wahl: null, bild: 'streifen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['gleich', 'vielfach', 'fremd'].indexOf(art(r));

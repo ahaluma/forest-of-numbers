@@ -95,3 +95,6 @@ export function ausSchluessel(text) {
   if (rest.length || !passt(r)) return null;
   return { ...r, wahl: null, bild: 'streifen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => !ueber(r) ? 0 : r.op === '+' ? 1 : 2;

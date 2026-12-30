@@ -135,3 +135,6 @@ export function ausSchluessel(text) {
   if (!FORMEN.includes(form) || !Number.isInteger(n) || n < BUENDEL + 1 || n > HOECHSTENS || n % BUENDEL === 0) return null;
   return { n, wahl: null, bild: 'stangen', offen: false, eingabe: 'tasten', zeile: form };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['Z+E', 'Z+_', '_+E'].indexOf(r.zeile);

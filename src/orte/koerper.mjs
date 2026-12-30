@@ -98,3 +98,6 @@ export function ausSchluessel(text) {
   if (!['netz', 'koerper'].includes(frage) || rest.length !== 3 || new Set(rest).size !== 3 || !rest.includes(k) || !rest.every((x) => KOERPER.includes(x))) return null;
   return { bild: frage === 'netz' ? 'koerper' : 'netz', offen: false, eingabe: 'bild', frage, k, i: 0, wahl: rest };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'teile' ? 0 : 1;

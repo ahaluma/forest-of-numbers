@@ -26,20 +26,28 @@ Fassungen gleich.
 | --- | --- | --- |
 | 1. Spielen | Das Kind probiert das Bild frei aus. Es gibt keine Frage. | nein |
 | 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
-| 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. | nein |
-| 4. Anwenden | Höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
+| 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. Davor macht die Hand wieder ein Beispiel vor. | nein |
+| 4. Anwenden | Zwei oder drei Übungsstufen, jede eine Runde mit höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
 
 **Anwenden ist kurz.** Löst das Kind vier Rechnungen hintereinander beim ersten Versuch und ohne das Bild zu öffnen,
 ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann das Kind sie nicht mehr bestehen,
-endet sie auch früh, und der Weg führt zurück zum Bild. Wo unten bei einem Ort „zehn Rechnungen“ steht, ist das die
-Liste, aus der die Runde nimmt.
+endet sie auch früh, und der Weg führt zurück zum Bild. Wo unten bei einem Ort „Vorrat“ oder „zehn Rechnungen“ steht,
+ist das eine Mischung, aus der die Runden schöpfen. Was davon in welcher Runde drankommt, sagen die Übungsstufen.
 
-**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Die Pause zählt in gespielten Runden,
-nicht in Tagen: Nach drei Runden ist er wieder dran, später nach 6, 12, 24 und 48 Runden. Eine Runde ist jede
-gespielte Phase an irgendeinem Ort und jede gemischte Runde. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die Runde hat
-höchstens drei Orte mit je zwei Rechnungen ohne Bild, abwechselnd, also höchstens sechs Rechnungen. Rechnungen, die
-dem Kind schwerfallen, kommen zuerst. Löst das Kind beide Rechnungen eines Ortes ohne Hilfe, ruht der Ort länger.
-Sonst ist er nach drei Runden wieder dran.
+**Übungsstufen: Vier richtige sind für eine ganze Idee zu wenig.** Deshalb hat das Anwenden an jedem Ort zwei oder drei
+Übungsstufen (Entscheidung 92). Jede ist eine eigene kurze Runde und bringt eine neue Art oder größere Zahlen. Die
+erste Stufe hat vorn nur ihre eigenen Rechnungen. Ab der zweiten sind unter den ersten vier drei neue und eine von
+früher, damit nichts vergessen wird. Vor jeder neuen Stufe macht die Hand eine Rechnung der neuen Art mit offenem Bild
+vor. Der Baum ist erst nach der letzten Stufe ausgewachsen. Nach einer bestandenen Stufe ruht der Ort zwei Runden, und
+die Karte lockt so lange an einen anderen. Wer will, spielt trotzdem gleich weiter. Klappt eine Stufe nicht, führt der
+Weg zurück zum Bild, und die geschafften Stufen bleiben.
+
+**Die gemischte Runde.** Ein Ort, dessen Baum ausgewachsen ist, ruht. Die Pause zählt in gespielten Runden, nicht in
+Tagen: Nach drei Runden ist er wieder dran, später nach 6, 12, 24 und 48 Runden. Eine Runde ist jede gespielte Phase an
+irgendeinem Ort und jede gemischte Runde. Dann lockt auf der Karte oben rechts ein Knopf mit einem Pfeil im Kreis. Die
+Runde hat höchstens drei Orte mit je zwei Rechnungen ohne Bild, abwechselnd, also höchstens sechs Rechnungen.
+Rechnungen, die dem Kind schwerfallen, kommen zuerst. Die Rechnungen kommen aus der höchsten geschafften Übungsstufe.
+Löst das Kind beide Rechnungen eines Ortes ohne Hilfe, ruht der Ort länger. Sonst ist er nach drei Runden wieder dran.
 
 **Brüche** stehen mit Bruchstrich da. Das Feld für die Antwort kann die obere oder die untere Zahl sein.
 
@@ -62,25 +70,27 @@ Dazu wachsen innerhalb einer Phase die Zahlen von klein nach groß. Welche Zahle
 - **Das Auge.** Ist das Bild zugedeckt, öffnet der Knopf mit dem Auge es. Das zählt als Hilfe.
 - **Die falsche Antwort im Bild.** Es gibt kein Kreuz. Das Bild zeigt in Rot, was die Antwort bewirkt: was fehlt, was
   zu viel ist. Die Lösung zeigt es nach dem ersten Fehler nie. Danach darf das Kind noch einmal denken.
-- **Die Hand.** Nach zwei falschen Versuchen zeigt die Hand die Lösung, und das Bild spielt sie aus.
+- **Die Hand.** Vor dem Entdecken, vor dem Verbinden und vor jeder neuen Übungsstufe löst sie stumm ein Beispiel, das in
+  der Runde nicht vorkommt. Nach zwei falschen Versuchen zeigt die Hand die Lösung, und das Bild spielt sie aus.
 
-**Wann ein Ort geschafft ist:** In Anwenden wird jede Rechnung gewertet: ohne Hilfe richtig (erster Versuch, Auge
-nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die Lösung gezeigt).
-Bestanden ist, sobald vier Rechnungen hintereinander ohne Hilfe richtig sind. Kommt es dazu nicht, zählen alle zehn:
-bestanden ist dann mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden beliebig oft
-wiederholen, mit neuen Rechnungen.
+**Wann eine Übungsstufe geschafft ist:** In Anwenden wird jede Rechnung gewertet: ohne Hilfe richtig (erster Versuch,
+Auge nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die Lösung
+gezeigt). Bestanden ist, sobald vier Rechnungen hintereinander ohne Hilfe richtig sind. Kommt es dazu nicht, zählen
+alle zehn: bestanden ist dann mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden
+beliebig oft wiederholen, mit neuen Rechnungen.
 
 **So sieht das Kind, dass es vorangeht:**
 
-- **Im freien Spiel** stehen oben gestrichelte Punkte: so viele Dinge gibt es zu entdecken. Jede Entdeckung füllt
-  einen Punkt. Sind alle voll, erscheint der Knopf zum Weitergehen.
+- **Im freien Spiel** stehen oben gestrichelte Punkte: so viele Dinge gibt es zu entdecken. Jede Entdeckung füllt einen
+  Punkt. Sind alle voll, erscheint der Knopf zum Weitergehen.
 - **In den Rätseln** steht oben ein Punkt je Rätsel. Der gerade geschaffte springt kurz auf.
 - **Am Ort** zeigt eine Leiste die vier Phasen: geschafft mit Haken, die nächste gelb umrandet. Wächst der Baum,
-  sprühen Funken.
-- **Auf der Karte** stehen unter jedem offenen Ort vier kleine Punkte für die vier Phasen.
+  sprühen Funken. Unter dem letzten Kreis steht ein kleiner Punkt je Übungsstufe, geschaffte sind voll.
+- **Auf der Karte** stehen unter jedem offenen Ort vier kleine Punkte für die vier Phasen. Der vierte ist halb voll,
+  solange noch eine Übungsstufe fehlt.
 
-**Belohnung:** Der Ort ist ein Baum. Nach jeder geschafften Phase wächst er, nach bestandenem Anwenden trägt er
-Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
+**Belohnung:** Der Ort ist ein Baum. Nach jeder geschafften Phase wächst er, nach der letzten bestandenen Übungsstufe
+trägt er Früchte. Er schrumpft nie. Es gibt keine Punkte, keine Zeit und keine Leben.
 
 **Wege und Alter:** Jeder Ort hat ein Alter, zu dem er passt. Was zum Alter des Kindes passt oder früher liegt, ist
 von Anfang an offen. Spätere Orte öffnen sich, wenn am Ort davor die Phasen Spielen, Entdecken und Verbinden
@@ -142,12 +152,16 @@ Bis 10 zählen und die Ziffern 0 bis 9 lesen. Der Ort ist für jedes Kind von An
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** In Entdecken fehlen erst wenige (2, 3 oder 4 fehlen), dann viele (5 bis 9 fehlen). Das Beispiel der
-  Hand ist das leichteste: Es fehlt 1.
+- **Zahlen:** In Entdecken fehlen erst wenige (2, 3 oder 4 fehlen), dann viele (5 bis 9 fehlen). Das Beispiel der Hand
+  ist das leichteste: Es fehlt 1.
 - **Stützen:** Bündel wählen, dann Zahl wählen, dann Zahl tippen (siehe oben).
 - **Form der Rechnung:** erst 7 + ☐ = 10, dann ☐ + 7 = 10, in Anwenden auch 10 − 7 = ☐.
-- **Anwenden:** Jede Zahl von 1 bis 9 kommt einmal vor, eine davon ein zweites Mal in anderer Form. Alle drei Formen
-  kommen vor.
+- **Vorrat für das Anwenden:** Jede Zahl von 1 bis 9 kommt einmal vor, eine davon ein zweites Mal in anderer Form. Alle
+  drei Formen kommen vor.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: es fehlen höchstens fünf (7 + ☐ = 10).
+  2. Dann: es fehlen mehr als fünf (3 + ☐ = 10).
+  3. Zuletzt: wegnehmen von der 10 (10 − 8 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -194,17 +208,21 @@ Bis 10 zählen und das Zehnerfeld kennen. Für Kinder ab 6 Jahren ist der Ort vo
 | Verbinden 1 und 2 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 5 + 3 = ☐, 7 − 2 = ☐ |
 | Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | die Zahl tippen | 7 + 1 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5 + 1 = ☐, 8 − 4 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1 + 6 = ☐, 10 − 5 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1 + 6 = ☐, 10 − 5 = ☐, zuletzt 3 + ☐ = 7 |
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** In Entdecken beginnt Plus mit einem Ergebnis bis 5, dann bis 10. Minus beginnt mit einer Zahl bis 5,
-  dann bis 10. Das Ergebnis ist nie größer als 10 und nie kleiner als 1.
+- **Zahlen:** In Entdecken beginnt Plus mit einem Ergebnis bis 5, dann bis 10. Minus beginnt mit einer Zahl bis 5, dann
+  bis 10. Das Ergebnis ist nie größer als 10 und nie kleiner als 1.
 - **Stützen:** Zehnerfeld mit Zahlenwahl, dann Zahlenstrahl mit Zahlenwahl, dann Zahlenstrahl mit Tippen, dann die
   Rechnung allein.
 - **Rechenart:** erst Plus, dann Minus, in Verbinden und Anwenden gemischt.
-- **Anwenden:** fünf Mal Plus und fünf Mal Minus, zehn verschiedene Rechnungen, jedes Ergebnis höchstens zweimal je
-  Rechenart.
+- **Vorrat für das Anwenden:** fünf Mal Plus und fünf Mal Minus, zehn verschiedene Rechnungen, jedes Ergebnis höchstens
+  zweimal je Rechenart.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Zahlen bis 5 (2 + 2 = ☐).
+  2. Dann: Zahlen bis 10 (9 − 7 = ☐).
+  3. Zuletzt: die fehlende Zahl (3 + ☐ = 7), zusammen höchstens 9.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -213,11 +231,14 @@ Angeboten, wenn sie zwischen 0 und 10 liegt. Dazu kommt ein Nachbar (eins danebe
 
 - **Zu wenig:** Die letzten Punkte des Ergebnisses werden leer und rot gestrichelt.
 - **Zu viel:** Die überzähligen Punkte liegen rot dahinter und fallen herunter.
+- **Bei der fehlenden Zahl** (3 + ☐ = 7) ist die Summe ein typischer Fehler (7 statt 4). Das Bild legt so viele
+  gelbe Punkte dazu, wie die Antwort sagt: Es werden zu viele oder zu wenige.
 - **Am Zahlenstrahl:** Ein roter Ring zeigt, wo die Antwort liegt. Das Kind sieht, dass die Sprünge woanders enden.
 
 ### Noch nicht enthalten
 
-Die fehlende Zahl (3 + ☐ = 7), Rechnen mit der 0, drei Zahlen (2 + 3 + 1), Plus und Minus über den Zehner bis 20.
+Die fehlende Zahl beim Minus (7 − ☐ = 4) und am Anfang (☐ + 4 = 7), Rechnen mit der 0, drei Zahlen (2 + 3 + 1), Plus
+und Minus über den Zehner bis 20.
 
 ---
 
@@ -256,7 +277,11 @@ Plus bis 10 als „dazu“ verstehen und Zahlen bis 20 lesen. Für Kinder ab 6 J
 - **Zahlen:** In Entdecken erst 1 bis 5 je Seite, dann 6 bis 10. Das Doppelte geht bis 20.
 - **Stützen:** Spiegel mit Zahlenwahl, dann Türme, dann die Rechnung allein.
 - **Richtung:** erst verdoppeln (4 + 4 = ☐), dann halbieren (☐ + ☐ = 8).
-- **Anwenden:** sechs Mal verdoppeln und vier Mal halbieren, mit 2 bis 10 je Seite. Die 1 fehlt, sie ist zu leicht.
+- **Vorrat für das Anwenden:** sechs Mal verdoppeln und vier Mal halbieren, mit 2 bis 10 je Seite. Die 1 fehlt, sie ist
+  zu leicht.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Zahlen bis 6 (4 + 4 = ☐).
+  2. Zuletzt: Zahlen von 7 bis 10 (9 + 9 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -312,8 +337,12 @@ Die Antwort ist hier keine Zahl. Das Kind wählt immer eines der drei Zeichen.
   nur einer Unterschied.
 - **Zahlen:** erst bis 10, in Verbinden und Anwenden bis 20, auch mit der 0.
 - **Stützen:** Reihen mit Paaren, dann Zahlenstrahl, dann nur die Zahlen.
-- **Anwenden:** vier Mal kleiner, vier Mal größer, zwei Mal gleich. Mindestens vier Vergleiche sind knapp (Abstand 1
-  oder 2).
+- **Vorrat für das Anwenden:** vier Mal kleiner, vier Mal größer, zwei Mal gleich. Mindestens vier Vergleiche sind
+  knapp (Abstand 1 oder 2).
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: beide Zahlen bis 10 (2 ☐ 4).
+  2. Dann: bis 20, weit auseinander oder gleich (12 ☐ 7).
+  3. Zuletzt: bis 20, knapp daneben (18 ☐ 17).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -365,7 +394,11 @@ Die volle 10 kennen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, f�
   ist.
 - **Stützen:** Bild wählen, dann Zahl wählen, dann Zahl tippen.
 - **Form der Rechnung:** erst 30 + 4 = ☐ (zusammensetzen), dann 30 + ☐ = 34 und ☐ + 4 = 34 (zerlegen).
-- **Anwenden:** zehn verschiedene Zahlen, jede Zehnerzahl höchstens zweimal, alle drei Formen kommen vor.
+- **Vorrat für das Anwenden:** zehn verschiedene Zahlen, jede Zehnerzahl höchstens zweimal, alle drei Formen kommen vor.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zusammensetzen (40 + 8 = ☐).
+  2. Dann: die Einer fehlen (70 + ☐ = 79).
+  3. Zuletzt: die Zehner fehlen (☐ + 8 = 68).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -414,16 +447,20 @@ für jüngere öffnet er sich nach drei Phasen bei „Zehner und Einer“.
 | Verbinden 1 und 2 | zwei Sprünge am Zahlenstrahl | eine Zahl wählen, dann tippen | 4 + 7 = ☐ mit den Sprüngen 6 und 1 |
 | Verbinden 3 und 4 | Minus, im Feld und am Zahlenstrahl | eine von drei Zahlen wählen | 15 − 8 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 + 8 = ☐, 13 − 9 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 + 7 = ☐, 16 − 7 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 + 7 = ☐, 16 − 7 = ☐, zuletzt 8 + ☐ = 13 |
 
 ### Schwierigkeitsstufen
 
-- **Abstand zur 10:** In Entdecken beginnt die erste Zahl bei 9 (einer fehlt bis zur 10), dann 8, dann 7, dann 6
-  oder weniger.
+- **Abstand zur 10:** In Entdecken beginnt die erste Zahl bei 9 (einer fehlt bis zur 10), dann 8, dann 7, dann 6 oder
+  weniger.
 - **Rechenart:** erst nur Plus, in Verbinden kommt Minus dazu.
 - **Stützen:** Zwanzigerfeld, dann Zahlenstrahl mit beschrifteten Sprüngen, dann die Rechnung allein.
-- **Anwenden:** fünf Mal Plus und fünf Mal Minus. Jede Rechnung geht wirklich über die 10: Bei Plus sind beide
-  Zahlen zwischen 2 und 9, bei Minus liegt das Ergebnis unter 10.
+- **Vorrat für das Anwenden:** fünf Mal Plus und fünf Mal Minus. Jede Rechnung geht wirklich über die 10: Bei Plus sind
+  beide Zahlen zwischen 2 und 9, bei Minus liegt das Ergebnis unter 10.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Plus über die 10 (8 + 7 = ☐).
+  2. Dann: Minus über die 10 (16 − 7 = ☐).
+  3. Zuletzt: die fehlende Zahl (8 + ☐ = 13).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -432,12 +469,13 @@ stehen unter den falschen Angeboten.
 
 - **Zu wenig:** Die letzten Punkte des Ergebnisses werden leer und rot gestrichelt.
 - **Zu viel:** Die überzähligen Punkte liegen rot dahinter und fallen herunter.
+- **Bei der fehlenden Zahl** (8 + ☐ = 13) legt das Bild so viele gelbe Punkte dazu, wie die Antwort sagt.
 - **Am Zahlenstrahl:** Ein roter Ring zeigt, wo die Antwort liegt.
 
 ### Noch nicht enthalten
 
-Die fehlende Zahl (8 + ☐ = 13), Rechnen ohne Zehnerübergang bis 20 (12 + 5), drei Zahlen, andere Wege als über die 10
-(Verdoppeln und einer mehr).
+Die fehlende Zahl beim Minus (13 − ☐ = 8), Rechnen ohne Zehnerübergang bis 20 (12 + 5), drei Zahlen, andere Wege als
+über die 10 (Verdoppeln und einer mehr).
 
 ---
 
@@ -481,7 +519,10 @@ jüngere öffnet er sich nach drei Phasen bei „Über den Zehner“.
 - **Zahlen:** Der Start liegt zwischen 12 und 89 und nie auf einem vollen Zehner oder am Rand einer Zeile. Das
   Ergebnis liegt zwischen 1 und 99. An den Stangen ist der Start höchstens 69.
 - **Stützen:** das Feld mit Weg, dann Stangen, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, nur Zehnerschritte.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, nur Zehnerschritte.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: ein Zehner (46 − 10 = ☐).
+  2. Zuletzt: zwei oder drei Zehner (19 + 30 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -536,7 +577,10 @@ für jüngere öffnet er sich nach drei Phasen bei „Im Hunderterfeld“.
 - **Zahlen:** Die zweite Zahl hat immer Zehner und Einer. In Entdecken ist sie erst höchstens 25, dann 35, dann 45.
   In Verbinden höchstens 45, in Anwenden höchstens 58. Das Ergebnis liegt zwischen 11 und 99.
 - **Stützen:** Stangen und Würfel, dann der Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, gemischt.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, gemischt.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Plus (33 + 25 = ☐).
+  2. Zuletzt: Minus (89 − 24 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -581,17 +625,21 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Über den Zehner
 | Verbinden 1 und 2 | dasselbe Punktefeld, jetzt mit dem Malzeichen | eine von drei Zahlen wählen | 2 × 3 = ☐, zur Wahl stehen 6, 5 und 9 |
 | Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 4 × 5 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2 × 4 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3 × 10 = ☐, 4 × 5 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3 × 10 = ☐, 4 × 5 = ☐, zuletzt 4 × 7 = ☐ |
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** In Entdecken erst zwei Reihen, dann drei, dann vier, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5
-  Reihen mit je 2 bis 5 (Ergebnis höchstens 25). In Anwenden 2 bis 5 Reihen mit je 2, 3, 4, 5 oder 10 (Ergebnis
-  höchstens 50). Die 10 kennt das Kind vom Zehner.
+- **Zahlen:** In Entdecken erst zwei Reihen, dann drei, dann vier, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5 Reihen
+  mit je 2 bis 5 (Ergebnis höchstens 25). In Anwenden 2 bis 5 Reihen mit je 2, 3, 4, 5 oder 10 (Ergebnis höchstens 50),
+  auf der letzten Übungsstufe auch 2 bis 5 Reihen mit je 6 bis 9. Die 10 kennt das Kind vom Zehner.
 - **Stützen:** Bild mit Plusrechnung, dann Bild mit Malrechnung, dann die Malrechnung allein.
 - **Schreibweise:** erst die lange Form 4 + 4 + 4, dann die kurze Form 3 × 4.
-- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen höchstens dreimal, die 10 je Reihe höchstens
-  zweimal.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen höchstens dreimal, die 10 je Reihe
+  höchstens zweimal.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Reihen mit 2, 5 und 10 (3 × 5 = ☐).
+  2. Dann: Reihen mit 3 und 4 (5 × 4 = ☐).
+  3. Zuletzt: Reihen mit 6 bis 9 (4 × 7 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -605,8 +653,8 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 
 ### Noch nicht enthalten
 
-Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Reihen mit 6 bis 9, Malnehmen
-mit 0 und 1. Teilen und Reihen mit 6 bis 9 haben eigene Orte.
+Tauschaufgaben (3 × 4 und 4 × 3 sind gleich viel), die fehlende Zahl (3 × ☐ = 12), Malnehmen mit 0 und 1. Teilen und
+mehr als fünf Reihen haben eigene Orte.
 
 ## Teilen als Verteilen (`teilen`)
 
@@ -639,17 +687,21 @@ nach drei Phasen bei „Malnehmen als Reihen“.
 | Verbinden 1 und 2 | dieselben Teller, jetzt mit dem Geteiltzeichen | eine von drei Zahlen wählen | 20 ÷ 5 = ☐, zur Wahl stehen 4, 5 und 15 |
 | Verbinden 3 und 4 | das Punktefeld aus gleichen Reihen mit Rechnung | eine von drei Zahlen wählen | 8 ÷ 4 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 12 ÷ 3 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 30 ÷ 3 = ☐, 15 ÷ 5 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 30 ÷ 3 = ☐, 15 ÷ 5 = ☐, zuletzt 28 ÷ 4 = ☐ |
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** In Entdecken erst zwei Teller, dann drei, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5 Teller mit je
-  2 bis 5 (höchstens 25 Punkte). In Anwenden 2 bis 5 Teller mit je 2, 3, 4, 5 oder 10 (höchstens 50 Punkte). Alle
-  Rechnungen gehen auf.
+- **Zahlen:** In Entdecken erst zwei Teller, dann drei, mit je 2 bis 5 Punkten. In Verbinden 2 bis 5 Teller mit je 2
+  bis 5 (höchstens 25 Punkte). In Anwenden 2 bis 5 Teller mit je 2, 3, 4, 5 oder 10 (höchstens 50 Punkte), auf der
+  letzten Übungsstufe auch mit je 6 bis 9. Alle Rechnungen gehen auf.
 - **Stützen:** Teller mit Plusrechnung, dann Teller mit Geteiltrechnung, dann Reihen, dann die Rechnung allein.
 - **Schreibweise:** erst gleiche Felder (☐ + ☐ + ☐ = 12), dann die kurze Form 12 ÷ 3.
-- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Tellern höchstens dreimal, das Ergebnis 10 höchstens
-  zweimal.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Tellern höchstens dreimal, das Ergebnis 10
+  höchstens zweimal.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: das Ergebnis ist 2, 5 oder 10 (15 ÷ 3 = ☐).
+  2. Dann: das Ergebnis ist 3 oder 4 (12 ÷ 4 = ☐).
+  3. Zuletzt: das Ergebnis ist 6 bis 9 (28 ÷ 4 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -698,7 +750,7 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Teilen al
 | Verbinden 1 und 2 | das geteilte Feld ohne Zahlen | eine von drei Zahlen wählen | 6 × 7 = ☐ |
 | Verbinden 3 und 4 | Sprünge am Zahlenstrahl mit Rechnung | eine von drei Zahlen wählen | 9 × 7 = ☐: ein Sprung bis 35, dann viermal +7 |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 × 7 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 × 7 = ☐, 9 × 8 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 8 × 7 = ☐, 9 × 8 = ☐, zuletzt 7 × ☐ = 42 |
 
 ### Schwierigkeitsstufen
 
@@ -706,7 +758,11 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Teilen al
   Reihen mit je 3, 4, 6, 7 oder 8. In Anwenden 6 bis 9 Reihen mit je 3, 4, 6, 7, 8 oder 9, bis 9 × 9 = 81.
 - **Stützen:** das Feld mit den Zahlen beider Teile, dann das Feld ohne Zahlen, dann der Zahlenstrahl, dann die
   Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen zwei- oder dreimal.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, jede Zahl von Reihen zwei- oder dreimal.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: sechs Reihen, oder 3 und 4 je Reihe (6 × 9 = ☐, 8 × 4 = ☐).
+  2. Dann: sieben bis neun Reihen mit je 6 bis 9 (7 × 6 = ☐).
+  3. Zuletzt: die fehlende Zahl (7 × ☐ = 42).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -715,12 +771,13 @@ den falschen Angeboten. Die anderen sind eine Reihe zu viel oder zu wenig.
 
 - **Am Feld:** Nach jeder Antwort erscheinen an beiden Teilen ihre Zahlen, auch wenn sie vorher fehlten. Das Kind
   kann nachrechnen: 30 und 12. Punkte, die fehlen oder zu viel sind, zeigt das Bild nicht einzeln.
+- **Bei der fehlenden Zahl** (7 × ☐ = 42): Das Bild zeigt das Feld, das die Antwort ergibt, und darunter 7 × 5 ≠ 42.
 - **Am Zahlenstrahl:** Die Antwort steht als rote Zahl an ihrer Stelle. Die Sprünge landen woanders.
 
 ### Noch nicht enthalten
 
-Tauschaufgaben (7 × 6 und 6 × 7 sind gleich viel), andere Zerlegungen (9 × 6 als 10 × 6 minus 6), die fehlende
-Zahl (7 × ☐ = 42), Malnehmen mit 10 und darüber, das Einmaleins unter Zeitdruck (bewusst nicht geplant).
+Tauschaufgaben (7 × 6 und 6 × 7 sind gleich viel), andere Zerlegungen (9 × 6 als 10 × 6 minus 6), die fehlende Zahl
+vorn (☐ × 6 = 42), Malnehmen mit 10 und darüber, das Einmaleins unter Zeitdruck (bewusst nicht geplant).
 
 ## Brüche als Teile (`bruch`)
 
@@ -764,7 +821,11 @@ jüngere öffnet er sich nach drei Phasen bei „Teilen als Verteilen“.
 - **Frage:** erst die obere Zahl (abzählen), dann die untere, dann vom Bruch zum Bild, dann ohne Bild ergänzen.
 - **Halbe:** Solange das Kind Teile abzählt, ist nie genau die Hälfte gefärbt. So sind blaue und weiße Teile
   verschieden viele, und eine Verwechslung fällt auf.
-- **Anwenden:** zehn verschiedene Rechnungen: sieben Mal zum Ganzen ergänzen, drei Mal das Ganze selbst (☐/5 = 1).
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: sieben Mal zum Ganzen ergänzen, drei Mal das Ganze selbst
+  (☐/5 = 1).
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Teile bis zum Sechstel, auch wie viele ein Ganzes sind (☐/3 = 1).
+  2. Zuletzt: Achtel und Zehntel zum Ganzen ergänzen (3/10 + ☐/10 = 1).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -828,7 +889,10 @@ Phasen bei „Das ganze Einmaleins“.
   zweimal vor, auch nicht gedreht.
 - **Stützen:** jedes Quadrat sichtbar, dann nur der Umriss mit Zahlen, dann die Rechnung allein.
 - **Frage:** erst zählen, dann berechnen, dann rückwärts die fehlende Seite.
-- **Anwenden:** zehn Rechnungen, fünf Flächen und fünf fehlende Seiten, gemischt.
+- **Vorrat für das Anwenden:** zehn Rechnungen, fünf Flächen und fünf fehlende Seiten, gemischt.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: die Fläche (7 × 3 = ☐).
+  2. Zuletzt: die fehlende Seite (6 × ☐ = 24).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -891,7 +955,10 @@ nach drei Phasen bei „Brüche als Teile“.
 - **Stützen:** der Streifen mit dem Bruch davor, dann Streifen ohne Bruch, dann der Zahlenstrahl, dann die Rechnung
   allein.
 - **Frage:** erst die Zehntel, dann die Ganzen, dann alle Zehntel zusammen, dann ergänzen.
-- **Anwenden:** zehn verschiedene Rechnungen: fünf Mal zum Ganzen ergänzen, fünf Mal Zehntel zählen.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: fünf Mal zum Ganzen ergänzen, fünf Mal Zehntel zählen.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Zehntel zählen (1,2 = ☐/10).
+  2. Zuletzt: zum Ganzen ergänzen (0,8 + 0,☐ = 1).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -949,7 +1016,7 @@ Plus und Minus bis 20 und den Zahlenstrahl. Für Kinder ab 11 Jahren ist der Ort
 | Verbinden 1 bis 3 | den waagerechten Zahlenstrahl | erst den Ort, dann nach unten, dann nach oben | 2 − 7 = ☐ |
 | Verbinden 4 | noch einmal den Turm | wählen, wo das Wesen landet | −5 + 9 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 9 = −☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 6 = −☐, −3 + 8 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 4 − 6 = −☐, −3 + 8 = ☐, zuletzt −2 − 3 = −☐ |
 
 Der Ziffernblock hat kein Minus. Bei Rechnungen nach unten steht das Minus deshalb schon vor dem Feld, und das Kind
 tippt nur die Zahl.
@@ -959,8 +1026,14 @@ tippt nur die Zahl.
 - **Zahlen:** erst nah an der Null (bis 4 Schritte), dann bis 9 Schritte von der Null.
 - **Frage:** erst nur der Ort einer Zahl, dann nach unten durch die Null, dann von unten wieder hinauf.
 - **Stützen:** der Turm mit Wasser, dann der waagerechte Zahlenstrahl, dann die Rechnung allein.
-- **Jede Rechnung geht durch die Null.** Rechnungen, die ganz über oder ganz unter null bleiben, kommen nicht vor.
-- **Anwenden:** zehn verschiedene Rechnungen: fünf nach unten, fünf nach oben. Die Antwort hat eine Ziffer.
+- **Bis zur letzten Übungsstufe geht jede Rechnung durch die Null.** Erst dort bleiben Rechnungen ganz unter null, mit
+  Start und Ende zwischen −1 und −9. Rechnungen ganz über null kommen nicht vor.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: fünf nach unten, fünf nach oben. Die Antwort hat eine
+  Ziffer.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: hinunter durch die Null (4 − 6 = −☐).
+  2. Dann: hinauf durch die Null (−3 + 8 = ☐).
+  3. Zuletzt: ganz unter null (−2 − 3 = −☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -974,8 +1047,8 @@ steht auch 12 dabei: beide Zahlen zusammengezählt.
 
 ### Noch nicht enthalten
 
-Rechnungen ganz unter null (−2 − 3), eine negative Zahl abziehen oder dazuzählen, negative Zahlen vergleichen und
-ordnen, Temperatur und Schulden als Beispiele, Zahlen unter −10, Malnehmen mit negativen Zahlen.
+Von unten hinauf, ohne die Null zu erreichen (−8 + 3), eine negative Zahl abziehen oder dazuzählen, negative Zahlen
+vergleichen und ordnen, Temperatur und Schulden als Beispiele, Zahlen unter −10, Malnehmen mit negativen Zahlen.
 
 ## Waage (`waage`)
 
@@ -1014,18 +1087,23 @@ jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 | Verbinden 1, 2 und 4 | die zwei Streifen | die Zahl wählen | ☐ + ☐ + 4 = 12 |
 | Verbinden 3 | noch einmal die Waage | die Zahl wählen | ☐ + ☐ + 1 = 7 |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 4 = 9 |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 3 = 7, ☐ + ☐ + 2 = 12 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | ☐ + 3 = 7, ☐ + ☐ + 2 = 12, zuletzt ☐ + ☐ + ☐ + 1 = 7 |
 
 Im freien Spiel sind es immer dieselben drei Waagen: 4 + 2, 6 + 1 und 3 + 5.
 
 ### Schwierigkeitsstufen
 
-- **Kisten:** erst eine, dann zwei gleiche.
+- **Kisten:** erst eine, dann zwei gleiche, auf der letzten Übungsstufe drei gleiche (je 2 bis 4, zusammen höchstens
+  16).
 - **Steine daneben:** bei zwei Kisten erst keine (nur halbieren), dann welche (erst wegnehmen, dann halbieren).
 - **Zahlen:** Das erste Rätsel ist klein (Kiste bis 4, zusammen höchstens 7). Danach eine Kiste bis 8 und zusammen
   höchstens 12, zwei Kisten bis je 5 und zusammen höchstens 14.
 - **Stützen:** die Waage, dann die Streifen, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: fünf mit einer Kiste, fünf mit zwei Kisten.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: fünf mit einer Kiste, fünf mit zwei Kisten.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: eine Kiste (☐ + 3 = 7).
+  2. Dann: zwei gleiche Kisten (☐ + ☐ + 2 = 12).
+  3. Zuletzt: drei gleiche Kisten (☐ + ☐ + ☐ + 1 = 7).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1041,7 +1119,7 @@ falschen Angeboten.
 
 ### Noch nicht enthalten
 
-Steine von beiden Seiten wegnehmen als eigener Schritt, Kisten auf beiden Seiten (☐ + ☐ + 1 = ☐ + 5), drei und mehr
+Steine von beiden Seiten wegnehmen als eigener Schritt, Kisten auf beiden Seiten (☐ + ☐ + 1 = ☐ + 5), vier und mehr
 Kisten, die Schreibweise 2 × ☐ und Buchstaben wie x, Minus in der Rechnung (☐ − 3 = 4), wechselnde Waagen im freien
 Spiel.
 
@@ -1086,7 +1164,10 @@ sich nach drei Phasen bei „Fläche“.
   mit fehlender Ecke. Quadrate kommen nicht vor, damit Breite und Höhe verschieden sind.
 - **Frage:** erst die Schritte zählen, dann den Umfang rechnen, dann die fehlende Seite finden.
 - **Stützen:** der Weg am Gitter, dann der Umriss mit Zahlen, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: fünf Umfänge, fünf fehlende Seiten.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: fünf Umfänge, fünf fehlende Seiten.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: der Umfang (8 + 4 + 8 + 4 = ☐).
+  2. Zuletzt: die fehlende Seite (3 + ☐ + 3 + ☐ = 16).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1143,13 +1224,17 @@ er sich nach drei Phasen bei „Plus und Minus bis 100“.
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** erst mit einer Platte (101 bis 199), dann mehr. Am Anfang sind alle drei Ziffern verschieden, damit
-  ein Dreher auffällt.
+- **Zahlen:** erst mit einer Platte (101 bis 199), dann mehr. Am Anfang sind alle drei Ziffern verschieden, damit ein
+  Dreher auffällt.
 - **Die Null:** erst ohne, dann eine Zahl ohne Zehner (508) und eine ohne Einer (310).
 - **Stützen:** Platten, Stangen und Würfel, dann die Stellentafel, dann die Rechnung allein.
 - **Frage:** erst die ganze Zahl, dann der fehlende Zehner, dann der fehlende Hunderter.
-- **Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (zwei davon mit einer Null, die Rechnung hat dann nur
-  zwei Teile: 400 + 60), drei fehlende Zehner, drei fehlende Hunderter.
+- **Vorrat für das Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (zwei davon mit einer Null, die Rechnung hat
+  dann nur zwei Teile: 400 + 60), drei fehlende Zehner, drei fehlende Hunderter.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zusammensetzen (300 + 80 + 2 = ☐).
+  2. Dann: eine Stelle fehlt (600 + ☐ + 9 = 659).
+  3. Zuletzt: Zahlen mit einer Null (100 + 9 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1210,12 +1295,15 @@ Die Zeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter.
 ### Schwierigkeitsstufen
 
 - **Minuten:** erst volle Stunden, dann halb, dann Viertel und Zwanziger, dann alle Fünferschritte.
-- **Stunde lesen:** erst bei vollen Stunden, dann ab halb, wenn der kleine Zeiger schon nah an der nächsten Zahl
-  steht.
+- **Stunde lesen:** erst bei vollen Stunden, dann ab halb, wenn der kleine Zeiger schon nah an der nächsten Zahl steht.
 - **Stützen:** das Zifferblatt, dann das Band, dann die Rechnung allein.
 - **Frage:** erst lesen, dann bis zur vollen Stunde ergänzen, dann später innerhalb derselben Stunde.
-- **Anwenden:** fünf Mal „später“ (3:15 + 0:20 = 3:☐) und fünf Mal „bis zur vollen Stunde“ (3:40 + 0:☐ = 4:00). Die
-  Antwort hat immer zwei Ziffern.
+- **Vorrat für das Anwenden:** fünf Mal „später“ (3:15 + 0:20 = 3:☐) und fünf Mal „bis zur vollen Stunde“ (3:40 + 0:☐ =
+  4:00). Die Antwort hat immer zwei Ziffern.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: bis zur vollen Stunde (10:35 + 0:☐ = 11:00).
+  2. Dann: höchstens 15 Minuten später (6:25 + 0:10 = 6:☐).
+  3. Zuletzt: mehr als 15 Minuten später (8:25 + 0:30 = 8:☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1277,15 +1365,19 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** erst mit einem Block (1000 bis 1999), dann mehr. Ohne Null sind alle vier Ziffern verschieden, damit
-  ein Dreher auffällt.
+- **Zahlen:** erst mit einem Block (1000 bis 1999), dann mehr. Ohne Null sind alle vier Ziffern verschieden, damit ein
+  Dreher auffällt.
 - **Die Null:** erst ohne, dann eine Zahl ohne Hunderter (2072), dann eine ohne Zehner oder ohne Einer.
 - **Stützen:** Blöcke, Platten, Stangen und Würfel, dann die Stellentafel, dann die Rechnung allein.
 - **Frage:** erst die ganze Zahl, dann der fehlende Hunderter, dann der fehlende Tausender.
-- **Rechnungen:** Jede Rechnung hat genau eine Null in der Zahl und damit drei Teile. Vier Teile passen nicht in
-  eine Zeile auf dem Handy.
-- **Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (die Null steht mindestens einmal an jeder Stelle), drei
-  fehlende Hunderter, drei fehlende Tausender.
+- **Rechnungen:** Jede Rechnung hat genau eine Null in der Zahl und damit drei Teile. Vier Teile passen nicht in eine
+  Zeile auf dem Handy.
+- **Vorrat für das Anwenden:** zehn verschiedene Zahlen: vier ganze Zahlen (die Null steht mindestens einmal an jeder
+  Stelle), drei fehlende Hunderter, drei fehlende Tausender.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zusammensetzen (2000 + 100 + 8 = ☐).
+  2. Dann: die Hunderter fehlen (3000 + ☐ + 20 = 3820).
+  3. Zuletzt: die Tausender fehlen (☐ + 300 + 30 = 7330).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1342,13 +1434,17 @@ von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Plus 
 
 ### Schwierigkeitsstufen
 
-- **Immer über den Zehner:** Jede Rechnung geht über einen Zehner und hat danach einen Rest. 37 + 23 = 60 und
-  34 + 23 kommen hier nicht vor.
+- **Immer über den Zehner:** Jede Rechnung geht über einen Zehner und hat danach einen Rest. 37 + 23 = 60 und 34 + 23
+  kommen hier nicht vor.
 - **Zweite Zahl:** erst einstellig (2 bis 9), dann 12 bis 19, dann bis 29, bis 39. In Anwenden bis 49.
 - **Plus vor minus:** Entdecken hat nur plus. Minus kommt erst am Zahlenstrahl dazu.
 - **Stützen:** Stangen und Würfel, dann der Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, je zwei davon mit einstelliger zweiter
-  Zahl. Das Ergebnis liegt zwischen 11 und 99.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, fünf plus und fünf minus, je zwei davon mit einstelliger
+  zweiter Zahl. Das Ergebnis liegt zwischen 11 und 99.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: eine einstellige Zahl dazu oder weg (47 + 7 = ☐).
+  2. Dann: Plus mit zwei zweistelligen Zahlen (29 + 27 = ☐).
+  3. Zuletzt: Minus mit zwei zweistelligen Zahlen (93 − 14 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1404,12 +1500,16 @@ offen, für jüngere öffnet er sich nach drei Phasen bei „Brüche als Teile�
 ### Schwierigkeitsstufen
 
 - **Art des Paares:** erst gleiche Teile, dann gleich viele Teile, dann gleich groß, dann knapp daneben. Bei „knapp
-  daneben“ hat ein Bruch doppelt bis fünfmal so viele Teile wie der andere und liegt ein oder zwei kleine Teile
-  über oder unter ihm (3/4 und 5/8).
+  daneben“ hat ein Bruch doppelt bis fünfmal so viele Teile wie der andere und liegt ein oder zwei kleine Teile über
+  oder unter ihm (3/4 und 5/8).
 - **Nenner:** 2, 3, 4, 5, 6, 8 und 10. In Entdecken höchstens 8, damit die Teile im Streifen groß bleiben.
 - **Stützen:** die Streifen, dann der Zahlenstrahl, dann nur die Brüche.
-- **Anwenden:** zehn verschiedene Paare: zwei mit gleichen Teilen, drei mit gleich vielen Teilen, zwei gleich
-  große, drei knapp daneben. Vier Mal ist < richtig, vier Mal >, zwei Mal =.
+- **Vorrat für das Anwenden:** zehn verschiedene Paare: zwei mit gleichen Teilen, drei mit gleich vielen Teilen, zwei
+  gleich große, drei knapp daneben. Vier Mal ist < richtig, vier Mal >, zwei Mal =.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: gleiche Nenner (1/3 ☐ 2/3).
+  2. Dann: gleiche Zähler (3/10 ☐ 3/8).
+  3. Zuletzt: beides verschieden (5/6 ☐ 1/2), auch gleich große Brüche (3/6 ☐ 1/2).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1469,17 +1569,21 @@ Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** immer weniger als ein Ganzes. Erst Zahlen mit Zehnteln und Hundertsteln, dann ohne Zehntel (0,04),
-  dann nur Zehntel ohne die letzte Null geschrieben (0,4).
-- **Frage:** erst eine Ziffer (Hundertstel, dann Zehntel), dann alle Hundertstel zählen, dann vergleichen, dann
-  zum Ganzen ergänzen.
-- **Vergleichen:** immer ein volles Zehntel gegen eine Zahl mit zwei Ziffern hinter dem Komma, die knapp darunter
-  oder darüber liegt. Wer nur die Ziffern liest, liegt bei einem der beiden Vergleiche falsch.
-- **Stützen:** das Quadrat mit dem Bruch davor, das Quadrat allein, der Zahlenstrahl, zwei Quadrate, dann die
-  Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: vier Mal zum Ganzen ergänzen, sechs Mal Hundertstel zählen (zwei
-  gewöhnliche Zahlen, zwei volle Zehntel wie 0,4, zwei ohne Zehntel wie 0,04). Beim Ergänzen hat die Antwort immer
-  zwei Ziffern ohne Null.
+- **Zahlen:** immer weniger als ein Ganzes. Erst Zahlen mit Zehnteln und Hundertsteln, dann ohne Zehntel (0,04), dann
+  nur Zehntel ohne die letzte Null geschrieben (0,4).
+- **Frage:** erst eine Ziffer (Hundertstel, dann Zehntel), dann alle Hundertstel zählen, dann vergleichen, dann zum
+  Ganzen ergänzen.
+- **Vergleichen:** immer ein volles Zehntel gegen eine Zahl mit zwei Ziffern hinter dem Komma, die knapp darunter oder
+  darüber liegt. Wer nur die Ziffern liest, liegt bei einem der beiden Vergleiche falsch.
+- **Stützen:** das Quadrat mit dem Bruch davor, das Quadrat allein, der Zahlenstrahl, zwei Quadrate, dann die Rechnung
+  allein.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: vier Mal zum Ganzen ergänzen, sechs Mal Hundertstel zählen
+  (zwei gewöhnliche Zahlen, zwei volle Zehntel wie 0,4, zwei ohne Zehntel wie 0,04). Beim Ergänzen hat die Antwort
+  immer zwei Ziffern ohne Null.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zwei Stellen hinter dem Komma (0,37 = ☐/100).
+  2. Dann: zum Ganzen ergänzen (0,46 + 0,☐ = 1).
+  3. Zuletzt: die Zahlen, die leicht verwechselt werden (0,3 und 0,02).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1546,11 +1650,16 @@ bei „Hundertstel“.
 - **Prozentzahl:** erst beliebige Prozente im Quadrat ablesen (11 bis 89, nie zwei gleiche Ziffern). Gerechnet wird
   erst mit 50 %, dann 25 %, dann 10 %, dann mit mehreren Teilen: 75 % (drei Viertel), 20 % und 30 % (zwei und drei
   Zehntel).
-- **Die ganze Zahl:** passt immer zu den Teilen: gerade bei 50 %, durch 4 teilbar bei 25 % und 75 %, ein Zehner bei
-  10 %, 20 % und 30 %. Sie ist höchstens 200 und nie 100, weil dort Anteil und Prozentzahl gleich wären.
+- **Die ganze Zahl:** passt immer zu den Teilen: gerade bei 50 %, durch 4 teilbar bei 25 % und 75 %, ein Zehner bei 10
+  %, 20 % und 30 %. Sie ist höchstens 200 und nie 100, weil dort Anteil und Prozentzahl gleich wären.
 - **Frage:** Prozent ablesen, Bruch und Dezimalzahl in Prozent, Prozent als ein Teil, dann der Anteil an einer Zahl.
 - **Stützen:** das Quadrat, der Streifen aus Teilen, der Doppelstreifen, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: je zwei mit 50 %, 25 %, 10 % und 20 %, je eine mit 75 % und 30 %.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: je zwei mit 50 %, 25 %, 10 % und 20 %, je eine mit 75 %
+  und 30 %.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: 50 % und 10 %.
+  2. Dann: 25 % und 20 %.
+  3. Zuletzt: 75 % und 30 %.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1616,14 +1725,18 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 ### Schwierigkeitsstufen
 
-- **Lage:** erst deutlich auf einer Seite (1 bis 3 oder 7 bis 9), dann knapp neben der Mitte (4 oder 6), dann genau
-  die Mitte (5).
+- **Lage:** erst deutlich auf einer Seite (1 bis 3 oder 7 bis 9), dann knapp neben der Mitte (4 oder 6), dann genau die
+  Mitte (5).
 - **Zahlen:** erst zwei Ziffern, dann drei Ziffern zum Zehner, dann drei Ziffern zum Hunderter.
 - **Zum Hunderter:** erst deutlich (12 bis 38 oder 62 bis 88), dann die Mitte (50 bis 59), dann Zahlen, die täuschen
   (45 bis 49): Wer erst zum Zehner rundet und dann noch einmal, landet falsch.
 - **Stützen:** der Hügel, der gerade Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: fünf zum Zehner (eine mit der 5, zwei mit drei Ziffern), fünf zum
-  Hunderter (eine mit der Mitte, eine, die täuscht). Keine Zahl ist schon rund, und die Antwort ist nie 0.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: fünf zum Zehner (eine mit der 5, zwei mit drei Ziffern),
+  fünf zum Hunderter (eine mit der Mitte, eine, die täuscht). Keine Zahl ist schon rund, und die Antwort ist nie 0.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zweistellige Zahlen auf Zehner (78 ≈ ☐0).
+  2. Dann: dreistellige Zahlen auf Zehner (164 ≈ ☐0).
+  3. Zuletzt: auf Hunderter (285 ≈ ☐00).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1681,12 +1794,15 @@ Fläche. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere
 
 ### Schwierigkeitsstufen
 
-- **Größe:** Die Länge ist 2 bis 5, die Breite 2 bis 4 und nie größer als die Länge, die Höhe 1 bis 4. Ein Quader
-  hat höchstens 60 Würfel.
+- **Größe:** Die Länge ist 2 bis 5, die Breite 2 bis 4 und nie größer als die Länge, die Höhe 1 bis 4. Ein Quader hat
+  höchstens 60 Würfel.
 - **Frage:** erst eine Schicht, dann Schicht mal Höhe, dann alle drei Zahlen, dann die fehlende Höhe.
 - **Stützen:** die Schichten einzeln, der ganze Quader, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Quader: sechs Mal alle Würfel, vier Mal die Höhe. Die Höhe ist dabei nie gleich
-  der Länge oder der Breite, damit man sie nicht einfach abliest.
+- **Vorrat für das Anwenden:** zehn verschiedene Quader: sechs Mal alle Würfel, vier Mal die Höhe. Die Höhe ist dabei
+  nie gleich der Länge oder der Breite, damit man sie nicht einfach abliest.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: der Inhalt (3 × 3 × 2 = ☐).
+  2. Zuletzt: die fehlende Höhe (4 × 3 × ☐ = 24).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1751,7 +1867,11 @@ Phasen bei „Brüche vergleichen“.
   zählen kann.
 - **Frage:** erst der neue Zähler, dann der neue Nenner, dann rückwärts kürzen.
 - **Stützen:** zwei Streifen, der Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: vier Mal der Zähler, drei Mal der Nenner, drei Mal kürzen.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: vier Mal der Zähler, drei Mal der Nenner, drei Mal kürzen.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: der Zähler fehlt (1/4 = ☐/8).
+  2. Dann: der Nenner fehlt (3/5 = 6/☐).
+  3. Zuletzt: kürzen (6/8 = ☐/4).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1813,7 +1933,12 @@ bei „Brüche als Teile“.
   Ganzen, immer von einem Teil aus.
 - **Mengen:** als Punkte höchstens 24, am Streifen höchstens 30, im Anwenden höchstens 50. Es geht immer auf.
 - **Stützen:** Punkte zum Zählen, der Streifen nur mit Zahlen, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: drei Mal ein Teil, vier Mal mehrere Teile, drei Mal rückwärts.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: drei Mal ein Teil, vier Mal mehrere Teile, drei Mal
+  rückwärts.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: ein Teil (1/3 × 21 = ☐).
+  2. Dann: mehrere Teile (2/5 × 25 = ☐).
+  3. Zuletzt: zurück zum Ganzen (1/3 × ☐ = 6).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1879,8 +2004,12 @@ bei „Brüche erweitern“.
 - **Frage:** Meist ist der Zähler gefragt und der gemeinsame Nenner steht schon da. Schwerer ist es, den Nenner selbst
   zu finden.
 - **Stützen:** die Stücke mit dem Streifen zum Messen, die Sprünge, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: zwei mit gleichen Nennern, sechs, bei denen ein Nenner in den anderen
-  passt, zwei, bei denen keiner passt. Vier davon sind minus, zwei Mal ist der Nenner gefragt.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: zwei mit gleichen Nennern, sechs, bei denen ein Nenner in
+  den anderen passt, zwei, bei denen keiner passt. Vier davon sind minus, zwei Mal ist der Nenner gefragt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: gleiche Nenner (5/8 − 3/8 = ☐/8).
+  2. Dann: ein Nenner passt in den anderen (5/6 + 1/12 = ☐/12).
+  3. Zuletzt: keiner passt (1/2 + 1/3 = ☐/6).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1939,9 +2068,15 @@ Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere
 ### Schwierigkeitsstufen
 
 - **Übergang:** erst im selben Ganzen (1,1 + 0,5), dann darüber (0,7 + 0,7), dann zurück mit Wechseln (1,4 − 0,8).
-- **Zahlen:** Ergebnisse von 0,1 bis 2,9. Die zweite Zahl ist bis zum Verbinden meist kleiner als 1, im Anwenden bis 1,9.
+- **Zahlen:** Ergebnisse von 0,1 bis 2,9. Die zweite Zahl ist bis zum Verbinden meist kleiner als 1, im Anwenden bis
+  1,9.
 - **Stützen:** die Streifen, der Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, sechs plus und vier minus. Sieben davon gehen über ein Ganzes.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, sechs plus und vier minus. Sieben davon gehen über ein
+  Ganzes.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: im selben Ganzen (0,7 + 1,2 = ☐).
+  2. Dann: Plus über ein Ganzes (0,9 + 1,7 = ☐).
+  3. Zuletzt: Minus mit Wechseln (1,2 − 0,4 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2005,7 +2140,11 @@ Phasen bei „Das ganze Einmaleins“.
   immer zwei bis neun Gruppen.
 - **Frage:** erst die Gruppen, dann der Rest, dann beide auf einmal.
 - **Stützen:** Gruppen zum Zählen, Sprünge, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, immer mit beiden Zahlen. Genau eine geht auf.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, immer mit beiden Zahlen. Genau eine geht auf.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Gruppen zu 2 bis 4.
+  2. Dann: Gruppen zu 5 und 6.
+  3. Zuletzt: Gruppen zu 7 bis 9.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2066,8 +2205,12 @@ Phasen bei „Das ganze Einmaleins“.
 - **Form:** erst 2 + 3 × 4, dann 3 × 4 + 2, dann minus, zuletzt die Klammer.
 - **Zahlen:** als Punkte höchstens 36, am offenen Zahlenstrahl bis 30, im Anwenden bis 60.
 - **Stützen:** Punkte zum Zählen, Sprünge, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: drei Mal plus vorn, zwei Mal plus hinten, drei Mal minus, zwei Mal Klammer.
-  Rechnet man in der falschen Reihenfolge, kommt immer etwas anderes heraus.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: drei Mal plus vorn, zwei Mal plus hinten, drei Mal minus,
+  zwei Mal Klammer. Rechnet man in der falschen Reihenfolge, kommt immer etwas anderes heraus.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Plus und Mal (5 + 2 × 6 = ☐).
+  2. Dann: Minus und Mal (28 − 2 × 9 = ☐).
+  3. Zuletzt: die Klammer ((1 + 6) × 4 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2128,7 +2271,11 @@ jüngere öffnet er sich nach drei Phasen bei „Punkt vor Strich“.
 - **Zahlen:** von 1 bis 12. In den Rätseln ist der Durchschnitt immer eine ganze Zahl.
 - **Frage:** erst der Durchschnitt, dann rückwärts die fehlende Zahl.
 - **Stützen:** Türme zum Ausgleichen, der Zahlenstrahl, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen: sieben Mal der Durchschnitt, drei Mal die fehlende Zahl.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: sieben Mal der Durchschnitt, drei Mal die fehlende Zahl.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zwei Zahlen ((8 + 2) ÷ 2 = ☐).
+  2. Dann: drei und vier Zahlen ((7 + 9 + 5) ÷ 3 = ☐).
+  3. Zuletzt: die fehlende Zahl ((11 + ☐) ÷ 2 = 6).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2186,7 +2333,11 @@ Zahlen bis 1000 und Längen mit zwei Einheiten. Für Kinder ab 9 Jahren ist der 
 - **Zahlen:** erst ganze Hunderter, im Anwenden auch Fünfziger wie 1650. Es sind immer ein oder zwei Große.
 - **Frage:** aufteilen, zusammenfassen und ergänzen, von Anfang an gemischt.
 - **Stützen:** Krüge mit Strichen, dann die Waage, dann die Rechnung allein.
-- **Anwenden:** zehn verschiedene Rechnungen, fünf mit Litern und fünf mit Kilogramm.
+- **Vorrat für das Anwenden:** zehn verschiedene Rechnungen, fünf mit Litern und fünf mit Kilogramm.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zusammenfassen (2 kg 350 g = ☐ g).
+  2. Dann: aufteilen (1300 mℓ = 1 ℓ ☐ mℓ).
+  3. Zuletzt: zum Vollen ergänzen (600 g + ☐ g = 1 kg).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2242,7 +2393,10 @@ Formen erkennen. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für j
 - **Körper:** Im Entdecken kommen zuerst Quader, Pyramide, Zylinder und dreiseitiges Prisma, dann alle acht.
 - **Frage:** erst zuordnen, dann Flächen zählen, erst am Netz, dann am Körper.
 - **Angebote:** Der ähnlichste Körper ist immer dabei, zum Beispiel Würfel und Quader oder Pyramide und Tetraeder.
-- **Anwenden:** zehn verschiedene Aufgaben ohne großes Bild.
+- **Vorrat für das Anwenden:** zehn verschiedene Aufgaben ohne großes Bild.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Flächen zählen.
+  2. Zuletzt: Körper und Netz einander zuordnen.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2298,11 +2452,16 @@ Phasen bei „Das ganze Einmaleins“.
 
 ### Schwierigkeitsstufen
 
-- **Zahlen:** erst bis 14, dann bis 24, zuletzt bis 32. Jede Zahl hat vier bis acht Teiler. Primzahlen gehen von 5 bis 31.
+- **Zahlen:** erst bis 14, dann bis 24, zuletzt bis 32. Jede Zahl hat vier bis acht Teiler. Primzahlen gehen von 5 bis
+  31.
 - **Frage:** erst ein fehlender Teiler, dann auch Primzahlen.
 - **Stützen:** Rechtecke zum Zählen, Bögen, dann die Zeile allein.
-- **Anwenden:** zehn verschiedene Zahlen. Der Teiler in der Mitte einer Quadratzahl (4 bei 16) ist nicht gefragt, weil er
-  keinen Partner hat.
+- **Vorrat für das Anwenden:** zehn verschiedene Zahlen. Der Teiler in der Mitte einer Quadratzahl (4 bei 16) ist nicht
+  gefragt, weil er keinen Partner hat.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Zahlen bis 20.
+  2. Dann: Zahlen über 20.
+  3. Zuletzt: die Primzahl finden.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2360,6 +2519,9 @@ Phasen bei „Fläche“.
 - **Zahlen:** Seiten von 3 bis 10, Höhen von 2 bis 7, im Anwenden bis 10. Die Fläche ist immer eine ganze Zahl.
 - **Frage:** erst die Fläche, dann rückwärts die Höhe.
 - **Stützen:** Kästchen, dann das doppelte Dreieck, dann die Rechnung allein.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: die Fläche (5 × 2 ÷ 2 = ☐).
+  2. Zuletzt: die fehlende Höhe (5 × ☐ ÷ 2 = 20).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2417,7 +2579,10 @@ Spiegelbilder. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jü
   schieben in zwei Richtungen.
 - **Figuren:** im Entdecken drei einfache aus vier oder fünf Kästchen, danach sieben.
 - **Stützen:** Kästchen, dann die Scheibe, dann nur das kleine Muster in der Zeile.
-- **Anwenden:** Alle Antworten sind Bilder zum Wählen, denn ein Muster kann man nicht tippen.
+- **Vorrat für das Anwenden:** Alle Antworten sind Bilder zum Wählen, denn ein Muster kann man nicht tippen.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Verschieben.
+  2. Zuletzt: Drehen.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2472,7 +2637,10 @@ nach drei Phasen bei „Schriftlich mal“.
   höchstens 2999.
 - **Frage:** erst zusammenzählen, dann eine Zeile, dann alles.
 - **Stützen:** Rechteck, untereinander, dann die Rechnung allein.
-- **Anwenden:** fünf leichtere und fünf schwerere Rechnungen, gemischt.
+- **Vorrat für das Anwenden:** fünf leichtere und fünf schwerere Rechnungen, gemischt.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: die zweite Zahl liegt unter 20 (31 × 13 = ☐).
+  2. Zuletzt: die zweite Zahl hat mehrere Zehner (65 × 38 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2526,6 +2694,9 @@ Phasen bei „Bruchteil einer Menge“.
   so, dass die Rechnung aufgeht.
 - **Frage:** erst die Chance als Bruch, dann was man erwarten kann.
 - **Stützen:** Beutel zum Zählen, Glücksrad, dann die Zeile allein.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: die Chance als Bruch.
+  2. Zuletzt: wie oft es ungefähr kommt (2/5 × 25 ≈ ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2580,6 +2751,10 @@ drei Phasen bei „Winkel“.
 - **Zahlen:** erst Zehner, im Anwenden auch Fünfer wie 85°. Kein Winkel ist kleiner als 20°.
 - **Frage:** erst der dritte Winkel, dann zwei gleiche.
 - **Stützen:** Dreieck, Gerade, dann die Rechnung allein.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Winkel in Zehnern (70° + 50° + ☐° = 180°).
+  2. Dann: Winkel in Fünfern (40° + 25° + ☐° = 180°).
+  3. Zuletzt: zwei gleiche Winkel (120° + ☐° + ☐° = 180°).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2633,7 +2808,11 @@ Phasen bei „Formen erkennen“.
 
 - **Frage:** erst eine Eigenschaft zählen, dann aus zwei Eigenschaften das Viereck finden.
 - **Stützen:** Kästchenpapier, dann drei Vierecke ohne Papier, dann nur das kleine Bild in der Zeile.
-- **Anwenden:** Alle Antworten sind zum Wählen, denn mehr als drei Möglichkeiten gibt es beim Zählen nicht.
+- **Vorrat für das Anwenden:** Alle Antworten sind zum Wählen, denn mehr als drei Möglichkeiten gibt es beim Zählen
+  nicht.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Merkmale zählen.
+  2. Zuletzt: das Viereck zu den Merkmalen finden.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2690,6 +2869,10 @@ Spiegelbilder. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für j�
 - **Frage:** erst eine Achse erkennen, dann alle zählen, zuletzt von der Zahl zur Figur.
 - **Zahl der Achsen:** von 0 bis 6. Keine Achse zu haben ist eine richtige Antwort.
 - **Stützen:** große Figur, Muster aus Feldern, dann nur das kleine Bild in der Zeile.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Achsen zählen.
+  2. Dann: die Figur mit der richtigen Achse finden.
+  3. Zuletzt: die Figur zu einer Zahl von Achsen finden.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2748,6 +2931,9 @@ Das Einmaleins. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für j
 - **Art:** erst zwei Dinge kombinieren, dann umstellen und Händeschütteln, dann drei Dinge.
 - **Zahlen:** erst bis 8 Möglichkeiten, am Ende bis 24.
 - **Stützen:** Linien, Tabelle, dann nur die Zeile.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: Paare aus zwei Dingen.
+  2. Zuletzt: umstellen, jeder mit jedem und drei Dinge.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2804,8 +2990,12 @@ Winkel in Grad. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für j
 - **Frage:** erst sehen, dann mit Zahlen, dann das Dreieck zum Zeichen, zuletzt von Winkeln auf Seiten schließen.
 - **Lage:** Dreiecke liegen im Entdecken auch auf der Seite oder auf dem Kopf.
 - **Stützen:** großes Dreieck, Dreieck mit Zahlen, dann nur die Zahlen.
-- **Anwenden:** Alle Antworten sind Zeichen oder Bilder zum Wählen. Die drei Zeichen stehen immer in derselben
-  Reihenfolge, wie Kisten beim Sortieren.
+- **Vorrat für das Anwenden:** Alle Antworten sind Zeichen oder Bilder zum Wählen. Die drei Zeichen stehen immer in
+  derselben Reihenfolge, wie Kisten beim Sortieren.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: nach den Seiten ordnen.
+  2. Dann: nach den Winkeln ordnen.
+  3. Zuletzt: aus Winkeln auf die Seiten schließen und das Dreieck finden.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2860,8 +3050,11 @@ Ergänzen zur 10. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
 - **Zahlen:** immer 6 bis 10. Erst nah an der Fünf (6 und 7), dann weiter weg (8 bis 10).
 - **Frage:** erst die Zahl sehen, dann fünf und etwas zusammen, dann den fehlenden Rest, dann wegnehmen.
 - **Stützen:** die Kette, die Würfel, dann die Rechnung allein.
-- **Anwenden:** zehn von zwanzig möglichen Rechnungen: 5 + 2 = ☐, 5 + ☐ = 7, 7 − 5 = ☐ und 7 − ☐ = 5, jede Art
-  mindestens zweimal.
+- **Vorrat für das Anwenden:** zehn von zwanzig möglichen Rechnungen: 5 + 2 = ☐, 5 + ☐ = 7, 7 − 5 = ☐ und 7 − ☐ = 5,
+  jede Art mindestens zweimal.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: zusammenzählen und den Teil finden (5 + 3 = ☐, 5 + ☐ = 8).
+  2. Zuletzt: wegnehmen (6 − 5 = ☐, 7 − ☐ = 5).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2919,13 +3112,17 @@ Phasen bei „Im Hunderterfeld“.
 
 ### Schwierigkeitsstufen
 
-- **Schritt:** an der Treppe 2, 3 und 4 aufwärts, 1 und 2 abwärts. Am Zahlenstrahl 5 und 10, dann 4 und 6. Im
-  Anwenden 2, 3, 4, 5 und 10, aufwärts und abwärts.
+- **Schritt:** an der Treppe 2, 3 und 4 aufwärts, 1 und 2 abwärts. Am Zahlenstrahl 5 und 10, dann 4 und 6. Im Anwenden
+  2, 3, 4, 5 und 10, aufwärts und abwärts.
 - **Zahlen:** an der Treppe bis 13, am Zahlenstrahl und im Anwenden von 0 bis 99.
 - **Frage:** erst die nächste Zahl, dann eine Lücke in der Mitte, dann der Schritt selbst.
 - **Stützen:** die Treppe, der Zahlenstrahl, dann die Folge allein.
-- **Anwenden:** zehn verschiedene Folgen: vier Mal weiter, drei Mal die Lücke, drei Mal der Schritt. Drei davon gehen
-  abwärts.
+- **Vorrat für das Anwenden:** zehn verschiedene Folgen: vier Mal weiter, drei Mal die Lücke, drei Mal der Schritt.
+  Drei davon gehen abwärts.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: vorwärts weiterzählen (29 → 33 → 37 → ☐).
+  2. Dann: rückwärts weiterzählen und den Schritt finden (57 → 47 → 37 → ☐).
+  3. Zuletzt: die Lücke in der Mitte (5 → 15 → ☐ → 35).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2992,6 +3189,9 @@ jüngere öffnet er sich nach drei Phasen bei „Uhr“.
 - **Das Ganze:** die Gerade (180°) zuerst und am häufigsten, dann die Ecke (90°), dann der Kreis (360°). Im Anwenden
   vier Geraden, drei Ecken und drei Kreise, gemischt.
 - Die Hälfte (45° + 45°, 90° + 90°, 180° + 180°) kommt nicht vor, weil dort die Antwort schon in der Rechnung steht.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: bis 90° und bis 180° (40° + ☐° = 90°).
+  2. Zuletzt: bis zum vollen Kreis (90° + ☐° = 360°).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3053,6 +3253,10 @@ für jüngere öffnet er sich nach drei Phasen bei „Brüche erweitern“.
   4 : 6) und nie 1 : 1.
 - **Frage:** erst nach Gelb (die hintere Zahl), dann nach Blau (die vordere Zahl), im Verbinden auch rückwärts.
 - Im Anwenden vier Rechnungen nach Gelb, drei nach Blau und drei rückwärts, gemischt. Die größte Antwort ist 25.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Gelb fehlt (2 : 1 = 6 : ☐).
+  2. Dann: Blau fehlt (5 : 2 = ☐ : 10).
+  3. Zuletzt: kürzen (20 : 5 = 4 : ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3117,6 +3321,10 @@ Phasen bei „Das ganze Einmaleins“.
 - **Ergebnis bei Plus:** Die kleine Zahl steht vorn (3 + 52), damit Tauschen wirklich hilft.
 - Gleiche Zahlen (4 × 4) kommen nicht vor, weil man den Tausch dort nicht sieht.
 - Im Anwenden fünf Rechnungen mit Mal und fünf mit Plus, davon drei mit Ergebnis, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Tauschen beim Malnehmen (6 × 3 = ☐ × 6).
+  2. Dann: Tauschen beim Zusammenzählen (40 + 28 = ☐ + 40).
+  3. Zuletzt: tauschen und ausrechnen (4 + 75 = 75 + 4 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3179,6 +3387,9 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 - **Übertrag:** erst keiner, dann einer bei den Einern, dann einer bei den Zehnern, dann beide.
 - Keine Zahl endet auf 0, damit in jeder Rechnung wirklich Einer zu zählen sind.
 - Im Anwenden hat jede Rechnung einen Übertrag: drei bei den Einern, drei bei den Zehnern, vier mit beiden, gemischt.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: ein Übertrag (174 + 516 = ☐).
+  2. Zuletzt: zwei Überträge (433 + 288 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3232,15 +3443,20 @@ bei „Schriftlich plus“.
 | Verbinden 1 bis 3 | die Rechnung untereinander: Entbündeln bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 296 − 129 = ☐ |
 | Verbinden 4 | noch einmal die Tafel, zweimal entbündeln | das Ergebnis wählen | 512 − 397 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 243 − 208 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 649 − 273 = ☐, 711 − 368 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 649 − 273 = ☐, 711 − 368 = ☐, zuletzt 304 − 128 = ☐ |
 
 ### Schwierigkeitsstufen
 
 - **Größe:** erst zweistellig, dann dreistellig bis 999.
 - **Entbündeln:** erst keines, dann bei den Einern, dann bei den Zehnern, dann bei beiden.
 - Die zweite Zahl endet nie auf 0, und es bleiben immer mindestens 11 übrig.
-- Über eine Null hinweg wird noch nicht geholt (304 − 128 kommt nicht vor).
+- Über eine Null hinweg wird erst auf der letzten Übungsstufe geholt (304 − 128): Ein Hunderter wird zu zehn Zehnern,
+  einer davon zu zehn Einern.
 - Im Anwenden wird in jeder Rechnung entbündelt: dreimal bei den Einern, dreimal bei den Zehnern, viermal bei beiden.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: einmal entbündeln (263 − 192 = ☐).
+  2. Dann: zweimal entbündeln (343 − 298 = ☐).
+  3. Zuletzt: über eine Null hinweg holen (304 − 128 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3253,7 +3469,7 @@ bei „Schriftlich plus“.
 
 ### Noch nicht enthalten
 
-- Über eine Null hinweg holen (304 − 128) und Zahlen über 999.
+- Über eine Null hinweg holen schon in den Rätseln mit Bild, und Zahlen über 999.
 - Das Ergänzungsverfahren, das in manchen Ländern und Schulen statt des Entbündelns gelehrt wird.
 - Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 
@@ -3292,15 +3508,20 @@ Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort v
 | Verbinden 3 | das Rechteck mit drei Teilen | das Ergebnis wählen | 123 × 3 = ☐ |
 | Verbinden 4 | die Rechnung untereinander, dreistellig | das Ergebnis wählen | 164 × 3 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 16 × 8 = ☐, 235 × 4 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 42 × 7 = ☐, 281 × 3 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 42 × 7 = ☐, 281 × 3 = ☐, zuletzt 305 × 3 = ☐ |
 
 ### Schwierigkeitsstufen
 
 - **Hilfe:** erst stehen beide Teile da, dann einer, dann keiner.
 - **Größe:** erst zweistellig mit kleinem Einer-Teil, dann mit Einer-Teil über zehn, dann dreistellig.
 - Malgenommen wird immer mit einer einstelligen Zahl von 2 bis 9. Das Ergebnis ist höchstens 999.
-- Die große Zahl hat keine Null.
+- Die große Zahl hat erst auf der letzten Übungsstufe eine Null, immer in der Mitte (305 × 3). Der typische Fehler
+  lässt sie weg und rechnet 35 × 3.
 - Im Anwenden sechs Rechnungen mit zweistelligen und vier mit dreistelligen Zahlen, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: zweistellig (47 × 7 = ☐).
+  2. Dann: dreistellig (137 × 3 = ☐).
+  3. Zuletzt: dreistellig mit einer Null in der Mitte (305 × 3 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3315,7 +3536,7 @@ Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort v
 ### Noch nicht enthalten
 
 - Mal eine zweistellige Zahl (34 × 26) und Ergebnisse über 999.
-- Zahlen mit einer Null (305 × 3).
+- Zahlen mit einer Null am Ende (350 × 2).
 - Die kurze Schreibweise in einer Zeile mit gemerkten Ziffern. Sie ist je nach Land verschieden.
 - Bei dreistelligen Zahlen sind die Teile im Rechteck nicht maßstäblich.
 
@@ -3354,7 +3575,7 @@ drei Phasen bei „Schriftlich mal“.
 | Verbinden 3 | das Rechteck mit drei Stücken | das Ergebnis wählen | 346 ÷ 2 = ☐ |
 | Verbinden 4 | die Rechnung untereinander, das Ergebnis ist dreistellig | das Ergebnis wählen | 635 ÷ 5 = ☐ |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 343 ÷ 7 = ☐, 870 ÷ 2 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 315 ÷ 5 = ☐, 873 ÷ 3 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 315 ÷ 5 = ☐, 873 ÷ 3 = ☐, zuletzt 618 ÷ 6 = ☐ |
 
 ### Schwierigkeitsstufen
 
@@ -3362,8 +3583,13 @@ drei Phasen bei „Schriftlich mal“.
 - **Stücke:** erst gehen Zehner und Einer einzeln auf (69 ÷ 3: 60 und 9), dann muss getauscht werden (72 ÷ 3: 60
   und 12), dann sind es drei Stücke.
 - Geteilt wird immer durch eine einstellige Zahl von 2 bis 9. Jede Rechnung geht ohne Rest auf.
-- Die große Zahl ist höchstens 999, das Ergebnis hat keine Null.
+- Die große Zahl ist höchstens 999, das Ergebnis hat erst auf der letzten
+  Übungsstufe eine Null, immer in der Mitte (618 ÷ 6 = 103). Der typische Fehler lässt sie weg (13).
 - Im Anwenden sechs Rechnungen mit zweistelligem und vier mit dreistelligem Ergebnis, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: das Ergebnis ist zweistellig (156 ÷ 4 = ☐).
+  2. Dann: das Ergebnis ist dreistellig (348 ÷ 2 = ☐).
+  3. Zuletzt: das Ergebnis hat eine Null in der Mitte (618 ÷ 6 = ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3376,7 +3602,7 @@ drei Phasen bei „Schriftlich mal“.
 ### Noch nicht enthalten
 
 - Teilen mit Rest und Teilen durch zweistellige Zahlen.
-- Ergebnisse mit einer Null (618 ÷ 6 = 103).
+- Ergebnisse mit einer Null am Ende (720 ÷ 6 = 120).
 - Die kurze Schreibweise der schriftlichen Division. Sie ist je nach Land sehr verschieden.
 - Das Kind wählt die Stücke nicht selbst. Das Spiel nimmt immer das größte Stück zuerst.
 - Bei drei Stücken sind die Teile im Rechteck nicht maßstäblich.
@@ -3424,6 +3650,10 @@ Phasen bei „Plus und Minus bis 100“.
   Betrag ist höchstens 100, und es sind immer mindestens zwei verschiedene Münzen.
 - **Ergänzen:** erst bis 10, dann bis 20, 50 und 100. Bis 100 nur Fünfer und Zehner, bis 50 im Anwenden jede Zahl.
 - Im Anwenden fünf Rechnungen zum Zusammenzählen und fünf zum Ergänzen, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: drei Münzen (50 + 10 + 5 = ☐).
+  2. Dann: vier Münzen (20 + 5 + 5 + 2 = ☐).
+  3. Zuletzt: was noch fehlt (44 + ☐ = 50).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3483,6 +3713,10 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 - **Frage:** in cm umwandeln, bis 1 m ergänzen, in m und cm umwandeln.
 - Im Anwenden vier Rechnungen in cm, drei in m und cm und drei zum Ergänzen, gemischt. Ablesen am Lineal geht nicht
   ohne Bild und kommt im Anwenden nicht vor.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: in Zentimeter umrechnen (2 m 45 cm = ☐ cm).
+  2. Dann: in Meter und Zentimeter aufteilen (210 cm = 2 m ☐ cm).
+  3. Zuletzt: zum Meter ergänzen (65 cm + ☐ cm = 1 m).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3545,6 +3779,10 @@ Phasen bei „Plus und Minus bis 100“.
 - **Frage:** erst das Spiegelbild, dann die Achse.
 - Der Abstand ist immer mindestens 2, sonst wäre „eins weiter“ schon richtig.
 - Im Anwenden sieben Spiegelbilder (vier links, drei rechts) und drei Achsen, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: der Punkt liegt links von der Achse.
+  2. Dann: der Punkt liegt rechts von der Achse.
+  3. Zuletzt: die Achse finden.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3606,6 +3844,10 @@ Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jünge
 - **Einzelne Stelle:** Die gefragte Ziffer ist mindestens 2 und kommt in der Zahl nur einmal vor.
 - Die Antwort ist nie größer als 1 000, obwohl die Zahlen in der Rechnung bis zur Million gehen.
 - Im Anwenden vier Rechnungen zum Zählen, drei zum Zusammenzählen und drei mit einer Stelle, gemischt.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: wie viele Tausender (610 000 = ☐ × 1 000).
+  2. Dann: die fehlende Stelle (680 000 = 600 000 + ☐ × 10 000).
+  3. Zuletzt: zusammenzählen (290 000 + 160 000 = ☐ × 1 000).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3665,6 +3907,9 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 - Die beiden Zahlen eines Punktes sind immer verschieden. So zeigt die Antwort, ob das Kind sie vertauscht.
 - Kein Punkt liegt auf einer Achse, und jeder Weg ist mindestens zwei Schritte lang.
 - Im Anwenden drei Wege nach rechts, drei nach oben, zwei nach links und zwei nach unten, gemischt.
+- **Übungsstufen im Anwenden:** zwei kurze Runden.
+  1. Zuerst: nach rechts und nach oben ((3|1) + (0|5) = (3|☐)).
+  2. Zuletzt: nach links und nach unten ((9|6) − (0|4) = (9|☐)).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3720,12 +3965,17 @@ Anfang an offen.
 
 ### Schwierigkeitsstufen
 
-- **Gruppe:** erst zwei verschiedene im Wechsel (● ▲), dann drei Stellen (● ● ▲, ● ▲ ▲ und ● ▲ ■), zuletzt vier
-  (● ● ▲ ▲).
+- **Gruppe:** erst zwei verschiedene im Wechsel (● ▲), dann drei Stellen (● ● ▲, ● ▲ ▲ und ● ▲ ■), zuletzt vier (● ● ▲
+  ▲).
 - **Frage:** erst die nächste Stelle, dann eine Lücke. Die erste Gruppe ist immer ganz zu sehen.
 - **Stoff:** erst Formen, dann Zahlen.
 - **Stützen:** die Kette, die Reihen, dann nur die Zeile.
-- **Anwenden:** zehn verschiedene Muster, sechs aus Formen und vier aus Zahlen. Vier davon haben eine Lücke.
+- **Vorrat für das Anwenden:** zehn verschiedene Muster, sechs aus Formen und vier aus Zahlen. Vier davon haben eine
+  Lücke.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: die Gruppe hat zwei Teile (▲ ●).
+  2. Dann: drei Teile (● ● ▲).
+  3. Zuletzt: vier Teile.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3785,7 +4035,11 @@ Bis 10 zählen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
 - **Form:** erst Vierecke, dann ein schiefes Dreieck, dann Fünfeck und Sechseck, im Anwenden auch der Kreis.
 - **Frage:** erst Ecken zählen, dann dieselbe Form finden, dann aus einer Zahl von Stäben die Form erkennen, zuletzt
   die Ecken von zwei Formen (höchstens 10).
-- **Anwenden:** vier Mal Ecken, zwei Mal zwei Formen zusammen, zwei Mal dieselbe Form, zwei Mal bauen.
+- **Vorrat für das Anwenden:** vier Mal Ecken, zwei Mal zwei Formen zusammen, zwei Mal dieselbe Form, zwei Mal bauen.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: Ecken und Stäbe zählen.
+  2. Dann: dieselbe Form gedreht wiederfinden.
+  3. Zuletzt: die Ecken von zwei Formen zusammen.
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3848,8 +4102,12 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Muster“
 - **Zahlen:** an der Treppe bis 32, danach bis 99.
 - **Regel:** erst wachsender Schritt, dann Verdoppeln, dann Halbieren.
 - **Frage:** erst die nächste Zahl, dann eine Lücke an der vierten Stelle.
-- **Anwenden:** sechs Folgen mit wachsendem Schritt, drei mit Verdoppeln, eine mit Halbieren. Drei davon haben eine
-  Lücke.
+- **Vorrat für das Anwenden:** sechs Folgen mit wachsendem Schritt, drei mit Verdoppeln, eine mit Halbieren. Drei davon
+  haben eine Lücke.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: der Schritt wächst (5 → 8 → 12 → 17 → ☐).
+  2. Dann: verdoppeln und halbieren (80 → 40 → 20 → 10 → ☐).
+  3. Zuletzt: die Lücke in der Folge (3 → 6 → 12 → ☐ → 48).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3911,7 +4169,12 @@ Hilfslinien. Das Auge öffnet sie, und das zählt wie immer als Hilfe.
 - **Zwischen den Strichen:** Bei 2 und 10 endet eine Säule auch genau in der Mitte, zum Beispiel bei 11 oder 25.
 - **Frage:** erst ablesen, dann zwei zusammenzählen, dann den Unterschied.
 - **Stützen:** Dinge zum Zählen, Säulen mit Hilfslinien, dann Säulen allein.
-- **Anwenden:** vier Mal ablesen (zwei Mal zwischen den Strichen), drei Mal zusammenzählen, drei Mal der Unterschied.
+- **Vorrat für das Anwenden:** vier Mal ablesen (zwei Mal zwischen den Strichen), drei Mal zusammenzählen, drei Mal der
+  Unterschied.
+- **Übungsstufen im Anwenden:** drei kurze Runden.
+  1. Zuerst: eine Säule ablesen.
+  2. Dann: zwei Säulen zusammenzählen.
+  3. Zuletzt: den Unterschied finden.
 
 ### Typische Fehler und was das Bild zeigt
 

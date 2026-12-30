@@ -117,3 +117,6 @@ export function ausSchluessel(text) {
   }
   return null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'fehlt' ? 2 : r.muenzen.length === 3 ? 0 : 1;

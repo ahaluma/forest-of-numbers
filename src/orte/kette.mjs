@@ -108,3 +108,6 @@ export function ausSchluessel(text) {
   const r = { bild: 'reihen', offen: false, eingabe: zahlen ? 'tasten' : 'form', frage, gruppe: zahlen ? [...g].map(Number) : [...g], n: Number(n), f: Number(f), wahl: zahlen ? null : PERLEN };
   return rest.length === 0 && passt(r) ? r : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.gruppe.length - 2;

@@ -118,3 +118,6 @@ export function ausSchluessel(text) {
   if (frage === 'spaeter' ? !(fuenf(m, 5, 45) && fuenf(d, 5, 55 - m)) : !(frage === 'voll' && fuenf(m, 10, 50) && d === 0)) return null;
   return { h, m, d, frage, wahl: null, bild: 'uhr', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'voll' ? 0 : r.d <= 15 ? 1 : 2;

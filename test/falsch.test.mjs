@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import './dom.mjs';
 import { ORTE } from '../src/welt.mjs';
+import { zufall } from '../src/zufall.mjs';
 
 // Ohne Wartezeit: Nur was am Ende dasteht und was unterwegs erscheint, zählt.
 globalThis.setTimeout = (f) => { queueMicrotask(f); return 0; };
@@ -15,7 +16,7 @@ const zahl = (t) => (/^[−-]?\d+$/.test(t) ? Number(t.replace('−', '-')) : nu
 for (const { id } of ORTE) test(`${id}: Eine falsche Antwort verrät die Lösung nicht`, async () => {
   const { ort } = await import(`../app/orte/${id}.mjs`), { raetselFuer, loesung, pruefe, schluessel } = ort.logik;
   let geprueft = 0;
-  for (let seed = 1; seed <= 12; seed++) for (const phase of ['entdecken', 'verbinden', 'anwenden']) for (const r of raetselFuer(phase, seed)) {
+  for (let seed = 1; seed <= 12; seed++) for (const r of [...['entdecken', 'verbinden', 'anwenden'].flatMap((phase) => raetselFuer(phase, seed)), ...(ort.logik.dazu?.(zufall(seed)) ?? [])]) {
     const L = loesung(r), falsche = r.wahl ? r.wahl.filter((n) => !pruefe(r, n).richtig) : [L + 1, L + 10, L - 1].filter((n) => n >= 0 && !pruefe(r, n).richtig);
     for (const a of falsche) {
       const bild = ort.bild(r), vorher = texte(bild.svg), gruenVorher = bild.svg.alle().filter(istGruen).length, wo = `${id} ${schluessel(r)}, Antwort ${a}`;

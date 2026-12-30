@@ -1,6 +1,6 @@
 // Die Welt: welche Orte es gibt und welcher Weg wohin führt (docs/konzept.md, Entscheidung 4).
 // Ein Weg öffnet sich, wenn der Baum am Ort davor weit genug gewachsen ist. Das entspricht einer Kante im Aufgabenwald.
-import { neuerStand } from './ort.mjs';
+import { neuerStand, ruhtNoch } from './ort.mjs';
 
 // ab: das Alter, zu dem der Ort passt. Ein Kind in diesem Alter findet ihn von Anfang an offen (Entscheidung 8:
 //   Start nach Alter, ohne Einstufungstest). Frühere Orte bleiben offen, niemand muss sie zuerst spielen.
@@ -120,8 +120,11 @@ export function offen(id, staende, alter = 0) {
 // Stufe (Entscheidung 60). Ist ab dem eigenen Alter alles ausgewachsen, geht es mit dem ersten Ort der nächstjüngeren
 // Stufe weiter: Auch dort läuft der Weg vorwärts über die Karte.
 const AELTESTE = Math.max(...ORTE.map((o) => o.ab));
-export function dran(staende, alter = 0) {
-  const waechst = ORTE.filter((o) => offen(o.id, staende, alter) && (staende[o.id] ?? neuerStand()).gewachsen < 4);
+// gespielt: wie viele Runden das Kind gespielt hat. Wo gerade eine Stufe des Anwendens geschafft ist, lockt die Karte erst
+// nach einer kurzen Pause wieder (Entscheidung 92): So übt das Kind nicht dreimal dasselbe hintereinander.
+export function dran(staende, alter = 0, gespielt = Infinity) {
+  const alle = ORTE.filter((o) => offen(o.id, staende, alter) && (staende[o.id] ?? neuerStand()).gewachsen < 4);
+  const wach = alle.filter((o) => !ruhtNoch(staende[o.id] ?? neuerStand(), gespielt)), waechst = wach.length ? wach : alle;
   const passend = waechst.filter((o) => o.ab >= Math.min(alter, AELTESTE));
   return (passend.at(0) ?? waechst.find((o) => o.ab === waechst.at(-1).ab))?.id ?? null;
 }
