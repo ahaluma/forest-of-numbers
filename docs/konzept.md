@@ -120,7 +120,8 @@ ermüdet (Entscheidung 28):
 - **Geld:** Spielmünzen zu 1, 2, 5 und 10 ohne Währung. Echte Währung und andere Einheiten sind eine Einstellung je Land.
 - **Aufgaben mit Zahlwörtern** fallen im Spiel ohne Wörter weg. **Sachaufgaben** werden Bildgeschichten in drei Bildern.
 - **Geräte:** alte und günstige Android-Geräte, kleiner Umfang, offline.
-- **Ton** ist Zugabe und nie nötig.
+- **Ton** gibt es nur, wenn er dem Lernen hilft (Entscheidung 66). Keine Hintergrundmusik, kein Ton für richtig oder
+  falsch. Offen ist allein ein Ton, der beim Zählen mitzählt. Er ist noch nicht gebaut und wäre nie nötig.
 
 ## Inhalt für 6 bis 12 Jahre
 
@@ -188,7 +189,7 @@ mit einem Hauptbild.
 | --- | --- |
 | – | Alle Orte dieser Liste sind gebaut (Entscheidung 55). Neue Ideen kommen hier dazu. |
 
-Danach: der Begleiter, der schlüpft, die eigene Lichtung, Ton, die
+Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.
 
 ## Reihenfolge

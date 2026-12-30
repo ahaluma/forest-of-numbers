@@ -52,6 +52,9 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     es. Das zählt als Hilfe. Dafür liegt jedes Rätselbild in einer Gruppe `bild`. Test: `test/app.test.mjs`.
 13. **Nach zwei falschen Versuchen zeigt die Hand die Lösung**, und das Bild spielt sie aus.
 14. **Das unbekannte Ding im Bild sieht aus wie das Feld in der Rechnung:** weiß mit blauem, gestricheltem Rand.
+38. **Ton nur, wenn er etwas über die Mathematik sagt** (Entscheidung 66). Keine Hintergrundmusik und kein Ton für
+    richtig oder falsch. Ein Ton, der beim Zählen mitzählt, ist erlaubt, braucht aber einen Knopf zum Stummschalten,
+    und kein Ort darf ihn brauchen. Bisher hat das Spiel keinen Ton.
 
 ## Was das Kind sieht und tippt
 
@@ -122,5 +125,5 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Noch nicht geprüft
 
-Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 14, 16, 18, 19, 22 und 23. Offen ist auch die
+Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 14, 16, 18, 19, 22, 23 und 38. Offen ist auch die
 Prüfung mit Kindern (konzept.md, „Prüfung mit Kindern“): Erst sie zeigt, ob die Regeln reichen.

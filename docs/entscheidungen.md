@@ -476,6 +476,15 @@ Repository für sich lesbar ist.
     des Spiels. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist der Punkt der Phase halb voll. Das gilt
     auch für die gemischte Runde. Das freie Spiel beginnt weiter neu: Es ist kurz und hat keine Aufgaben. Ändert sich
     zwischendurch, was dem Kind schwerfällt, beginnt ein angefangenes Anwenden neu.
+66. **Ton nur, wenn er dem Lernen hilft** (30.12.2026): Der Auftraggeber hat nach sanfter Hintergrundmusik gefragt und
+    festgelegt: nur, wenn sie dem Lernen hilft. Das tut sie nicht. In Versuchen von Moreno und Mayer (2000) haben
+    Lernende mit Hintergrundmusik weniger behalten und schlechter übertragen als ohne, und Geräusche ohne Aussage
+    haben nichts verbessert. Musik läuft durch denselben Kanal, mit dem das Kind nachdenkt. Deshalb gibt es keine
+    Hintergrundmusik, auch nicht auf der Karte, und keinen Ton für richtig oder falsch: Das Bild spielt die Antwort
+    schon aus, ein Ton würde nichts Neues sagen und richtig und falsch lauter machen als das Verstehen. Offen bleibt
+    eine einzige Art von Ton, weil sie etwas über die Mathematik sagt: ein Ton, der mitzählt, wenn das Bild zählt
+    (ein Klick je Punkt, ein anderer Klang, wenn zehn zu einer Stange einrasten). Ob das hilft, ist nicht belegt.
+    Es wird erst gebaut, wenn Kinder das Spiel ausprobiert haben, und dann mit einem Knopf zum Stummschalten.
 
 ## Noch offen
 
