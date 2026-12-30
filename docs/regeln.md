@@ -43,7 +43,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 9. **Ein Hauptbild und ein zweites Bild je Idee.** Das zweite zeigt dieselbe Idee anders, damit das Kind sie nicht
    an ein einziges Bild bindet.
-10. **Das Bild spielt die Antwort aus.** Es gibt kein Kreuz und keinen Ton für falsch. Das Bild zeigt, was die Antwort
+10. **Das Bild spielt die Antwort aus.** Es gibt kein Kreuz und auf der Karte keinen Ton für falsch. Das Bild zeigt, was die Antwort
     bewirkt: was fehlt, was zu viel ist, wo das Wesen landet. **Die Lösung zeigt es nach dem ersten Fehler nie**, weder
     als Zahl noch in Grün. Danach darf das Kind noch einmal. Test: `test/falsch.test.mjs`.
 11. **Typische Fehler stehen unter den falschen Angeboten.** Bei jeder Auswahl gibt es drei verschiedene Angebote,
@@ -57,7 +57,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 14. **Das unbekannte Ding im Bild sieht aus wie das Feld in der Rechnung:** weiß mit blauem, gestricheltem Rand.
 38. **Ton nur, wenn er etwas über die Mathematik sagt** (Entscheidung 66). Keine Hintergrundmusik und kein Ton für
     richtig oder falsch. Ein Ton, der beim Zählen mitzählt, ist erlaubt, braucht aber einen Knopf zum Stummschalten,
-    und kein Ort darf ihn brauchen. Bisher hat das Spiel keinen Ton.
+    und kein Ort darf ihn brauchen. Die Karte hat bisher keinen Ton. Ausnahme ist das Abenteuer, siehe Regel 41.
 
 ## Was das Kind sieht und tippt
 
@@ -84,8 +84,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     `test/schilder.test.mjs`.
 22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
     Ein Tipp darauf lässt die Hand auf diesen Ort zeigen.
-23. **Nichts wird weggenommen.** Ein Baum schrumpft nicht. Es gibt keine Punkte, Münzen, Leben oder Serien, die
-    reißen, und keine Zeitmessung. Verlässt das Kind eine Runde, geht sie später beim nächsten Rätsel weiter. Test:
+23. **Nichts wird weggenommen.** Ein Baum schrumpft nicht. Es gibt keine Münzen, Leben oder Serien, die
+    reißen, und keine Zeitmessung. Sterne gibt es nur im Abenteuer (Regel 40). Verlässt das Kind eine Runde, geht sie später beim nächsten Rätsel weiter. Test:
     `test/mitten.test.mjs`.
 
 ## Üben
@@ -104,6 +104,19 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     führt zurück zum Bild.
 28. **Ohne Druck.** Das Spiel erinnert nicht und drängt nicht. Die gemischte Runde ist ein Knopf, der nur da ist,
     wenn Orte fällig sind.
+
+## Im Abenteuer
+
+Das Abenteuer ([abenteuer.md](abenteuer.md)) zeigt dieselben Orte in einer Landschaft. Alle Regeln oben gelten, dazu diese.
+Test: `test/abenteuer.test.mjs`.
+
+39. **Jede gelöste Aufgabe verändert sofort die Welt.** Ein Weg geht auf, ein Tier freut sich, eine Station wächst. Die
+    Sprechblase zeigt vorher ehrlich, welche Aufgabe wartet, und ändert sich nicht von selbst.
+40. **Sterne und Geschenke kommen nur dazu.** Sie werden nie abgezogen, ausgegeben oder verlangt. Die Zahl der Sterne und der
+    Weg zum nächsten Geschenk stehen oben. Zeigt die Hand die Lösung, gibt es keinen Stern und eine neue Aufgabe.
+41. **Der Ton klingt wie in Fuchsinseln** (Entscheidung 90), ist mit einem Knopf stumm, und keine Aufgabe braucht ihn.
+42. **Gemischt wird beim Laufen.** Nach einer Aufgabe macht eine Station Pause, bis anderswo etwas gelöst ist. Nach dem
+    freien Spiel geht es dort gleich weiter. Fällige Wiederholungen kommen an Hindernissen und bei Tieren zuerst.
 
 ## Dokumentation
 
