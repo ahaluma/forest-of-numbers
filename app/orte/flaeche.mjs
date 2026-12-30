@@ -28,11 +28,9 @@ function umriss(w, h, { hoehe = true, flaeche = false, leer = false } = {}) {
     flaeche && svg('text', { class: 'flaechenzahl', x: MITTE, y: y + (h * KANTE) / 2 + 6 }, String(w * h))];
 }
 
-// aussehen: Im Abenteuer ist das Gitter ein Beet, und jedes Quadrat bekommt eine Blume (Entscheidung 89).
-export function flaecheBild(r, aussehen = {}) {
-  const zeichne = aussehen.quadrat ? (b, x, y, klasse) => aussehen.quadrat({ ...ecke(b, x, y), kante: KANTE, klasse, i: y * b + x }) : quadrat;
+function flaecheBild(r) {
   const w = wesen(MITTE, 34), bild = svg('g', { class: 'bild' }), alle = felder(r);
-  const ruhe = () => (r.bild === 'gitter' ? alle.map((f) => zeichne(r.w, f.x, f.y, 'da'))
+  const ruhe = () => (r.bild === 'gitter' ? alle.map((f) => quadrat(r.w, f.x, f.y, 'da'))
     : umriss(r.w, r.h, { hoehe: r.frage !== 'seite', flaeche: r.frage === 'seite' }));
   const male = (teile) => bild.replaceChildren(...teile.flat(3).filter(Boolean));
   male(ruhe());
@@ -43,11 +41,11 @@ export function flaecheBild(r, aussehen = {}) {
       if (r.frage === 'seite') {
         // Das Bild baut das Rechteck so hoch, wie die Antwort sagt. Der richtige Umriss bleibt stehen.
         const hoch = Math.min(a, HOCH_MAX);
-        male([Array.from({ length: hoch * r.w }, (_, i) => zeichne(r.w, i % r.w, Math.floor(i / r.w), art)), umriss(r.w, r.h, { hoehe: erg.richtig, leer: true }),
+        male([Array.from({ length: hoch * r.w }, (_, i) => quadrat(r.w, i % r.w, Math.floor(i / r.w), art)), umriss(r.w, r.h, { hoehe: erg.richtig, leer: true }),
           svg('text', { class: `flaechenzahl ${art}`, x: MITTE, y: 74 }, String(r.w * a))]);
       } else {
         // Das Bild zählt die Quadrate ab, so weit die Antwort reicht. Was fehlt, bleibt leer und rot gestrichelt.
-        male([alle.map((f, i) => zeichne(r.w, f.x, f.y, i < a ? art : 'loch')), alle.map((f, i) => (i < a && a <= alle.length ? nummer(r.w, f.x, f.y, i + 1, 'hell') : null)),
+        male([alle.map((f, i) => quadrat(r.w, f.x, f.y, i < a ? art : 'loch')), alle.map((f, i) => (i < a && a <= alle.length ? nummer(r.w, f.x, f.y, i + 1, 'hell') : null)),
           // Was zu viel ist, steht als leere Kästchen darüber. Dann fehlen auch die Nummern: Die letzte wäre die Lösung.
           zuViel(a - alle.length, MITTE, 62)]);
       }
@@ -105,4 +103,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'flaeche', logik, ziffern: 2, zeigeSpielen, bild: (r) => flaecheBild(r), knopf: () => null };
+export const ort = { id: 'flaeche', logik, ziffern: 2, zeigeSpielen, bild: flaecheBild, knopf: () => null };

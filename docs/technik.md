@@ -10,9 +10,6 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali, ohne weitere Dateien |
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
-| `abenteuer.html`, `app/abenteuer/` | das Abenteuer (Entscheidung 89): Landschaft und Ablauf (`spiel.mjs`), Zeichnungen (`bilder.mjs`), Beet und Boote (`taten.mjs`), Ton (`ton.mjs`), Aussehen (`stil.css`) |
-| `src/abenteuer.mjs` | die Logik des Abenteuers: Wege, welche Aufgabe wo wartet, Sterne. Reine Logik |
-| `app/orte.mjs`, `app/speicher.mjs` | die Oberfläche jedes Ortes und der Speicher, gemeinsam für Karte und Abenteuer |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
 | `app/land.mjs` | die drei Fassungen in der Oberfläche: merken, jeden Text übersetzen, der Sprachknopf und der Elternknopf (Entscheidungen 56 und 58) |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
@@ -84,9 +81,6 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `test/` | Tests mit `node:test`. `dom.mjs` ersetzt darin den Browser, `typisch.mjs` prüft typische Fehler |
 | `werkzeug/server.mjs` | kleiner Webserver für `npm start` |
 
-`app/basis.mjs` hat zwei Haken, die nur das Abenteuer setzt: `setzeWesenBild` (der Fuchs statt des runden Wesens) und
-`setzeTon`. Ohne sie bleibt die Karte, wie sie war, und still.
-
 Logik und Oberfläche sind getrennt: Alles unter `src/` läuft ohne Browser und ist getestet. Die Dateien unter `app/` fragen die
 Logik und zeichnen.
 
@@ -135,9 +129,6 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 - `runden`: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein ausgewachsener Ort wiederkommt:
   Sein Stand merkt sich in `runde`, die wievielte Runde seine letzte Übung war. Ein alter Stand mit einem Tag
   (`geuebt`) gilt als sofort fällig.
-
-Das Abenteuer nutzt dieselben Kinder und Stände. Dazu kommen `forest-of-numbers-abenteuer` (`{ id des Kindes: Stand }`,
-Felder in `src/abenteuer.mjs`) und `forest-of-numbers-ton` (`true` oder `false`, für das ganze Gerät).
 
 Beim Lesen wird alles geprüft: Ein kaputter Wert fängt leer an, ein kaputtes Profil fällt heraus. Ohne
 `localStorage` spielt das Spiel und merkt sich nichts. Das Spiel bittet den Browser um dauerhaften Speicher

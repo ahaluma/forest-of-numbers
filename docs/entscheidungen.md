@@ -555,20 +555,15 @@ Repository für sich lesbar ist.
     zählt das Kind die Achsen selbst. Jede Linie wird ausgefaltet, auch die falsche.
 88. **Ort „Möglichkeiten zählen“** (30.12.2026): Der dreiundsechzigste Ort, ab 10 Jahren, der Anfang der Kombinatorik. Drei
     Arten: Dinge kombinieren, umstellen, jeder mit jedem. Höchstens 24 Möglichkeiten, damit alle als Karten ins Bild passen.
-89. **Das Abenteuer: spielen wie in Fuchsinseln** (30.12.2026): Der Sohn des Auftraggebers möchte ein Spiel wie Fuchsinseln.
-    Gemeint ist das Spielprinzip, nicht die Aufgaben. Der Auftraggeber hat zugestimmt, zuerst eine Landschaft zu bauen, für
-    ein Kind von 9 Jahren, und Sterne und Geschenke erlaubt. Sie steht auf einer eigenen Seite (`abenteuer.html`), die Karte
-    bleibt unverändert. Sterne werden nie abgezogen oder ausgegeben, sie sind der sichtbare Fortschritt. Die Regeln zum
-    Üben gelten weiter: gemischt, kurz, verteilt nach Runden. Die übrigen Landschaften kommen erst, wenn das Kind noch
-    einmal spielen will. Einzelheiten: [abenteuer.md](abenteuer.md).
-90. **Im Abenteuer klingt es wie in Fuchsinseln** (30.12.2026): Wunsch des Auftraggebers: derselbe Ton wie dort. Das
-    Abenteuer hat deshalb dieselben Klänge und dieselbe leise Melodie, auch für richtig und falsch. Für das Abenteuer
-    ersetzt das Entscheidung 66, auf der Karte gilt sie weiter. Was dort über Musik und Lernen steht, bleibt wahr. Darum
-    gibt es einen Knopf zum Stummschalten, und keine Aufgabe braucht den Ton.
+89. **Das Abenteuer, zurückgenommen** (30.12.2026): Ein Versuch, das Spiel wie Fuchsinseln zu spielen: ein Fuchs in einer
+    Landschaft auf einer eigenen Seite, mit Sternen und Geschenken. Zurückgenommen mit Entscheidung 91.
+90. **Ton im Abenteuer wie in Fuchsinseln, zurückgenommen** (30.12.2026): Galt nur für das Abenteuer. Entscheidung 66 gilt
+    wieder überall.
+91. **Zurück zur ursprünglichen Fassung** (30.12.2026): Der Auftraggeber möchte das Abenteuer wieder entfernt haben. Es
+    bleibt das Spiel mit der Karte und allen dreiundsechzig Orten, ohne Sterne und ohne Ton. Der Code des Versuchs
+    steht noch in der Geschichte des Repositorys (Pull Request 39).
 
 ## Noch offen
-
-- Das Abenteuer mit dem Kind spielen und entscheiden, ob die anderen Landschaften gebaut werden (89).
 
 - Den nepalischen Text der Elternseite prüfen lassen (18).
 

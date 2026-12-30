@@ -13,8 +13,6 @@
 - Drei Fassungen (Entscheidung 56): Deutsch, Englisch, Nepali. Jeder Ort schreibt in der Grundform (Ziffern 0–9, ×, ÷,
   Komma), `app/land.mjs` übersetzt die Anzeige. Ein Sprachknopf auf der Karte schaltet
   reihum um und gilt auch für die Elternseite. Kein Ort fragt das Gerät nach der Sprache. `test/land.test.mjs` prüft das.
-- Das Abenteuer (`abenteuer.html`, `docs/abenteuer.md`) nutzt dieselben Orte. Sterne und Ton gibt es nur dort
-  (Entscheidungen 89 und 90), die Karte bleibt still und ohne Sterne.
 - Fortschritt ist immer sichtbar: Punkte im freien Spiel, in den Rätseln, am Ort und auf der Karte.
 - Üben ist kurz, gemischt und verteilt (Entscheidung 28): Anwenden endet nach vier richtigen hintereinander, fertige
   Orte kommen nach einigen gespielten Runden (nicht nach Tagen, Entscheidung 38) in gemischten Runden wieder. Jede Rechnung aus dem Anwenden braucht `schluessel` und

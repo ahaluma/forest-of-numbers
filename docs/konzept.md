@@ -18,7 +18,7 @@ niemand spielt, nützt nichts.
 1. **Verstehen zuerst, Üben danach.** Jede Idee beginnt mit einem Bild zum Spielen. Geübt wird kurz und erst am Ende.
 2. **Jede Rechnung lässt sich als Bild öffnen.** Ein Tipp macht aus 6 · 7 sechs Reihen zu je 7 Punkten.
 3. **Zeigen statt sagen.** Eine Hand löst stumm ein leichtes Beispiel, bevor eine neue Aufgabenform kommt.
-4. **Die Mathematik ist das Spiel.** Keine Münzen, Leben oder Strafen. Die Belohnung ist, dass die Welt wächst. Im Abenteuer zählen dazu Sterne, die nie verloren gehen (Entscheidung 89).
+4. **Die Mathematik ist das Spiel.** Keine Punkte, Münzen, Leben. Die Belohnung ist, dass die Welt wächst.
 5. **Geschrieben werden nur Zahlen und Zeichen.** Die Ansicht des Kindes hat keine Wörter. Text hat nur die Elternseite (`eltern.html`). Sie sagt Eltern auch, dass die Bilder ihnen selbst das Warum zeigen.
 
 ## Eine Idee in vier Phasen
@@ -82,9 +82,6 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 | Wiederholen nach einer Pause | die gemischte Runde: ein Knopf auf der Karte, wenn Orte nach ihrer Pause wieder dran sind |
 | Rückschritt | der Weg führt zuerst zu einem früheren Ort. Nichts wird weggenommen |
 
-**Versuch: das Abenteuer** (Entscheidung 89). Dieselben Ideen, aber das Kind läuft mit einem Fuchs durch eine Landschaft und
-löst unterwegs, was den Weg versperrt oder ein Tier braucht. Beschrieben in [abenteuer.md](abenteuer.md).
-
 ## Üben: kurz, gemischt, verteilt
 
 Verstehen kommt zuerst, aber ohne Üben bleibt es nicht. Geübt wird so, wie es am meisten bringt und am wenigsten
@@ -125,7 +122,6 @@ ermüdet (Entscheidung 28):
 - **Geräte:** alte und günstige Android-Geräte, kleiner Umfang, offline.
 - **Ton** gibt es nur, wenn er dem Lernen hilft (Entscheidung 66). Keine Hintergrundmusik, kein Ton für richtig oder
   falsch. Offen ist allein ein Ton, der beim Zählen mitzählt. Er ist noch nicht gebaut und wäre nie nötig.
-  Ausnahme ist das Abenteuer: Dort klingt es wie in Fuchsinseln, mit Knopf zum Stummschalten (Entscheidung 90).
 
 ## Inhalt für 6 bis 12 Jahre
 
