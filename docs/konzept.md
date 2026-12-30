@@ -174,7 +174,8 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Winkel | Ein Winkel ist eine Drehung. Zwei Winkel ergänzen sich zu 90°, 180° oder 360° | Scheibe mit Zeiger | Ecke, Gerade und Kreis, in zwei Winkel geteilt | ab 11 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
-Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8). Jedes Kind hat ein
+Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
+einem Schild, das sein Hauptbild zeigt (Entscheidung 64). Jedes Kind hat ein
 Profil mit Name und Alter, und das Spiel passt sich mit den gespeicherten Spieldaten an (Entscheidungen 8 und 9).
 Jede Aufgabenart steht in einfachen Worten in [aufgaben.md](aufgaben.md).
 

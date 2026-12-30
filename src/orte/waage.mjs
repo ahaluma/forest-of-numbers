@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: ☐ + 3 = 9 und ☐ + ☐ + 2 = 12
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/waage.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Freies Spiel: drei Waagen nacheinander. x Steine sind in der Kiste, b liegen daneben.
 export const RUNDEN = [{ x: 4, b: 2 }, { x: 6, b: 1 }, { x: 3, b: 5 }];
@@ -29,8 +30,7 @@ export const loesung = (r) => r.x;
 function angebote(z, r) {
   const q = r.x, c = summe(r);
   const typisch = r.k === 1 ? [c, c + r.b] : [c - r.b, c];
-  const falsch = [...typisch, ...z.mische([q + 1, q - 1]), q + 2].filter((n, i, alle) => n >= 1 && n !== q && alle.indexOf(n) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: eine Kiste und 2 Steine wiegen so viel wie 5 Steine.

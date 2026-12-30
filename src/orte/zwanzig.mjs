@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen über den Zehner: 5 Mal Plus, 5 Mal Minus
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/zwanzig.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const ZEHN = 10;
 export const MAX = 20;
@@ -40,9 +41,7 @@ function alle(form) {
 // Drei Angebote: das richtige und zwei typische Fehler: um 1 verzählt, oder an der 10 hängen geblieben (um 10 daneben).
 function angebote(z, r) {
   const n = loesung(r);
-  const falsch = [...z.mische([n - 1, n + 1]), r.zeile === 'plus' ? n - ZEHN : n + ZEHN, n + 2]
-    .filter((x, i, liste) => x >= 0 && x <= MAX && x !== n && liste.indexOf(x) === i).slice(0, 2);
-  return z.mische([n, ...falsch]);
+  return dreiAngebote(z, n, [...z.mische([n - 1, n + 1]), r.zeile === 'plus' ? n - ZEHN : n + ZEHN, n + 2], { min: 0, max: MAX });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 9 + 2. Einer füllt die Reihe, einer bleibt übrig.

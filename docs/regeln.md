@@ -42,10 +42,12 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 9. **Ein Hauptbild und ein zweites Bild je Idee.** Das zweite zeigt dieselbe Idee anders, damit das Kind sie nicht
    an ein einziges Bild bindet.
 10. **Das Bild spielt die Antwort aus.** Es gibt kein Kreuz und keinen Ton für falsch. Das Bild zeigt, was die Antwort
-    bewirkt: was fehlt, was zu viel ist, wo das Wesen landet. Danach darf das Kind noch einmal. Die Logik liefert
-    dazu mit `pruefe` mehr als richtig oder falsch.
+    bewirkt: was fehlt, was zu viel ist, wo das Wesen landet. **Die Lösung zeigt es nach dem ersten Fehler nie**, weder
+    als Zahl noch in Grün. Danach darf das Kind noch einmal. Test: `test/falsch.test.mjs`.
 11. **Typische Fehler stehen unter den falschen Angeboten.** Bei jeder Auswahl gibt es drei verschiedene Angebote,
-    genau eines stimmt. Test: `test/regeln.test.mjs` und der Test des Ortes.
+    genau eines stimmt. Die richtige Zahl ist etwa gleich oft die kleinste, die mittlere und die größte. Ein
+    typischer Fehler steht deshalb nicht immer dabei, aber mindestens in jeder zweiten Auswahl. Dafür sorgt
+    `src/angebote.mjs`. Test: `test/regeln.test.mjs` und der Test des Ortes.
 12. **Jede Rechnung lässt sich als Bild öffnen.** Im Anwenden ist das Bild zugedeckt, der Knopf mit dem Auge öffnet
     es. Das zählt als Hilfe. Dafür liegt jedes Rätselbild in einer Gruppe `bild`. Test: `test/app.test.mjs`.
 13. **Nach zwei falschen Versuchen zeigt die Hand die Lösung**, und das Bild spielt sie aus.
@@ -63,7 +65,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 18. **Farbe ist nie das einzige Merkmal.** Richtig und falsch unterscheiden sich auch durch Form: durchgezogen oder
     gestrichelt, voll oder leer.
 19. **Alles passt auf ein Handy** mit 360 × 640 Punkten, ohne Scrollen innerhalb eines Ortes. Knöpfe sind groß
-    genug für einen Kinderfinger.
+    genug für einen Kinderfinger. Quer gehalten steht das Bild links, Rechnung und Knöpfe stehen rechts.
 
 ## Fortschritt
 
@@ -71,11 +73,14 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     gibt. Sind alle voll, erscheint der Knopf zum Weitergehen. Er erscheint nie ohne Ankündigung. Test:
     `test/regeln.test.mjs`.
 21. **In den Rätseln** zeigen Punkte oben, das wievielte Rätsel dran ist. **Am Ort** zeigt eine Leiste die vier
-    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte.
+    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte
+    und jeder Ort sein eigenes Schild, ein kleines Bild seines Hauptbilds (`app/schilder.mjs`). Test:
+    `test/schilder.test.mjs`.
 22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
     Ein Tipp darauf lässt die Hand auf diesen Ort zeigen.
 23. **Nichts wird weggenommen.** Ein Baum schrumpft nicht. Es gibt keine Punkte, Münzen, Leben oder Serien, die
-    reißen, und keine Zeitmessung.
+    reißen, und keine Zeitmessung. Verlässt das Kind eine Runde, geht sie später beim nächsten Rätsel weiter. Test:
+    `test/mitten.test.mjs`.
 
 ## Üben
 
@@ -88,7 +93,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     48 Runden. Eine Runde ist jede gespielte Phase und jede gemischte Runde des Kindes. Gelingt der Besuch ohne Hilfe,
     wird die Pause länger, sonst beginnt sie wieder bei drei Runden. Nichts im Spiel rechnet damit, dass ein Kind
     über Wochen wiederkommt. Test: `test/wiederholen.test.mjs`.
-27. **Angepasst.** Rechnungen, die einem Kind schwerfallen, kommen zuerst wieder. Ein nicht bestandenes Anwenden
+27. **Angepasst.** Rechnungen, die einem Kind schwerfallen, kommen unter die ersten vier der nächsten Runde, denn nur
+    diese sind sicher dran. Test: `test/regeln.test.mjs`. Ein nicht bestandenes Anwenden
     führt zurück zum Bild.
 28. **Ohne Druck.** Das Spiel erinnert nicht und drängt nicht. Die gemischte Runde ist ein Knopf, der nur da ist,
     wenn Orte fällig sind.
@@ -116,5 +122,5 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Noch nicht geprüft
 
-Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 10, 14, 16, 18, 19, 22 und 23. Offen ist auch die
+Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 14, 16, 18, 19, 22 und 23. Offen ist auch die
 Prüfung mit Kindern (konzept.md, „Prüfung mit Kindern“): Erst sie zeigt, ob die Regeln reichen.

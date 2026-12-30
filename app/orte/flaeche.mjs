@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Fläche“ (Entscheidung 22): seine Bilder und sein freies Spiel.
 // Bild 1 ist das Gitter: Jedes Quadrat der Form ist zu sehen. Bild 2 ist der Umriss: nur der Rand, an zwei Seiten
 // steht ihre Länge. Was ein Rätsel ist, steht in src/orte/flaeche.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zuViel } from '../basis.mjs';
 import * as logik from '../../src/orte/flaeche.mjs';
 
 const { HOCH_MAX, RECHTECKE_FUER_WEITER, aendere, zaehlt, quadrate } = logik;
@@ -45,8 +45,9 @@ function flaecheBild(r) {
           svg('text', { class: `flaechenzahl ${art}`, x: MITTE, y: 74 }, String(r.w * a))]);
       } else {
         // Das Bild zählt die Quadrate ab, so weit die Antwort reicht. Was fehlt, bleibt leer und rot gestrichelt.
-        male([alle.map((f, i) => quadrat(r.w, f.x, f.y, i < a ? art : 'loch')), alle.map((f, i) => (i < a ? nummer(r.w, f.x, f.y, i + 1, 'hell') : null)),
-          a > alle.length && svg('text', { class: 'flaechenzahl schlecht', x: MITTE, y: 74 }, `${alle.length} < ${a}`)]);
+        male([alle.map((f, i) => quadrat(r.w, f.x, f.y, i < a ? art : 'loch')), alle.map((f, i) => (i < a && a <= alle.length ? nummer(r.w, f.x, f.y, i + 1, 'hell') : null)),
+          // Was zu viel ist, steht als leere Kästchen darüber. Dann fehlen auch die Nummern: Die letzte wäre die Lösung.
+          zuViel(a - alle.length, MITTE, 62)]);
       }
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 1800);

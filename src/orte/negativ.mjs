@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: 3 − 5 = −☐ und −2 + 5 = ☐
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/negativ.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const MINUS = '−';
 // Eine Zahl schreiben: mit dem Minuszeichen, nicht mit dem Bindestrich
@@ -34,8 +35,7 @@ export const loesung = (r) => (r.eingabe === 'tasten' ? Math.abs(wert(r)) : wert
 function angebote(z, r) {
   const q = wert(r);
   const typisch = { lage: [r.a], ab: [r.b - r.a], auf: [r.a - r.b, r.a + r.b] }[r.frage];
-  const falsch = [...typisch, ...z.mische([q + 1, q - 1]), q + 2].filter((x, i, alle) => x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { min: -Infinity });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Das Wesen steht zwei Schritte unter der Null.

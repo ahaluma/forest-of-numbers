@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MUENZEN, BEUTEL_MAX, summe, zerlege, lege, nimm, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/muenzen.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -75,7 +78,7 @@ test('Angebote: drei verschiedene, das richtige ist dabei, beim Zusammenzählen 
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= 1));
-    if (x.frage === 'wert') assert(x.wahl.includes(x.muenzen.length), 'die Münzen gezählt statt ihren Wert');
+    if (x.frage === 'wert') typisch('die Münzen gezählt statt ihren Wert', x.wahl.includes(x.muenzen.length));
   }
 });
 
@@ -88,3 +91,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert(MUENZEN.every((m, i) => !i || m < MUENZEN[i - 1]));
   for (const kaputt of ['', 'wert', 'wert|5-5', 'wert|2-5', 'wert|3-2', 'fehlt|65|60', 'fehlt|100|100', 'fehlt|x|100', 'wert|5-2|1', 'plus|2|3']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

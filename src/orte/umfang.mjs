@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: fünf Umfänge, fünf fehlende Seiten
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/umfang.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Das größte Rechteck, das mit den Zahlen am Rand ins Bild passt
 export const BREIT_MAX = 8;
@@ -50,8 +51,7 @@ export function rand(r) {
 function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'seite' ? [2 * r.h, r.w, q + 1, q - 1] : [r.w + r.h, quadrate(r), ...z.mische([q - 2, q + 2]), q + 4];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.frage === 'seite' ? 1 : 2 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 3 breit, 2 hoch, 10 Schritte außen herum.

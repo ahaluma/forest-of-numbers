@@ -3,12 +3,13 @@
 // seine Fläche. Über jedem Stück steht seine Breite: Das ist sein Teil vom Ergebnis. Bild 2 ist die Rechnung
 // untereinander: Stück für Stück wird abgezogen, bis nichts mehr bleibt. Rechts steht klein, welches Stück es war.
 // Was ein Rätsel ist, steht in src/orte/schriftgeteilt.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/schriftgeteilt.mjs';
 
 const { DURCH, ANFANG, WERTE_FUER_WEITER, SCHRITTE, aendere, zaehlt, loesung, stuecke } = logik;
 const SICHT = '0 0 320 240', LINKS = 46, OBEN = 54, BREIT = 256;
-const falschText = (r, erg, x, y) => svg('text', { class: 'marke schlecht', x, y }, `${erg.antwort} ≠ ${loesung(r)}`);
+// Die Probe zu einer falschen Antwort: 14 × 4 = 56. Käme dabei zufällig die Lösung heraus, bleibt sie weg.
+const probe = (r, a) => [a, '×', r.b, ...(a * r.b === loesung(r) ? [] : ['=', a * r.b])];
 const FARBE = { 100: 'gruenteil', 10: 'blau', 1: 'gelb' };
 const stelleVon = (wert) => (wert >= 100 ? 100 : wert >= 10 ? 10 : 1);
 
@@ -44,11 +45,15 @@ function feldBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'bild' }, f.teileEl, neu), svg('g', { transform: 'translate(22 22) scale(.65) translate(-22 -22)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Die Probe: Malgenommen mit der Zahl der Reihen ergibt die Antwort nicht die Fläche.
+        const a = erg.antwort, ziel = r.frage === 'zehner' ? t[0].produkt : r.a;
+        return zeigeFalsch(neu, w, [r.frage === 'zehner' && svg('text', { class: 'marke schlecht', x: LINKS + breiten(t)[0] / 2, y: OBEN - 13 }, String(a)), svg('text', { class: 'marke schlecht', x: 174, y: f.unten + 28 }, `${probe(r, a).join(' ')} ≠ ${ziel}`)]);
+      }
       // Über jedem Stück steht seine Breite, darunter die Summe der Breiten.
-      neu.replaceChildren(...feld(r.a, r.b, t.map(() => true)).teileEl, svg('text', { class: 'marke gutzahl', x: 174, y: f.unten + 28 }, summe(r.a, r.b)),
-        ...(erg.richtig ? [] : [falschText(r, erg, 174, f.unten + 50)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1400 : 2200);
+      neu.replaceChildren(...feld(r.a, r.b, t.map(() => true)).teileEl, svg('text', { class: 'marke gutzahl', x: 174, y: f.unten + 28 }, summe(r.a, r.b)));
+      bewege(w, 'hopp');
+      await warte(1400);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -64,6 +69,8 @@ function schriftBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 30) scale(.7) translate(-34 -30)' }, w)),
     async spiele(erg) {
       const meiner = laufNr();
+      // Falsch: die Probe unter der Rechnung
+      if (!erg.richtig) return zeigeFalsch(neu, w, [svg('text', { class: 'marke gross schlecht', x: 160, y: 100 }, probe(r, erg.antwort).join(' ')), svg('text', { class: 'marke gross schlecht', x: 160, y: 136 }, `≠ ${r.a}`)]);
       neu.replaceChildren();
       // Stück für Stück: das Stück abziehen, rechts steht klein und grün sein Teil vom Ergebnis, darunter der Rest.
       let rest = r.a, y = 34;
@@ -76,10 +83,9 @@ function schriftBild(r) {
         neu.append(...zahl(rest, y, rest === 0 ? 'blass' : ''));
         await warte(420); if (meiner !== laufNr()) return;
       }
-      neu.append(svg('text', { class: 'marke klein fett gutzahl', x: 52, y: 118 }, t.map((x) => x.wert).join(' + ')), svg('text', { class: 'marke gutzahl', x: 52, y: 140 }, `= ${r.a / r.b}`),
-        ...(erg.richtig ? [] : [falschText(r, erg, 52, 166)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2100);
+      neu.append(svg('text', { class: 'marke klein fett gutzahl', x: 52, y: 118 }, t.map((x) => x.wert).join(' + ')), svg('text', { class: 'marke gutzahl', x: 52, y: 140 }, `= ${r.a / r.b}`));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

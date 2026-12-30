@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: sechs mit zweistelligen, vier mit dreistelligen Zahlen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/schriftmal.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['summe', 'teil', 'ganz'];
 // Die Teile einer Rechnung, von links nach rechts: [{ wert, produkt }], etwa 34 × 6: [{30, 180}, {4, 24}]
@@ -53,9 +54,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'teil' ? [q / 10, ...z.mische([q + 10 * r.b, q - 10 * r.b]), q + 10, q * 10]
     : r.frage === 'summe' ? [...z.mische([q + 10, q - 10]), q + 100, q - 1, q + 1]
       : [ohneNull(r.a, r.b), ohneUebertrag(r.a, r.b), ...z.mische([q + 10, q - 10]), q + r.b, q - r.b];
-  const falsch = typisch.filter((x, i, alle) => x >= (r.frage === 'teil' ? 2 : 10) && x <= 999 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  for (let x = q + 2; falsch.length < 2; x++) if (!falsch.includes(x)) falsch.push(x);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: 10, min: r.frage === 'teil' ? 2 : 10, max: 999 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 12 × 3, beide Teile stehen im Rechteck: 30 + 6.

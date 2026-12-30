@@ -2,8 +2,9 @@
 // seiner Farbe und seinen eigenen Spielstand. Alles bleibt auf dem Gerät. Hier steht nur die Logik, ohne Oberfläche.
 // Die Ablage ist ein Wert, der als Ganzes gespeichert wird: { profile: [ … ], aktiv: id oder null }.
 // Ein Profil: { id, name, alter, farbe, staende: { ort: Stand }, verlauf: [ Runde ], runden }.
+// gemischt: eine angefangene gemischte Runde (Entscheidung 65), { folge: [ [Ort, Schlüssel der Rechnung] ], ergebnis }.
 // runden: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein Ort wiederkommt (src/wiederholen.mjs).
-import { pruefeStand } from './ort.mjs';
+import { pruefeStand, istErgebnis } from './ort.mjs';
 
 export const ALTER = [6, 7, 8, 9, 10, 11, 12];
 export const NAME_MAX = 12;
@@ -26,7 +27,10 @@ function pruefeProfil(p) {
   const verlauf = (Array.isArray(p.verlauf) ? p.verlauf : []).filter((r) => r && typeof r.ort === 'string' && typeof r.phase === 'string').slice(-VERLAUF_MAX);
   // Ein Profil aus der Zeit vor dem Zähler bekommt die Länge seines Verlaufs.
   const runden = Number.isInteger(p.runden) && p.runden >= 0 ? p.runden : verlauf.length;
-  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf, runden };
+  const folge = p.gemischt?.folge;
+  const gut = Array.isArray(folge) && folge.every((x) => Array.isArray(x) && x.length === 2 && x.every((t) => typeof t === 'string')) && istErgebnis(p.gemischt.ergebnis, folge.length);
+  const gemischt = gut ? { gemischt: { folge, ergebnis: p.gemischt.ergebnis } } : {};
+  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf, runden, ...gemischt };
 }
 
 // Gespeicherten Text lesen. Was nicht lesbar ist, fängt leer an. Ein einzelnes kaputtes Profil fällt heraus.
@@ -58,6 +62,9 @@ const aendere = (ablage, id, wie) => ({ ...ablage, profile: ablage.profile.map((
 
 // Der Stand eines Ortes für ein Kind
 export const mitStand = (ablage, id, ort, stand) => aendere(ablage, id, (p) => ({ ...p, staende: { ...p.staende, [ort]: stand } }));
+
+// Eine angefangene gemischte Runde merken, oder mit null vergessen
+export const mitGemischt = (ablage, id, gemischt) => aendere(ablage, id, ({ gemischt: alt, ...p }) => (gemischt ? { ...p, gemischt } : p));
 
 // Eine gespielte Runde in den Verlauf schreiben: { tag, ort, phase, ohne, mit, falsch }. tag: Tage seit 1970.
 // Der Verlauf merkt sich nur die letzten Runden, der Zähler runden zählt alle.

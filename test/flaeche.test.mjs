@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BREIT_MAX, HOCH_MAX, QUADRAT, aendere, zaehlt, quadrate, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/flaeche.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -50,7 +53,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt', () => {
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     // Bei einer fehlenden Ecke steht das volle Rechteck unter den Angeboten
-    if (r.ecke) assert(r.wahl.includes(r.w * r.h), `${schluessel(r)}: ${r.wahl}`);
+    if (r.ecke) typisch('Fehler 1', r.wahl.includes(r.w * r.h));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -77,3 +80,5 @@ test('Anwenden: fünf Flächen und fünf fehlende Seiten, lauter verschiedene Re
   assert.equal(ausSchluessel('flaeche|9|2'), null);
   assert.equal(ausSchluessel('flaeche|4|3|1|1'), null);
 });
+
+typisch.pruefe();

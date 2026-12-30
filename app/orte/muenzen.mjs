@@ -2,12 +2,11 @@
 // Bild 1 sind die Münzen: Kreise mit ihrer Zahl, große Werte sind größer und golden, kleine kupfern. Beim Ergänzen
 // steht rechts ein Schild mit dem Ziel. Bild 2 ist der Streifen: Jede Münze ist ein Stück so lang wie ihr Wert, das
 // fehlende Stück bis zum Ziel ist gestrichelt. Was ein Rätsel ist, steht in src/orte/muenzen.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/muenzen.mjs';
 
 const { SPIEL_MUENZEN, WERTE_FUER_WEITER, lege, nimm, zaehlt, loesung, summe, zerlege } = logik;
 const SICHT = '0 0 320 240', RADIUS = { 1: 11, 2: 12, 5: 13, 10: 15, 20: 17, 50: 19 };
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 262, y: 24 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 // Eine Münze um (x, y)
 const muenze = (m, x, y, klasse = '') => [svg('circle', { class: `muenze ${m >= 10 ? 'gold' : 'kupfer'} ${klasse}`, cx: x, cy: y, r: RADIUS[m] }),
@@ -39,6 +38,12 @@ function muenzenBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Die Antwort als Münzen, rot umrandet. Beim Ergänzen steht darüber, wie viel es damit zusammen wäre.
+        const a = erg.antwort, schon = summe(r.muenzen);
+        return zeigeFalsch(neu, w, fehlt ? [reihen(zerlege(a), 258, 164, 100, 'schlecht').elemente, svg('text', { class: 'marke schlecht', x: 250, y: 78 }, `${schon} + ${a} = ${schon + a}`)]
+          : [reihen(zerlege(a), 160, 110 + lage.hoch + 34, 250, 'schlecht').elemente, svg('text', { class: 'marke gross schlecht', x: 160, y: 110 + lage.hoch + 6 }, String(a))]);
+      }
       const meiner = laufNr();
       neu.replaceChildren();
       // Das Bild zählt die Münzen der Reihe nach zusammen: über jeder steht, wie viel es bis dahin ist.
@@ -51,9 +56,8 @@ function muenzenBild(r) {
       // Beim Ergänzen kommen die fehlenden Münzen grün umrandet unter das Schild.
       if (fehlt) neu.append(...reihen(zerlege(r.ziel - s), 258, 164, 100, 'gut').elemente, svg('text', { class: 'marke gutzahl', x: 258, y: 82 }, `+ ${r.ziel - s}`));
       else neu.append(svg('text', { class: 'marke gross gutzahl', x: 160, y: 110 + lage.hoch + 14 }, String(s)));
-      if (!erg.richtig) neu.append(falschText(r, erg));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1200 : 2000);
+      bewege(w, 'hopp');
+      await warte(1200);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -74,11 +78,16 @@ function streifenBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Ein roter Streifen, so lang wie die Antwort: beim Ergänzen ab dem letzten Stück, sonst ab der 0.
+        const von = fehlt ? s : 0, xe = Math.min(312, x(von + erg.antwort)), y = fehlt ? Y - 14 : Y + H + 32;
+        return zeigeFalsch(neu, w, [svg('rect', { class: 'baustein rot', x: x(von), y, width: Math.max(3, xe - x(von)), height: 10, rx: 3 }),
+          svg('text', { class: 'marke schlecht', x: (x(von) + xe) / 2, y: fehlt ? y - 7 : y + 28 }, fehlt ? `+ ${erg.antwort}` : String(erg.antwort))]);
+      }
       // Beim Zusammenzählen steht am Ende die Summe, beim Ergänzen im gestrichelten Stück, was fehlt.
-      neu.replaceChildren(fehlt ? svg('text', { class: 'marke gutzahl', x: (x(s) + x(ganz)) / 2, y: Y - 10 }, `+ ${ganz - s}`) : svg('text', { class: 'marke gutzahl', x: x(ganz), y: Y + H + 24 }, String(ganz)),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      neu.replaceChildren(fehlt ? svg('text', { class: 'marke gutzahl', x: (x(s) + x(ganz)) / 2, y: Y - 10 }, `+ ${ganz - s}`) : svg('text', { class: 'marke gutzahl', x: x(ganz), y: Y + H + 24 }, String(ganz)));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

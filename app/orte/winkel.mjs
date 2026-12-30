@@ -2,7 +2,7 @@
 // Bild 1 ist die Scheibe: ein Kreis mit einem Strich alle 30°. Ein Zeiger ist vom Anfang (rechts) gegen den
 // Uhrzeigersinn gedreht, die Drehung ist blau gefüllt. Bild 2 sind die Ecke, die Gerade und der Kreis, geteilt in
 // einen blauen Winkel mit Zahl und einen gelben ohne. Was ein Rätsel ist, steht in src/orte/winkel.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/winkel.mjs';
 
 const { GANZ, SCHRITT, ANFANG, BESONDERE, grad, drehe, loesung } = logik;
@@ -22,7 +22,8 @@ function zahl(w1, w2, text, klasse) {
   const p = punkt((w1 + w2) / 2, w2 - w1 < 40 ? R + 20 : R * 0.6);
   return svg('text', { class: `marke ${klasse}`, x: p.x, y: p.y + 5 }, text);
 }
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 262, y: 24 }, `${grad(erg.antwort)} ≠ ${grad(loesung(r))}`);
+// Die Zahl eines falschen Winkels, außen an seinem Zeiger
+const schild = (w, text = grad(w)) => { const p = punkt(w, R + 26); return svg('text', { class: 'marke schlecht', x: p.x, y: p.y + 5 }, text); };
 // Die Striche der Scheibe: alle 30° einer, bei 90°, 180° und 270° länger
 const striche = () => Array.from({ length: 12 }, (_, i) => { const w = i * 30, a = punkt(w, R + 2), b = punkt(w, R + (w % 90 ? 8 : 13)); return svg('line', { class: 'strahl duennstrich', x1: a.x, y1: a.y, x2: b.x, y2: b.y }); });
 
@@ -35,6 +36,8 @@ function scheibenBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': grad(r.a) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
       const meiner = laufNr();
+      // Falsch: Ein roter Zeiger zeigt, wohin die Antwort dreht.
+      if (!erg.richtig) return zeigeFalsch(neu, w, [strahl(erg.antwort, 'schenkel schlecht'), schild(erg.antwort)]);
       // Das Bild zählt die Striche ab: 30, 60, 90
       neu.replaceChildren();
       for (let x = 30; x <= r.a; x += 30) {
@@ -42,9 +45,8 @@ function scheibenBild(r) {
         neu.append(svg('text', { class: `marke klein${x === r.a ? ' gutzahl' : ''}`, x: p.x, y: p.y + 4 }, String(x)));
         await warte(120); if (meiner !== laufNr()) return;
       }
-      if (!erg.richtig) neu.append(falschText(r, erg));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 1900);
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -60,10 +62,15 @@ function teileBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Der gelbe Winkel, so weit wie die Antwort: Der rote Zeiger trifft den Rand nicht. Unten steht, wie viel es zusammen wäre.
+        const a = erg.antwort, summe = r.a + a;
+        return zeigeFalsch(neu, w, [strahl(summe, 'schenkel schlecht'), schild(summe, grad(a)), svg('text', { class: 'marke schlecht', x: CX, y: 236 }, `${grad(r.a)} + ${grad(a)} = ${grad(summe)}`)]);
+      }
       // Der gelbe Winkel bekommt seine Zahl, unten steht das Ganze.
-      neu.replaceChildren(zahl(r.a, g, grad(g - r.a), 'gutzahl'), svg('text', { class: 'marke klein', x: CX, y: 232 }, `${grad(r.a)} + ${grad(g - r.a)} = ${grad(g)}`), ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      neu.replaceChildren(zahl(r.a, g, grad(g - r.a), 'gutzahl'), svg('text', { class: 'marke klein', x: CX, y: 232 }, `${grad(r.a)} + ${grad(g - r.a)} = ${grad(g)}`));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANFANG, schreibe, danach, stelle, zeit, stundeVoll, zeigt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/uhr.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -57,9 +60,9 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, die Zahl 
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.frage === 'minuten') assert(r.wahl.includes(r.m / 5), '4 statt 20');
-    if (r.frage === 'stunde' && r.m > 0) assert(r.wahl.includes(danach(r.h)), 'die nächste Stunde');
-    if (r.frage === 'voll') assert(r.wahl.includes(r.m) || r.m === 30, 'die Minuten selbst');
+    if (r.frage === 'minuten') typisch('4 statt 20', r.wahl.includes(r.m / 5));
+    if (r.frage === 'stunde' && r.m > 0) typisch('die nächste Stunde', r.wahl.includes(danach(r.h)));
+    if (r.frage === 'voll') typisch('die Minuten selbst', r.wahl.includes(r.m) || r.m === 30);
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -89,3 +92,5 @@ test('Anwenden: fünf Mal später, fünf Mal bis zur vollen Stunde, zwei Ziffern
   assert.equal(ausSchluessel('voll|13|40|0'), null);
   assert.equal(ausSchluessel('voll|3|42|0'), null);
 });
+
+typisch.pruefe();

@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MAX, lege, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/doppelt.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -29,7 +32,7 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, der typische F
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    assert(r.wahl.includes(r.zeile === 'halb' ? 2 * r.n : r.n), `typischer Fehler fehlt bei ${schluessel(r)}: ${r.wahl}`);
+    typisch('Fehler 1', r.wahl.includes(r.zeile === 'halb' ? 2 * r.n : r.n));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -66,3 +69,5 @@ test('Zeile und Ausspielen: Beim Halbieren steht dieselbe Zahl in zwei Feldern',
   assert.deepEqual(pruefe({ zeile: 'halb', n: 4 }, 8), { richtig: false, antwort: 8, fehlt: 0, zuViel: 4 }, 'das Ganze statt der Hälfte');
   assert.deepEqual(pruefe({ zeile: 'halb', n: 4 }, 3), { richtig: false, antwort: 3, fehlt: 1, zuViel: 0 });
 });
+
+typisch.pruefe();

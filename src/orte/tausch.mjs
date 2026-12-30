@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: vier Mal-Tausch, drei Plus-Tausch, drei mit Ergebnis
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/tausch.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const ARTEN = ['mal', 'plus'], FRAGEN_ARTEN = ['hinten', 'vorn', 'wert'];
 export const ZEICHEN_FUER = { mal: '×', plus: '+' };
@@ -43,9 +44,7 @@ function angebote(z, r) {
   const q = loesung(r), e = rechne(r.art, r.a, r.b);
   const typisch = r.frage === 'wert' ? (r.art === 'mal' ? [r.a + r.b, ...z.mische([e + r.a, e - r.a, e + r.b, e - r.b])] : [r.a * r.b, ...z.mische([e + 1, e - 1, e + 10])])
     : [r.frage === 'hinten' ? r.b : r.a, e, ...z.mische([q + 1, q - 1])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  for (let x = q + 2; falsch.length < 2; x++) if (!falsch.includes(x)) falsch.push(x);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 2 Reihen mit 3 Punkten sind gedreht 3 Reihen mit 2.

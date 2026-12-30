@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: sechs mit zweistelligem, vier mit dreistelligem Ergebnis oder dreistelliger Zahl
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/schriftgeteilt.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['summe', 'zehner', 'ganz'];
 // Die Stücke einer Rechnung, vom größten an: [{ wert, produkt }]. 72 ÷ 3: [{20, 60}, {4, 12}]: 60 ÷ 3 = 20.
@@ -59,9 +60,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'zehner' ? [q / 10, ...z.mische([q + 10, q - 10]), q + 20, q * 10]
     : r.frage === 'summe' ? [...z.mische([q + 10, q - 10]), q + 1, q - 1]
       : [ohneNull(r.a, r.b), zifferFuerZiffer(r.a, r.b), ...z.mische([q + 10, q - 10]), q + 1, q - 1];
-  const falsch = typisch.filter((x, i, alle) => x >= 2 && x <= 999 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  for (let x = q + 2; falsch.length < 2; x++) if (!falsch.includes(x)) falsch.push(x);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: 10, min: 2, max: 999 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 36 ÷ 3, über den Stücken 30 und 6 stehen ihre Breiten 10 und 2.

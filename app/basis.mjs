@@ -132,3 +132,19 @@ export const phasenLeiste = (geschafft, anzahl, neu = false) => el('div', { clas
   Array.from({ length: anzahl }, (_, i) => el('span', { class: `phase${i < geschafft ? ' voll' : i === geschafft ? ' jetzt' : ''}${neu && i === geschafft - 1 ? ' frisch' : ''}` },
     i < geschafft ? ZEICHEN.haken() : null)));
 
+// ---------- Eine falsche Antwort ausspielen (Entscheidung 63) ----------
+// Das Bild zeigt nach einem Fehler nur, was die Antwort bewirkt, nie die Lösung: Das Kind soll noch einmal denken
+// können. teile: was dafür in die Gruppe neu kommt. w: das Wesen, es schüttelt den Kopf.
+export async function zeigeFalsch(neu, w, teile, dauer = 2000) {
+  neu.replaceChildren(...teile.flat(Infinity).filter(Boolean));
+  bewege(w, 'nein');
+  await warte(dauer);
+}
+// Was zu viel ist: kleine rote, gestrichelte Kästchen ohne Zahl, um x zentriert. Ab dem dreizehnten stehen drei Punkte.
+export function zuViel(n, x, y) {
+  const da = Math.min(n, 12), je = Math.min(da, 6);
+  return [...Array.from({ length: Math.max(0, da) }, (_, i) => svg('rect', { class: 'zuviel', x: x + (i % 6 - je / 2) * 13 + 1, y: y + Math.floor(i / 6) * 13, width: 10, height: 10, rx: 2 })),
+    ...(n > da ? [svg('text', { class: 'marke schlecht', x: x + 48, y: y + 20 }, '…')] : [])];
+}
+// Eine rote Klammer unter einer Strecke, mit der falschen Zahl darunter
+export const roteKlammer = (x1, x2, y, text) => [svg('path', { class: 'klammer', d: `M ${x1} ${y} v 7 H ${x2} v -7` }), svg('text', { class: 'marke gross schlecht', x: (x1 + x2) / 2, y: y + 32 }, String(text))];

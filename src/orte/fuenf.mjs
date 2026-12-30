@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen mit der Fünf, plus und minus gemischt
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/fuenf.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FUENF = 5, MAX = 10;
 // Der Teil über der Fünf: bei 7 die 2
@@ -36,8 +37,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'anzahl' ? [...z.mische([q + 1, q - 1]), k]
     : r.frage === 'summe' ? [k, ...z.mische([q + 1, q - 1]), FUENF]
       : [r.n, ...z.mische([q + 1, q - 1]), FUENF];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x <= MAX + 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { max: MAX + 1 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Fünf Perlen sind geschoben.

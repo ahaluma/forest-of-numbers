@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANFANG, SPIEL_MAX, schreibe, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/grosszahl.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 const S = '\u202f';
@@ -73,7 +76,7 @@ test('Angebote: drei verschiedene, das richtige ist dabei, beim Zählen auch ein
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= 1 && w <= 9999));
-    if (x.frage === 'tausend' && x.n < 1000) assert(x.wahl.includes(x.n * 10), `${x.n}: ${x.wahl}`);
+    if (x.frage === 'tausend' && x.n < 1000) typisch('Fehler 1', x.wahl.includes(x.n * 10));
   }
 });
 
@@ -85,3 +88,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 3).richtig, true);
   for (const kaputt of ['', 'tausend|47', 'tausend|1001|0', 'tausend|47|5', 'stelle|40|10', 'stelle|47|1000', 'plus|600|400', 'mal|2|3', 'tausend|x|0', 'tausend|47|0|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

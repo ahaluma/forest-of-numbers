@@ -28,7 +28,11 @@ function streifenBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': schreibe(r.g, r.t) }, bild, w),
     async spiele(erg) {
       const art = erg.richtig ? 'gut' : 'schlecht', a = erg.antwort;
-      if (r.frage === 'zehntel') male({ zahlen: (nr) => (nr >= r.g * 10 && nr < n ? nr - r.g * 10 + 1 : null) }); // die Zehntel im letzten Streifen abzählen
+      if (!erg.richtig && r.frage !== 'rest') {
+        // Das Bild zählt nur so weit, wie die Antwort sagt: die Zehntel im letzten Streifen, die Streifen oder alle Zehntel.
+        const letzter = Math.max(0, Math.ceil(n / 10) - 1) * 10, ab = r.frage === 'zehntel' ? Math.min(r.g * 10, letzter) : 0;
+        male({ zahlen: (nr) => (r.frage === 'ganze' ? (nr % 10 === 0 && nr / 10 < a ? nr / 10 + 1 : null) : nr >= ab && nr - ab < a ? nr - ab + 1 : null) });
+      } else if (r.frage === 'zehntel') male({ zahlen: (nr) => (nr >= r.g * 10 && nr < n ? nr - r.g * 10 + 1 : null) }); // die Zehntel im letzten Streifen abzählen
       else if (r.frage === 'ganze') male({ zahlen: (nr) => (nr < r.g * 10 && nr % 10 === 0 ? nr / 10 + 1 : null) }); // die vollen Streifen abzählen
       else if (r.frage === 'anzahl') male({ zahlen: (nr) => (nr < n ? nr + 1 : null) }); // alle Zehntel abzählen
       // Ergänzen: so viele Teile dazu färben, wie die Antwort sagt. Was fehlt, bleibt leer und rot gestrichelt.
@@ -52,6 +56,13 @@ function strahlBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': schreibe(r.g, r.t) }, bild, w),
     async spiele(erg) {
       // Der Strahl zählt die Zehntel bis zum Zeiger ab: vom letzten Ganzen aus oder, wenn alle gefragt sind, von 0 aus.
+      if (!erg.richtig) {
+        // Ein roter Zeiger zeigt, wo die Zahl mit der Antwort liegt.
+        const a = erg.antwort, wo = r.frage === 'anzahl' ? a : r.frage === 'ganze' ? a * 10 + r.t : r.g * 10 + a, xa = Math.min(x(wo), x(30) + 10);
+        neu.replaceChildren(svg('line', { class: 'minutenzeiger schlecht', x1: xa, x2: xa, y1: Y - 34, y2: Y + 9 }), svg('text', { class: 'marke schlecht', x: xa, y: Y - 42 }, String(a)));
+        bewege(w, 'nein');
+        return warte(1800);
+      }
       const von = r.frage === 'anzahl' ? 0 : r.g * 10, art = erg.richtig ? 'gut' : 'schlecht';
       neu.replaceChildren(
         ...(r.frage === 'ganze' ? [svg('circle', { class: `ziel ${art}`, cx: x(r.g * 10), cy: Y + 23, r: 11 })]

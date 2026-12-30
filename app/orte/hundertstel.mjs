@@ -30,7 +30,14 @@ function feldBild(r) {
       const art = erg.richtig ? 'gut' : 'schlecht', a = erg.antwort;
       // Die einzelnen Kästchen in der angefangenen Spalte abzählen
       const einzeln = Array.from({ length: e }, (_, i) => svg('text', { class: 'teilnummer klein hell', x: X0 + (z + 0.5) * KAST, y: Y0 + SEITE - (i + 0.5) * KAST + 4 }, String(i + 1)));
-      if (r.frage === 'hundertstel') male({}, einzeln);
+      if (!erg.richtig && r.frage !== 'rest') {
+        const rot = (spalte, text) => svg('text', { class: 'marke winzig gross schlecht', x: X0 + (spalte + 0.5) * KAST, y: Y0 + SEITE + 15 }, text);
+        // Falsch: Das Bild zählt nur so weit, wie die Antwort sagt. Beim Zählen aller Kästchen sind zu viele rot,
+        // übersehene blass mit rotem Rand.
+        if (r.frage === 'hundertstel') male({}, Array.from({ length: Math.min(a, 10) }, (_, i) => svg('text', { class: `teilnummer klein${i < e ? ' hell' : ' rot'}`, x: X0 + (z + 0.5) * KAST, y: Y0 + SEITE - (i + 0.5) * KAST + 4 }, String(i + 1))));
+        else if (r.frage === 'zehntel') male({}, a ? Array.from({ length: Math.min(a, 10) }, (_, i) => rot(i, String(i + 1))) : [rot(0, '0')]);
+        else male({ klassen: (nr) => (nr >= r.n && nr < a ? 'neu schlecht' : nr < r.n && nr >= a ? 'voll uebrig' : null) }, [svg('text', { class: 'marke schlecht', x: MITTE, y: Y0 + SEITE + 22 }, String(a))]);
+      } else if (r.frage === 'hundertstel') male({}, einzeln);
       // Die vollen Spalten abzählen: 1, 2, 3. Ohne volle Spalte steht eine 0 unter der ersten.
       else if (r.frage === 'zehntel') male({}, z ? Array.from({ length: z }, (_, i) => unter(i, String(i + 1), 'gross')) : [unter(0, '0', 'gross')]);
       // Alle Hundertstel zählen: je volle Spalte zehn mehr, dann die einzelnen
@@ -82,6 +89,13 @@ function strahlBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': schreibe(r.n) }, bild, w),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Ein roter Zeiger steht dort, wohin die Antwort zeigt.
+        const xa = Math.min(xu(erg.antwort), 274);
+        neu.replaceChildren(svg('line', { class: 'minutenzeiger schlecht', x1: xa, x2: xa, y1: YU - 30, y2: YU + 8 }), svg('text', { class: 'marke schlecht', x: xa, y: YU - 36 }, String(erg.antwort)));
+        bewege(w, 'nein');
+        return warte(2000);
+      }
       // Der Strahl zählt die Hundertstel vom Zehntel bis zum Zeiger ab.
       const art = erg.richtig ? 'gut' : 'schlecht';
       neu.replaceChildren(...Array.from({ length: e }, (_, k) => svg('text', { class: 'marke winzig', x: xu(k + 1), y: YU + 18 }, String(k + 1))),

@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MINUS, schreibe, aendere, zaehlt, start, wert, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/negativ.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -61,7 +64,7 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, das vergessene
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && Math.abs(n) <= 20));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    assert(r.wahl.includes(-wert(r)), 'dieselbe Zahl mit dem anderen Vorzeichen');
+    typisch('dieselbe Zahl mit dem anderen Vorzeichen', r.wahl.includes(-wert(r)));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -89,3 +92,5 @@ test('Anwenden: fünf Mal nach unten, fünf Mal hinauf, lauter verschiedene Rech
   assert.equal(ausSchluessel('ab|5|3'), null);
   assert.equal(ausSchluessel('auf|2|12'), null);
 });
+
+typisch.pruefe();

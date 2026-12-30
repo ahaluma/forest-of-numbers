@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: vier nach Gelb, drei nach Blau, drei rückwärts
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/verhaeltnis.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['gelb', 'blau', 'kurz'];
 export const TEIL_MAX = 5, GRUPPEN_MAX = 5;
@@ -38,9 +39,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'kurz' ? [r.a, r.k, r.b * r.k, q + 1, q - 1]
     : r.frage === 'gelb' ? [r.b + r.a * r.k - r.a, r.a * r.k, r.b * (r.k + 1), r.b * (r.k - 1), q + 1]
       : [r.a + r.b * r.k - r.b, r.b * r.k, r.a * (r.k + 1), r.a * (r.k - 1), q + 1];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  for (let x = q + 2; falsch.length < 2; x++) if (!falsch.includes(x)) falsch.push(x);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Auf 1 blauen kommen 2 gelbe, mit zwei Gruppen sind es 4 gelbe.

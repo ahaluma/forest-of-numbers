@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: fünf Flächen, fünf fehlende Seiten
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/flaeche.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Das größte Rechteck, das ins Bild passt
 export const BREIT_MAX = 8;
@@ -37,8 +38,7 @@ export const loesung = (r) => (r.frage === 'seite' ? r.h : quadrate(r));
 function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'seite' ? [r.w * r.h - r.w, r.w, q + 1, q - 1] : [r.ecke ? r.w * r.h : r.w + r.h, 2 * (r.w + r.h), ...z.mische([q - r.w, q + r.w]), q + 1];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.frage === 'seite' ? 1 : r.w });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 3 breit, 2 hoch, 6 Quadrate.

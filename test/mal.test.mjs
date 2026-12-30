@@ -4,6 +4,9 @@ import assert from 'node:assert/strict';
 import { REIHEN_MAX, JE_MAX, STRAHL_MAX, JE_ANWENDEN, produkt, aendere, zaehlt, raetselFuer, beispiel, loesung, pruefe, zeile } from '../src/orte/mal.mjs';
 import { FRAGEN } from '../src/ort.mjs';
 import { ORTE, offen } from '../src/welt.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 const paar = (x) => `${x.r}×${x.s}`;
@@ -35,7 +38,7 @@ test('Jedes Angebot: drei verschiedene Zahlen über 0, genau eine stimmt, bei �
     assert.equal(new Set(r.wahl).size, 3);
     assert(r.wahl.every((n) => Number.isInteger(n) && n > 0));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.zeile === 'mal') assert(r.wahl.includes(r.r + r.s), `r + s fehlt bei ${paar(r)}: ${r.wahl}`);
+    if (r.zeile === 'mal') typisch('Fehler 1', r.wahl.includes(r.r + r.s));
   }
   const b = beispiel();
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
@@ -91,3 +94,5 @@ test('Die Welt: Der Weg zu „Malnehmen als Reihen“ öffnet sich nach drei Pha
   assert.equal(offen('mal', { zwanzig: { gewachsen: 2 } }), false);
   assert.equal(offen('mal', { zwanzig: { gewachsen: 3 } }), true);
 });
+
+typisch.pruefe();

@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen, fünf plus und fünf minus
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/bis100.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Freies Spiel: die feste erste Zahl, dazu höchstens so viele gelbe Stangen und Würfel
 export const ERSTE = 32;
@@ -37,8 +38,7 @@ export function passt(a, op, b) {
 // Drei Angebote: das richtige und typische Fehler: nur die Zehner gerechnet, die Einer vergessen oder um 10 daneben.
 function angebote(z, r) {
   const q = loesung(r), vz = r.op === '+' ? 1 : -1, bz = Math.floor(r.b / 10) * 10;
-  const falsch = [r.a + vz * bz, ...z.mische([q + 10, q - 10]), q + 1, q - 1].filter((x, i, alle) => x >= 1 && x <= 100 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, [r.a + vz * bz, ...z.mische([q + 10, q - 10]), q + 1, q - 1], { schritt: 10, max: 100 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht

@@ -60,8 +60,8 @@ Dazu wachsen innerhalb einer Phase die Zahlen von klein nach groß. Welche Zahle
 **Hilfen:**
 
 - **Das Auge.** Ist das Bild zugedeckt, öffnet der Knopf mit dem Auge es. Das zählt als Hilfe.
-- **Die falsche Antwort im Bild.** Es gibt kein Kreuz. Das Bild zeigt, was die Antwort bewirkt: was fehlt, was zu
-  viel ist. Danach darf das Kind noch einmal.
+- **Die falsche Antwort im Bild.** Es gibt kein Kreuz. Das Bild zeigt in Rot, was die Antwort bewirkt: was fehlt, was
+  zu viel ist. Die Lösung zeigt es nach dem ersten Fehler nie. Danach darf das Kind noch einmal denken.
 - **Die Hand.** Nach zwei falschen Versuchen zeigt die Hand die Lösung, und das Bild spielt sie aus.
 
 **Wann ein Ort geschafft ist:** In Anwenden wird jede Rechnung gewertet: ohne Hilfe richtig (erster Versuch, Auge
@@ -90,14 +90,24 @@ geschafft sind. Das Anwenden muss dafür nicht bestanden sein.
 die am Ort davor geschafft ist. Sind alle drei voll, ist der Ort offen. Tippt das Kind auf einen geschlossenen Ort,
 wackelt er, und die Hand zeigt auf den Ort, an dem es weitergeht.
 
+**Das Schild:** Auf der Karte steht an jedem Baum ein kleines Bild. Es zeigt, worum es an diesem Ort geht, zum Beispiel
+ein Zifferblatt oder zwei Münzen. Dasselbe Bild steht oben rechts am Ort.
+
+**Mitten in der Runde aufhören:** Das Spiel merkt sich jedes gelöste Rätsel. Kommt das Kind wieder, geht die Runde beim
+nächsten Rätsel weiter. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist ein Punkt halb voll. Nur das
+freie Spiel beginnt neu.
+
 **So passt sich das Spiel an das Kind an:**
 
 - **Was schwerfällt, kommt wieder.** Eine Rechnung, die das Kind im Anwenden nicht ohne Hilfe gelöst hat, merkt sich
-  das Spiel. In der nächsten Runde Anwenden kommen bis zu drei solche Rechnungen wieder. Löst das Kind eine dreimal
-  ohne Hilfe, gilt sie nicht mehr als schwer.
+  das Spiel. In der nächsten Runde Anwenden stehen bis zu drei solche Rechnungen unter den ersten vier, damit sie
+  sicher drankommen. Jeder Fehler zählt eins dazu (höchstens drei), jede Lösung ohne Hilfe eins ab. Bei null gilt die
+  Rechnung nicht mehr als schwer: Nach einem Fehler genügt also einmal richtig.
 - **Zurück zum Bild.** Ist ein Anwenden nicht bestanden, führt der nächste Schritt zuerst noch einmal durch
   Verbinden, also zu den Rätseln mit Bild. Danach kommt wieder Anwenden.
-- **Start nach Alter.** Das Spiel lockt an den Ort, der zum Alter passt. Es gibt keinen Test am Anfang.
+- **Start nach Alter.** Das Spiel lockt an den ersten Ort, der zum Alter passt. Kinder von 12 Jahren beginnen beim
+  ersten Ort ab 11 („Unter null“). Es gibt keinen Test am Anfang. Sind alle Orte ab dem eigenen Alter ausgewachsen,
+  geht es mit dem ersten Ort der nächstjüngeren Stufe weiter.
 
 ---
 
@@ -759,7 +769,7 @@ jüngere öffnet er sich nach drei Phasen bei „Teilen als Verteilen“.
 ### Typische Fehler und was das Bild zeigt
 
 Der häufigste Fehler ist, **die weißen Teile zu zählen statt aller Teile**: 2/3 statt 2/5, wenn zwei Teile blau und
-drei weiß sind. Diese Zahl steht immer unter den falschen Angeboten. Dazu kommt, obere und untere Zahl zu
+drei weiß sind. Diese Zahl steht oft unter den falschen Angeboten. Dazu kommt, obere und untere Zahl zu
 verwechseln.
 
 - **Obere Zahl gefragt:** Das Bild zählt die blauen Teile ab, in jedem steht seine Nummer: 1, 2, 3.
@@ -767,6 +777,8 @@ verwechseln.
 - **Bild gewählt oder ergänzt:** Das Bild färbt so viele Teile, wie die Antwort sagt, rot bei einer falschen
   Antwort. Was zum Bruch oder zum Ganzen fehlt, bleibt leer und rot gestrichelt. Bei zu vielen ist der Streifen
   voll und rot.
+- **Falsch:** Das Bild zählt so weit, wie die Antwort sagt. Ein Teil ohne Nummer wurde vergessen. Teile, die es gar nicht
+  gibt, stehen als leere rote Kästchen darunter.
 
 ### Noch nicht enthalten
 
@@ -825,7 +837,8 @@ Häufige Fehler sind, **die Seiten zusammenzuzählen** (8 statt 12 bei 6 × 2), 
 Angeboten.
 
 - **Fläche gefragt:** Das Bild zählt die Quadrate ab, in jedem steht seine Nummer, so weit die Antwort reicht. Was
-  fehlt, bleibt leer und rot gestrichelt. Ist die Antwort zu groß, steht darüber der Vergleich, etwa 10 < 14.
+  fehlt, bleibt leer und rot gestrichelt. Ist die Antwort zu groß, stehen leere rote Kästchen darüber,
+  eines für jedes Quadrat zu viel.
 - **Seite gefragt:** Das Bild baut das Rechteck so hoch, wie die Antwort sagt, und zeigt dessen Fläche. Der
   richtige Umriss bleibt stehen, so sieht das Kind, ob sein Rechteck zu hoch oder zu flach ist. Mehr als 6 Reihen
   zeichnet das Bild nicht.
@@ -892,6 +905,8 @@ die 7 hinter dem Komma zu nehmen**. Diese Zahlen stehen unter den falschen Angeb
   Zahlenstrahl stehen die Nummern über den Strichen.
 - **Ergänzen:** Das Bild färbt so viele Teile dazu, wie die Antwort sagt. Was zum Ganzen fehlt, bleibt leer und rot
   gestrichelt. Bei zu vielen ist der Streifen voll und rot.
+- **Falsch:** Das Bild zählt nur so weit, wie die Antwort sagt. Am Zahlenstrahl zeigt ein roter Zeiger, wo die Zahl mit der
+  Antwort liegt.
 
 ### Noch nicht enthalten
 
@@ -1080,7 +1095,8 @@ Schritte am Rand (Fläche statt Umfang) und bei der fehlenden Seite **nicht zu h
 den falschen Angeboten.
 
 - **Umfang gefragt:** Das Bild zählt die Schritte außen herum ab, so weit die Antwort reicht. Was fehlt, bleibt rot
-  gestrichelt. Ist die Antwort zu groß, steht oben zum Beispiel 14 < 16.
+  gestrichelt. Ist die Antwort zu groß, stehen leere rote Kästchen daneben, eines für
+  jeden Schritt zu viel.
 - **Seite gefragt:** Das Bild baut das Rechteck so hoch, wie die Antwort sagt, und zeigt dessen Umfang als rote
   Zahl. Der richtige Umriss bleibt blass gestrichelt stehen.
 
@@ -1142,8 +1158,9 @@ die falsche Stelle zu setzen** (580 statt 508), und beim fehlenden Teil **nur di
 Diese Zahlen stehen unter den falschen Angeboten.
 
 - **Ganze Zahl gefragt:** Unter Platten, Stangen und Würfeln erscheint, wie viele es sind. Sagt die Antwort an einer
-  Stelle etwas anderes, steht es dort rot: 3 ≠ 5 heißt, die Antwort hat 3 Zehner, im Bild sind 5.
-- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint der Vergleich, zum Beispiel 7 ≠ 70.
+  Stelle etwas anderes, steht ihre Ziffer dort rot: Eine rote 3 heißt, die Antwort hat 3 Zehner. Wie viele es im
+  Bild sind, zählt das Kind selbst.
+- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint etwas, bei einer falschen Antwort die rote Zahl des Kindes.
 
 ### Noch nicht enthalten
 
@@ -1212,6 +1229,8 @@ zu nennen** (40 statt 20). Diese Zahlen stehen unter den falschen Angeboten.
   Zeiger die Zahl noch nicht erreicht hat.
 - **Bis zur vollen Stunde, später:** Der Bogen zählt die Fünferschritte vom großen Zeiger bis zum Ziel. Der rote
   Zeiger zeigt, wohin die Antwort führen würde. Im Band ist es ein gefärbtes Stück mit denselben Zahlen.
+- **Falsch:** Bogen und Band zählen nur so weit, wie die Antwort reicht. Landet sie knapp neben einem Fünferschritt oder
+  hinter der vollen Stunde, fehlen die Zahlen, denn die letzte wäre die Lösung.
 
 ### Noch nicht enthalten
 
@@ -1275,8 +1294,8 @@ oder **an die falsche Stelle zu setzen** (2706 statt 2076), und beim fehlenden T
 statt 700). Diese Zahlen stehen unter den falschen Angeboten.
 
 - **Ganze Zahl gefragt:** Unter Blöcken, Platten, Stangen und Würfeln erscheint, wie viele es sind. Sagt die Antwort
-  an einer Stelle etwas anderes, steht es dort rot: 8 ≠ 7 heißt, die Antwort hat 8 Hunderter, im Bild sind 7.
-- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint der Vergleich, zum Beispiel 7 ≠ 700.
+  an einer Stelle etwas anderes, steht ihre Ziffer dort rot: Eine rote 8 heißt, die Antwort hat 8 Hunderter.
+- **Fehlender Teil gefragt:** Nur an dieser Stelle erscheint etwas, bei einer falschen Antwort die rote Zahl des Kindes.
 
 ### Noch nicht enthalten
 
@@ -1476,6 +1495,8 @@ Ziffer einzeln zur 10 zu ergänzen** (0,41 + 0,69 statt 0,59). Diese Zahlen steh
 - **Ergänzen:** Das Bild färbt so viele Kästchen dazu, wie die Antwort sagt. Was fehlt, bleibt leer und rot
   gestrichelt. Darunter steht, wie viele es wären: 110 ≠ 100.
 - **Am Zahlenstrahl:** Die Striche bis zum Zeiger werden abgezählt, über dem Zeiger steht die Zahl.
+- **Falsch:** Das Bild zählt nur so weit, wie die Antwort sagt. Zu viel gezählte Kästchen sind rot, übersehene blass mit
+  rotem Rand. Am Zahlenstrahl steht ein roter Zeiger dort, wohin die Antwort zeigt.
 
 ### Noch nicht enthalten
 
@@ -1543,6 +1564,9 @@ Häufige Fehler sind, **die leeren Kästchen zu zählen** (79 statt 21), **Zehne
 - **Am Doppelstreifen:** Gestrichelte Linien teilen den Streifen in seine gleichen Teile, unter dem blauen Teil
   steht die richtige Zahl in Grün. Eine rote gestrichelte Linie zeigt, wo die Antwort auf der unteren Leiter läge.
 - **Ohne Bild:** Das Auge öffnet den Doppelstreifen. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+- **Falsch:** Im Quadrat werden zu viel gezählte Kästchen rot, übersehene blass mit rotem Rand. Unter dem Streifen aus
+  Teilen liegt derselbe Streifen, in so viele Teile geschnitten, wie die Antwort sagt. Am Doppelstreifen zeigt nur die
+  rote Linie, wo die Antwort läge.
 
 ### Noch nicht enthalten
 
@@ -1605,11 +1629,12 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 
 Häufige Fehler sind, **in die falsche Richtung zu runden** oder einfach abzuschneiden (47 ≈ 40), **die 5
 abzurunden**, **die falsche Stelle zu nehmen** (bei 347 ≈ ☐0 die 3 oder die 7 statt 35) und **zweimal zu runden**
-(449 ≈ 450 ≈ 500). Diese Zahlen stehen unter den falschen Angeboten, der falsche Nachbar immer.
+(449 ≈ 450 ≈ 500). Diese Zahlen stehen unter den falschen Angeboten.
 
-- **Jede Antwort:** Das Wesen rollt zu seinem Nachbarn. Ein grüner Kreis liegt um diese Zahl.
-- **Der falsche Nachbar:** Ein roter gestrichelter Kreis liegt um ihn. Das Wesen ist zur anderen Seite gerollt.
-- **Eine Zahl außerhalb des Bildes:** Oben steht in Rot, was die Antwort bedeutet: 600 ≠ 200.
+- **Richtig:** Das Wesen rollt zu seinem Nachbarn. Ein grüner Kreis liegt um diese Zahl.
+- **Der falsche Nachbar:** Ein roter gestrichelter Kreis liegt um ihn. Das Wesen läuft ein Stück dorthin und kommt
+  zurück.
+- **Eine Zahl außerhalb des Bildes:** Oben steht in Rot, was die Antwort bedeutet: 245 ≈ 600.
 - **Ohne Bild:** Das Auge öffnet den Hügel. Nach einer falschen Antwort zeigt er dasselbe wie oben.
 
 ### Noch nicht enthalten
@@ -1669,10 +1694,11 @@ Häufige Fehler sind, **nur die sichtbaren Würfel zu zählen**, **nur eine Schi
 addieren** (3 + 2 + 4) und bei der Schicht **den Umfang statt der Fläche zu nehmen**. Diese Zahlen stehen unter den
 falschen Angeboten.
 
-- **Jede Antwort:** Das Bild zählt Schicht für Schicht ab. Neben jeder Schicht erscheint die Zahl bis dorthin:
+- **Richtig:** Das Bild zählt Schicht für Schicht ab. Neben jeder Schicht erscheint die Zahl bis dorthin:
   9, 18, 27, 36. Die letzte ist grün.
 - **Frage nach der Höhe:** Das Bild zählt die Schichten: 1, 2, 3.
-- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 10 ≠ 36.
+- **Falsch:** So viele Würfel, wie die Antwort sagt, werden rot. Bleiben welche blau, fehlen sie. Sind es zu viele, stehen
+  leere rote Kästchen daneben. Bei der Höhe bekommen so viele Schichten eine Nummer, wie die Antwort sagt.
 - **Ohne Bild:** Das Auge öffnet den Quader. Nach einer falschen Antwort zeigt er dasselbe wie oben.
 
 ### Noch nicht enthalten
@@ -1736,7 +1762,8 @@ unter den falschen Angeboten, die unveränderte Zahl immer.
 - **An den Streifen:** Beide Streifen zählen ihre gefärbten Teile ab, oben 1, unten 1, 2, 3. Die gestrichelte Linie
   zeigt, dass beide gleich weit reichen. Bei der Frage nach dem Nenner zählt der untere Streifen alle seine Teile.
 - **Am Zahlenstrahl:** Über dem Strahl stehen die großen Schritte, darunter die feinen.
-- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 1 ≠ 3.
+- **Falsch:** Der Streifen wird mit der Antwort neu gezeichnet. Sein roter Teil endet vor oder hinter der gestrichelten
+  Linie. Am Zahlenstrahl zeigt ein roter Kreis, wo der Bruch mit der Antwort liegt.
 - **Ohne Bild:** Das Auge öffnet die Streifen. Nach einer falschen Antwort zeigen sie dasselbe wie oben.
 
 ### Noch nicht enthalten
@@ -1791,10 +1818,11 @@ Häufige Fehler sind, **sich um eins zu verzählen**, **den Rest mit der ganzen 
 beantworten oder 5 + 2 = ☐ mit 2) und **die Fünf selbst zu nennen**. Diese Zahlen stehen unter den falschen
 Angeboten.
 
-- **Jede Antwort:** Unter den blauen Perlen erscheint die 5, unter den gelben der Rest. Bei den Würfeln steht unter
+- **Richtig:** Unter den blauen Perlen erscheint die 5, unter den gelben der Rest. Bei den Würfeln steht unter
   jedem Würfel seine Zahl.
 - **Wegnehmen:** Die Perlen, die weggehen, verblassen: bei 9 − 5 die blauen, bei 8 − ☐ = 5 die gelben.
-- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 8 ≠ 3.
+- **Falsch:** Eine rote Klammer reicht über so viele Perlen, wie die Antwort sagt, und passt nicht zu dem, was gefragt
+  ist. Bei 8 − ☐ = 5 verblassen so viele Perlen, wie die Antwort wegnimmt.
 - **Ohne Bild:** Das Auge öffnet die Kette. Nach einer falschen Antwort zeigt sie dasselbe wie oben.
 
 ### Noch nicht enthalten
@@ -1854,10 +1882,11 @@ Häufige Fehler sind, **nur um eins weiterzuzählen** (2, 4, 6, 7), **einen Schr
 falsche Richtung zu gehen** und beim Schritt **eine Zahl der Folge zu nennen**. Diese Zahlen stehen unter den
 falschen Angeboten.
 
-- **Jede Antwort:** Zwischen je zwei Zahlen erscheint der Schritt: +3, +3, +3 oder −2, −2, −2.
+- **Richtig:** Zwischen je zwei Zahlen erscheint der Schritt: +3, +3, +3 oder −2, −2, −2.
 - **An der Treppe:** Der fehlende Turm wird in Grün gebaut, in seiner richtigen Höhe, mit seiner Zahl darunter.
 - **Am Zahlenstrahl:** Unter der Lücke erscheint die richtige Zahl in Grün.
-- **Falsch:** Oben steht in Rot die Antwort neben der richtigen Zahl: 10 ≠ 12.
+- **Falsch:** Der fehlende Turm wird in Rot so hoch gebaut, wie die Antwort sagt, und davor steht die Stufe, die dadurch
+  entsteht: +2, +2, +4. Am Zahlenstrahl führt ein roter Sprung zur Antwort.
 - **Ohne Bild:** Das Auge öffnet den Zahlenstrahl. Nach einer falschen Antwort zeigt er dasselbe wie oben.
 
 ### Noch nicht enthalten
@@ -1920,14 +1949,14 @@ jüngere öffnet er sich nach drei Phasen bei „Uhr“.
 - **Zum falschen Ganzen ergänzt** (zu 90° statt zu 180°) oder den blauen Winkel wiederholt. Beide sind unter den
   Angeboten. Das Bild schreibt die Zahl in den gelben Winkel und darunter die ganze Rechnung, zum Beispiel
   30° + 150° = 180°.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 150° ≠ 60°.
+- **Falsch:** Ein roter, gestrichelter Zeiger steht dort, wohin die Antwort dreht. Bei Ecke, Gerade und Kreis steht
+  darunter, wie viel beide Winkel zusammen wären: 60° + 20° = 80°.
 
 ### Noch nicht enthalten
 
 - Winkel mit dem Geodreieck messen oder zeichnen. Gelesen werden nur Vielfache von 30°.
 - Winkel im Dreieck (zusammen 180°) und Scheitelwinkel.
 - Spitz, recht und stumpf als Namen. Das Spiel hat keine Wörter.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als eigener Winkel ins Bild gezeichnet.
 
 ## Verhältnis (`verhaeltnis`)
 
@@ -1982,14 +2011,14 @@ für jüngere öffnet er sich nach drei Phasen bei „Brüche erweitern“.
   Spalte ×1, ×2, ×3, und das leere Feld bekommt seine Zahl in Grün.
 - **Rückwärts:** die Zahl der Gruppen statt der Punkte genannt. Das Bild umrandet die erste Gruppe grün und schreibt
   sie darunter: 2 : 3.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 7 ≠ 9.
+- **Falsch:** So viele Punkte, wie die Antwort sagt, werden auf die Gruppen verteilt. Eine Gruppe bleibt leer, oder es
+  sind Punkte übrig. In der Tabelle steht die Antwort rot im leeren Feld neben ihren Nachbarn.
 
 ### Noch nicht enthalten
 
 - Verhältnisse, die nicht aufgehen (2 : 3 = 5 : ☐).
 - Teile vom Ganzen (2 von 5 sind blau) und der Übergang zu Brüchen und Prozent.
 - Maßstab und Rezepte als Anwendungen.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Menge ins Bild gelegt.
 
 ## Tauschaufgaben (`tausch`)
 
@@ -2045,14 +2074,14 @@ Phasen bei „Das ganze Einmaleins“.
   Felder.
 - **Bei den Streifen** zeigt eine grüne gestrichelte Linie am Ende, dass beide Reihen gleich lang sind.
 - **Beim Ergebnis:** plus statt mal gerechnet oder eine Reihe zu viel. Unter beiden Feldern erscheint dieselbe Zahl.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 4 ≠ 5.
+- **Falsch:** Ein roter Rahmen, so breit oder so hoch wie die Antwort, passt nicht um das gedrehte Feld. Unter den
+  Streifen liegt ein roter, der vor oder hinter der Linie endet.
 
 ### Noch nicht enthalten
 
 - Dass Minus und Teilen sich nicht tauschen lassen (7 − 3 ist nicht 3 − 7).
 - Drei Zahlen geschickt ordnen (7 + 8 + 3 = 7 + 3 + 8).
 - Das Feld dreht sich nicht sichtbar, der Zwilling liegt schon gedreht daneben.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsches Feld gelegt.
 
 ## Schriftlich plus (`schriftlich`)
 
@@ -2106,7 +2135,8 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
   Angeboten. Das Bild rechnet von rechts nach links vor: unter jeder Spalte die kleine Rechnung (7 + 5 = 12), die
   Ziffer in Grün und die grüne Eins in der nächsten Spalte.
 - **Einen Zehner oder Hunderter daneben.** Auch das ist unter den Angeboten.
-- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 522 ≠ 632.
+- **Falsch:** Die Antwort steht Ziffer für Ziffer unter den Spalten. Wo eine Ziffer nicht stimmt, ist sie rot umrahmt. So
+  sieht das Kind, welche Spalte es noch einmal rechnen soll, aber nicht, was dort hingehört.
 
 ### Noch nicht enthalten
 
@@ -2167,7 +2197,8 @@ bei „Schriftlich plus“.
   jeder Rechnung mit Entbündeln unter den Angeboten. Das Bild rechnet von rechts nach links vor: Es holt zehn grüne
   Plättchen, lässt die weggehenden verblassen und schreibt die kleine Rechnung (12 − 8 = 4) und die Ziffer darunter.
 - **Vergessen, dass links eins fehlt.** Der leere Ring in der linken Spalte zeigt es.
-- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 226 ≠ 174.
+- **Falsch:** Die Antwort steht Ziffer für Ziffer unter den Spalten. Wo eine Ziffer nicht stimmt, ist sie rot umrahmt. So
+  sieht das Kind, welche Spalte es noch einmal rechnen soll, aber nicht, was dort hingehört.
 
 ### Noch nicht enthalten
 
@@ -2227,7 +2258,8 @@ Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort v
   Summe: 180 + 24 = 204.
 - **Nur Ziffer mal Ziffer hingeschrieben**, ohne die Teile zusammenzuzählen. Auch das ist unter den Angeboten.
 - In der geschriebenen Rechnung erscheint Zeile für Zeile jeder Teil, dann die Summe.
-- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 42 ≠ 204.
+- **Falsch:** Unter dem Rechteck stehen die Teile, noch nicht ausgerechnet, und dass sie nicht die Antwort ergeben:
+  30 × 6 + 4 × 6 ≠ 42. Untereinander stehen neben leeren Zeilen dieselben Teile, unter dem Strich in Rot die Antwort.
 
 ### Noch nicht enthalten
 
@@ -2288,7 +2320,7 @@ drei Phasen bei „Schriftlich mal“.
   Stück (2 statt 20). Das Bild schreibt über jedes Stück seine Breite und darunter die Summe: 20 + 4 = 24.
 - **Jede Ziffer für sich geteilt und den Rest weggelassen** (72 ÷ 3 = 20). Auch das ist unter den Angeboten. Die
   geschriebene Rechnung zeigt, dass nach dem ersten Stück noch 12 bleiben.
-- Bei jeder falschen Antwort steht in Rot, was nicht stimmt, zum Beispiel 6 ≠ 24.
+- **Falsch:** Das Bild macht die Probe: 14 × 4 = 56 ≠ 96.
 
 ### Noch nicht enthalten
 
@@ -2348,14 +2380,14 @@ Phasen bei „Plus und Minus bis 100“.
   Angeboten. Das Bild zählt der Reihe nach mit: Über jeder Münze steht, wie viel es bis dahin ist (10, 12, 14).
 - **Beim Ergänzen einen Zehner zu viel** (65 + 45 = 100) oder den Betrag wiederholt. Beide sind unter den Angeboten.
   Das Bild legt die fehlenden Münzen grün umrandet unter das Schild, im Streifen steht + 35 über dem fehlenden Stück.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 3 ≠ 14.
+- **Falsch:** Die Antwort erscheint als Münzen mit rotem Rand. Beim Ergänzen steht dabei, wie viel es zusammen wäre:
+  7 + 2 = 9. Am Streifen liegt ein roter, der zu kurz oder zu lang ist.
 
 ### Noch nicht enthalten
 
 - Echtes Geld mit Währung, Scheine und Kommabeträge.
 - Einen Betrag mit möglichst wenigen Münzen legen und Wechselgeld.
 - Im freien Spiel gibt es nur 1, 5 und 10, weil mehr Knöpfe nicht nebeneinander passen.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falsche Münzen gelegt.
 
 ## Längen (`laengen`)
 
@@ -2408,14 +2440,13 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 - **m und cm einfach zusammengezählt** (1 m 15 cm = 16 cm). Immer unter den Angeboten. Das Bild schreibt unter jeden
   Meter, wie viele cm es sind, und über den Stab 100 + 15 = 115 cm.
 - **Beim Ergänzen einen Zehner daneben.** Über dem gestrichelten Stück steht + 75.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 5 ≠ 7.
+- **Falsch:** Über dem Stab liegt ein roter, so lang wie die Antwort. Er ist zu kurz oder zu lang.
 
 ### Noch nicht enthalten
 
 - Millimeter und Kilometer, Längen mit Komma (1,30 m).
 - Schätzen und echte Dinge messen.
 - Länder, die mit Zoll und Fuß messen, haben noch keine eigene Fassung.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Stab gelegt.
 
 ## Symmetrie (`symmetrie`)
 
@@ -2471,14 +2502,14 @@ Phasen bei „Plus und Minus bis 100“.
 - **Knapp daneben** (9 statt 10): Einer der beiden Nachbarn ist immer unter den Angeboten.
 - **Bei der Achse:** den Abstand statt der Mitte genannt. Das Bild setzt die Achse und zeigt beide Bögen.
 - Im Gitter erscheint die ganze Figur gespiegelt in Gelb.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 9 ≠ 10.
+- **Falsch:** Der rote Punkt oder die rote Achse steht dort, wo die Antwort liegt. Zwei Bögen zeigen, dass die Abstände
+  verschieden sind. Im Gitter landet die ganze Figur in Rot an der falschen Stelle.
 
 ### Noch nicht enthalten
 
 - Waagerechte und schräge Achsen, Drehen und Verschieben.
 - Symmetrische Figuren erkennen oder selbst zeichnen.
 - Achsen zwischen zwei Zahlen (bei 4,5).
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht als falscher Punkt gesetzt.
 
 ## Große Zahlen (`grosszahl`)
 
@@ -2531,14 +2562,14 @@ Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jünge
   Angeboten. Das Bild setzt eine grüne Klammer unter die Tausender-Gruppe und schreibt 15 × 1 000 darunter.
 - **Eine andere Ziffer derselben Zahl genannt.** Unter der Spalte steht dann 9 × 10 000 = 90 000.
 - **Beim Zusammenzählen:** Unter dem Punkt am Zahlenstrahl steht 900 000 = 900 × 1 000.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 150 ≠ 15.
+- **Falsch:** Unter der Tafel steht dieselbe Rechnung mit der Antwort: 150 × 1 000 = 150 000. Das ist nicht die Zahl in
+  der Tafel. Am Strahl liegt ein roter Kreis dort, wo die Antwort liegt.
 
 ### Noch nicht enthalten
 
 - Zahlen, die keine vollen Tausender sind (47 250), und Zahlen über einer Million.
 - Große Zahlen vergleichen, runden und schriftlich rechnen.
 - Länder mit anderer Gruppierung, etwa Lakh und Crore in Nepal und Indien, haben noch keine eigene Fassung.
-- Die falsche Antwort wird als Zahl gezeigt, aber nicht ins Bild gesetzt.
 
 ## Koordinaten (`koordinaten`)
 
@@ -2591,7 +2622,7 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
   Zahl an der Achse bekommt einen grünen Ring, die falsche einen roten gestrichelten.
 - **Beim Wandern die falsche Zahl geändert** oder nur die Schritte genannt. Das Bild zeichnet den Weg zum neuen Punkt
   und umringt seine Zahl an der Achse.
-- Bei jeder falschen Antwort steht oben rechts in Rot, was nicht stimmt, zum Beispiel 6 ≠ 3.
+- **Falsch:** Der Weg führt zu dem Punkt, den die Antwort meint. Dort steht ein roter Punkt, der blaue liegt woanders.
 
 ### Noch nicht enthalten
 

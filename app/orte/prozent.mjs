@@ -2,7 +2,7 @@
 // Bild 1 ist das Hunderterquadrat aus „Hundertstel“: p von 100 Kästchen sind gefärbt. Bild 2 ist ein Streifen aus
 // gleichen Teilen, einer ist gefärbt. Bild 3 ist der Doppelstreifen: über ihm die Prozente von 0 bis 100, unter ihm
 // die Zahl von 0 bis zum Ganzen. Was ein Rätsel ist, steht in src/orte/prozent.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import { quadrat } from './hundertstel.mjs';
 import * as logik from '../../src/orte/prozent.mjs';
 
@@ -13,16 +13,23 @@ const SICHT = '40 8 240 236', MITTE = 160, XL = 60, WEIT = 200;
 const X0 = 90, Y0 = 56, SEITE = 140, KAST = SEITE / 10;
 function feldBild(r) {
   const w = wesen(MITTE, 30), bild = svg('g', { class: 'bild' }), z = Math.floor(r.p / 10), e = r.p % 10;
-  const male = (dazu = []) => bild.replaceChildren(...quadrat(X0, Y0, SEITE, r.p).flat(), ...dazu);
+  const male = (dazu = [], wahl) => bild.replaceChildren(...quadrat(X0, Y0, SEITE, r.p, wahl).flat(), ...dazu);
   male();
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.p} %` }, bild, w),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // So viele Kästchen, wie die Antwort sagt: Zu viele sind rot, übersehene blass mit rotem Rand.
+        const a = erg.antwort;
+        male([svg('text', { class: 'marke schlecht', x: MITTE, y: Y0 + SEITE + 22 }, `${a} %`)], { klassen: (nr) => (nr >= r.p && nr < a ? 'neu schlecht' : nr < r.p && nr >= a ? 'voll uebrig' : null) });
+        bewege(w, 'nein');
+        return warte(2000);
+      }
       // Alle gefärbten Kästchen zählen: je volle Spalte zehn mehr, dann die einzelnen
       const unter = (spalte, text, klasse = '') => svg('text', { class: `marke winzig ${klasse}`, x: X0 + (spalte + 0.5) * KAST, y: Y0 + SEITE + 15 }, text);
       male([...Array.from({ length: z }, (_, i) => unter(i, String((i + 1) * 10))), ...(e ? [unter(z, String(r.p), 'gut')] : [])]);
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { male(); w.classList.remove('hopp', 'nein'); },
   };
@@ -38,10 +45,15 @@ function teileBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.p} %` }, bild, w),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Derselbe Streifen, in so viele Teile geschnitten, wie die Antwort sagt: Ein Teil ist nicht so breit wie der gefärbte.
+        const a = Math.min(erg.antwort, 40), t = WEIT / a;
+        return zeigeFalsch(neu, w, [Array.from({ length: a }, (_, i) => svg('rect', { class: `teil ${i === 0 ? 'neu schlecht' : 'frei'}`, x: XL + i * t + 0.7, y: Y + HOCH + 10, width: t - 1.4, height: 26, rx: 2 })), svg('text', { class: 'marke schlecht', x: MITTE, y: Y + HOCH + 60 }, String(erg.antwort))]);
+      }
       // Das Bild zählt die Teile ab: 1, 2, 3, 4
       neu.replaceChildren(...Array.from({ length: k }, (_, i) => svg('text', { class: `teilnummer${i === 0 ? ' hell' : ''}`, x: XL + (i + 0.5) * b, y: Y + HOCH / 2 + 6 }, String(i + 1))));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -65,15 +77,15 @@ function bandBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, w),
     async spiele(erg) {
       // Der Streifen wird in gleiche Teile geteilt. Unter jedem Teilstrich bis zum Anteil steht sein Wert: 20, 40, 60.
-      // Eine falsche Antwort steht rot an ihrer eigenen Stelle unter dem Streifen.
+      // Falsch: Die Antwort steht rot an ihrer eigenen Stelle unter dem Streifen, dazu nur die Teilstriche.
       const bis = (r.p * k) / 100, a = Math.max(0, Math.min(r.g, erg.antwort));
-      neu.replaceChildren(
-        ...Array.from({ length: k - 1 }, (_, i) => svg('line', { class: 'teilung', x1: XL + ((i + 1) / k) * WEIT, x2: XL + ((i + 1) / k) * WEIT, y1: YB, y2: YB + HB })),
-        ...Array.from({ length: bis }, (_, i) => svg('text', { class: `marke ${i === bis - 1 ? 'gut' : 'klein'}`, x: XL + ((i + 1) / k) * WEIT, y: YB + HB + (i === bis - 1 ? 20 : 18) }, String(((i + 1) * r.g) / k))),
-        ...(erg.richtig ? [] : [svg('line', { class: 'minutenzeiger schlecht', x1: XL + (a / r.g) * WEIT, x2: XL + (a / r.g) * WEIT, y1: YB - 4, y2: YB + HB + 26 }),
-          svg('text', { class: 'marke schlecht', x: XL + (a / r.g) * WEIT, y: YB + HB + 44 }, String(erg.antwort))]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1400 : 2200);
+      const teilung = Array.from({ length: k - 1 }, (_, i) => svg('line', { class: 'teilung', x1: XL + ((i + 1) / k) * WEIT, x2: XL + ((i + 1) / k) * WEIT, y1: YB, y2: YB + HB }));
+      if (!erg.richtig) return zeigeFalsch(neu, w, [teilung, svg('line', { class: 'minutenzeiger schlecht', x1: XL + (a / r.g) * WEIT, x2: XL + (a / r.g) * WEIT, y1: YB - 4, y2: YB + HB + 26 }),
+        svg('text', { class: 'marke schlecht', x: XL + (a / r.g) * WEIT, y: YB + HB + 44 }, String(erg.antwort))]);
+      neu.replaceChildren(...teilung,
+        ...Array.from({ length: bis }, (_, i) => svg('text', { class: `marke ${i === bis - 1 ? 'gut' : 'klein'}`, x: XL + ((i + 1) / k) * WEIT, y: YB + HB + (i === bis - 1 ? 20 : 18) }, String(((i + 1) * r.g) / k))));
+      bewege(w, 'hopp');
+      await warte(1400);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
     q,

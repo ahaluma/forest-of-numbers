@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: sieben Spiegelbilder, drei Achsen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/symmetrie.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['spiegel', 'achse'], MAX = 40;
 // Das Spiegelbild von p an der Achse m
@@ -42,9 +43,7 @@ function angebote(z, r) {
   const q = loesung(r), s = spiegel(r.m, r.p), d = Math.abs(r.m - r.p);
   const typisch = r.frage === 'spiegel' ? [r.p < r.m ? r.m + r.p : r.m - (r.p - r.m) - 1, ...z.mische([q + 1, q - 1]), 2 * r.m, r.m + 2 * d]
     : [Math.abs(s - r.p), ...z.mische([q + 1, q - 1]), d, r.p + s];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && x !== r.p && alle.indexOf(x) === i).slice(0, 2);
-  for (let x = q + 2; falsch.length < 2; x++) if (!falsch.includes(x)) falsch.push(x);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { passt: (x) => x !== r.p });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Achse bei 5, Punkt bei 3, Spiegelbild bei 7.

@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: 300 + 40 + 2 = ☐, 300 + ☐ + 2 = 342, ☐ + 40 + 2 = 342
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/hunderter.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const HOECHSTENS = 999;
 export const PLATTEN_FUER_WEITER = 2;
@@ -47,8 +48,7 @@ export function verwechselt(n) {
 function angebote(z, r) {
   const q = loesung(r), n = r.n;
   const typisch = r.form === 'Z' ? [q / 10, teile(n).e * 10, q + 10] : r.form === 'H' ? [q / 100, q / 10, q + 100] : [...verwechselt(n), ...z.mische([n + 10, n - 10, n + 100, n - 100].filter((x) => x >= 100 && x <= HOECHSTENS))];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.form === 'H' ? 100 : 10, max: HOECHSTENS });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: eine Platte, zwei Stangen, drei Würfel.

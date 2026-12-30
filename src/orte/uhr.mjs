@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: 3:15 + 0:20 = 3:☐ und 3:40 + 0:☐ = 4:00
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/uhr.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Eine Zeit schreiben: Stunde, Doppelpunkt, Minuten mit zwei Ziffern
 export const schreibe = (h, m) => `${h}:${String(m).padStart(2, '0')}`;
@@ -44,8 +45,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'stunde' ? [...(r.m ? [danach(r.h)] : []), blatt(r.m), ...z.mische([danach(r.h), davor(r.h)])]
     : r.frage === 'minuten' ? [blatt(r.m), ...z.mische([r.m + 5, r.m - 5])]
       : [r.m, q / 5, ...z.mische([q + 5, q - 5])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, r.frage === 'stunde' ? { max: 12 } : { schritt: 5, max: 60 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Es ist 3 Uhr.

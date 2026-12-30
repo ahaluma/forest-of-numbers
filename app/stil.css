@@ -29,7 +29,7 @@ svg { display: block; width: 100%; height: 100%; }
 
 /* Bühne: das Bild */
 .buehne { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; }
-.buehne svg { max-height: 100%; }
+.buehne svg { max-height: 100%; overflow: visible; }
 .buehne.zu svg .bild { visibility: hidden; }
 .zelle { fill: #fff; stroke: var(--rand); stroke-width: 2.5; }
 .zelle.tippbar { cursor: pointer; }
@@ -126,6 +126,10 @@ svg { display: block; width: 100%; height: 100%; }
 .ortknopf:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--rand); }
 .ortknopf.zu { border-style: dashed; background: var(--hell); box-shadow: none; }
 .ortknopf.zu svg { opacity: .4; }
+/* Das Schild des Ortes (Entscheidung 64): links unten am Baum, wo nie Laub ist. Auch ein geschlossener Ort zeigt es klar. */
+.ortknopf .schild { position: absolute; left: -20px; bottom: -8px; width: 68px; height: 68px; padding: 6px; background: #fff; border: 3px solid #b9a98a; border-radius: 16px; }
+.ortknopf.zu .schild { opacity: 1; border-color: var(--rand); border-style: dashed; }
+.schildplatz { padding: 5px; border-radius: 14px; }
 .ortknopf.nein { animation: wackeln .4s 2; }
 .ortknopf.wink { animation: puls .5s 3; }
 .schloss { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); display: flex; align-items: center; gap: 5px; background: #fff;
@@ -241,8 +245,9 @@ svg .versteckt { visibility: hidden; }
 .funken i { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: var(--gelb); opacity: 0;
   animation: funke 1s .25s ease-out; transform: rotate(var(--w)) translateY(0); }
 @keyframes funke { 0% { opacity: 1; transform: rotate(var(--w)) translateY(-30px) scale(.6); } 100% { opacity: 0; transform: rotate(var(--w)) translateY(-130px) scale(1.2); } }
-.ortknopf .punkte { position: absolute; left: 0; right: 0; bottom: -20px; display: flex; justify-content: center; gap: 5px; }
+.ortknopf .punkte { position: absolute; left: 48px; right: 0; bottom: -20px; display: flex; justify-content: center; gap: 5px; }
 .ortknopf .punkte i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--rand); background: #fff; }
+.ortknopf .punkte i.halb { background: linear-gradient(90deg, var(--gruen) 50%, #fff 50%); border-color: var(--gruen); }
 .ortknopf .punkte i.voll { background: var(--gruen); border-color: var(--gruen); }
 @media (prefers-reduced-motion: reduce) { .funken { display: none; } .schritt.frisch, .phase.frisch { animation: none; } }
 .zelle.duenn { stroke-width: 1.5; }
@@ -330,7 +335,7 @@ svg .versteckt { visibility: hidden; }
 .quadrat.gut { fill: var(--gruen); stroke: #1f4a37; }
 .quadrat.schlecht { fill: var(--rot); stroke: #8f2a22; }
 .quadrat.loch { fill: #fff; stroke: var(--rot); stroke-dasharray: 4 3; }
-.quadratzahl { font-size: 9.5px; font-weight: 700; text-anchor: middle; fill: var(--text); }
+.quadratzahl { font-size: 11px; font-weight: 700; text-anchor: middle; fill: var(--text); }
 .quadratzahl.hell { fill: #fff; }
 .umriss { fill: #e3ecfb; stroke: #1d4fa3; stroke-width: 3; }
 .seitenzahl { font-size: 15px; font-weight: 700; text-anchor: middle; fill: var(--text); }
@@ -345,9 +350,11 @@ svg .versteckt { visibility: hidden; }
 .ganzrahmen { fill: none; stroke: var(--rand); stroke-width: 2; }
 .teilnummer.klein { font-size: 11px; }
 .zeiger { stroke: var(--blau); stroke-width: 3; stroke-linecap: round; }
-.marke.winzig { font-size: 8px; font-weight: 700; fill: #5b645f; }
+.marke.winzig { font-size: 9.5px; font-weight: 700; fill: #5b645f; }
 .zeile .zahl + .feld { margin-left: -6px; }
-.zeile .feld + .zahl { margin-left: -6px; }
+.zeile .feld + .zahl { margin-left: -9px; }
+/* Im Feld steht ein Zeichen (3 < 5): Hier gehören Feld und Zahl nicht zusammen */
+.zeile.mitzeichen .zahl + .feld, .zeile.mitzeichen .feld + .zahl { margin-left: 0; }
 .zaehler.rechnung .bruch, .zaehler.rechnung .ganzes { color: var(--text); }
 
 /* Ort „Unter null“ (Entscheidung 25) */
@@ -382,7 +389,7 @@ svg .versteckt { visibility: hidden; }
 .kante.gut { stroke: var(--gruen); }
 .kante.schlecht { stroke: var(--rot); }
 .kante.loch { stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 3 3; }
-.kantenzahl { font-size: 9px; font-weight: 700; text-anchor: middle; fill: #1d4fa3; }
+.kantenzahl { font-size: 10px; font-weight: 700; text-anchor: middle; fill: #1d4fa3; }
 .kantenzahl.gut { fill: var(--gruen); }
 .kantenzahl.schlecht { fill: var(--rot); }
 .umriss.ohnerand { stroke: none; }
@@ -583,3 +590,44 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 
 /* Im Kopf stehen mehrere runde Knöpfe nebeneinander (Entscheidung 57) */
 .kopf .rechts { display: flex; gap: 8px; flex: none; }
+
+/* Enge Stellen (Entscheidung 62) */
+.schritt-knopf.lang { font-size: 1.05rem; }
+.zeile.knapp { gap: 5px; font-size: 1.9rem; white-space: nowrap; }
+.zeile.lang.knapp { gap: 3px; font-size: 1.6rem; }
+.zeile.lang.knapp .feld { min-width: 46px; height: 50px; }
+
+/* Handy quer: links das Bild, rechts die Rechnung und die Knöpfe (Entscheidung 62) */
+@media (orientation: landscape) and (max-height: 500px) {
+  #spiel { max-width: 900px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto minmax(0, 1fr);
+    gap: 6px 14px; padding: 6px 14px; }
+  #spiel > * { grid-column: 2; }
+  #spiel > .kopf { grid-column: 1 / -1; }
+  #spiel > .buehne { grid-column: 1; grid-row: 2 / -1; height: 100%; }
+  #spiel > .karte, #spiel > .kinder, #spiel > .neu { grid-column: 1 / -1; grid-row: 2 / -1; }
+  #spiel > .hand { grid-column: auto; }
+  .zeile, .zaehler, .zaehler.rechnung { min-height: 52px; }
+  .zeile .feld { height: 50px; }
+  .tasten { gap: 6px; }
+  .tasten button { height: 44px; padding: 6px; }
+  .weiter { align-self: center; min-height: 0; }
+}
+/* Tablet: Das Spiel darf breiter werden, damit das Bild nicht klein in der Mitte steht. */
+@media (min-width: 700px) and (min-height: 800px) { #spiel { max-width: 680px; } }
+
+/* Falsche Antworten im Bild (Entscheidung 63): rot und gestrichelt, nie mit der Lösung daneben */
+.zuviel { fill: #fff; stroke: var(--rot); stroke-width: 2; stroke-dasharray: 3 2; }
+.klammer { fill: none; stroke: var(--rot); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 5 4; }
+.marke.klein.schlecht { fill: var(--rot); font-weight: 700; }
+.baustein.rot { fill: #f3b8b2; stroke: var(--rot); stroke-dasharray: 3 2; }
+.falschrahmen { fill: none; stroke: var(--rot); stroke-width: 2.5; stroke-dasharray: 5 4; }
+.muenze.schlecht { stroke: var(--rot); stroke-width: 3; stroke-dasharray: 5 3; }
+.gleichlinie.schlecht, .sprung.schlecht, .schenkel.schlecht { stroke: var(--rot); stroke-dasharray: 5 4; }
+.punkt.falschpunkt { fill: var(--rot); stroke: #8f2a22; stroke-width: 1; }
+.zaehlring { fill: none; stroke: var(--rot); stroke-width: 2; }
+.teil.voll.uebrig { fill: #cfe0fb; stroke: var(--rot); stroke-dasharray: 3 2; }
+.gitterfeld.rot { fill: #f3b8b2; stroke: var(--rot); stroke-width: 1.5; stroke-dasharray: 3 2; }
+.ring.rotring { stroke: var(--rot); stroke-dasharray: 5 4; }
+.teilnummer.rot { fill: var(--rot); }
+.wuerfel.vorn.gezaehlt { fill: #e06a5f; stroke: #8f2a22; } .wuerfel.oben.gezaehlt { fill: #f0a59e; stroke: #8f2a22; } .wuerfel.seite.gezaehlt { fill: #c24a3f; stroke: #8f2a22; }
+

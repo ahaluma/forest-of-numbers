@@ -2,7 +2,7 @@
 // Bild 1 ist die Perlenkette: zehn Perlen, fünf blaue und fünf gelbe. Die gezählten sind nach links geschoben, die
 // anderen warten rechts hinter einer Lücke. Bild 2 sind zwei Würfel: einer zeigt die Fünf, der andere den Rest.
 // Was ein Rätsel ist, steht in src/orte/fuenf.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch, roteKlammer } from '../basis.mjs';
 import * as logik from '../../src/orte/fuenf.mjs';
 
 const { FUENF, MAX, ANFANG, ZAHLEN_FUER_WEITER, rest, aendere, zaehlt, loesung } = logik;
@@ -21,7 +21,6 @@ function kette() {
 const unter = (a, b, n, text, klasse) => svg('text', { class: `marke gross ${klasse}`, x: (perleX(a, n) + perleX(b, n)) / 2, y: Y + 44 }, text);
 // Die Fünf und der Rest mit ihren Zahlen, darüber die ganze Zahl
 const zahlen = (n) => [unter(0, Math.min(n, FUENF) - 1, n, String(Math.min(n, FUENF)), 'start'), ...(n > FUENF ? [unter(FUENF, n - 1, n, String(rest(n)), 'gelbzahl')] : [])];
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 250, y: 30 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 function perlenBild(r) {
   const k = kette(), w = wesen(MITTE, 62), neu = svg('g');
@@ -29,12 +28,19 @@ function perlenBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': String(r.n) }, svg('g', { class: 'bild' }, k.g, neu), w),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Die rote Klammer reicht über so viele Perlen, wie die Antwort sagt: über alle, über den Rest oder über die, die weggehen.
+        const a = erg.antwort, ab = r.frage === 'anzahl' || r.frage === 'summe' ? 0 : r.frage === 'bleibt' ? Math.max(0, r.n - a) : FUENF, px = (i) => LINKS + i * WEITE;
+        if (r.frage === 'weg') k.perlen.slice(0, FUENF).forEach((p) => p.classList.add('blass'));
+        if (r.frage === 'bleibt') k.perlen.slice(ab, r.n).forEach((p) => p.classList.add('blass'));
+        return zeigeFalsch(neu, w, roteKlammer(px(ab) - R, Math.max(px(ab), Math.min(px(ab + a - 1), RECHTS)) + R, Y + 18, a));
+      }
       // Unter den Perlen stehen die Fünf und der Rest. Beim Wegnehmen verblasst, was weggeht.
-      neu.replaceChildren(...zahlen(r.n), ...(erg.richtig ? [] : [falschText(r, erg)]));
+      neu.replaceChildren(...zahlen(r.n));
       if (r.frage === 'weg') k.perlen.slice(0, FUENF).forEach((p) => p.classList.add('blass'));
       if (r.frage === 'bleibt') k.perlen.slice(FUENF, r.n).forEach((p) => p.classList.add('blass'));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); k.setze(r.n); w.classList.remove('hopp', 'nein'); },
   };
@@ -49,10 +55,11 @@ function wuerfelBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': String(r.n) }, svg('g', { class: 'bild' }, wuerfel(XA, YW, FUENF, 'blau'), wuerfel(XB, YW, rest(r.n), 'gelb'), neu), w),
     async spiele(erg) {
-      neu.replaceChildren(svg('text', { class: 'marke gross start', x: XA, y: YW + 70 }, String(FUENF)), svg('text', { class: 'marke gross gelbzahl', x: XB, y: YW + 70 }, String(rest(r.n))),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      // Falsch: Die Klammer mit der Antwort steht unter dem, was gefragt ist, unter beiden Würfeln oder unter dem gelben.
+      if (!erg.richtig) return zeigeFalsch(neu, w, r.frage === 'anzahl' || r.frage === 'summe' ? roteKlammer(XA - 40, XB + 40, YW + 48, erg.antwort) : roteKlammer(XB - 40, XB + 40, YW + 48, erg.antwort));
+      neu.replaceChildren(svg('text', { class: 'marke gross start', x: XA, y: YW + 70 }, String(FUENF)), svg('text', { class: 'marke gross gelbzahl', x: XB, y: YW + 70 }, String(rest(r.n))));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

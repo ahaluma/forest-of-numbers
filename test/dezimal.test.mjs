@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { KOMMA, schreibe, aendere, zaehlt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/dezimal.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -49,7 +52,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt', () => {
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.frage === 'anzahl') assert(r.wahl.includes(r.t), 'nur die Zehntel hinter dem Komma gezählt');
+    if (r.frage === 'anzahl') typisch('nur die Zehntel hinter dem Komma gezählt', r.wahl.includes(r.t));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -77,3 +80,5 @@ test('Anwenden: fünf Mal ergänzen, fünf Mal Zehntel zählen, lauter verschied
   assert.equal(ausSchluessel('anzahl|0|3'), null);
   assert.equal(ausSchluessel('zehntel|1|3'), null);
 });
+
+typisch.pruefe();

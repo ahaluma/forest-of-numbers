@@ -63,7 +63,17 @@ test('Start nach Alter: Was zum Alter passt, ist offen, und dort geht es weiter'
   assert.equal(dran({}, 6), 'zehn');
   assert.equal(dran({}, 7), 'stellen');
   assert.equal(dran({}, 8), 'mal');
-  assert.equal(dran({}, 12), ORTE.at(-1).id, 'ältere Kinder beginnen am letzten Ort, den es gibt');
+  assert.equal(dran({}, 11), 'negativ');
+  assert.equal(dran({}, 12), 'negativ', 'ältere Kinder beginnen am ersten Ort der ältesten Stufe');
+  const fertigAb = (alter) => Object.fromEntries(ORTE.filter((o) => o.ab >= alter).map((o) => [o.id, { gewachsen: 4 }]));
+  assert.equal(dran(fertigAb(11), 12), 'schriftgeteilt', 'danach der erste Ort der nächstjüngeren Stufe');
+  // Der Weg läuft innerhalb einer Stufe immer vorwärts
+  for (const alter of [6, 9, 12]) {
+    const staende = {}, folge = [];
+    for (let id = dran(staende, alter); id; id = dran(staende, alter)) { folge.push(ORTE.findIndex((o) => o.id === id)); staende[id] = { gewachsen: 4 }; }
+    assert.equal(folge.length, ORTE.length, 'jeder Ort kommt einmal dran');
+    folge.slice(1).forEach((n, i) => assert(n > folge[i] || ORTE[n].ab < ORTE[folge[i]].ab, `${alter}: ${ORTE[folge[i]].id} → ${ORTE[n].id}`));
+  }
   assert.equal(dran({ zehn: { gewachsen: 3 } }, 6), 'zehn', 'der eigene Ort ist noch nicht ausgewachsen');
   assert.equal(dran({ zehn: { gewachsen: 4 } }, 6), 'plus');
   assert.equal(dran(Object.fromEntries(ORTE.map((o) => [o.id, { gewachsen: 4 }])), 6), null);

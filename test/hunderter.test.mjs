@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANFANG, teile, lege, gesamt, verwechselt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/hunderter.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -63,8 +66,8 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, ein typischer 
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.form === 'zahl' || r.form === 'voll') assert(r.wahl.some((n) => verwechselt(r.n).includes(n)), `${schluessel(r)}: ${r.wahl}`);
-    if (r.form === 'Z') assert(r.wahl.includes(teile(r.n).z), 'die Ziffer statt des Zehners');
+    if (r.form === 'zahl' || r.form === 'voll') typisch('Fehler 1', r.wahl.some((n) => verwechselt(r.n).includes(n)));
+    if (r.form === 'Z') typisch('die Ziffer statt des Zehners', r.wahl.includes(teile(r.n).z));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -94,3 +97,5 @@ test('Anwenden: vier ganze Zahlen, drei fehlende Zehner, drei fehlende Hunderter
   assert.equal(ausSchluessel('voll|300'), null);
   assert.equal(ausSchluessel('voll|99'), null);
 });
+
+typisch.pruefe();

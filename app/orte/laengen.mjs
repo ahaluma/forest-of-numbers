@@ -2,13 +2,12 @@
 // Bild 1 ist das Lineal: von 0 bis 12 cm, darüber ein blauer Stab. Bild 2 ist der Meterstab: von 0 bis 3 m, ein
 // Strich alle 10 cm, bei jedem Meter ein langer Strich mit „1 m“, „2 m“. Die Zeichen cm und m sind Einheitenzeichen.
 // Was ein Rätsel ist, steht in src/orte/laengen.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/laengen.mjs';
 
 const { LINEAL, ANFANG, WERTE_FUER_WEITER, aendere, zaehlt, loesung } = logik;
 const SICHT = '0 0 320 240', EIN = 22, LX = 28, LY = 136;
 const lx = (n) => LX + n * EIN;
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 258, y: 24 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 // ---------- Das Lineal ----------
 const lineal = () => [svg('rect', { class: 'linealholz', x: LX - 12, y: LY, width: LINEAL * EIN + 24, height: 44, rx: 6 }),
@@ -23,18 +22,22 @@ function linealBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
-      const meiner = laufNr(), lang = r.b - r.a;
+      const meiner = laufNr(), lang = r.b - r.a, rand = (n) => svg('line', { class: 'gleichlinie', x1: lx(n), x2: lx(n), y1: LY - 36, y2: LY + 14 });
+      if (!erg.richtig) {
+        // Über dem Stab liegt ein roter, so lang wie die Antwort. Er ist zu kurz oder zu lang.
+        const ende = Math.min(LINEAL + 0.7, r.a + erg.antwort);
+        return zeigeFalsch(neu, w, [rand(r.a), rand(r.b), svg('rect', { class: 'baustein rot', x: lx(r.a), y: LY - 56, width: (ende - r.a) * EIN, height: 14, rx: 3 }), svg('text', { class: 'marke schlecht', x: (lx(r.a) + lx(ende)) / 2, y: LY - 63 }, String(erg.antwort))]);
+      }
       neu.replaceChildren();
       // Zwei Linien zeigen Anfang und Ende am Lineal, dann zählt das Bild die Zentimeter des Stabs ab.
-      neu.append(...[r.a, r.b].map((n) => svg('line', { class: 'gleichlinie', x1: lx(n), x2: lx(n), y1: LY - 36, y2: LY + 14 })));
+      neu.append(rand(r.a), rand(r.b));
       for (let i = 1; i <= lang; i++) {
         neu.append(zaehlung(r.a, r.b, i).at(-1));
         await warte(110); if (meiner !== laufNr()) return;
       }
       neu.append(svg('text', { class: 'marke gutzahl', x: (lx(r.a) + lx(r.b)) / 2, y: LY - 42 }, r.a ? `${r.b} − ${r.a} = ${lang}` : String(lang)));
-      if (!erg.richtig) neu.append(falschText(r, erg));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1200 : 2000);
+      bewege(w, 'hopp');
+      await warte(1200);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -46,7 +49,7 @@ function meterBild(r) {
   const voll = r.frage === 'voll', lang = voll ? r.b : 100 * r.a + r.b;
   const bild = svg('g', { class: 'bild' }, svg('rect', { class: 'linealholz', x: X0 - 6, y: Y, width: 300 * 0.88 + 12, height: 40, rx: 6 }),
     Array.from({ length: 31 }, (_, i) => svg('line', { class: 'strahl duennstrich', x1: mx(i * 10), x2: mx(i * 10), y1: Y, y2: Y + (i % 10 ? (i % 5 ? 7 : 11) : 16) })),
-    [0, 1, 2, 3].map((m) => svg('text', { class: 'marke klein', x: mx(m * 100), y: Y + 31 }, m ? `${m} m` : '0')),
+    [0, 1, 2, 3].map((m) => svg('text', { class: 'marke klein', x: mx(m * 100) - (m === 3 ? 7 : 0), y: Y + 31 }, m ? `${m} m` : '0')),
     svg('rect', { class: 'baustein blau', x: mx(0), y: Y - 28, width: lang * 0.88, height: 20, rx: 4 }),
     voll && svg('rect', { class: 'bauplatz', x: mx(lang) + 1, y: Y - 28, width: (100 - lang) * 0.88 - 2, height: 20, rx: 4 }),
     // Über dem Stab steht, was die Rechnung schon sagt: die ganze Länge in cm (bei cmm) oder das Stück (bei voll)
@@ -55,14 +58,19 @@ function meterBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Ein roter Stab, so lang wie die Antwort: von 0 an (in cm), ab dem letzten vollen Meter oder ab dem Ende des Stabs.
+        const a = erg.antwort, von = voll ? lang : r.frage === 'mcm' ? 0 : 100 * r.a, xe = Math.min(312, mx(von + a)), y = r.frage === 'mcm' ? Y - 46 : Y - 66;
+        return zeigeFalsch(neu, w, [voll || r.frage === 'mcm' ? null : svg('line', { class: 'gleichlinie', x1: mx(von), x2: mx(von), y1: Y - 70, y2: Y + 4 }),
+          svg('rect', { class: 'baustein rot', x: mx(von), y, width: Math.max(3, xe - mx(von)), height: 14, rx: 3 }), svg('text', { class: 'marke schlecht', x: Math.max(r.frage === 'mcm' ? 44 : 66, (mx(von) + xe) / 2), y: y - 7 }, `${voll ? '+ ' : ''}${a} cm`)]);
+      }
       // Unter jedem Meter steht, wie viele cm es sind. Das gefragte Stück bekommt seine Zahl in Grün.
       neu.replaceChildren(...[1, 2, 3].map((m) => svg('text', { class: 'marke klein', x: mx(m * 100), y: Y + 44 + 14 }, `${m * 100} cm`)),
         ...(voll ? [svg('text', { class: 'marke gutzahl', x: mx((lang + 100) / 2), y: Y - 36 }, `+ ${100 - lang}`)]
           : r.frage === 'mcm' ? [svg('text', { class: 'marke gutzahl', x: mx(lang / 2), y: Y - 36 }, `${100 * r.a} + ${r.b} = ${lang} cm`)]
-            : [svg('line', { class: 'gleichlinie', x1: mx(100 * r.a), x2: mx(100 * r.a), y1: Y - 34, y2: Y + 4 }), svg('text', { class: 'marke gutzahl', x: mx(100 * r.a + r.b / 2), y: Y - 52 }, String(r.b))]),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+            : [svg('line', { class: 'gleichlinie', x1: mx(100 * r.a), x2: mx(100 * r.a), y1: Y - 34, y2: Y + 4 }), svg('text', { class: 'marke gutzahl', x: mx(100 * r.a + r.b / 2), y: Y - 52 }, String(r.b))]));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

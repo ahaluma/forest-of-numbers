@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TEILE, EIN_TEIL, GANZE, ANFANG, anteil, aendere, zaehlt, passt, schreibe, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/prozent.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -62,8 +65,8 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, ein typischer 
     assert.equal(new Set(r.wahl).size, 3, `${r.frage} ${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.frage === 'wert') assert(r.wahl.includes(r.p) || r.wahl.includes(r.g - r.p), `${schluessel(r)}: ${r.wahl}`);
-    if (r.frage === 'prozent') assert(r.wahl.includes(100 - r.p), 'die leeren Kästchen gezählt');
+    if (r.frage === 'wert') typisch('Fehler 1', r.wahl.includes(r.p) || r.wahl.includes(r.g - r.p));
+    if (r.frage === 'prozent') typisch('die leeren Kästchen gezählt', r.wahl.includes(100 - r.p));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -94,3 +97,5 @@ test('Anwenden: zehn verschiedene Rechnungen, höchstens drei Ziffern', () => {
   assert.equal(ausSchluessel('40|50'), null);
   assert.equal(ausSchluessel('unsinn'), null);
 });
+
+typisch.pruefe();

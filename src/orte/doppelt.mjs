@@ -7,6 +7,7 @@
 //   anwenden   10 Rechnungen: 6 + 6 = ☐ und ☐ + ☐ = 12
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/doppelt.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Eine Seite hat höchstens 10, das Doppelte also höchstens 20.
 export const MAX = 10;
@@ -28,8 +29,7 @@ export const loesung = (r) => (r.zeile === 'halb' ? r.n : 2 * r.n);
 // daneben. Beim Halbieren: das Ganze (2n) oder einer daneben.
 function angebote(z, r) {
   const n = loesung(r), typisch = r.zeile === 'halb' ? 2 * r.n : r.n;
-  const falsch = [typisch, ...z.mische([n - 1, n + 1]), n + 2].filter((x, i, alle) => x >= 1 && x !== n && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([n, ...falsch]);
+  return dreiAngebote(z, n, [typisch, ...z.mische([n - 1, n + 1]), n + 2]);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 2 Punkte und ihr Spiegelbild sind 4.

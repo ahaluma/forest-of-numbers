@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen mit Entbündeln: drei bei den Einern, drei bei den Zehnern, vier mit beiden
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/schriftminus.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Die Ziffern einer Zahl: [Hunderter, Zehner, Einer]
 export const stellen = (n) => [Math.floor(n / 100) % 10, Math.floor(n / 10) % 10, n % 10];
@@ -63,8 +64,7 @@ export const zaehlt = (b) => art(BLAU, b) !== 'kein';
 function angebote(z, r) {
   const q = loesung(r);
   const typisch = [kleinerVonGroesser(r.a, r.b), ...z.mische(q < 100 ? [q + 10, q - 10] : [q + 10, q - 10, q + 100, q - 100]), q + 1, q - 1];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x <= 999 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: 10, max: 999 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 35 − 12, noch ohne Entbündeln.

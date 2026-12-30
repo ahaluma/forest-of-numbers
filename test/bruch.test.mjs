@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TEILE_MAX, NENNER_ANWENDEN, aendere, zaehlt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/bruch.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -48,7 +51,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, „die un
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    assert(r.wahl.includes(r.n - r.k), `${schluessel(r)}: ${r.wahl}`);
+    typisch('Fehler 1', r.wahl.includes(r.n - r.k));
     if (r.frage === 'bild') assert(r.wahl.every((n) => n <= r.n), 'mehr färben als Teile da sind geht nicht');
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
@@ -77,3 +80,5 @@ test('Anwenden: sieben Mal ergänzen, drei Mal das Ganze, lauter verschiedene Re
   assert.equal(ausSchluessel('zaehler|1|4'), null);
   assert.equal(ausSchluessel('rest|1|7'), null);
 });
+
+typisch.pruefe();

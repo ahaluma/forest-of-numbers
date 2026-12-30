@@ -10,6 +10,7 @@
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/hundertstel.mjs.
 import { zufall } from '../zufall.mjs';
 import { KOMMA } from './dezimal.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export { KOMMA };
 export const ZEICHEN = ['<', '=', '>'];
@@ -46,8 +47,7 @@ function angebote(z, r) {
   const q = loesung(r), s = stellen(r.n);
   const typisch = { hundertstel: [s.z, 10 - s.e], zehntel: [s.e, s.z + 1], rest: [q + 10, r.n, q - 10],
     anzahl: r.kurz ? [r.n / 10, r.n * 10] : s.z === 0 ? [r.n * 10, r.n + 10] : [s.e * 10 + s.z, s.z + s.e] }[r.frage];
-  const falsch = [...typisch, ...z.mische([q + 1, q - 1]), q + 2].filter((x, i, alle) => x >= 0 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.frage === 'rest' ? 10 : 1, min: 0 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: zwei volle Spalten und drei einzelne Kästchen.

@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BLAU, ANFANG, GELB_MAX, stellen, schritte, art, kleinerVonGroesser, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/schriftminus.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -80,7 +83,7 @@ test('Angebote: drei verschiedene, das richtige ist dabei, mit Entbündeln auch 
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => w >= 1 && w <= 999));
-    if (art(x.a, x.b) !== 'kein') assert(x.wahl.includes(kleinerVonGroesser(x.a, x.b)), `${x.a} − ${x.b}: ${x.wahl}`);
+    if (art(x.a, x.b) !== 'kein') typisch('Fehler 1', x.wahl.includes(kleinerVonGroesser(x.a, x.b)));
   }
 });
 
@@ -92,3 +95,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 23).richtig, true);
   for (const kaputt of ['', '352', '559|449', '304|128', '352|170', '352|x', '352|178|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

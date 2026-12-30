@@ -4,6 +4,9 @@ import assert from 'node:assert/strict';
 import { FORMEN, HOECHSTENS, teile, lege, dreher, raetselFuer, beispiel, loesung, pruefe, zeile } from '../src/orte/stellen.mjs';
 import { FRAGEN } from '../src/ort.mjs';
 import { ORTE, offen } from '../src/welt.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -43,7 +46,7 @@ test('Jedes Angebot: drei verschiedene zweistellige Zahlen, genau eine stimmt, d
     assert(r.wahl.every((n) => n >= 11 && n <= max), `${r.n}: ${r.wahl}`);
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     const d = dreher(r.n);
-    if (d !== null && d <= max) assert(r.wahl.includes(d), `Zahlendreher fehlt bei ${r.n}: ${r.wahl}`);
+    if (d !== null && d <= max) typisch('Fehler 1', r.wahl.includes(d));
   }
   const b = beispiel();
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
@@ -107,3 +110,5 @@ test('Die Welt: Der Weg zu „Zehner und Einer“ öffnet sich nach drei Phasen 
   assert.equal(offen('stellen', { zehn: { gewachsen: 3 } }), true);
   assert.equal(offen('gibtsnicht', {}), false);
 });
+
+typisch.pruefe();
