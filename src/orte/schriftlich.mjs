@@ -98,3 +98,6 @@ export function ausSchluessel(text) {
   if (teile.length !== 2 || !passt(a, b) || art(a, b) === 'kein') return null;
   return { a, b, wahl: null, bild: 'schrift', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => art(r.a, r.b) === 'beide' ? 1 : 0;

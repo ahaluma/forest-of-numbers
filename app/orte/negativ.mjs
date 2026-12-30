@@ -38,6 +38,8 @@ function strahlBild(r) {
     svg('circle', { class: 'ziel offen', cx: s.punkt(bis).x, cy: s.punkt(bis).y, r: 5 }),
     svg('text', { class: 'marke start', x: s.schild(von).x, y: s.schild(von).y }, schreibe(von))];
   const startSchild = weg.at(-1);
+  // Liegt eine Zahl nah am Start, rückt sie eine Reihe weiter, damit die beiden Schilder sich nicht überdecken.
+  const schildFrei = (z) => { const t = s.schild(z), nah = startSchild && Math.abs(z - von) < 3; return !nah ? t : r.bild === 'turm' ? { x: t.x + 32, y: t.y } : { x: t.x, y: t.y - 18 }; };
   s.setze(von);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img' }, svg('g', { class: 'bild' }, s.fest, weg, neu), s.figur),
@@ -46,10 +48,10 @@ function strahlBild(r) {
       // Das Wesen geht den Weg Schritt für Schritt.
       if (startSchild) startSchild.classList.add('blass');
       for (let z = von; z !== bis; ) { z += richtung; s.setze(z); await warte(170); if (meiner !== laufNr()) return; }
-      if (erg.richtig) neu.replaceChildren(svg('text', { class: 'marke gut', x: s.schild(bis).x, y: s.schild(bis).y }, schreibe(bis)));
+      if (erg.richtig) neu.replaceChildren(svg('text', { class: 'marke gut', ...schildFrei(bis) }, schreibe(bis)));
       // Falsch: Ein roter Kreis zeigt, wo die Antwort liegt. Das Wesen steht woanders.
       else {
-        const a = innen(erg.antwort), p = s.platz(a), t = s.schild(a);
+        const a = innen(erg.antwort), p = s.platz(a), t = schildFrei(a);
         neu.replaceChildren(svg('circle', { class: 'ziel schlecht', cx: p.x, cy: p.y, r: 13 }), svg('text', { class: 'marke schlecht', x: t.x, y: t.y }, schreibe(erg.antwort)));
       }
       bewege(s.w, erg.richtig ? 'hopp' : 'nein');

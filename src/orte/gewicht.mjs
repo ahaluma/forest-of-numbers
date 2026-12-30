@@ -87,3 +87,6 @@ export function ausSchluessel(text) {
   if (mehr.length || !passt(x)) return null;
   return { ...x, bild: einheit === 'ℓ' ? 'krug' : 'waage', wahl: null, offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => FRAGEN_ARTEN.indexOf(r.frage);

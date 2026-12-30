@@ -140,4 +140,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'waage', logik, ziffern: 1, zeigeSpielen, bild: (r) => (r.bild === 'balken' ? balkenBild(r) : waageBild(r)), knopf: () => null };
+export const ort = { id: 'waage', logik, ziffern: 1, zeilenart: (r) => (r.k === 3 ? 'knapp' : ''), zeigeSpielen, bild: (r) => (r.bild === 'balken' ? balkenBild(r) : waageBild(r)), knopf: () => null };

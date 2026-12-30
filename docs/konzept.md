@@ -88,6 +88,10 @@ Verstehen kommt zuerst, aber ohne Üben bleibt es nicht. Geübt wird so, wie es 
 ermüdet (Entscheidung 28):
 
 - **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen. Höchstens sind es zehn.
+- **In Stufen.** Vier richtige zeigen eine Art Aufgabe, nicht die ganze Idee. Deshalb hat das Anwenden zwei oder drei
+  Übungsstufen, jede eine eigene kurze Runde mit einer neuen Art. Dazwischen ruht der Ort zwei Runden (Entscheidung 92).
+- **Erst vorgemacht.** Vor jedem neuen Bild und jeder neuen Art löst die Hand eine Aufgabe vor. Wer etwas Neues lernt,
+  lernt aus gelösten Beispielen mehr als aus eigenem Raten. Wer es schon kann, bekommt sie nicht mehr (Entscheidung 93).
 - **Gemischt.** Ist ein Ort ausgewachsen, kommt er in gemischten Runden wieder: höchstens drei Orte, je zwei
   Aufgaben, abwechselnd. Das Kind muss bei jeder Aufgabe neu überlegen, welche Idee gefragt ist.
 - **Verteilt.** Jeder Ort ruht zwischen zwei Besuchen. Die Pause zählt in gespielten Runden, nicht in Tagen: erst

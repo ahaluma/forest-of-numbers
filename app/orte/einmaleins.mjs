@@ -28,6 +28,13 @@ function feldBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.r}×${r.s}` }, bild, w),
     async spiele(erg) {
+      // Ist die zweite Zahl gesucht (7 × ☐ = 42), zeigt eine falsche Antwort das Feld, das sie ergibt.
+      if (r.frage === 'je' && !erg.richtig) {
+        const a = Math.max(1, Math.min(erg.antwort, 12));
+        bild.replaceChildren(...feld(r.r, a, false).flat(3).filter(Boolean), svg('text', { class: 'marke schlecht', x: MITTE, y: 236 }, `${r.r} × ${erg.antwort} ≠ ${r.r * r.s}`));
+        bewege(w, 'nein');
+        return warte(1900);
+      }
       // Nach der Antwort stehen an beiden Teilen ihre Zahlen. So lässt sich nachrechnen: 30 und 12.
       male(true);
       bild.classList.toggle('richtig', erg.richtig);

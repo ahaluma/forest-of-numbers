@@ -45,11 +45,17 @@ export function kleinerVonGroesser(a, b) {
 //   bild    'tafel' (drei Spalten mit blauen Plättchen, darunter in Gelb, was weggeht) oder 'schrift' (untereinander)
 export const loesung = (r) => r.a - r.b;
 // Passt diese Rechnung? b ab 11 und nicht auf 0 endend, a höchstens 999, es bleiben mindestens 11. Und: Holen die
-// Einer, dann hat a mindestens einen Zehner. Über eine Null hinweg holen (304 − 128) kommt noch nicht vor.
+// Einer, dann hat a mindestens einen Zehner. Über eine Null hinweg geholt wird
+// erst auf der letzten Stufe (ueberNull).
 export function passt(a, b) {
   if (![a, b].every(Number.isInteger) || b < 11 || b % 10 === 0 || a > 999 || a - b < 11) return false;
+  return !ueberNull(a, b);
+}
+// Wird über eine Null hinweg geholt? 304 − 128: Die Einer brauchen einen Zehner, aber dort steht eine Null.
+// Das gibt es nur auf der letzten Stufe des Anwendens (dazu).
+export function ueberNull(a, b) {
   const [, az, ae] = stellen(a), [, , be] = stellen(b);
-  return !(ae < be && az === 0);
+  return az === 0 && ae < be;
 }
 
 // ---------- Freies Spiel ----------
@@ -113,6 +119,15 @@ export const zeile = (r) => [r.a, '−', r.b, '=', null];
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
   const teile = String(text).split('|'), [a, b] = teile.map(Number);
-  if (teile.length !== 2 || !passt(a, b) || art(a, b) === 'kein') return null;
+  if (teile.length !== 2 || !(passt(a, b) || passtNull(a, b)) || art(a, b) === 'kein') return null;
   return { a, b, wahl: null, bild: 'schrift', offen: false, eingabe: 'tasten' };
 }
+
+const passtNull = (a, b) => [a, b].every(Number.isInteger) && a >= 201 && a <= 908 && b >= 112 && b % 10 !== 0 && a - b >= 11 && ueberNull(a, b);
+export function dazu(z) {
+  const liste = new Set();
+  while (liste.size < 8) { const a = z.zahl(2, 9) * 100 + z.zahl(1, 8), b = z.zahl(112, 799); if (passtNull(a, b)) liste.add(`${a}|${b}`); }
+  return [...liste].map(ausSchluessel);
+}
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ueberNull(r.a, r.b) ? 2 : art(r.a, r.b) === 'beide' ? 1 : 0;

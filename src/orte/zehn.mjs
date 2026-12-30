@@ -97,3 +97,6 @@ export function ausSchluessel(text) {
   if (!FORMEN.includes(form) || !Number.isInteger(n) || n < 1 || n > ZIEL - 1) return null;
   return { da: n, wahl: null, bild: 'feld', offen: false, eingabe: 'tasten', zeile: form };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.zeile === '10-a' ? 2 : r.da >= 5 ? 0 : 1;

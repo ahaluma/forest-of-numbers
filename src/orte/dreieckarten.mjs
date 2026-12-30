@@ -97,3 +97,6 @@ export function ausSchluessel(text) {
   if (wahl.length || !['laengen', 'grad', 'schluss'].includes(frage) || !(frage === 'laengen' ? NACH_SEITEN : NACH_WINKELN).includes(t)) return null;
   return { ...grund, wahl: zeichenFuer(frage) };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'laengen' ? 0 : r.frage === 'grad' ? 1 : 2;

@@ -94,3 +94,6 @@ export function ausSchluessel(wert) {
   if (![a, b].every((n) => Number.isInteger(n) && n >= 0 && n <= MAX)) return null;
   return { a, b, wahl: ZEICHEN, eingabe: 'zahl', zeile: 'vgl', bild: 'strahl', offen: false };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.a <= 10 && r.b <= 10 ? 0 : r.a === r.b || Math.abs(r.a - r.b) > 2 ? 1 : 2;

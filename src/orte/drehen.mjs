@@ -122,3 +122,6 @@ export function ausSchluessel(text) {
   if (frage === 'dreh' ? ![1, 2, 3].includes(a) || b !== undefined : ![a, b].every(Number.isInteger)) return null;
   return wahl.includes(wende(r)) ? r : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'schieb' ? 0 : 1;

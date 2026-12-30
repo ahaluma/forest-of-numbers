@@ -106,3 +106,6 @@ export function ausSchluessel(text) {
   if (teile.length !== 3 || !['mcm', 'cmm', 'voll'].includes(frage) || !passt(frage, a, b)) return null;
   return { frage, a, b, wahl: null, bild: 'meter', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['mcm', 'cmm', 'voll'].indexOf(r.frage);

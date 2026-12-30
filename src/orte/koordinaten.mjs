@@ -116,3 +116,6 @@ export function ausSchluessel(text) {
   if (teile.length !== 5 || frage !== 'geh' || !passt(frage, x, y, dx, dy)) return null;
   return { bild: 'weg', frage, x, y, dx, dy, linien: false, wahl: null, offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.dx + r.dy > 0 ? 0 : 1;

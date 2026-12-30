@@ -116,3 +116,6 @@ export function ausSchluessel(text) {
   if (rest.length || mehr.length || dreh === '' || !passt(r)) return null;
   return baue(frage === 'bauen' ? 'staebe' : 'form', false, frage, form, r.dreh, zweite);
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['ecken', 'bauen'].includes(r.frage) ? 0 : r.frage === 'gleich' ? 1 : 2;

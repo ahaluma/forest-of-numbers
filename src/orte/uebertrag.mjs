@@ -104,3 +104,6 @@ export function ausSchluessel(text) {
   if (!['+', '−'].includes(op) || !passt(a, op, b)) return null;
   return { a, op, b, wahl: null, bild: 'strahl', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.b < 10 ? 0 : r.op === '+' ? 1 : 2;

@@ -38,9 +38,10 @@ export const beispiel = () => ({ bild: 'waage', offen: true, eingabe: 'zahl', k:
 
 export const schluessel = (r) => `${r.k}|${r.x}|${r.b}`;
 
-// Welche Zahlen passen: eine Kiste bis 8 und zusammen höchstens 12, zwei Kisten bis je 5 und zusammen höchstens 14
+// Welche Zahlen passen: eine Kiste bis 8 und zusammen höchstens 12, zwei Kisten bis je 5 und zusammen höchstens 14,
+// drei Kisten bis je 4 und zusammen höchstens 16
 export const passt = (k, x, b) => Number.isInteger(x) && Number.isInteger(b) && b >= 0 && b <= 5
-  && (k === 1 ? x >= 1 && x <= 8 && b >= 1 && x + b <= 12 : k === 2 && x >= 1 && x <= 5 && 2 * x + b <= 14);
+  && (k === 1 ? x >= 1 && x <= 8 && b >= 1 && x + b <= 12 : k === 2 && x >= 1 && x <= 5 && 2 * x + b <= 14 || (k === 3 && x >= 2 && x <= 4 && b >= 1 && 3 * x + b <= 16));
 
 // Die Rätsel einer Phase, immer dieselben für denselben seed.
 export function raetselFuer(phase, seed) {
@@ -77,7 +78,7 @@ export function pruefe(raetsel, antwort) {
 
 // Die Rechnung als Teile für die Zeile. null ist das Feld. Zwei Felder bekommen dieselbe Zahl.
 export function zeile(r) {
-  const kisten = r.k === 1 ? [null] : [null, '+', null];
+  const kisten = Array.from({ length: r.k }, (_, i) => (i ? ['+', null] : [null])).flat();
   return [...kisten, ...(r.b ? ['+', r.b] : []), '=', summe(r)];
 }
 
@@ -87,3 +88,12 @@ export function ausSchluessel(text) {
   if (!passt(k, x, b) || b < 1 || x < 2) return null;
   return { k, x, b, wahl: null, bild: 'waage', offen: false, eingabe: 'tasten' };
 }
+
+// Drei Kisten gibt es nur auf der letzten Stufe: ☐ + ☐ + ☐ + 2 = 11
+export function dazu(z) {
+  const liste = [];
+  for (let x = 2; x <= 4; x++) for (let b = 1; b <= 5; b++) if (passt(3, x, b)) liste.push(ausSchluessel(`3|${x}|${b}`));
+  return z.mische(liste);
+}
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.k - 1;

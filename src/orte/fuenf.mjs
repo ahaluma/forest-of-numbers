@@ -100,3 +100,6 @@ export function ausSchluessel(text) {
   if (teile.length !== 2 || !FRAGEN_ARTEN.includes(frage) || !passt(frage, n)) return null;
   return { n, frage, wahl: null, bild: 'perlen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => ['summe', 'teil'].includes(r.frage) ? 0 : 1;

@@ -14,22 +14,25 @@ const rahmen = (y0) => Array.from({ length: MAX }, (_, i) => svg('rect', { class
 const punkt = (i, y0, klasse) => svg('circle', { class: `wuerfel ${klasse}`, ...platz(i, y0), r: 14 });
 
 function feldBild(r) {
-  const y0 = 70, n = loesung(r), minus = r.zeile === 'minus', w = wesen(MITTE, 34), neu = svg('g');
+  const fehlt = r.zeile === 'fehlt', y0 = 70, n = fehlt ? r.a + r.b : loesung(r), minus = r.zeile === 'minus', w = wesen(MITTE, 34), neu = svg('g');
+  // Fehlt eine Zahl (3 + ☐ = 7), sind ihre Plätze weiß mit blauem, gestricheltem Rand wie das Feld in der Rechnung.
   // Plus: a blaue, dann b gelbe. Minus: Die letzten b von a sind durchgestrichen.
-  const punkte = Array.from({ length: minus ? r.a : r.a + r.b }, (_, i) => punkt(i, y0, minus ? (i < n ? 'da' : 'fort') : (i < r.a ? 'da' : 'da dazu')));
+  const punkte = Array.from({ length: minus ? r.a : r.a + r.b }, (_, i) => punkt(i, y0, minus ? (i < n ? 'da' : 'fort') : (i < r.a ? 'da' : fehlt ? 'gesucht' : 'da dazu')));
   const striche = minus ? Array.from({ length: r.b }, (_, k) => { const { cx, cy } = platz(n + k, y0); return svg('line', { class: 'strich-weg', x1: cx - 13, y1: cy + 13, x2: cx + 13, y2: cy - 13 }); }) : [];
   const bild = svg('g', { class: 'bild' }, rahmen(y0), punkte, striche, neu);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.a}${minus ? '−' : '+'}${r.b}` }, bild, w),
     async spiele(erg) {
       // Was der Antwort fehlt, wird leer: die letzten Punkte des Ergebnisses. Was sie zu viel hat, liegt rot dahinter.
+      // Die gelegten Punkte füllen die gesuchten Plätze von vorn.
+      if (fehlt) punkte.slice(r.a, r.a + Math.min(erg.antwort, r.b)).forEach((p) => p.setAttribute('class', 'wuerfel da dazu'));
       for (const p of punkte.slice(n - Math.min(erg.fehlt, n), n)) p.classList.add('loch');
       neu.replaceChildren(...Array.from({ length: Math.min(erg.zuViel, 15 - n) }, (_, k) => punkt(n + k, y0, 'zuviel fallen')));
       if (erg.richtig) bild.classList.add('richtig');
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(1300);
     },
-    leere() { neu.replaceChildren(); for (const p of punkte) p.classList.remove('loch'); bild.classList.remove('richtig'); w.classList.remove('hopp', 'nein'); },
+    leere() { neu.replaceChildren(); if (fehlt) punkte.slice(r.a).forEach((p) => p.setAttribute('class', 'wuerfel gesucht')); for (const p of punkte) p.classList.remove('loch'); bild.classList.remove('richtig'); w.classList.remove('hopp', 'nein'); },
   };
 }
 

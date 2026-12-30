@@ -112,3 +112,6 @@ export function ausSchluessel(text) {
   if (!Number.isInteger(w) || !Number.isInteger(h) || w < 2 || w > BREIT_MAX || h < 2 || h > HOCH_MAX) return null;
   return { w, h, ecke: null, wahl: null, bild: 'umriss', offen: false, eingabe: 'tasten', frage };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'rund' ? 0 : 1;

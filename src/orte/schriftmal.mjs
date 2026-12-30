@@ -108,6 +108,16 @@ export function zeile(r) {
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {
   const t = String(text).split('|'), [frage] = t, [a, b] = t.slice(1).map(Number);
-  if (t.length !== 3 || frage !== 'ganz' || !passt(frage, a, b)) return null;
+  if (t.length !== 3 || frage !== 'ganz' || !(passt(frage, a, b) || passtNull(a, b))) return null;
   return { frage, a, b, wahl: null, bild: 'schrift', offen: false, eingabe: 'tasten' };
 }
+
+// Eine Null in der Mitte gibt es nur auf der letzten Stufe: 305 × 3. Der typische Fehler lässt sie weg (35 × 3).
+const passtNull = (a, b) => [a, b].every(Number.isInteger) && a >= 102 && a <= 409 && a % 10 >= 2 && Math.floor(a / 10) % 10 === 0 && b >= 2 && b <= 9 && a * b <= 999;
+export function dazu(z) {
+  const liste = [];
+  for (let a = 102; a <= 409; a++) for (let b = 2; b <= 9; b++) if (passtNull(a, b)) liste.push(`ganz|${a}|${b}`);
+  return z.mische(liste).slice(0, 10).map(ausSchluessel);
+}
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => String(r.a).includes('0') ? 2 : r.a < 100 ? 0 : 1;

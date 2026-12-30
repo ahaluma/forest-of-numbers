@@ -93,7 +93,7 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(r, '226').richtig, false);
   assert.equal(pruefe(r, '').richtig, false);
   assert.equal(pruefe(beispiel(), 23).richtig, true);
-  for (const kaputt of ['', '352', '559|449', '304|128', '352|170', '352|x', '352|178|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
+  for (const kaputt of ['', '352', '559|449', '304|120', '352|170', '352|x', '352|178|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
 
 typisch.pruefe();

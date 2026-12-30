@@ -107,3 +107,6 @@ export function ausSchluessel(wert) {
   const art = artVon(a, b);
   return art ? { a, b, art, wahl: ZEICHEN, eingabe: 'zahl', bild: 'streifen', offen: false } : null;
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.a.n === r.b.n ? 0 : r.a.k === r.b.k ? 1 : 2;

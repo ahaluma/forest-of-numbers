@@ -101,3 +101,6 @@ export function ausSchluessel(text) {
   if (zahlen.length !== 3 || !FRAGEN_ARTEN.includes(frage) || !passt(z, n, q) || (frage === 'ganz' && z !== 1)) return null;
   return { z, n, q, frage, wahl: null, bild: 'streifen', offen: false, eingabe: 'tasten' };
 }
+
+// Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)
+export const uebungsstufe = (r) => r.frage === 'ganz' ? 2 : r.z > 1 ? 1 : 0;
