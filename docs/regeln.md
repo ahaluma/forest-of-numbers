@@ -26,6 +26,10 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     Elternseite. Kein Ort fragt das Gerät nach Sprache oder Land, und kein Ort liest Text vom Bildschirm zurück.
     Beschriftungen für Bildschirmleser (`aria-label`) bleiben in der Grundform. `test/land.test.mjs` prüft das.
 
+40. **Rechenzeichen stehen nur, wo wirklich gerechnet wird.** Zwei Figuren stehen nie mit einem Plus da, wenn ihre Ecken
+    gemeint sind: Viereck + Viereck sieht aus, als ergäbe es ein Achteck. Zwischen einer Figur und ihrer Eigenschaft steht
+    ein Pfeil (Quadrat → 4 Ecken), kein Gleichheitszeichen (Entscheidung 95). Test: `test/formen.test.mjs`.
+
 ## Eine Idee, vier Phasen
 
 4. **Ein Ort lehrt genau eine mathematische Idee.** Er übt keine Sammlung von Aufgaben. Die Idee steht als erster

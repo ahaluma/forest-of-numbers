@@ -6,13 +6,14 @@ import { ECKEN, FORMEN, ANFANG, art, aendere, passt, zahl, raetselFuer, loesung,
 const SEEDS = Array.from({ length: 200 }, (_, i) => i + 1);
 
 test('Lösung und Zeile je Frage', () => {
-  const r = { form: '◣', zweite: '', dreh: 20 };
+  const r = { form: '◣', dreh: 20 };
   assert.equal(loesung({ ...r, frage: 'ecken' }), 3);
   assert.equal(loesung({ ...r, frage: 'gleich' }), '▲', 'auch ein schiefes Dreieck ist ein Dreieck');
-  assert.equal(loesung({ frage: 'summe', form: '▲', zweite: '■', dreh: 0 }), 7);
-  assert.equal(loesung({ frage: 'ecken', form: '●', zweite: '', dreh: 0 }), 0);
-  assert.deepEqual(zeile({ frage: 'bauen', form: '■', zweite: '', dreh: 0 }), [4, { ding: 'stab' }, '=', null]);
-  assert.deepEqual(zeile({ ...r, frage: 'ecken' }), [{ form: '◣', dreh: 20 }, '=', null, { ding: 'ecke' }]);
+  assert.equal(loesung({ frage: 'finde', form: '▬', dreh: 0 }), '▬');
+  assert.deepEqual(zeile({ frage: 'finde', form: '⬟', dreh: 20 }), [5, { ding: 'ecke' }, '→', null]);
+  assert.equal(loesung({ frage: 'ecken', form: '●', dreh: 0 }), 0);
+  assert.deepEqual(zeile({ frage: 'bauen', form: '■', dreh: 0 }), [4, { ding: 'stab' }, '→', null]);
+  assert.deepEqual(zeile({ ...r, frage: 'ecken' }), [{ form: '◣', dreh: 20 }, '→', null, { ding: 'ecke' }]);
 });
 
 test('Freies Spiel: 0, 3, 4, 5 oder 6 Ecken, Drehen ändert sie nicht', () => {
@@ -39,16 +40,23 @@ test('Jede Phase: gültige Rätsel, und Quadrat und Rechteck stehen nie zusammen
   for (const seed of SEEDS) { const l = raetselFuer('entdecken', seed); assert(l.some((r) => r.dreh === 45) && l.some((r) => r.form === '◣')); }
 });
 
-test('Anwenden: vier Mal Ecken, je zwei Mal zusammen, dieselbe Form und bauen', () => {
+test('Anwenden: vier Mal Ecken, je zwei Mal die Form finden, dieselbe Form und bauen', () => {
   for (const seed of SEEDS) {
     const r = raetselFuer('anwenden', seed);
-    assert.deepEqual(['ecken', 'summe', 'gleich', 'bauen'].map((f) => r.filter((x) => x.frage === f).length), [4, 2, 2, 2]);
+    assert.deepEqual(['ecken', 'finde', 'gleich', 'bauen'].map((f) => r.filter((x) => x.frage === f).length), [4, 2, 2, 2]);
     for (const x of r) assert.deepEqual(ausSchluessel(schluessel(x)), x);
   }
 });
 
+test('Zwei Formen stehen nie mit einem Plus da, und zu einer Zahl von Ecken passt genau eine Form (Entscheidung 95)', () => {
+  for (const seed of SEEDS) for (const phase of ['entdecken', 'verbinden', 'anwenden']) for (const r of raetselFuer(phase, seed)) {
+    assert(!zeile(r).includes('+'), schluessel(r));
+    if (r.frage === 'finde') assert.equal(r.wahl.filter((f) => ECKEN[f] === zahl(r)).length, 1, `${schluessel(r)}: ${r.wahl}`);
+  }
+});
+
 test('Schlüssel und Prüfen: Unsinn fällt heraus', () => {
-  for (const kaputt of ['', 'ecken', 'ecken|▲', 'ecken|x|0', 'ecken|▲|7', 'summe|▲|0', 'summe|⬢⬢|0', 'summe|●▲|0', 'bauen|▬|0', 'gleich|▲■|0', 'ecken|▲|0|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
+  for (const kaputt of ['', 'ecken', 'ecken|▲', 'ecken|x|0', 'ecken|▲|7', 'finde|●|0', 'finde|◣|0', 'summe|■▬|0', 'bauen|▬|0', 'gleich|▲■|0', 'ecken|▲|0|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
   assert.equal(pruefe({ frage: 'ecken', form: '●' }, '').richtig, false, 'leer ist nicht null Ecken');
   assert.equal(pruefe({ frage: 'ecken', form: '●' }, '0').richtig, true);
   assert.deepEqual(pruefe({ frage: 'gleich', form: '■' }, '●'), { richtig: false, antwort: '●' });
