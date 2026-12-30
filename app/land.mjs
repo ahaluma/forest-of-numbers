@@ -43,7 +43,7 @@ export function starteFassung() {
 }
 
 // ---------- Wählen ----------
-// Ein einziger Knopf (Entscheidung 58): Er zeigt das Kürzel der Sprache, ein Tipp schaltet zur nächsten weiter. Alles,
+// Ein einziger Knopf (Entscheidung 58): Er zeigt den Namen der Sprache (Entscheidung 59), ein Tipp schaltet zur nächsten weiter. Alles,
 // was gerade auf dem Bildschirm steht, wechselt sofort mit. Die Elternseite liest dieselbe Wahl.
 export function sprachknopf() {
   const knopf = el('button', { class: 'rund sprache', 'aria-label': '🌐', 'data-roh': '', onclick: () => {

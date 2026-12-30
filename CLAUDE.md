@@ -2,8 +2,8 @@
 
 - Sprache im Code, in Kommentaren und in der Dokumentation: Deutsch.
 - Die Ansicht des Kindes hat keine Wörter: nur Bilder, Zahlen und Zeichen. Ausnahmen: der Name „Forest of Numbers“
-  (Titel der Seite), der Name, den ein Kind für sein Profil selbst tippt, und das Kürzel auf dem Sprachknopf (DE, EN,
-  ने). `test/app.test.mjs` prüft das.
+  (Titel der Seite), der Name, den ein Kind für sein Profil selbst tippt, und der Name der Sprache auf dem Sprachknopf
+  (Deutsch, English, नेपाली). `test/app.test.mjs` prüft das.
 - Text für Erwachsene steht nur auf der Elternseite `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
   Inhalt. Das Spiel verlinkt sie nur mit dem Elternknopf (Entscheidung 58), ohne Wort.
 - Zahlen, die sich beim Tippen ändern, stehen über dem, was getippt wird, nie darunter: Der Finger verdeckt sonst,

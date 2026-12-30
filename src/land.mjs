@@ -12,8 +12,8 @@ export const FASSUNGEN = {
   ne: { ziffern: '०१२३४५६७८९', mal: '×', geteilt: '÷', komma: '.' },
 };
 export const KUERZEL = Object.keys(FASSUNGEN);
-// Was auf dem Sprachknopf steht (Entscheidung 58): das übliche Kürzel der Sprache, Nepali in eigener Schrift.
-export const SCHILD = { de: 'DE', en: 'EN', ne: 'ने' };
+// Was auf dem Sprachknopf steht (Entscheidungen 58 und 59): der Name der Sprache in ihrer eigenen Sprache und Schrift.
+export const SCHILD = { de: 'Deutsch', en: 'English', ne: 'नेपाली' };
 // Der Sprachknopf schaltet reihum weiter: Deutsch, Englisch, Nepali und wieder Deutsch.
 export const naechste = (kuerzel) => KUERZEL.at((KUERZEL.indexOf(kuerzel) + 1) % KUERZEL.length);
 
