@@ -4015,31 +4015,34 @@ Bis 10 zählen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
 - **Zweites Bild: die Stäbe.** Dieselbe Form aus Holzstäben, die an den Ecken zusammenstoßen. Beim Bauen liegen die
   Stäbe noch lose nebeneinander.
 - **Zwei kleine Zeichen:** eine Ecke mit einem Punkt heißt „so viele Ecken“, ein Stab heißt „so viele Stäbe“.
+- **Der Pfeil** steht zwischen einer Form und ihrer Zahl von Ecken: Quadrat → 4 Ecken. Ein Gleichheitszeichen steht nur
+  zwischen zwei gleichen Formen. Zwei Formen stehen nie mit einem Plus da, denn „Viereck + Viereck = 8“ sieht aus, als
+  ergäben zwei Vierecke ein Achteck.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
 | Spielen | eine Form, jede Ecke hat eine Nummer, oben die Zahl der Ecken | Ecken geben, Ecken nehmen, drehen. Weiter geht es, wenn alle fünf Dinge entdeckt sind: Kreis, Viereck, Fünfeck, Sechseck und dass Drehen die Zahl nicht ändert | 5 Ecken |
-| Entdecken 1, 3 und 5 | eine Form, auch schief oder gedreht | wählen, wie viele Ecken sie hat | Rechteck = 4 Ecken |
+| Entdecken 1, 3 und 5 | eine Form, auch schief oder gedreht | wählen, wie viele Ecken sie hat | Rechteck → 4 Ecken |
 | Entdecken 2 und 4 | eine gedrehte Form | aus drei Formen dieselbe wählen. Sie ist kleiner und liegt anders | ein Quadrat auf der Spitze |
-| Verbinden 1 | eine Form aus Stäben | wählen, wie viele Ecken sie hat | Sechseck = 6 Ecken |
-| Verbinden 2 und 3 | lose Stäbe | wählen, welche Form daraus wird | 4 Stäbe = Quadrat |
-| Verbinden 4 | zwei Formen nebeneinander | die Ecken zusammenzählen | Dreieck + Rechteck = 7 Ecken |
-| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | eine Form wählen, dann eine Zahl tippen | 6 Stäbe = ☐ |
-| Anwenden | nur die Zeile, Bild zugedeckt | Zahlen tippen, Formen wählen | Kreis = 0 Ecken |
+| Verbinden 1 | eine Form aus Stäben | wählen, wie viele Ecken sie hat | Sechseck → 6 Ecken |
+| Verbinden 2 und 3 | lose Stäbe | wählen, welche Form daraus wird | 4 Stäbe → Quadrat |
+| Verbinden 4 | lose Ecken | wählen, welche Form so viele Ecken hat. Die drei Formen liegen schräg | 5 Ecken → Fünfeck |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | eine Form wählen, dann eine Zahl tippen | 6 Stäbe → ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | Zahlen tippen, Formen wählen | Kreis → 0 Ecken |
 
 ### Schwierigkeitsstufen
 
 - **Lage:** erst gerade, dann gedreht. Um 45° gedreht steht das Quadrat auf der Spitze.
 - **Form:** erst Vierecke, dann ein schiefes Dreieck, dann Fünfeck und Sechseck, im Anwenden auch der Kreis.
 - **Frage:** erst Ecken zählen, dann dieselbe Form finden, dann aus einer Zahl von Stäben die Form erkennen, zuletzt
-  die Ecken von zwei Formen (höchstens 10).
-- **Vorrat für das Anwenden:** vier Mal Ecken, zwei Mal zwei Formen zusammen, zwei Mal dieselbe Form, zwei Mal bauen.
+  zu einer Zahl von Ecken die Form finden, wenn alle Formen schräg liegen.
+- **Vorrat für das Anwenden:** vier Mal Ecken, zwei Mal die Form zu einer Zahl von Ecken, zwei Mal dieselbe Form, zwei Mal bauen.
 - **Übungsstufen im Anwenden:** drei kurze Runden.
   1. Zuerst: Ecken und Stäbe zählen.
   2. Dann: dieselbe Form gedreht wiederfinden.
-  3. Zuletzt: die Ecken von zwei Formen zusammen.
+  3. Zuletzt: zu einer Zahl von Ecken die Form finden, alle Formen liegen schräg (4 Ecken → ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -4054,7 +4057,9 @@ und Rechteck stehen nie zusammen zur Wahl, denn jedes Quadrat ist auch ein Recht
 - **Andere Form gewählt:** Ihr Umriss liegt rot gestrichelt über der Form und passt nicht.
 - **Falsch gebaut:** Die gewählte Form wird aus den Stäben gebaut. Fehlende Stäbe sind rot gestrichelt, übrige liegen
   rot daneben.
-- **Ohne Bild:** Das Auge öffnet die Form oder die losen Stäbe.
+- **Falsche Form zu den Ecken:** Die gewählte Form nimmt die losen Ecken und nummeriert sie. Hat sie eine zu viel, ist
+  dort ein roter Ring. Bleiben Ecken übrig, liegen sie als rote Ringe daneben.
+- **Ohne Bild:** Das Auge öffnet die Form, die losen Ecken oder die losen Stäbe.
 
 ### Noch nicht enthalten
 

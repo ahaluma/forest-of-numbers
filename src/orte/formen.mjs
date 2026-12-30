@@ -5,7 +5,7 @@
 //   spielen    einer Form Ecken geben und nehmen und sie drehen
 //   entdecken  die Form: Wie viele Ecken? Welche ist dieselbe Form?
 //   verbinden  dieselbe Form aus Stäben: Was kann man aus vier Stäben bauen? Dann ohne Bild
-//   anwenden   10 Aufgaben: vier Mal Ecken, zwei Mal Ecken von zwei Formen, zwei Mal dieselbe Form, zwei Mal bauen
+//   anwenden   10 Aufgaben: vier Mal Ecken, zwei Mal die Form zu einer Zahl von Ecken, zwei Mal dieselbe Form, zwei Mal bauen
 // Gezeichnet wird in app/orte/formen.mjs.
 import { zufall } from '../zufall.mjs';
 import { dreiAngebote } from '../angebote.mjs';
@@ -13,7 +13,7 @@ import { dreiAngebote } from '../angebote.mjs';
 // Jede Form mit der Zahl ihrer Ecken. ◣ ist ein Dreieck, dessen Seiten verschieden lang sind.
 export const ECKEN = { '●': 0, '▲': 3, '◣': 3, '■': 4, '▬': 4, '⬟': 5, '⬢': 6 };
 export const FORMEN = Object.keys(ECKEN);
-export const FRAGEN_ARTEN = ['ecken', 'summe', 'gleich', 'bauen'];
+export const FRAGEN_ARTEN = ['ecken', 'finde', 'gleich', 'bauen'];
 // Um so viel Grad kann eine Form gedreht sein. Um 45° steht das Quadrat auf der Spitze.
 export const LAGEN = [0, 20, 45, 160];
 // Was gewählt werden kann. ▲ steht für jedes Dreieck.
@@ -31,21 +31,22 @@ export function aendere(lage, was, schritt = 1) {
 }
 
 // ---------- Rätsel ----------
-// Ein Rätsel: { bild, offen, eingabe, frage, form, zweite, dreh, wahl }
+// Ein Rätsel: { bild, offen, eingabe, frage, form, dreh, wahl }
 //   bild    'form' (die gefüllte Form) oder 'staebe' (aus Stäben gebaut)
-//   frage   'ecken' (Form = ☐ Ecken), 'summe' (zwei Formen zusammen), 'gleich' (welche ist dieselbe Form?) oder
-//           'bauen' (diese Zahl Stäbe: welche Form?)
-//   zweite  bei 'summe' die zweite Form, sonst ''
-export const zahl = (r) => ECKEN[r.form] + (r.frage === 'summe' ? ECKEN[r.zweite] : 0);
-export const istForm = (r) => r.frage === 'gleich' || r.frage === 'bauen';
+//   frage   'ecken' (Form → ☐ Ecken), 'finde' (diese Zahl Ecken → welche Form?), 'gleich' (welche ist dieselbe
+//           Form?) oder 'bauen' (diese Zahl Stäbe → welche Form?)
+//   dreh    wie die Form liegt. Bei 'finde' liegen die Formen auf den Knöpfen so
+// Zwei Formen stehen nie mit einem Plus da (Entscheidung 95): Viereck + Viereck sieht aus, als ergäbe es ein Achteck.
+export const zahl = (r) => ECKEN[r.form];
+export const istForm = (r) => r.frage !== 'ecken';
 export const loesung = (r) => (istForm(r) ? art(r.form) : zahl(r));
-export const schluessel = (r) => `${r.frage}|${r.form}${r.zweite}|${r.dreh}`;
+export const schluessel = (r) => `${r.frage}|${r.form}|${r.dreh}`;
 
 export function passt(r) {
   if (!FRAGEN_ARTEN.includes(r.frage) || !FORMEN.includes(r.form) || !LAGEN.includes(r.dreh)) return false;
-  if (r.frage === 'summe') return FORMEN.includes(r.zweite) && r.form !== '●' && r.zweite !== '●' && r.dreh === 0 && zahl(r) <= 10;
+  if (r.frage === 'finde') return !['●', '◣'].includes(r.form);
   // Aus Stäben: nur Formen mit lauter gleichen Stäben, gerade hingestellt
-  return r.zweite === '' && (r.frage !== 'bauen' || (['▲', '■', '⬟', '⬢'].includes(r.form) && r.dreh === 0));
+  return r.frage !== 'bauen' || (['▲', '■', '⬟', '⬢'].includes(r.form) && r.dreh === 0);
 }
 
 // Drei Angebote. Sie hängen nur vom Rätsel ab, damit es sich aus seinem Schlüssel genau so wieder bauen lässt.
@@ -62,11 +63,11 @@ function angebote(r) {
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Das Dreieck hat 3 Ecken.
-export const beispiel = () => ({ bild: 'form', offen: true, eingabe: 'zahl', frage: 'ecken', form: '▲', zweite: '', dreh: 0, wahl: [4, 3, 2] });
+export const beispiel = () => ({ bild: 'form', offen: true, eingabe: 'zahl', frage: 'ecken', form: '▲', dreh: 0, wahl: [4, 3, 2] });
 
-const eingabeFuer = (frage, tasten) => (frage === 'gleich' || frage === 'bauen' ? 'form' : tasten ? 'tasten' : 'zahl');
-const baue = (bild, offen, frage, form, dreh = 0, zweite = '') => {
-  const r = { bild, offen, eingabe: eingabeFuer(frage, !offen), frage, form, zweite, dreh, wahl: null };
+const eingabeFuer = (frage, tasten) => (istForm({ frage }) ? 'form' : tasten ? 'tasten' : 'zahl');
+const baue = (bild, offen, frage, form, dreh = 0) => {
+  const r = { bild, offen, eingabe: eingabeFuer(frage, !offen), frage, form, dreh, wahl: null };
   return r.eingabe === 'tasten' ? r : { ...r, wahl: angebote(r) };
 };
 
@@ -79,17 +80,13 @@ export function raetselFuer(phase, seed) {
       baue('form', true, 'gleich', w === '▲' ? '◣' : w, schief()), baue('form', true, 'ecken', x, z.wahl(LAGEN))];
   }
   if (phase === 'verbinden') {
-    const [a, b, c] = z.mische(['▲', '■', '⬟', '⬢']), [d, e] = z.mische(['▲', '◣', '■', '▬', '⬟']), [erste, letzte] = z.mische(FORMEN.slice(1));
+    const [a, b, c, d] = z.mische(['▲', '■', '⬟', '⬢']), [erste, letzte] = z.mische(FORMEN.slice(1));
     return [baue('staebe', true, 'ecken', erste, z.wahl(LAGEN)), baue('staebe', true, 'bauen', a), baue('staebe', true, 'bauen', b),
-      baue('form', true, 'summe', d, 0, e), baue('staebe', false, 'bauen', c), baue('form', false, 'ecken', letzte, schief())];
+      baue('form', true, 'finde', d, schief()), baue('staebe', false, 'bauen', c), baue('form', false, 'ecken', letzte, schief())];
   }
   if (phase === 'anwenden') {
-    const f = z.mische(FORMEN), g = z.mische(['●', '▲', '◣', '■', '▬', '⬟', '⬢']), b = z.mische(['▲', '■', '⬟', '⬢']), summen = [];
-    while (summen.length < 2) {
-      const [x, y] = z.mische(FORMEN.slice(1)), r = baue('form', false, 'summe', x, 0, y);
-      if (passt(r) && !summen.some((s) => schluessel(s) === schluessel(r))) summen.push(r);
-    }
-    return z.mische([...f.slice(0, 4).map((x) => baue('form', false, 'ecken', x, z.wahl(LAGEN))), ...summen,
+    const f = z.mische(FORMEN), g = z.mische(['●', '▲', '◣', '■', '▬', '⬟', '⬢']), b = z.mische(['▲', '■', '⬟', '⬢']), e = z.mische(['▲', z.wahl(['■', '▬']), '⬟', '⬢']);
+    return z.mische([...f.slice(0, 4).map((x) => baue('form', false, 'ecken', x, z.wahl(LAGEN))), ...e.slice(0, 2).map((x) => baue('form', false, 'finde', x, schief())),
       ...g.slice(0, 2).map((x) => baue('form', false, 'gleich', x, schief())), ...b.slice(0, 2).map((x) => baue('staebe', false, 'bauen', x))]);
   }
   throw new Error(`Keine Rätsel für die Phase ${phase}`);
@@ -102,19 +99,20 @@ export function pruefe(r, antwort) {
   return { richtig: gueltig && a === zahl(r), antwort: gueltig ? a : 0 };
 }
 
-// Die Rechnung als Teile: { form, dreh } ist eine Form, { ding } ein kleines Zeichen (eine Ecke oder ein Stab).
+// Die Rechnung als Teile. Zwischen einer Form und ihrer Zahl von Ecken steht ein Pfeil, denn gleich sind sie nicht.
+// { form, dreh } ist eine Form, { ding } ein kleines Zeichen (eine Ecke oder ein Stab).
 export function zeile(r) {
   const form = { form: r.form, dreh: r.dreh };
   if (r.frage === 'gleich') return [form, '=', null];
-  if (r.frage === 'bauen') return [zahl(r), { ding: 'stab' }, '=', null];
-  return [form, ...(r.frage === 'summe' ? ['+', { form: r.zweite, dreh: 0 }] : []), '=', null, { ding: 'ecke' }];
+  if (r.frage !== 'ecken') return [zahl(r), { ding: r.frage === 'bauen' ? 'stab' : 'ecke' }, '→', null];
+  return [form, '→', null, { ding: 'ecke' }];
 }
 
 export function ausSchluessel(text) {
-  const [frage, formen = '', dreh = '', ...rest] = String(text).split('|'), [form = '', zweite = '', ...mehr] = [...formen];
-  const r = { frage, form, zweite, dreh: Number(dreh) };
-  if (rest.length || mehr.length || dreh === '' || !passt(r)) return null;
-  return baue(frage === 'bauen' ? 'staebe' : 'form', false, frage, form, r.dreh, zweite);
+  const [frage, form = '', dreh = '', ...rest] = String(text).split('|');
+  const r = { frage, form, dreh: Number(dreh) };
+  if (rest.length || dreh === '' || !passt(r)) return null;
+  return baue(frage === 'bauen' ? 'staebe' : 'form', false, frage, form, r.dreh);
 }
 
 // Zu welcher Stufe des Anwendens eine Rechnung gehört, ab 0 (src/uebungsstufen.mjs, docs/aufgaben.md)

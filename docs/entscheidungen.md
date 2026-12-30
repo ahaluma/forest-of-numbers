@@ -578,6 +578,10 @@ Repository für sich lesbar ist.
     fehlende Zahl (3 + ☐ = 7, 8 + ☐ = 13, 7 × ☐ = 42), 2 bis 5 Reihen mit je 6 bis 9 und das Teilen dazu (4 × 7, 28 ÷ 4),
     Rechnungen ganz unter null (−2 − 3), drei Kisten auf der Waage, und die Null beim schriftlichen Rechnen (304 − 128,
     305 × 3, 618 ÷ 6). Dabei behoben: Die Zahlen in den Kisten der Waage waren kaum lesbar, weil ihr Rand zu dick war.
+95. **Formen werden nicht zusammengezählt** (30.12.2026): Der Auftraggeber fand „Quadrat + Rechteck = 8 Ecken“
+    irreführend: Es sieht aus, als ergäben zwei Vierecke ein Achteck. Die Aufgabe ist weg, denn sie übte Plus und nicht das
+    Erkennen von Formen. An ihre Stelle kommt die Umkehrung des Zählens: Welche Form hat 5 Ecken? Zwischen einer Form
+    und ihrer Zahl von Ecken steht jetzt ein Pfeil statt eines Gleichheitszeichens, wie schon bei den Vierecken.
 
 ## Noch offen
 

@@ -15,12 +15,12 @@ const stab = ([x1, y1], [x2, y2], klasse = '') => svg('line', { class: `stab ${k
 const seiten = (ps) => ps.map((p, i) => [p, ps[(i + 1) % ps.length]]);
 
 function formenBild(r) {
-  const neu = svg('g'), w = wesen(286, 30), summe = r.frage === 'summe', gross = summe ? 58 : 78;
-  const orte = summe ? [[r.form, 88, Y], [r.zweite, 232, Y]] : [[r.form, MITTE, Y]];
-  const alle = orte.flatMap(([f, x, y]) => ecken(f, x, y, gross, r.dreh)), n = zahl(r);
+  const neu = svg('g'), w = wesen(286, 30), gross = 78, alle = ecken(r.form, MITTE, Y, gross, r.dreh), n = zahl(r);
   const lose = (k, klasse = '', von = 0) => Array.from({ length: k }, (_, i) => { const x = MITTE + (i + von - (n - 1) / 2) * 34; return stab([x - 7, Y + 40], [x + 7, Y - 40], klasse); });
-  const start = r.frage === 'bauen' ? lose(n) : r.bild === 'staebe' && alle.length ? [seiten(alle).map(([a, b]) => stab(a, b)), alle.map((p) => svg('circle', { class: 'gelenk', cx: p[0], cy: p[1], r: 6 }))]
-    : orte.map(([f, x, y]) => form(f, x, y, gross, { dreh: r.dreh }));
+  // Lose Ecken: ein Winkel mit Punkt, wie das Zeichen in der Zeile
+  const loseEcken = (k) => Array.from({ length: k }, (_, i) => { const x = MITTE + (i - (k - 1) / 2) * 46; return [svg('path', { class: 'eckwinkel', d: `M${x + 13} ${Y - 14}L${x - 9} ${Y + 10}H${x + 17}` }), svg('circle', { class: 'eckpunkt', cx: x - 9, cy: Y + 10, r: 7 })]; });
+  const start = r.frage === 'bauen' ? lose(n) : r.frage === 'finde' ? loseEcken(n) : r.bild === 'staebe' && alle.length ? [seiten(alle).map(([a, b]) => stab(a, b)), alle.map((p) => svg('circle', { class: 'gelenk', cx: p[0], cy: p[1], r: 6 }))]
+    : form(r.form, MITTE, Y, gross, { dreh: r.dreh });
   const fest = svg('g', {}, start), bild = svg('g', { class: 'bild' }, fest, neu);
   // Alle Ecken bis zur Nummer k
   const gezaehlt = (k, klasse) => alle.slice(0, k).flatMap((p, i) => [eckpunkt(p, i === k - 1 ? klasse : ''), nummer(p, i + 1)]);
@@ -30,6 +30,13 @@ function formenBild(r) {
       const a = erg.antwort;
       if (!erg.richtig) {
         if (r.frage === 'gleich') return zeigeFalsch(neu, w, [a && form(a, MITTE, Y, gross, { dreh: r.dreh, klasse: 'umriss schlecht' })]);
+        if (r.frage === 'finde') {
+          // Die gewählte Form nimmt die losen Ecken: Eine Ecke zu viel ist ein roter Ring, übrige liegen rot daneben.
+          fest.classList.add('versteckt');
+          const ps = a ? ecken(a, 124, Y, 66, r.dreh) : [], uebrig = a ? Math.max(0, n - ps.length) : 0;
+          return zeigeFalsch(neu, w, [a && form(a, 124, Y, 66, { dreh: r.dreh, klasse: 'umriss schlecht' }), ps.map((p, i) => (i < n ? [eckpunkt(p, ''), nummer(p, i + 1)] : svg('circle', { class: 'zuviel', cx: p[0], cy: p[1], r: 11 }))),
+            Array.from({ length: uebrig }, (_, i) => svg('circle', { class: 'zuviel', cx: 236 + (i % 2) * 32, cy: Y - 32 + Math.floor(i / 2) * 32, r: 11 }))]);
+        }
         if (r.frage === 'bauen') {
           // Die gewählte Form wird aus den Stäben gebaut: Was fehlt, ist rot gestrichelt. Was übrig ist, liegt rot daneben.
           fest.classList.add('versteckt');
@@ -46,6 +53,9 @@ function formenBild(r) {
         fest.classList.add('versteckt');
         const ps = ecken(r.form, MITTE, Y, gross);
         neu.replaceChildren(...seiten(ps).map(([p, q]) => stab(p, q, 'gut')), ...ps.map((p) => svg('circle', { class: 'gelenk', cx: p[0], cy: p[1], r: 6 })));
+      } else if (r.frage === 'finde') {
+        fest.classList.add('versteckt');
+        neu.replaceChildren(form(r.form, MITTE, Y, gross, { dreh: r.dreh }), ...gezaehlt(n, 'gut'));
       } else neu.replaceChildren(...gezaehlt(n, 'gut'));
       bewege(w, 'hopp');
       await warte(1300);
@@ -104,7 +114,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
 }
 
 // Auf den Knöpfen liegt die Form anders da als in der Frage und ist kleiner: Größe und Lage zählen nicht.
-const amKnopf = (n, r) => formBild(n, r.frage === 'gleich' ? r.dreh + DREHUNG_AM_KNOPF : 0, r.frage === 'gleich' ? 16 : 20);
+const amKnopf = (n, r) => formBild(n, r.frage === 'gleich' ? r.dreh + DREHUNG_AM_KNOPF : r.frage === 'finde' ? r.dreh : 0, r.frage === 'bauen' ? 20 : 16);
 export const ort = {
   id: 'formen', logik, ziffern: 2, zeigeSpielen, bild: formenBild, knopf: amKnopf,
   stueck: (t) => (t.form ? formBild(t.form, t.dreh) : t.ding === 'ecke' ? ECKE() : STAB()), feldbild: (n, r) => (ECKEN[n] !== undefined ? amKnopf(n, r) : null),
