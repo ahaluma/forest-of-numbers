@@ -534,6 +534,27 @@ Repository für sich lesbar ist.
 80. **Ort „Fläche vom Dreieck“** (30.12.2026): Der fünfundfünfzigste Ort, ab 11 Jahren. Das Dreieck ist die Hälfte seines
     Rechtecks. Die Rechnung heißt immer Seite × Höhe ÷ 2, auch rückwärts. Damit sind die am 30.12.2026 gefundenen großen
     Lücken gebaut.
+81. **Ort „Drehen und Schieben“** (30.12.2026): Der sechsundfünfzigste Ort, ab 9 Jahren. Alle Antworten sind Bilder, auch
+    im Anwenden. Eine falsche Antwort wird nicht nur rot: Das Bild zeigt, welche Bewegung zu ihr führt. Gespiegelte
+    Angebote sind nur senkrecht oder waagerecht gespiegelt, damit die gezeigte Achse stimmt.
+82. **Ort „Schriftlich mal mit zwei Stellen“** (30.12.2026): Der siebenundfünfzigste Ort, ab 10 Jahren, ein eigener Ort
+    nach „Schriftlich mal“. Zuerst zwei Streifen im Rechteck, dann zwei Zeilen untereinander, die Einer zuerst.
+83. **Ort „Zufall“** (30.12.2026): Der achtundfünfzigste Ort, ab 11 Jahren. Was man erwarten kann, steht mit ≈, nie mit =:
+    Der Zufall hält sich nicht genau daran. Im freien Spiel zieht das Kind wirklich zufällig und sieht, dass viele Züge
+    näher an die Chance kommen.
+84. **Ort „Winkel im Dreieck“** (30.12.2026): Der neunundfünfzigste Ort, ab 11 Jahren. Die drei Ecken werden aneinander
+    gelegt, die Summe ist keine Regel zum Merken. Dabei repariert: Eine Farbregel von „Formen erkennen“ (68) gab den
+    Bildern am Ort „Winkel“ dicke graue Ränder. Sie heißt jetzt `eckwinkel`.
+85. **Ort „Dreiecke sortieren“** (30.12.2026): Wunsch: Eigenschaften von Figuren, Dreiecke nach Seiten und Winkeln
+    sortieren. Ab 11 Jahren, weil Grad gebraucht werden. Die Arten haben Zeichen statt Namen: Stäbe für die Seiten, ein
+    Winkel neben der rechten Ecke. Nach einem Fehler wird das Dreieck gemessen, das Zeichen dazu wählt das Kind selbst.
+86. **Ort „Vierecke sortieren“** (30.12.2026): Ab 10 Jahren. Gezählt werden rechte Ecken und Paare paralleler Seiten, dann
+    findet das Kind zu zwei Eigenschaften das Viereck. Ein Quadrat gilt dabei auch als Rechteck. Alle Eigenschaften
+    rechnet `src/formen.mjs` aus den Ecken, nichts ist von Hand eingetragen.
+87. **Ort „Spiegelachsen“** (30.12.2026): Ab 10 Jahren. „Symmetrie“ spiegelt an einer vorgegebenen Achse, hier sucht und
+    zählt das Kind die Achsen selbst. Jede Linie wird ausgefaltet, auch die falsche.
+88. **Ort „Möglichkeiten zählen“** (30.12.2026): Der dreiundsechzigste Ort, ab 10 Jahren, der Anfang der Kombinatorik. Drei
+    Arten: Dinge kombinieren, umstellen, jeder mit jedem. Höchstens 24 Möglichkeiten, damit alle als Karten ins Bild passen.
 
 ## Noch offen
 

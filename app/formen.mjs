@@ -19,7 +19,7 @@ export function form(f, cx, cy, r, { dreh = 0, klasse = `form ${FARBE[f]}` } = {
 export const formBild = (f, dreh = 0, r = 21) => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, form(f, 24, f === '▲' && dreh === 0 ? 27 : 24, r, { dreh }));
 
 // Kleine Zeichen: eine Ecke (zwei Seiten und ein Punkt) und ein Stab
-export const ECKE = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('path', { class: 'winkel', d: 'M38 10L12 36H42' }), svg('circle', { class: 'eckpunkt', cx: 12, cy: 36, r: 7 }));
+export const ECKE = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('path', { class: 'eckwinkel', d: 'M38 10L12 36H42' }), svg('circle', { class: 'eckpunkt', cx: 12, cy: 36, r: 7 }));
 export const STAB = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('line', { class: 'stab', x1: 12, y1: 40, x2: 36, y2: 8 }));
 
 // Vier Dinge aus dem Wald in einem Kästchen von 24 × 24, die Mitte bei cx, cy

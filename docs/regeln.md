@@ -9,9 +9,10 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Ohne Wörter
 
-1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, <, >, ☐). Einheitenzeichen, die
+1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, ≈, <, >, →, ☐). Einheitenzeichen, die
    in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm, m, kg, g, ℓ
-   und mℓ (Entscheidungen 49 und 77). Ausnahmen sind der Name
+   und mℓ (Entscheidungen 49 und 77). Eigenschaften von Figuren haben gezeichnete Zeichen: rechter Winkel, parallele
+   Seiten, gleich lange Seiten, Spiegelachse (Entscheidungen 85 bis 87). Ausnahmen sind der Name
    des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
 2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
    Inhalt. Das Spiel verlinkt sie nur mit dem Elternknopf (ein großer und ein kleiner Mensch), ohne Wort. Er steht auf

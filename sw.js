@@ -5,7 +5,7 @@
 // Auf derselben Domain (ahaluma.github.io) liegen noch andere Seiten mit eigenen Vorräten. Dieser Service Worker
 // räumt nur Vorräte mit seinem eigenen Vorsatz weg.
 const VORSATZ = 'forest-of-numbers-';
-const SPEICHER = `${VORSATZ}54`;
+const SPEICHER = `${VORSATZ}56`;
 // So lange wartet das Spiel auf das Netz, bevor es den Vorrat nimmt. Bei sehr schlechtem Netz hinge es sonst, bis
 // der Browser aufgibt.
 const GEDULD_MS = 3000;
@@ -52,6 +52,7 @@ const DATEIEN = [
   'app/orte/fuenf.mjs',
   'app/formen.mjs',
   'app/koerper.mjs',
+  'app/muster.mjs',
   'app/strahl.mjs',
   'app/orte/muster.mjs',
   'app/orte/kette.mjs',
@@ -67,6 +68,15 @@ const DATEIEN = [
   'app/orte/koerper.mjs',
   'app/orte/teiler.mjs',
   'app/orte/dreieck.mjs',
+  'app/orte/drehen.mjs',
+  'app/orte/grossmal.mjs',
+  'app/orte/chance.mjs',
+  'app/orte/winkelsumme.mjs',
+  'app/orte/vierecke.mjs',
+  'app/orte/achsen.mjs',
+  'app/orte/kombi.mjs',
+  'app/orte/dreieckarten.mjs',
+  'app/figuren.mjs',
   'app/orte/mittel.mjs',
   'app/orte/winkel.mjs',
   'app/orte/koordinaten.mjs',
@@ -128,6 +138,15 @@ const DATEIEN = [
   'src/orte/koerper.mjs',
   'src/orte/teiler.mjs',
   'src/orte/dreieck.mjs',
+  'src/orte/drehen.mjs',
+  'src/orte/grossmal.mjs',
+  'src/orte/chance.mjs',
+  'src/orte/winkelsumme.mjs',
+  'src/orte/vierecke.mjs',
+  'src/orte/achsen.mjs',
+  'src/orte/kombi.mjs',
+  'src/orte/dreieckarten.mjs',
+  'src/formen.mjs',
   'src/orte/mittel.mjs',
   'src/orte/winkel.mjs',
   'src/orte/koordinaten.mjs',

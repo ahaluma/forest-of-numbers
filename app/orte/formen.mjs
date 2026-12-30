@@ -57,7 +57,7 @@ function formenBild(r) {
 // ---------- Freies Spiel: Ecken geben, nehmen und drehen ----------
 const NACH_ECKEN = { 0: '●', 3: '▲', 4: '■', 5: '⬟', 6: '⬢' };
 const drehBild = () => svg('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, svg('path', { d: 'M19 12a7 7 0 1 1-3-5.7M16.5 2v5h-5', fill: 'none', stroke: '#1f2a24', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
-const eckKnopf = (schritt) => svg('svg', { viewBox: '0 0 44 24', 'aria-hidden': 'true' }, svg('path', { class: 'winkel duenn', d: 'M19 5L6 18H21' }), svg('circle', { class: 'eckpunkt', cx: 6, cy: 18, r: 4 }),
+const eckKnopf = (schritt) => svg('svg', { viewBox: '0 0 44 24', 'aria-hidden': 'true' }, svg('path', { class: 'eckwinkel duenn', d: 'M19 5L6 18H21' }), svg('circle', { class: 'eckpunkt', cx: 6, cy: 18, r: 4 }),
   svg('line', { class: 'vorzeichen', x1: 28, x2: 40, y1: 12, y2: 12 }), schritt > 0 && svg('line', { class: 'vorzeichen', x1: 34, x2: 34, y1: 6, y2: 18 }));
 function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let lage = { ...ANFANG }, getippt = false;
