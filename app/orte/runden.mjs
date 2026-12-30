@@ -43,17 +43,20 @@ function streckenBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img' }, svg('g', { class: 'bild' }, s.form, s.striche, s.zahlen, neu), s.figur),
     async spiele(erg) {
       const meiner = laufNr();
+      const ring = (t, klasse) => svg('circle', { class: `ziel ${klasse}`, cx: s.x(t), cy: GRUND + 28, r: a + r.stelle >= 100 ? 26 : 21 });
+      if (!erg.richtig) {
+        // Der rote Kreis zeigt, wohin die Antwort führt. Das Wesen läuft ein Stück dorthin und kommt zurück.
+        const wert = erg.antwort * r.stelle, t = Math.max(0, Math.min(1, (wert - a) / r.stelle)), aussen = wert !== a && wert !== a + r.stelle;
+        neu.replaceChildren(aussen ? svg('text', { class: 'marke gross schlecht', x: s.x(t < 0.5 ? 0.2 : 0.8), y: 40 }, `${r.n} ≈ ${wert}`) : ring(t, 'schlecht'));
+        for (let k = 1; k <= 12; k++) { s.setze(t0 + (t - t0) * 0.4 * Math.sin((k / 12) * Math.PI)); await warte(60); if (meiner !== laufNr()) return; }
+        bewege(s.w, 'nein');
+        return warte(1500);
+      }
       // Das Wesen rollt zu seinem Nachbarn.
       for (let k = 1; k <= 12; k++) { s.setze(t0 + ((ziel - t0) * k) / 12); await warte(45); if (meiner !== laufNr()) return; }
-      const ring = (t, klasse) => svg('circle', { class: `ziel ${klasse}`, cx: s.x(t), cy: GRUND + 28, r: a + r.stelle >= 100 ? 26 : 21 });
-      if (erg.richtig) neu.replaceChildren(ring(ziel, 'gut'));
-      // Falsch: Ein roter Kreis zeigt, wohin die Antwort führt. Das Wesen ist woanders hingerollt.
-      else {
-        const wert = erg.antwort * r.stelle, t = Math.max(-0.08, Math.min(1.08, (wert - a) / r.stelle)), aussen = wert !== a && wert !== a + r.stelle;
-        neu.replaceChildren(aussen ? svg('text', { class: 'marke schlecht', x: s.x(t < 0.5 ? 0.25 : 0.75), y: 30 }, `${wert} ≠ ${runde(r.n, r.stelle)}`) : ring(t, 'schlecht'), ring(ziel, 'gut'));
-      }
-      bewege(s.w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 1800);
+      neu.replaceChildren(ring(ziel, 'gut'));
+      bewege(s.w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); s.setze(t0); s.w.classList.remove('hopp', 'nein'); },
   };

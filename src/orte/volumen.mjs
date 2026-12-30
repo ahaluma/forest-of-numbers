@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: sechs Mal alle Würfel, vier Mal die Höhe
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/volumen.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const inhalt = (q) => q.l * q.b * q.h;
 export const schicht = (q) => q.l * q.b;
@@ -46,8 +47,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'schicht' ? [r.l + r.b, 2 * (r.l + r.b), ...z.mische([q + r.l, q - r.b])]
     : r.frage === 'hoehe' ? [...z.mische([r.l, r.b]), q + 1, q - 1, q + 2]
       : [...z.mische([sichtbar, s, r.frage === 'inhalt' ? r.l + r.b + r.h : s + r.h]), q + s, q - s];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.frage === 'hoehe' ? 1 : r.frage === 'schicht' ? r.l : s });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Eine Schicht aus 3 mal 2 Würfeln.

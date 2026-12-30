@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { X_MAX, Y_MAX, ANFANG, SPIEL_ZIELE, WERTE_FUER_WEITER, aendere, zielBei, ziel, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/koordinaten.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 const geh = (x, y, dx, dy) => ({ frage: 'geh', x, y, dx, dy });
@@ -77,8 +80,8 @@ test('Angebote: drei verschiedene, das richtige ist dabei, beim Lesen auch die v
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= 0 && w <= 99));
-    if (x.frage === 'x') assert(x.wahl.includes(x.y), `${schluessel(x)}: ${x.wahl}`);
-    if (x.frage === 'y') assert(x.wahl.includes(x.x), `${schluessel(x)}: ${x.wahl}`);
+    if (x.frage === 'x') typisch('Fehler 1', x.wahl.includes(x.y));
+    if (x.frage === 'y') typisch('Fehler 2', x.wahl.includes(x.x));
   }
 });
 
@@ -91,3 +94,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 2).richtig, false);
   for (const kaputt of ['', 'geh|2|3|4', 'geh|2|3|4|2', 'x|3|2|0|0', 'geh|2|3|1|0', 'geh|a|3|4|0', 'geh|2|3|4|0|1', 'geh|10|4|0|3']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

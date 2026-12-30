@@ -2,13 +2,12 @@
 // Bild 1 ist ein Gitter mit zwei Achsen und einem blauen Punkt. Bild 2 ist dasselbe Gitter mit einem Pfeil: Der
 // Punkt wandert und kommt an einem gelben Ring an. Die erste Zahl ist überall blau (nach rechts), die zweite gelb
 // (nach oben). Was ein Rätsel ist, steht in src/orte/koordinaten.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/koordinaten.mjs';
 
 const { X_MAX, Y_MAX, ANFANG, SPIEL_ZIELE, WERTE_FUER_WEITER, aendere, zielBei, loesung, ziel } = logik;
 const SICHT = '0 0 320 240', K = 21, X0 = 62, YB = 204;
 const px = (x) => X0 + x * K, py = (y) => YB - y * K;
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 286, y: 20 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 // ---------- Das Gitter ----------
 // Die Linien, die beiden Achsen und ihre Zahlen: unten blau, links gelb
@@ -35,12 +34,15 @@ function bildFuer(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(22 22) scale(.65) translate(-22 -22)' }, w)),
     async spiele(erg) {
-      // Der Weg vom Nullpunkt zum (neuen) Punkt, die gefragte Zahl an ihrer Achse grün umringt, die falsche rot.
-      const max = fragtX ? X_MAX : Y_MAX;
-      neu.replaceChildren(...wegZu(z.x, z.y), ...hilfslinien(z.x, z.y), ringAn(fragtX, loesung(r), 'gutring'),
-        ...(erg.richtig ? [] : [falschText(r, erg), ...(erg.antwort <= max && (fragtX || erg.antwort > 0) ? [ringAn(fragtX, erg.antwort, 'falschring')] : [])]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2100);
+      if (!erg.richtig) {
+        // Der Weg führt zu dem Punkt, den die Antwort meint: Dort steht ein roter Punkt, nicht der gesuchte.
+        const max = (fragtX ? X_MAX : Y_MAX) + 0.6, a = Math.min(erg.antwort, max), x = fragtX ? a : z.x, y = fragtX ? z.y : a;
+        return zeigeFalsch(neu, w, [wegZu(x, y), punkt(x, y, 'punkt falschpunkt'), erg.antwort <= max ? (fragtX || erg.antwort > 0) && ringAn(fragtX, erg.antwort, 'falschring') : svg('text', { class: 'marke schlecht', x: 286, y: 20 }, String(erg.antwort))]);
+      }
+      // Der Weg vom Nullpunkt zum (neuen) Punkt, die gefragte Zahl an ihrer Achse grün umringt.
+      neu.replaceChildren(...wegZu(z.x, z.y), ...hilfslinien(z.x, z.y), ringAn(fragtX, loesung(r), 'gutring'));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -92,4 +94,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'koordinaten', logik, ziffern: 2, zeigeSpielen, bild: bildFuer, knopf: () => null };
+export const ort = { id: 'koordinaten', logik, ziffern: 2, knapp: true, zeigeSpielen, bild: bildFuer, knopf: () => null };

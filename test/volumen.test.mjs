@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANFANG, BOEDEN, HOCH_MAX, inhalt, schicht, aendere, quader, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/volumen.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -65,7 +68,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt', () => {
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    if (r.frage === 'inhalt') assert(r.wahl.some((n) => n !== inhalt(r) && [schicht(r), r.l + r.b + r.h, inhalt(r) - (r.l - 1) * (r.b - 1) * (r.h - 1)].includes(n)), 'ein typischer Fehler ist dabei');
+    if (r.frage === 'inhalt') typisch('ein typischer Fehler ist dabei', r.wahl.some((n) => n !== inhalt(r) && [schicht(r), r.l + r.b + r.h, inhalt(r) - (r.l - 1) * (r.b - 1) * (r.h - 1)].includes(n)));
   }
   const b = beispiel();
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
@@ -98,3 +101,5 @@ test('Prüfen: Leeres und Unsinn sind falsch', () => {
   assert.equal(pruefe(r, '').richtig, false);
   assert.equal(pruefe(r, null).richtig, false);
 });
+
+typisch.pruefe();

@@ -4,7 +4,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { ORTE } from '../src/welt.mjs';
-import { FRAGEN } from '../src/ort.mjs';
+import { FRAGEN, REIHE, passeAn } from '../src/ort.mjs';
+import { zufall } from '../src/zufall.mjs';
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 3000 : 300 }, (_, i) => i + 1);
 const logik = Object.fromEntries(await Promise.all(ORTE.map(async ({ id }) => [id, await import(`../src/orte/${id}.mjs`)])));
@@ -43,6 +44,29 @@ test('Jeder Ort: Entdecken zeigt immer das Bild, jede Auswahl hat drei verschied
       assert.equal(new Set(r.wahl).size, 3, `${id} ${l.schluessel(r)}: ${r.wahl}`);
       assert.equal(r.wahl.filter((n) => l.pruefe(r, n).richtig).length, 1, `${id} ${l.schluessel(r)}: ${r.wahl}`);
     }
+  }
+});
+
+test('Jeder Ort: Die Lage der richtigen Zahl verrät sie nicht (Entscheidung 61)', () => {
+  // Ob die richtige Zahl die kleinste, die mittlere oder die größte ist, muss etwa gleich oft vorkommen.
+  for (const [id, l] of Object.entries(logik)) {
+    const rang = [0, 0, 0];
+    for (const seed of SEEDS) for (const phase of ['entdecken', 'verbinden', 'anwenden']) for (const r of l.raetselFuer(phase, seed)) {
+      if (!r.wahl?.every((x) => typeof x === 'number')) continue;
+      rang[[...r.wahl].sort((a, b) => a - b).findIndex((x) => l.pruefe(r, x).richtig)] += 1;
+    }
+    const alle = rang[0] + rang[1] + rang[2];
+    if (alle) assert(rang.every((n) => n >= alle * 0.18 && n <= alle * 0.5), `${id}: kleinste, mittlere, größte ${rang}`);
+  }
+});
+
+test('Jeder Ort: Was schwerfällt, kommt unter die ersten vier Rechnungen (Entscheidung 60)', () => {
+  for (const [id, l] of Object.entries(logik)) for (const seed of SEEDS.slice(0, 40)) {
+    const alt = l.raetselFuer('anwenden', seed + 1000).slice(0, 3).map(l.schluessel), liste = l.raetselFuer('anwenden', seed);
+    const neu = passeAn(liste, { [alt[0]]: 1, [alt[1]]: 3, [alt[2]]: 2 }, l, zufall(seed)).map(l.schluessel);
+    assert.equal(new Set(neu).size, FRAGEN, id);
+    assert(alt.every((k) => neu.slice(0, REIHE).includes(k)), `${id}: ${alt} fehlt in ${neu.slice(0, REIHE)}`);
+    assert.equal(passeAn(liste, {}, l, zufall(seed)), liste, id);
   }
 });
 

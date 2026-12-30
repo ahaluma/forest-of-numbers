@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Umfang“ (Entscheidung 27): seine Bilder und sein freies Spiel.
 // Bild 1 ist das Gitter: Jedes Quadrat der Form ist zu sehen, außen herum liegt der Weg in Schritten. Bild 2 ist der
 // Umriss: nur der Rand, an den Seiten steht ihre Länge. Was ein Rätsel ist, steht in src/orte/umfang.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zuViel } from '../basis.mjs';
 import * as logik from '../../src/orte/umfang.mjs';
 
 const { HOCH_MAX, RECHTECKE_FUER_WEITER, aendere, zaehlt, umfang, rand } = logik;
@@ -21,9 +21,12 @@ function schritt(w, s, klasse) {
   const a = ort(w, s.x, s.y), b = ort(w, s.x + s.dx, s.y + s.dy), kurz = 2.5;
   return svg('line', { class: `kante ${klasse}`, x1: a.x + s.dx * kurz, y1: a.y - s.dy * kurz, x2: b.x - s.dx * kurz, y2: b.y + s.dy * kurz });
 }
-function schrittzahl(w, s, n, klasse) {
+function schrittzahl(w, weg, s, n, klasse) {
   const a = ort(w, s.x, s.y), b = ort(w, s.x + s.dx, s.y + s.dy);
-  return svg('text', { class: `kantenzahl ${klasse}`, x: (a.x + b.x) / 2 + s.dy * 10, y: (a.y + b.y) / 2 + s.dx * 10 + 3.5 }, String(n));
+  // An einer Ecke nach innen kämen sich die Zahlen zweier Schritte zu nahe: Sie rücken von der Ecke weg.
+  const vor = weg[(n - 2 + weg.length) % weg.length], nach = weg[n % weg.length], innen = (p, q) => (p.dx * q.dy - p.dy * q.dx) < 0;
+  const rueck = (innen(s, nach) ? -6 : 0) + (innen(vor, s) ? 6 : 0);
+  return svg('text', { class: `kantenzahl ${klasse}`, x: (a.x + b.x) / 2 + s.dy * 10 + s.dx * rueck, y: (a.y + b.y) / 2 + s.dx * 10 + 3.5 - s.dy * rueck }, String(n));
 }
 // Die Längen an den Seiten eines Rechtecks. hoehe false: Die Höhe ist gesucht, links und rechts steht ein leeres Feld.
 function seiten(w, h, hoehe = true, zahl = h) {
@@ -49,14 +52,17 @@ function umfangBild(r) {
         male([erg.richtig ? null : flaeche(r.w, r.h, 'leer blass'), flaeche(r.w, hoch, 'ohnerand'), rand(probe).map((s) => schritt(r.w, s, art)), seiten(r.w, hoch, true, a),
           svg('text', { class: `flaechenzahl ${art}`, x: MITTE + 44, y: 40 }, String(2 * (r.w + a)))]);
       } else {
+        // Ist die Antwort zu groß, fehlen die Nummern: Die letzte wäre die Lösung.
+        const zahlen = (bis) => (a > weg.length ? [] : weg.slice(0, bis).map((s, i) => schrittzahl(r.w, weg, s, i + 1, art)));
         // Das Bild zählt die Schritte außen herum ab, so weit die Antwort reicht. Was fehlt, bleibt rot gestrichelt.
         for (let n = 1; n <= Math.min(a, weg.length); n++) {
-          male([grund(), weg.map((s, i) => schritt(r.w, s, i < n ? art : 'da')), weg.slice(0, n).map((s, i) => schrittzahl(r.w, s, i + 1, art))]);
+          male([grund(), weg.map((s, i) => schritt(r.w, s, i < n ? art : 'da')), zahlen(n)]);
           await warte(60);
           if (meiner !== laufNr()) return;
         }
-        male([grund(), weg.map((s, i) => schritt(r.w, s, i < a ? art : 'loch')), weg.slice(0, a).map((s, i) => schrittzahl(r.w, s, i + 1, art)),
-          a > weg.length && svg('text', { class: 'flaechenzahl schlecht', x: MITTE + 50, y: 40 }, `${weg.length} < ${a}`)]);
+        male([grund(), weg.map((s, i) => schritt(r.w, s, i < a ? art : 'loch')), zahlen(a),
+          // Was zu viel ist, steht als leere Kästchen daneben, ohne Zahl.
+          zuViel(a - weg.length, MITTE + 72, 24)]);
       }
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 1800);
@@ -83,7 +89,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   const lockt = regler.at(3).knopf;
   function male() {
     const form = { ...lage, ecke: null }, weg = rand(form);
-    bild.replaceChildren(...felder(form).map((f) => quadrat(lage.w, f.x, f.y)), ...weg.map((s) => schritt(lage.w, s, 'da')), ...weg.map((s, i) => schrittzahl(lage.w, s, i + 1, '')));
+    bild.replaceChildren(...felder(form).map((f) => quadrat(lage.w, f.x, f.y)), ...weg.map((s) => schritt(lage.w, s, 'da')), ...weg.map((s, i) => schrittzahl(lage.w, weg, s, i + 1, '')));
     for (const z of zahlen) z.e.textContent = String(lage[z.was]);
     zahlN.textContent = String(umfang(form));
     for (const x of regler) x.knopf.disabled = aendere(lage, x.was, x.s)[x.was] === lage[x.was];

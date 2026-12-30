@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: vier Mal der Zähler, drei Mal der Nenner, drei Mal kürzen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/erweitern.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Die Brüche, von denen es ausgeht (gekürzt), und der feinste Schnitt, der noch gut zu sehen ist
 export const BRUECHE = [[1, 2], [1, 3], [2, 3], [1, 4], [3, 4], [1, 5], [2, 5], [3, 5]];
@@ -50,8 +51,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'zaehler' ? [r.z, r.z + nn - r.n, r.k, q + 1, q - 1]
     : r.frage === 'nenner' ? [r.n, r.n + zz - r.z, r.k, q + 1, q - 1]
       : [zz, zz - (nn - r.n), r.k, q + 1, q + 2];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Ein Halbes sind zwei Viertel.

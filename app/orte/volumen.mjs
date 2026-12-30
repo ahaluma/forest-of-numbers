@@ -2,7 +2,7 @@
 // Bild 1 ist der Quader aus Würfeln, schräg von vorn gesehen. Bild 2 sind seine Schichten, einzeln übereinander mit
 // Abstand. Jede Schicht hat ihre eigene Helligkeit, damit man die Schichten auch im ganzen Quader sieht.
 // Was ein Rätsel ist, steht in src/orte/volumen.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch, zuViel } from '../basis.mjs';
 import * as logik from '../../src/orte/volumen.mjs';
 
 const { ANFANG, WERTE_FUER_WEITER, inhalt, schicht, aendere, quader, zaehlt } = logik;
@@ -11,28 +11,37 @@ const SICHT = '0 0 320 240', MITTE = 160, BODEN = 214;
 // ---------- Der Quader aus Würfeln ----------
 // q: { l, b, h }. luft: der Abstand zwischen zwei Schichten (0 für den ganzen Quader).
 // Gibt die Zeichnung zurück, für jede Schicht den Platz ihrer Zahl rechts daneben und die Oberkante.
+// gezaehlt: So viele Würfel, Schicht für Schicht von unten, sind rot.
 // Ein Würfel hat die Kante u. Nach hinten geht es schräg nach rechts oben.
-function zeichne(q, luft) {
+function zeichne(q, luft, gezaehlt = 0) {
   const u = Math.min(30, 150 / (q.l + q.b * 0.5), (170 - (q.h - 1) * luft) / (q.h + q.b * 0.35)), tx = u * 0.5, ty = u * 0.35;
   const breit = q.l * u + q.b * tx, x0 = MITTE - breit / 2 - 14;
   const fuss = (i, j, k) => ({ x: x0 + i * u + j * tx, y: BODEN - k * (u + luft) - j * ty });
   const rauf = (e) => ({ x: e.x, y: e.y - u }), rein = (e) => ({ x: e.x + tx, y: e.y - ty });
-  const fl = (klasse, k, ...p) => svg('polygon', { class: `wuerfel ${klasse} schicht${k % 2}`, points: p.map((e) => `${e.x.toFixed(1)},${e.y.toFixed(1)}`).join(' ') });
+  const fl = (klasse, k, rot, ...p) => svg('polygon', { class: `wuerfel ${klasse} ${rot ? 'gezaehlt' : `schicht${k % 2}`}`, points: p.map((e) => `${e.x.toFixed(1)},${e.y.toFixed(1)}`).join(' ') });
   const teile = [];
   for (let k = 0; k < q.h; k++) for (let j = q.b - 1; j >= 0; j--) for (let i = 0; i < q.l; i++) {
-    const a = fuss(i, j, k), b = fuss(i + 1, j, k), c = rauf(b), d = rauf(a);
-    teile.push(fl('vorn', k, a, b, c, d), fl('oben', k, d, c, rein(c), rein(d)), fl('seite', k, b, rein(b), rein(c), c));
+    const a = fuss(i, j, k), b = fuss(i + 1, j, k), c = rauf(b), d = rauf(a), rot = (k * q.b + j) * q.l + i < gezaehlt;
+    teile.push(fl('vorn', k, rot, a, b, c, d), fl('oben', k, rot, d, c, rein(c), rein(d)), fl('seite', k, rot, b, rein(b), rein(c), c));
   }
   const neben = (k) => ({ x: x0 + breit + 22, y: BODEN - k * (u + luft) - u / 2 - (q.b * ty) / 2 + 6 });
   return { g: svg('g', {}, teile), neben, oben: BODEN - (q.h - 1) * (u + luft) - u - q.b * ty };
 }
 
 function quaderBild(r) {
-  const z = zeichne(r, r.bild === 'schichten' ? 12 : 0), w = wesen(MITTE, Math.max(20, z.oben - 22)), neu = svg('g'), s = schicht(r);
+  const luft = r.bild === 'schichten' ? 12 : 0, z = zeichne(r, luft), w = wesen(MITTE, Math.max(20, z.oben - 22)), neu = svg('g'), s = schicht(r);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.l} × ${r.b} × ${r.h}` }, svg('g', { class: 'bild' }, z.g, neu), w),
     async spiele(erg) {
-      const meiner = laufNr();
+      const meiner = laufNr(), a = erg.antwort;
+      if (!erg.richtig) {
+        // So viele Schichten bekommen eine Nummer oder so viele Würfel werden rot, wie die Antwort sagt. Bleibt etwas
+        // blau, fehlt es. Was zu viel ist, steht als leere Kästchen daneben, dann ohne
+        // Nummern: Die letzte wäre die Lösung.
+        const text = svg('text', { class: 'marke gross schlecht', x: 44, y: 60 }, String(a));
+        return zeigeFalsch(neu, w, r.frage === 'hoehe' ? [text, Array.from({ length: a > r.h ? 0 : a }, (_, k) => svg('text', { class: 'marke schlecht', ...z.neben(k) }, String(k + 1))), zuViel(a - r.h, 48, 74)]
+          : [zeichne(r, luft, a).g, text, zuViel(a - inhalt(r), 48, 74)]);
+      }
       // Das Bild zählt Schicht für Schicht: 6, 12, 18. Bei der Frage nach der Höhe zählt es die Schichten: 1, 2, 3.
       neu.replaceChildren();
       for (let k = 0; k < r.h; k++) {
@@ -40,9 +49,8 @@ function quaderBild(r) {
         neu.append(svg('text', { class: `marke${letzte ? ' gut' : ''}`, x: p.x, y: p.y }, String(r.frage === 'hoehe' ? k + 1 : (k + 1) * s)));
         await warte(200); if (meiner !== laufNr()) return;
       }
-      if (!erg.richtig) neu.append(svg('text', { class: 'marke schlecht', x: 60, y: 24 }, `${erg.antwort} ≠ ${logik.loesung(r)}`));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 1900);
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

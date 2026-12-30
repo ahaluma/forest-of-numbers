@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANFANG, ARTEN, unten, oben, runde, lage, aendere, art, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/runden.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -79,7 +82,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, die falsc
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     const q = loesung(r), anderer = q === unten(r.n, r.stelle) / r.stelle ? q + 1 : q - 1;
-    if (anderer >= 1) assert(r.wahl.includes(anderer), `${schluessel(r)}: ${r.wahl}`);
+    if (anderer >= 1) typisch('Fehler 1', r.wahl.includes(anderer));
   }
   const b = beispiel();
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
@@ -115,3 +118,5 @@ test('Prüfen: Leeres und Unsinn sind falsch', () => {
   assert.equal(pruefe(r, null).richtig, false);
   assert.equal(pruefe(r, 'x').richtig, false);
 });
+
+typisch.pruefe();

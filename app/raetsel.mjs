@@ -32,8 +32,9 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
       : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
   // Vierstellige Zahlen brauchen kleinere Schrift, sonst passen Zeile und Angebote nicht auf das Handy.
   const breit = ort.ziffern >= 4 ? ' breit' : '';
-  // Ein Ort mit sehr langen Zahlen in der Rechnung (ort.eng) bekommt noch kleinere Schrift.
-  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}` }, teile.map(stueck));
+  // Ein Ort mit sehr langen Zahlen in der Rechnung (ort.eng) bekommt noch kleinere Schrift, einer mit vielen kurzen
+  // Teilen (ort.knapp) weniger Abstand.
+  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
   const schreibe = (text, klasse = '') => { for (const f of felder) { f.textContent = text; f.className = `feld ${klasse}`; } };

@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen von 6 × 3 bis 9 × 9
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/einmaleins.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Das Feld hat immer 5 blaue Reihen und dazu 1 bis 4 gelbe. Je Reihe 2 bis 9 Punkte.
 export const FUENF = 5;
@@ -35,8 +36,7 @@ export const loesung = (r) => r.r * r.s;
 // Drei Angebote: das richtige und typische Fehler: nur der blaue Teil, eine Reihe zu viel oder zu wenig.
 function angebote(z, r) {
   const q = loesung(r);
-  const falsch = [FUENF * r.s, ...z.mische([q - r.s, q + r.s]), q + 1].filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, [FUENF * r.s, ...z.mische([q - r.s, q + r.s])], { schritt: r.s });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 6 × 3 sind 15 und 3.

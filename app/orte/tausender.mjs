@@ -56,14 +56,14 @@ function tausenderBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img' }, bild, w),
     async spiele(erg) {
-      // Unter jeder Gruppe steht, wie viele es sind. Sagt die Antwort etwas anderes, steht ihre Ziffer rot daneben.
-      // Fehlt ein Teil der Rechnung (2000 + ☐ + 5), steht nur dort etwas: der Wert des Teils oder 3 ≠ 300.
+      // Richtig: Unter jeder Gruppe steht, wie viele es sind. Falsch: Dort stehen die Ziffern der Antwort, rot, wo sie
+      // nicht zum Bild passen. Fehlt ein Teil der Rechnung (300 + ☐ + 2), steht nur dort etwas.
       const platz = PLATZ[r.bild === 'tafel' ? 'tafel' : 'bloecke'], gefragt = { H: 'h', T: 't' }[r.form];
       const schild = (k, text, art) => svg('text', { class: `stellenzahl ${r.bild === 'tafel' ? '' : 'links'} ${art}`, ...platz[k] }, text);
       neu.replaceChildren(...STELLEN.map((s, k) => {
-        if (gefragt) return s === gefragt ? schild(k, erg.richtig ? String(erg.antwort) : `${erg.antwort} ≠ ${logik.loesung(r)}`, erg.richtig ? 'gut' : 'schlecht') : null;
+        if (gefragt) return s === gefragt ? schild(k, String(erg.antwort), erg.richtig ? 'gut' : 'schlecht') : null;
         const stimmt = erg.ist[s] === soll[s];
-        return schild(k, stimmt ? String(soll[s]) : `${erg.ist[s]} ≠ ${soll[s]}`, stimmt ? (erg.richtig ? 'gut' : '') : 'schlecht');
+        return schild(k, String(erg.ist[s]), stimmt ? (erg.richtig ? 'gut' : '') : 'schlecht');
       }).filter(Boolean));
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 2000);
@@ -80,7 +80,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   const ziel = ziele(BLOECKE_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const name = (s) => `${s > 0 ? '+' : '−'}${Math.abs(s)}`;
-  const regler = [-100, 10, 100, 1000].map((schritt) => ({ schritt, knopf: el('button', { class: 'neben schritt-knopf', 'aria-label': name(schritt), onclick: () => tipp(schritt) }, name(schritt)) }));
+  const regler = [-100, 10, 100, 1000].map((schritt) => ({ schritt, knopf: el('button', { class: `neben schritt-knopf${schritt === 1000 ? ' lang' : ''}`, 'aria-label': name(schritt), onclick: () => tipp(schritt) }, name(schritt)) }));
   const lockt = regler.at(2).knopf;
   function male(neu = '') {
     const t = teile(n);

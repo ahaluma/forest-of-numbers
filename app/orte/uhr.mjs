@@ -20,11 +20,15 @@ function blatt() {
 // Die Zeiger für h:m. Der kleine wandert mit den Minuten zur nächsten Zahl.
 const zeiger = (h, m) => [strich('stundenzeiger', (h % 12) * 5 + m / 12, -6, 40), strich('minutenzeiger', m, -8, R - 12), svg('circle', { class: 'achse', cx: MX, cy: MY, r: 4 })];
 // Die Fünferschritte von einer Minute zur anderen: ein Bogen außen am Blatt und an jedem Schritt die gezählte Zahl
-function bogen(von, bis, art) {
+function bogen(von, bis, art, zahlen = true) {
   const a = punkt(von, R + 5), b = punkt(bis, R + 5);
-  return [svg('path', { class: `bogen ${art}`, d: `M${a.x} ${a.y}A${R + 5} ${R + 5} 0 ${bis - von > 30 ? 1 : 0} 1 ${b.x} ${b.y}` }),
-    Array.from({ length: (bis - von) / 5 }, (_, k) => { const p = punkt(von + (k + 1) * 5, R + 16); return svg('text', { class: `marke winzig gross ${art}`, x: p.x, y: p.y + 3 }, String((k + 1) * 5)); })];
+  return [bis - von < 60 && svg('path', { class: `bogen ${art}`, d: `M${a.x} ${a.y}A${R + 5} ${R + 5} 0 ${bis - von > 30 ? 1 : 0} 1 ${b.x} ${b.y}` }),
+    Array.from({ length: zahlen ? Math.floor((bis - von) / 5) : 0 }, (_, k) => { const p = punkt(von + (k + 1) * 5, R + 16); return svg('text', { class: `marke winzig gross ${art}`, x: p.x, y: p.y + 3 }, String((k + 1) * 5)); })];
 }
+
+// Zählt das Bild mit Zahlen? Nicht, wenn eine falsche Antwort knapp neben einem Fünferschritt oder hinter der vollen
+// Stunde landet: Dann wäre die letzte Zahl die Lösung.
+const mitZahlen = (r, erg) => erg.richtig || (erg.antwort % 5 === 0 && (r.frage !== 'voll' || r.m + erg.antwort <= 60));
 
 function uhrBild(r) {
   const w = wesen(64, 30), neu = svg('g'), q = loesung(r);
@@ -39,10 +43,9 @@ function uhrBild(r) {
         const p = punkt(((erg.antwort - 1) % 12 + 1) * 5, R - 19);
         neu.replaceChildren(svg('circle', { class: `ziel ${art}`, cx: p.x, cy: p.y, r: 11 }));
       } else {
-        // Der Bogen zählt die Fünferschritte ab. Ein roter Zeiger zeigt, wohin die Antwort zeigt.
-        const hin = zeigt(r, erg.antwort);
-        neu.replaceChildren(...bogen(von, bis, erg.richtig ? 'gut' : '').flat(3),
-          ...(erg.richtig ? [strich('minutenzeiger gut', bis, -8, R - 12)] : [strich('minutenzeiger schlecht', hin, 0, R - 12)]));
+        // Der Bogen zählt die Fünferschritte ab, bei einer falschen Antwort nur so weit, wie sie reicht. Dort steht der rote Zeiger.
+        const hin = erg.richtig ? bis : zeigt(r, erg.antwort);
+        neu.replaceChildren(...bogen(von, Math.max(von, Math.min(hin, von + 60)), art, mitZahlen(r, erg)).flat(3).filter(Boolean), strich(`minutenzeiger ${art}`, hin, erg.richtig ? -8 : 0, R - 12));
       }
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 2000);
@@ -64,9 +67,10 @@ function bandBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img' }, bild, w),
     async spiele(erg) {
-      const art = erg.richtig ? 'gut' : '', hin = Math.min(zeigt(r, erg.antwort), 66);
-      neu.replaceChildren(svg('rect', { class: `bandstueck ${art}`, x: x(von), y: Y - 9, width: (bis - von) * WEIT, height: 18, rx: 4 }),
-        ...Array.from({ length: (bis - von) / 5 }, (_, k) => svg('text', { class: `marke winzig gross ${art}`, x: x(von + (k + 1) * 5), y: Y - 14 - (k % 2) * 9 }, String((k + 1) * 5))),
+      // Falsch: Das Band zählt nur so weit, wie die Antwort reicht.
+      const art = erg.richtig ? 'gut' : 'schlecht', hin = erg.richtig ? bis : Math.min(zeigt(r, erg.antwort), 66), lang = Math.max(0, Math.min(hin, 60) - von);
+      neu.replaceChildren(svg('rect', { class: `bandstueck ${art}`, x: x(von), y: Y - 9, width: lang * WEIT, height: 18, rx: 4 }),
+        ...Array.from({ length: mitZahlen(r, erg) ? Math.floor(lang / 5) : 0 }, (_, k) => svg('text', { class: `marke winzig gross ${art}`, x: x(von + (k + 1) * 5), y: Y - 14 - (k % 2) * 9 }, String((k + 1) * 5))),
         ...(erg.richtig ? [] : [svg('line', { class: 'minutenzeiger schlecht', x1: x(hin), x2: x(hin), y1: Y - 30, y2: Y + 9 })]));
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 2000);

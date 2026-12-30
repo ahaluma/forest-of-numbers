@@ -187,7 +187,8 @@ function phaseFertig(id, phase, geschafft = true, rd = null) {
   if (phase === 'anwenden') rd.ergebnis.forEach((wert, i) => { s = merke(s, ort.logik.schluessel(rd.liste.at(i)), wert); });
   s = nachPhase(s, phase, geschafft, gespielt() + 1);
   let neu = mitStand(ablage, k.id, id, s);
-  if (rd) neu = mitRunde(neu, k.id, { ort: id, phase, ergebnis: rd.ergebnis, jetzt: heute() * 86400000 });
+  // Jede gespielte Phase zählt als Runde, auch das freie Spiel (docs/regeln.md, Regel 26)
+  neu = mitRunde(neu, k.id, { ort: id, phase, ergebnis: rd?.ergebnis ?? [], jetzt: heute() * 86400000 });
   sichere(neu);
   zeigeOrt(id, s.gewachsen > vorher, phase === 'anwenden' ? rd.ergebnis : null, ORTE.filter((o) => istOffen(o.id)).length > offenVorher);
 }

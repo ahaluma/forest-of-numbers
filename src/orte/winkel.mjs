@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: vier an der Geraden, drei in der Ecke, drei im Kreis
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/winkel.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Das Ganze, zu dem ergänzt wird: die Ecke, die Gerade, der Kreis
 export const GANZ = { recht: 90, gerade: 180, voll: 360 };
@@ -43,8 +44,7 @@ function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'lies' ? [...z.mische([180 - r.a, 360 - r.a]), ...z.mische([q + 30, q - 30])]
     : [...z.mische(FRAGEN_ARTEN.filter((f) => f !== r.frage).map((f) => GANZ[f] - r.a)), r.a, ...z.mische([q + 10, q - 10])];
-  const falsch = typisch.filter((x, i, alle) => x >= 10 && x <= 360 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.frage === 'lies' ? 30 : 10, min: 10, max: 360 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Eine Vierteldrehung sind 90°.

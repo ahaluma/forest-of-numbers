@@ -62,6 +62,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/plus.mjs`, `src/orte/doppelt.mjs` | die Orte „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“ |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
 | `src/zufall.mjs` | Zufall mit Startwert |
+| `src/angebote.mjs` | drei Antworten zur Auswahl, gleich für jeden Ort |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |
 | `werkzeug/server.mjs` | kleiner Webserver für `npm start` |

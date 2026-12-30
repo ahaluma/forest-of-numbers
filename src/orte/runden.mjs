@@ -10,6 +10,7 @@
 // Rechnung ohne Wort, auf welche Stelle gerundet wird.
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/runden.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const STELLEN = [10, 100];
 // Die beiden Nachbarn von n: der Zehner oder Hunderter davor und der danach
@@ -45,8 +46,7 @@ function angebote(z, r) {
   const q = loesung(r), anderer = (q === unten(r.n, r.stelle) / r.stelle ? oben(r.n, r.stelle) : unten(r.n, r.stelle)) / r.stelle;
   const ziffern = String(r.n).split('').map(Number);
   const typisch = [anderer, ...z.mische(r.stelle === 10 ? [ziffern.at(-1), ziffern.at(0)] : [ziffern.at(1), Math.round(r.n / 10)]), q + 2, q + 3];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 42 rollt zurück zur 40.

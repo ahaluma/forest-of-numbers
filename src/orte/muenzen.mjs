@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: fünf zusammenzählen, fünf ergänzen bis 50 oder 100
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/muenzen.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const MUENZEN = [50, 20, 10, 5, 2, 1], ZIELE = [10, 20, 50, 100];
 export const summe = (muenzen) => muenzen.reduce((s, m) => s + m, 0);
@@ -47,8 +48,7 @@ export function passt(frage, muenzen, ziel) {
 function angebote(z, r) {
   const q = loesung(r), s = summe(r.muenzen);
   const typisch = r.frage === 'wert' ? [r.muenzen.length, ...z.mische([q + 10, q - 10, q + 5, q - 1, q + 1])] : [q + 10, ...z.mische([q - 10, s, q + 1, q - 1, q + 5])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: 10 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Eine 5 und eine 2 sind 7, nicht 2.

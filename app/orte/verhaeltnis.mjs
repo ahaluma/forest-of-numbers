@@ -3,7 +3,7 @@
 // Farbe ist nur im ersten Kasten zu sehen, in den anderen ist ihr Platz gestrichelt. Bild 2 ist die Tabelle: oben
 // die blaue Zeile (2, 4, 6), unten die gelbe (3, 6, 9), das gefragte Feld ist leer.
 // Was ein Rätsel ist, steht in src/orte/verhaeltnis.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch, zuViel } from '../basis.mjs';
 import * as logik from '../../src/orte/verhaeltnis.mjs';
 
 const { BLAU, ANFANG, WERTE_FUER_WEITER, aendere, zaehlt, loesung } = logik;
@@ -13,7 +13,6 @@ const kx = (i, k) => (320 - k * KASTEN - (k - 1) * LUECKE) / 2 + i * (KASTEN + L
 const punkte = (i, k, n, reihe, klasse) => Array.from({ length: n }, (_, j) => svg('circle', { class: `punkt ${klasse}`, cx: kx(i, k) + KASTEN / 2 + (j - (n - 1) / 2) * 10, cy: OBEN + 20 + reihe * 26, r: 4.2 }));
 const platz = (i, k, reihe) => svg('rect', { class: 'bauplatz', x: kx(i, k) + 5, y: OBEN + 11 + reihe * 26, width: KASTEN - 10, height: 18, rx: 6 });
 const kasten = (i, k, klasse = '') => svg('rect', { class: `mischkasten ${klasse}`, x: kx(i, k), y: OBEN, width: KASTEN, height: HOCH, rx: 10 });
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 270, y: 24 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 // ---------- Die Gruppen ----------
 function gruppenBild(r) {
@@ -27,6 +26,13 @@ function gruppenBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
       const meiner = laufNr();
+      if (!erg.richtig) {
+        const a = erg.antwort;
+        // Rückwärts: Unter der ersten Gruppe steht, was die Antwort sagt. Im Kasten liegt etwas anderes.
+        if (reihe < 0) return zeigeFalsch(neu, w, [svg('rect', { class: 'falschrahmen', x: kx(0, k), y: OBEN, width: KASTEN, height: HOCH, rx: 10 }), svg('text', { class: 'marke schlecht', x: kx(0, k) + KASTEN / 2, y: OBEN + HOCH + 24 }, `${r.a} : ${a}`)]);
+        // So viele Punkte, wie die Antwort sagt, auf die Gruppen verteilt: Eine Gruppe bleibt leer, oder es sind welche übrig.
+        return zeigeFalsch(neu, w, [Array.from({ length: k - 1 }, (_, i) => punkte(i + 1, k, Math.max(0, Math.min(je, a - je * (i + 1))), reihe, reihe ? 'gelbpunkt' : 'da')), svg('text', { class: 'marke gross schlecht', x: 160, y: OBEN + HOCH + 34 }, String(a)), zuViel(a - je * k, 160, OBEN + HOCH + 46)]);
+      }
       neu.replaceChildren();
       if (reihe < 0) {
         // Rückwärts: Die erste Gruppe wird grün umrandet, darunter steht sie als Zahlen.
@@ -39,9 +45,8 @@ function gruppenBild(r) {
           await warte(220); if (meiner !== laufNr()) return;
         }
       }
-      if (!erg.richtig) neu.append(falschText(r, erg));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1200 : 1900);
+      bewege(w, 'hopp');
+      await warte(1200);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -54,7 +59,7 @@ function tabellenBild(r) {
   const leerFeld = r.frage === 'gelb' ? [k - 1, 1] : r.frage === 'blau' ? [k - 1, 0] : [0, 1];
   const wert = (i, z) => (z ? r.b : r.a) * (i + 1);
   const feld = (i, z, klasse) => svg('rect', { class: `tabfeld ${klasse}`, x: x0 + i * B, y: y0 + z * H, width: B, height: H });
-  const zahl = (i, z, klasse = '') => svg('text', { class: `marke ${klasse}`, x: x0 + i * B + B / 2, y: y0 + z * H + H / 2 + 6 }, String(wert(i, z)));
+  const zahl = (i, z, klasse = '', n = wert(i, z)) => svg('text', { class: `marke ${klasse}`, x: x0 + i * B + B / 2, y: y0 + z * H + H / 2 + 6 }, String(n));
   const bild = svg('g', { class: 'bild' },
     // Vor jeder Zeile ein Punkt in ihrer Farbe
     svg('circle', { class: 'punkt da', cx: x0 - 14, cy: y0 + H / 2, r: 6 }), svg('circle', { class: 'punkt gelbpunkt', cx: x0 - 14, cy: y0 + H + H / 2, r: 6 }),
@@ -66,10 +71,12 @@ function tabellenBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
       // Über jeder Spalte steht, wie viele Gruppen es sind. Das leere Feld bekommt seine Zahl.
-      neu.replaceChildren(...Array.from({ length: k }, (_, i) => svg('text', { class: 'marke klein schrittzahl', x: x0 + i * B + B / 2, y: y0 - 10 }, `×${i + 1}`)),
-        zahl(leerFeld[0], leerFeld[1], 'gutzahl'), ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      const gruppen = Array.from({ length: k }, (_, i) => svg('text', { class: 'marke klein schrittzahl', x: x0 + i * B + B / 2, y: y0 - 10 }, `×${i + 1}`));
+      // Falsch: Die Antwort steht rot im leeren Feld, und das Kind kann sie mit den Nachbarn in der Zeile vergleichen.
+      if (!erg.richtig) return zeigeFalsch(neu, w, [gruppen, zahl(leerFeld[0], leerFeld[1], 'schlecht', erg.antwort)]);
+      neu.replaceChildren(...gruppen, zahl(leerFeld[0], leerFeld[1], 'gutzahl'));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

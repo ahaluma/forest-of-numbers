@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: 0,7 + 0,☐ = 1 und 1,3 = ☐/10
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/dezimal.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Das Zeichen zwischen Ganzen und Zehnteln. Hier steht immer die Grundform, das Komma. Ob ein Komma oder ein Punkt
 // zu sehen ist, entscheidet die Fassung in der Anzeige (src/land.mjs, Entscheidung 56).
@@ -39,8 +40,7 @@ export function loesung(r) {
 function angebote(z, r) {
   const q = loesung(r);
   const typisch = { zehntel: [10 - r.t, r.g], ganze: [r.t, r.g + 1], rest: [r.t], anzahl: [r.t, r.g + r.t, q + 10] }[r.frage];
-  const falsch = [...typisch, ...z.mische([q + 1, q - 1]), q + 2].filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Drei von zehn Teilen sind gefärbt.

@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: 47 + 10, 63 − 20, 28 + 30
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/hundert.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const MAX = 100;
 // Freies Spiel: Start und die fünf Ziele nacheinander. Jedes Ziel braucht Einer- und Zehnerschritte.
@@ -33,8 +34,7 @@ export const loesung = (r) => r.n + r.d;
 function angebote(z, r) {
   const q = loesung(r), gross = Math.abs(r.d), zeichen = Math.sign(r.d);
   const andere = gross === 1 ? r.n + zeichen * 10 : r.n + zeichen * (gross / 10);
-  const falsch = [andere, r.n - r.d, q + zeichen * 10, q - zeichen].filter((x, i, alle) => x >= 1 && x <= MAX && x !== q && x !== r.n && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, [andere, r.n - r.d, q + zeichen * 10, q - zeichen], { max: MAX, passt: (x) => x !== r.n });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: von der 25 einen Schritt nach rechts.

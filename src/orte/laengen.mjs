@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: vier in cm umwandeln, drei in m und cm, drei bis 1 m ergänzen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/laengen.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const LINEAL = 12, FRAGEN_ARTEN = ['lies', 'versetzt', 'mcm', 'cmm', 'voll'];
 
@@ -46,8 +47,7 @@ function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'versetzt' ? [r.b, r.a, ...z.mische([q + 1, q - 1])] : r.frage === 'lies' ? z.mische([q + 1, q - 1, q + 2])
     : r.frage === 'mcm' ? [r.a + r.b, r.a * 10 + r.b, q + 100] : r.frage === 'cmm' ? [100 - r.b, r.b + 10, r.b - 5, 100 * r.a + r.b] : [q + 10, r.b, q - 10, q + 5];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: { mcm: 100, cmm: 10, versetzt: 1, lies: 1 }[r.frage] ?? 10 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Ein Stab von 0 bis 3 ist 3 cm lang.

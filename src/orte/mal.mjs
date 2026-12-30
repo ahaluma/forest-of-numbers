@@ -7,6 +7,7 @@
 //   anwenden   10 Rechnungen: 3 × 4 = ☐
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/mal.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Ein Feld: r Reihen mit je s Punkten. Freies Spiel und Bilder: bis 5 Reihen mit je 10.
 export const REIHEN_MAX = 5;
@@ -43,9 +44,7 @@ export const loesung = produkt;
 function angebote(z, raetsel) {
   const { r, s } = raetsel, n = r * s;
   const reihe = z.mische([n - s, n + s]), nah = z.mische([n - 1, n + 1, n - r, n + r]);
-  const falsch = [...(raetsel.zeile === 'mal' ? [r + s] : []), ...reihe, ...nah]
-    .filter((x, i, alle) => x > 0 && x !== n && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([n, ...falsch]);
+  return dreiAngebote(z, n, [...(raetsel.zeile === 'mal' ? [r + s] : []), ...reihe, ...nah], { schritt: s });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 2 Reihen mit je 3 sind 3 + 3 = 6.

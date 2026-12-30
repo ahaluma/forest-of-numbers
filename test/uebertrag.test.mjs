@@ -4,6 +4,9 @@ import assert from 'node:assert/strict';
 import { ERSTE, aendere, gebuendelt, passt, schritte, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/uebertrag.mjs';
 import * as bis100 from '../src/orte/bis100.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -64,8 +67,8 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, der typische F
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     const q = loesung(r);
-    if (r.op === '+') assert(r.wahl.includes(q - 10), 'den neuen Zehner vergessen');
-    else assert(r.wahl.includes(q + 10) || r.wahl.includes((Math.floor(r.a / 10) - Math.floor(r.b / 10)) * 10 + (r.b % 10) - (r.a % 10)));
+    if (r.op === '+') typisch('den neuen Zehner vergessen', r.wahl.includes(q - 10));
+    else typisch('Fehler 2', r.wahl.includes(q + 10) || r.wahl.includes((Math.floor(r.a / 10) - Math.floor(r.b / 10)) * 10 + (r.b % 10) - (r.a % 10)));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
   assert.equal(passt(28, '+', 4), true);
@@ -98,3 +101,5 @@ test('Anwenden: fünf plus, fünf minus, je zwei mit einstelliger zweiter Zahl',
   assert.deepEqual(zeile({ a: 37, op: '+', b: 25 }), [37, '+', 25, '=', null]);
   assert.deepEqual(pruefe({ a: 37, op: '+', b: 25 }, 52), { richtig: false, antwort: 52, zehner: 5, einer: 2 });
 });
+
+typisch.pruefe();

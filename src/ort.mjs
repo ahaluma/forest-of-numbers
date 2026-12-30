@@ -82,15 +82,16 @@ export function merke(stand, schluessel, wert) {
   if (neu > 0) schwer[schluessel] = neu; else delete schwer[schluessel];
   return { ...stand, schwer };
 }
-// Eine Runde Anwenden anpassen: Bis zu drei Rechnungen, die dem Kind schwerfallen, ersetzen andere. Die schwersten
-// zuerst. logik: der Ort, mit schluessel(raetsel) und ausSchluessel(text). z: Zufall zum Mischen.
+// Eine Runde Anwenden anpassen: Bis zu drei Rechnungen, die dem Kind schwerfallen, die schwersten zuerst, kommen unter
+// die ersten vier. Nur diese vier sind sicher dran, denn nach vier richtigen hintereinander ist die Runde zu Ende
+// (Entscheidung 60). Unter den vieren ist die Reihenfolge gemischt, und mindestens eine ist nicht schwer.
+// logik: der Ort, mit schluessel(raetsel) und ausSchluessel(text). z: Zufall zum Mischen.
 export function passeAn(liste, schwer, logik, z) {
-  const drin = new Set(liste.map(logik.schluessel));
-  const dazu = Object.entries(schwer).sort((a, b) => b[1] - a[1]).map(([k]) => k).filter((k) => !drin.has(k))
-    .map(logik.ausSchluessel).filter(Boolean).slice(0, SCHWER_JE_RUNDE);
-  // Ersetzt werden nur Rechnungen, die nicht selbst schwerfallen
-  const frei = liste.map((_, i) => i).filter((i) => !(logik.schluessel(liste.at(i)) in schwer)).reverse();
-  const neu = [...liste];
-  dazu.slice(0, frei.length).forEach((r, k) => { neu[frei.at(k)] = r; });
-  return dazu.length ? z.mische(neu) : liste;
+  const vorn = Object.entries(schwer).sort((a, b) => b[1] - a[1]).map(([k]) => logik.ausSchluessel(k)).filter(Boolean).slice(0, SCHWER_JE_RUNDE);
+  if (vorn.length === 0) return liste;
+  const drin = new Set(vorn.map(logik.schluessel)), andere = liste.filter((r) => !drin.has(logik.schluessel(r)));
+  const leicht = andere.filter((r) => !(logik.schluessel(r) in schwer)), auch = andere.filter((r) => logik.schluessel(r) in schwer);
+  const anfang = z.mische([...vorn, ...leicht.slice(0, REIHE - vorn.length)]), dabei = new Set(anfang.map(logik.schluessel));
+  // Weitere schwere stehen gleich dahinter, der Rest füllt die Liste auf ihre alte Länge auf.
+  return [...anfang, ...[...auch, ...leicht].filter((r) => !dabei.has(logik.schluessel(r)))].slice(0, liste.length);
 }

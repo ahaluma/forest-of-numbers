@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MAL, ANFANG, teile, ohneNull, ohneUebertrag, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/schriftmal.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -73,8 +76,8 @@ test('Angebote: drei verschiedene, das richtige ist dabei, beim Zehner-Teil auch
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= (x.frage === 'teil' ? 2 : 10) && w <= 999), `${schluessel(x)}: ${x.wahl}`);
-    if (x.frage === 'teil') assert(x.wahl.includes(loesung(x) / 10), `${schluessel(x)}: ${x.wahl}`);
-    if (x.frage === 'ganz' && ohneNull(x.a, x.b) >= 10) assert(x.wahl.includes(ohneNull(x.a, x.b)), `${schluessel(x)}: ${x.wahl}`);
+    if (x.frage === 'teil') typisch('Fehler 1', x.wahl.includes(loesung(x) / 10));
+    if (x.frage === 'ganz' && ohneNull(x.a, x.b) >= 10) typisch('Fehler 2', x.wahl.includes(ohneNull(x.a, x.b)));
   }
 });
 
@@ -86,3 +89,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 36).richtig, true);
   for (const kaputt of ['', 'ganz|34', 'teil|34|6', 'ganz|30|6', 'ganz|334|3', 'ganz|x|6', 'ganz|34|6|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

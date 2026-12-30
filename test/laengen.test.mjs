@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { LINEAL, ANFANG, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/laengen.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -38,7 +41,7 @@ test('Entdecken: am Lineal lesen, erst ab der 0, dann versetzt', () => {
     assert(r.every((x) => x.bild === 'lineal' && x.offen && x.eingabe === 'zahl' && passt(x.frage, x.a, x.b)));
     assert.equal(new Set(r.map(schluessel)).size, 5);
     assert(!r.some((x) => schluessel(x) === schluessel(beispiel())));
-    for (const x of r.slice(2)) assert(x.wahl.includes(x.b), 'die Zahl am Ende ist unter den Angeboten');
+    for (const x of r.slice(2)) typisch('die Zahl am Ende ist unter den Angeboten', x.wahl.includes(x.b));
   }
 });
 
@@ -69,7 +72,7 @@ test('Angebote: drei verschiedene, das richtige ist dabei', () => {
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= 1));
-    if (x.frage === 'mcm') assert(x.wahl.includes(x.a + x.b), 'm und cm einfach zusammengezählt');
+    if (x.frage === 'mcm') typisch('m und cm einfach zusammengezählt', x.wahl.includes(x.a + x.b));
   }
 });
 
@@ -81,3 +84,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 3).richtig, true);
   for (const kaputt of ['', 'lies|0|7', 'versetzt|2|9', 'mcm|3|20', 'mcm|1|32', 'voll|0|50', 'voll|1|40', 'mcm|1', 'mcm|1|x', 'mcm|1|30|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

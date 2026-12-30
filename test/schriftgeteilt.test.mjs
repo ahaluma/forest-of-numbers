@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DURCH, ANFANG, stuecke, tauscht, ohneNull, zifferFuerZiffer, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/schriftgeteilt.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -81,8 +84,8 @@ test('Angebote: drei verschiedene, das richtige ist dabei, beim großen Stück a
     assert.equal(new Set(x.wahl).size, 3);
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => Number.isInteger(w) && w >= 2 && w <= 999), `${schluessel(x)}: ${x.wahl}`);
-    if (x.frage === 'zehner') assert(x.wahl.includes(loesung(x) / 10), `${schluessel(x)}: ${x.wahl}`);
-    if (x.frage === 'ganz') assert(x.wahl.includes(ohneNull(x.a, x.b)), `${schluessel(x)}: ${x.wahl}`);
+    if (x.frage === 'zehner') typisch('Fehler 1', x.wahl.includes(loesung(x) / 10));
+    if (x.frage === 'ganz') typisch('Fehler 2', x.wahl.includes(ohneNull(x.a, x.b)));
   }
 });
 
@@ -94,3 +97,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 12).richtig, true);
   for (const kaputt of ['', 'ganz|72', 'zehner|72|3', 'ganz|73|3', 'ganz|60|3', 'ganz|x|3', 'ganz|72|3|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

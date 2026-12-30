@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Brüche als Teile“ (Entscheidung 21): seine Bilder und sein freies Spiel.
 // Bild 1 ist der Streifen: ein Ganzes aus gleichen Teilen nebeneinander. Bild 2 ist der Kreis aus gleichen Stücken.
 // Was ein Rätsel ist, steht in src/orte/bruch.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zuViel } from '../basis.mjs';
 import * as logik from '../../src/orte/bruch.mjs';
 
 const { BRUECHE_FUER_WEITER, aendere, zaehlt } = logik;
@@ -36,13 +36,18 @@ function bruchBild(r) {
   const form = r.bild === 'kreis' ? 'kreis' : 'streifen', w = wesen(MITTE, form === 'kreis' ? 30 : 50), bild = svg('g', { class: 'bild' });
   // Bei der Frage nach dem Bild und beim Ganzen ist der Streifen zuerst leer, beim Ergänzen sind k Teile gefärbt.
   const start = r.frage === 'bild' || r.frage === 'ganz' ? 0 : r.k;
-  const male = (wahl) => bild.replaceChildren(...ganzes(form, r.n, start, wahl).flat(3).filter(Boolean));
+  const male = (wahl, dazu = []) => bild.replaceChildren(...ganzes(form, r.n, start, wahl).flat(3).filter(Boolean), ...dazu);
   male();
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.k}/${r.n}` }, bild, w),
     async spiele(erg) {
       const art = erg.richtig ? 'gut' : 'schlecht', a = erg.antwort;
-      if (r.frage === 'zaehler') {
+      if (!erg.richtig && (r.frage === 'zaehler' || r.frage === 'nenner')) {
+        // Das Bild zählt so weit, wie die Antwort sagt. Ein Teil ohne Nummer wurde vergessen, eine Nummer in einem
+        // leeren Teil ist zu viel. Mehr Teile, als es gibt, stehen als leere Kästchen
+        // darunter, dann ohne Nummern: Die letzte wäre die Lösung.
+        male({ zahlen: (i) => (i < a && a <= r.n ? i + 1 : null) }, zuViel(a - r.n, MITTE, form === 'kreis' ? 218 : 168));
+      } else if (r.frage === 'zaehler') {
         // Das Bild zählt die gefärbten Teile ab: 1, 2, 3
         male({ zahlen: (i) => (i < r.k ? i + 1 : null) });
       } else if (r.frage === 'nenner') {

@@ -33,10 +33,11 @@ export const ORTE = [
   { id: 'einmaleins', ab: 8, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Brüche: ein Ganzes in gleiche Teile teilen.
   { id: 'muenzen', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
-  { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausch', ab: 8, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'uhr', ab: 8, braucht: { ort: 'mal', gewachsen: 3 } },
   { id: 'hunderter', ab: 8, braucht: { ort: 'bis100', gewachsen: 3 } },
+  // Längen brauchen die Hunderter (1 m = 100 cm) und stehen deshalb dahinter.
+  { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
@@ -70,10 +71,13 @@ export function offen(id, staende, alter = 0) {
   return !ort.braucht || alter >= ort.ab || (staende[ort.braucht.ort] ?? neuerStand()).gewachsen >= ort.braucht.gewachsen;
 }
 
-// Wo es für dieses Kind weitergeht: der erste offene Ort, der zum Alter passt und dessen Baum noch wächst. Sonst der
-// erste offene, der noch wächst. So beginnt ein Kind von 8 Jahren nicht beim Ergänzen zur 10.
+// Wo es für dieses Kind weitergeht: der erste offene Ort, der zum Alter passt und dessen Baum noch wächst. So beginnt
+// ein Kind von 8 Jahren nicht beim Ergänzen zur 10. Wer älter ist als alle Orte, beginnt beim ersten der ältesten
+// Stufe (Entscheidung 60). Ist ab dem eigenen Alter alles ausgewachsen, geht es mit dem ersten Ort der nächstjüngeren
+// Stufe weiter: Auch dort läuft der Weg vorwärts über die Karte.
+const AELTESTE = Math.max(...ORTE.map((o) => o.ab));
 export function dran(staende, alter = 0) {
   const waechst = ORTE.filter((o) => offen(o.id, staende, alter) && (staende[o.id] ?? neuerStand()).gewachsen < 4);
-  const passend = waechst.filter((o) => o.ab >= alter);
-  return (passend.at(0) ?? waechst.at(-1))?.id ?? null;
+  const passend = waechst.filter((o) => o.ab >= Math.min(alter, AELTESTE));
+  return (passend.at(0) ?? waechst.find((o) => o.ab === waechst.at(-1).ab))?.id ?? null;
 }

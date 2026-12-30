@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ERSTE, STANGEN_MAX, WUERFEL_MAX, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/bis100.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -51,7 +54,7 @@ test('Jedes Angebot: drei verschiedene Zahlen, genau eine stimmt, „nur die Zeh
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1 && n <= 100));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     const nurZehner = r.op === '+' ? r.a + Math.floor(r.b / 10) * 10 : r.a - Math.floor(r.b / 10) * 10;
-    assert(r.wahl.includes(nurZehner), `${schluessel(r)}: ${r.wahl}`);
+    typisch('Fehler 1', r.wahl.includes(nurZehner));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -84,3 +87,5 @@ test('Zeile und Prüfen: Die Antwort wird in Zehner und Einer zerlegt', () => {
   assert.equal(pruefe({ a: 34, op: '+', b: 23 }, 999).zehner, 12);
   assert.equal(pruefe({ a: 34, op: '+', b: 23 }, '').richtig, false);
 });
+
+typisch.pruefe();

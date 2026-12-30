@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: vier Mal weiter, drei Mal die Lücke, drei Mal der Schritt
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/muster.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const LAENGE = 4;
 // Die vier Zahlen der Folge: a, a + d, a + 2d, a + 3d
@@ -45,8 +46,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'weiter' ? [t[2] + s, ...z.mische([q + r.d, t[2] - r.d]), q + 1, q - 1, q + 2, q - 2, q + 3, q + 4]
     : r.frage === 'luecke' ? [t[1] + s, ...z.mische([q + 1, q - 1]), q + 2, q - 2, q + 3]
       : [...z.mische([q + 1, q - 1]), t[1], q + 2];
-  const falsch = typisch.filter((x, i, alle) => x >= 0 && x !== q && !(r.frage !== 'schritt' && t.includes(x) && x !== t[fehlt(r)]) && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { min: 0, passt: (x) => r.frage === 'schritt' || !t.includes(x) });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 1, 2, 3 und dann 4.

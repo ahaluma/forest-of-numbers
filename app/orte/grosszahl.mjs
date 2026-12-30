@@ -3,13 +3,12 @@
 // die Einer. In beiden Gruppen heißen die Spalten 100, 10 und 1, die Tausender haben noch eine Spalte 1 000 für die
 // Million. Bild 2 ist ein Zahlenstrahl bis 100 000 oder bis 1 000 000 mit zehn Abschnitten.
 // Was ein Rätsel ist, steht in src/orte/grosszahl.mjs. Alle Zahlen dort sind in Tausendern gespeichert.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/grosszahl.mjs';
 
 const { ANFANG, WERTE_FUER_WEITER, SCHRITTE, aendere, zaehlt, loesung, schreibe } = logik;
 const SICHT = '0 0 320 240', B = 40, X0 = 20, Y0 = 86, H = 50;
 const T = (n) => schreibe(n * 1000);
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: 258, y: 24 }, `${erg.antwort} ≠ ${loesung(r)}`);
 
 // ---------- Die Stellentafel ----------
 // Sieben Spalten: 1 000, 100, 10, 1 (mal Tausend) und 100, 10, 1. Spalte i zählt von links.
@@ -29,7 +28,7 @@ function tafel(n, betont = -1) {
     ...(betont >= 0 ? [svg('rect', { class: 'ring blauring', x: sx(betont) + 2, y: Y0 + 3, width: B - 4, height: H - 6, rx: 6 })] : [])];
 }
 // Die Klammer unter den Tausendern mit ihrem Text
-const klammer = (text) => [svg('path', { class: 'gleichlinie fest', d: `M ${sx(0) + 4} ${Y0 + H + 8} v 8 h ${4 * B - 8} v -8` }), svg('text', { class: 'marke gutzahl', x: sx(2), y: Y0 + H + 38 }, text)];
+const klammer = (text, falsch = false) => [svg('path', { class: `gleichlinie fest${falsch ? ' schlecht' : ''}`, d: `M ${sx(0) + 4} ${Y0 + H + 8} v 8 h ${4 * B - 8} v -8` }), svg('text', { class: `marke ${falsch ? 'schlecht' : 'gutzahl'}`, x: sx(2) + (falsch ? 30 : 0), y: Y0 + H + 38 }, text)];
 function tafelBild(r) {
   const neu = svg('g'), w = wesen(34, 30), stelle = r.frage === 'stelle';
   const bild = svg('g', { class: 'bild' }, ...tafel(r.n, stelle ? spalte(r.b) : -1), neu);
@@ -37,11 +36,12 @@ function tafelBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 30) scale(.7) translate(-34 -30)' }, w)),
     async spiele(erg) {
       // Tausender zählen: die Klammer unter der linken Gruppe. Eine Stelle: ihre Ziffer mal ihrem Wert, unter der Spalte.
-      const i = stelle ? spalte(r.b) : 0;
-      neu.replaceChildren(...(stelle ? [svg('text', { class: 'marke gutzahl', x: Math.max(70, sx(i) + B / 2), y: Y0 + H + 26 }, `${loesung(r)} × ${T(r.b)} = ${T(loesung(r) * r.b)}`)] : klammer(`${r.n} × ${T(1)}`)),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      const i = stelle ? spalte(r.b) : 0, a = erg.antwort;
+      // Falsch: dieselbe Rechnung mit der Antwort. Sie ergibt eine andere Zahl als die in der Tafel.
+      if (!erg.richtig) return zeigeFalsch(neu, w, stelle ? [svg('text', { class: 'marke schlecht', x: Math.max(90, sx(i) + B / 2), y: Y0 + H + 26 }, `${a} × ${T(r.b)} = ${T(a * r.b)}`)] : klammer(`${a} × ${T(1)} = ${T(a)}`, true));
+      neu.replaceChildren(...(stelle ? [svg('text', { class: 'marke gutzahl', x: Math.max(70, sx(i) + B / 2), y: Y0 + H + 26 }, `${loesung(r)} × ${T(r.b)} = ${T(loesung(r) * r.b)}`)] : klammer(`${r.n} × ${T(1)}`)));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -58,12 +58,16 @@ function strahlBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Der rote Punkt liegt dort, wo die Antwort liegt. Passt sie nicht mehr auf den Strahl, liegt er am Ende.
+        const xa = Math.min(308, x(erg.antwort));
+        return zeigeFalsch(neu, w, [svg('circle', { class: 'ziel schlecht', cx: xa, cy: Y, r: 9 }), svg('text', { class: 'marke schlecht', x: Math.min(Math.max(xa, 100), 215), y: Y + 52 }, `${erg.antwort} × ${T(1)} = ${T(erg.antwort)}`)]);
+      }
       // Über den Abschnitten steht, der wievielte Teil es ist, unter dem Punkt die Zahl als Tausender.
       neu.replaceChildren(svg('circle', { class: 'punkt gutpunkt', cx: x(summe), cy: Y, r: 7 }),
-        svg('text', { class: 'marke gutzahl', x: Math.min(Math.max(x(summe), 100), 215), y: Y + 52 }, `${T(summe)} = ${summe} × ${T(1)}`),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+        svg('text', { class: 'marke gutzahl', x: Math.min(Math.max(x(summe), 100), 215), y: Y + 52 }, `${T(summe)} = ${summe} × ${T(1)}`));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

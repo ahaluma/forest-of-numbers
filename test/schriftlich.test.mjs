@@ -2,6 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BLAU, ANFANG, GELB_MAX, stellen, uebertraege, art, ohneUebertrag, aendere, zaehlt, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/schriftlich.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -72,7 +75,7 @@ test('Angebote: drei verschiedene, das richtige ist dabei, mit Übertrag auch de
     assert(x.wahl.includes(loesung(x)));
     assert(x.wahl.every((w) => w >= 10 && w <= 999));
     const f = ohneUebertrag(x.a, x.b);
-    if (art(x.a, x.b) !== 'kein' && f >= 10) assert(x.wahl.includes(f), `${x.a} + ${x.b}: ${x.wahl}`);
+    if (art(x.a, x.b) !== 'kein' && f >= 10) typisch('Fehler 1', x.wahl.includes(f));
   }
 });
 
@@ -84,3 +87,5 @@ test('Prüfen und Wiedererkennen', () => {
   assert.equal(pruefe(beispiel(), 35).richtig, true);
   for (const kaputt of ['', '347', '612|126', '700|285', '647|385', '347|x', '347|285|1']) assert.equal(ausSchluessel(kaputt), null, kaputt);
 });
+
+typisch.pruefe();

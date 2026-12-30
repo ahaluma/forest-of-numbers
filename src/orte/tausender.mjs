@@ -10,6 +10,7 @@
 // und an der Null liegen die meisten Fehler.
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/tausender.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const HOECHSTENS = 9999;
 export const BLOECKE_FUER_WEITER = 2;
@@ -53,8 +54,7 @@ function angebote(z, r) {
   const q = loesung(r), n = r.n;
   const typisch = r.form === 'H' ? [q / 100, q / 10, q + 100] : r.form === 'T' ? [q / 1000, q / 10, q + 1000]
     : [...z.mische(verwechselt(n)), ...z.mische([n + 100, n - 100, n + 1000, n - 1000].filter((x) => x >= 1000 && x <= HOECHSTENS))];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: r.form === 'T' ? 1000 : 100, max: HOECHSTENS });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: ein Block, zwei Platten, drei Stangen, vier Würfel.

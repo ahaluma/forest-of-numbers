@@ -7,6 +7,7 @@
 //   anwenden   10 Rechnungen: 12 ÷ 3 = ☐
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/teilen.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // Bilder und freies Spiel: bis 5 Teller mit je höchstens 10, zusammen höchstens 30 Punkte im freien Spiel.
 export const TELLER_MAX = 5;
@@ -39,9 +40,7 @@ export const loesung = (r) => r.n / r.k;
 // Drei Angebote: das richtige und typische Fehler: die Zahl der Teller, abgezogen statt geteilt, oder eins daneben.
 function angebote(z, r) {
   const q = loesung(r);
-  const falsch = [...(r.zeile === 'geteilt' ? z.mische([r.k, r.n - r.k]) : []), ...z.mische([q - 1, q + 1]), q + 2]
-    .filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, [...(r.zeile === 'geteilt' ? z.mische([r.k, r.n - r.k]) : []), ...z.mische([q - 1, q + 1]), q + 2]);
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 6 Punkte auf 2 Tellern, 3 auf jedem.

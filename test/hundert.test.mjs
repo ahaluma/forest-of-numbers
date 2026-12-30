@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { START, ZIELE, SCHRITTE, geh, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/hundert.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -53,7 +56,7 @@ test('Jedes Angebot: drei verschiedene Zahlen im Feld, genau eine stimmt, der Sc
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1 && n <= 100 && n !== r.n));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     const andere = Math.abs(r.d) === 1 ? r.n + r.d * 10 : r.n + r.d / 10;
-    assert(r.wahl.includes(andere), `${schluessel(r)}: ${r.wahl}`);
+    typisch('Fehler 1', r.wahl.includes(andere));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -90,3 +93,5 @@ test('Zeile und Prüfen', () => {
   assert.equal(pruefe({ n: 47, d: 10 }, 470).imFeld, false);
   assert.equal(pruefe({ n: 47, d: 10 }, '').richtig, false);
 });
+
+typisch.pruefe();

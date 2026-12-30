@@ -447,6 +447,26 @@ Repository für sich lesbar ist.
     Sprache lesen: Deutsch, English, नेपाली. Der Knopf ist deshalb länglich statt rund. Wird es im Kopf der Karte eng,
     gibt der Name des Kindes Platz ab und endet mit drei Punkten. Die Ausnahme von „keine Wörter“ gilt jetzt für
     dieses eine Wort.
+60. **Weg und Wiederkommen** (30.12.2026): Eine Durchsicht aller 41 Orte hat Fehler gezeigt, die Entscheidungen 60 bis
+    65 beheben sie. Kinder von 12 Jahren begannen beim letzten Ort und gingen rückwärts über die Karte. Jetzt beginnen
+    sie beim ersten Ort der ältesten Stufe, und auch danach läuft der Weg in jeder Stufe vorwärts. „Längen“ steht
+    dafür hinter „Hunderter“, weil es ihn braucht. Rechnungen, die schwerfallen, kamen gemischt irgendwo in die zehn, die
+    Runde endet aber oft nach vier. Jetzt stehen sie unter den ersten vier. Das freie Spiel zählt als Runde, wie es
+    Regel 26 schon sagte.
+61. **Die Lage der richtigen Zahl verrät sie nicht** (30.12.2026): Bei „Über den Zehner“ war immer die mittlere von drei
+    Zahlen richtig, an anderen Orten fast immer die kleinste oder größte. Jetzt entscheidet der Zufall, wie viele
+    falsche Zahlen kleiner sind als die richtige (`src/angebote.mjs`). Der Preis: Ein typischer Fehler steht nicht mehr
+    in jeder Auswahl, aber mindestens in jeder zweiten.
+62. **Enge Stellen** (30.12.2026): Das Bild darf über seinen Rand zeichnen, damit das hüpfende Wesen nicht abgeschnitten
+    wird. Sehr kleine Zahlen im Bild sind größer, und Zahlen, die sich überdeckten, rücken auseinander. Quer gehalten
+    steht das Bild links und alles andere rechts, vorher lagen 0 und Haken außerhalb des Bildschirms. Auf dem Tablet
+    wird das Spiel breiter.
+63. **Nach dem ersten Fehler bleibt die Lösung verborgen** (30.12.2026): An 20 Orten stand nach einem Fehler die Lösung im
+    Bild, oft als 4 ≠ 5. Das Kind konnte sie abschreiben, statt noch einmal zu denken. Jetzt zeichnet jedes Bild in
+    Rot nur, was die Antwort bewirkt: ein zu kurzer Stab, ein Zeiger an der falschen Stelle, eine Probe, die nicht
+    aufgeht. Bei schriftlichem Plus und Minus sind die Spalten umrahmt, die nicht stimmen. Zählt das Bild etwas ab und
+    ist die Antwort zu groß, fehlen die Nummern, weil die letzte die Lösung wäre. Erst nach dem zweiten Fehler zeigt
+    die Hand die Lösung. `test/falsch.test.mjs` spielt an jedem Ort falsche Antworten durch.
 
 ## Noch offen
 

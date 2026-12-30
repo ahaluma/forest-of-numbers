@@ -3,7 +3,7 @@
 // gestrichelte Linie zeigt, dass beide gleich weit reichen. Bild 2 ist der Zahlenstrahl von 0 bis 1 mit langen
 // Strichen für die groben und kurzen für die feinen Teile.
 // Was ein Rätsel ist, steht in src/orte/erweitern.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/erweitern.mjs';
 
 const { ANFANG, WERTE_FUER_WEITER, aendere, bruch, zaehlt, loesung } = logik;
@@ -18,18 +18,24 @@ const linie = (r) => { const x = X0 + (r.z / r.n) * BREIT; return svg('line', { 
 const nummern = (teile, bis, y) => Array.from({ length: bis }, (_, i) => svg('text', { class: `teilnummer${teile > 6 ? ' klein' : ''} ${y === YA ? 'hell' : ''}`, x: X0 + ((i + 0.5) * BREIT) / teile, y: y + HOCH / 2 + (teile > 6 ? 4 : 6) }, String(i + 1)));
 // Wie weit die feinen Teile gezählt werden: bis zum Bruch, bei der Frage nach dem Nenner alle
 const feinBis = (r) => (r.frage === 'nenner' ? r.n * r.k : r.z * r.k);
-// Was die falsche Antwort bedeutet, in Rot über dem Bild: 5 ≠ 3
-const falschText = (r, erg) => svg('text', { class: 'marke schlecht', x: X0 + BREIT - 20, y: 34 }, `${erg.antwort} ≠ ${loesung(r)}`);
+// Welchen Bruch die falsche Antwort ergibt: [gefärbte Teile, alle Teile]
+const mitAntwort = (r, a) => (r.frage === 'zaehler' ? [a, r.n * r.k] : r.frage === 'nenner' ? [r.z * r.k, a] : [a, r.n]);
 
 function streifenBild(r) {
   const w = wesen(MITTE, 38), neu = svg('g');
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'bild' }, beide(r), neu), w),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Der Streifen mit dem Fehler, neu gezeichnet: Sein roter Teil reicht nicht bis zur Linie oder darüber hinaus.
+        const [voll, alle] = mitAntwort(r, erg.antwort), y = r.frage === 'kuerzen' ? YA : YB, b = BREIT / alle, bis = Math.min(280, X0 + voll * b);
+        return zeigeFalsch(neu, w, [svg('rect', { class: 'teil frei', x: X0, y, width: BREIT, height: HOCH, rx: 5 }), svg('rect', { class: 'teil neu schlecht', x: X0, y, width: bis - X0, height: HOCH, rx: 5 }),
+          Array.from({ length: Math.max(0, Math.min(alle, 40) - 1) }, (_, i) => svg('line', { class: 'teilstrich', x1: X0 + (i + 1) * b, x2: X0 + (i + 1) * b, y1: y, y2: y + HOCH })), linie(r)]);
+      }
       // Beide Streifen zählen ihre gefärbten Teile ab, die Linie zeigt: gleich weit.
-      neu.replaceChildren(linie(r), ...nummern(r.n, r.z, YA), ...nummern(r.n * r.k, feinBis(r), YB), ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+      neu.replaceChildren(linie(r), ...nummern(r.n, r.z, YA), ...nummern(r.n * r.k, feinBis(r), YB));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -47,14 +53,18 @@ function strahlBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: `translate(${x(r.z / r.n)} ${Y - 40}) scale(.62) translate(${-x(r.z / r.n)} ${-(Y - 40)})` }, w)),
     async spiele(erg) {
+      if (!erg.richtig) {
+        // Ein roter Kreis zeigt, wo der Bruch mit der Antwort liegt: nicht dort, wo das Wesen steht.
+        const [voll, alle] = mitAntwort(r, erg.antwort), xa = Math.min(272, x(voll / alle));
+        return zeigeFalsch(neu, w, [svg('circle', { class: 'ziel schlecht', cx: xa, cy: Y, r: 9 }), svg('text', { class: 'marke schlecht', x: xa, y: Y + 54 }, `${voll}/${alle}`)]);
+      }
       // Über dem Strahl die groben Schritte, darunter die feinen: 1, 2 und 1, 2, 3, 4
       neu.replaceChildren(
         ...Array.from({ length: r.z - 1 }, (_, i) => svg('text', { class: 'teilnummer klein blau', x: x((i + 1) / r.n), y: Y - 16 }, String(i + 1))),
         svg('text', { class: 'marke start', x: x(r.z / r.n) + 22, y: Y - 34 }, String(r.z)),
-        ...Array.from({ length: feinBis(r) }, (_, i) => svg('text', { class: 'teilnummer klein', x: x((i + 1) / fein), y: Y + 24 }, String(i + 1))),
-        ...(erg.richtig ? [] : [falschText(r, erg)]));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1300 : 2000);
+        ...Array.from({ length: feinBis(r) }, (_, i) => svg('text', { class: 'teilnummer klein', x: x((i + 1) / fein), y: Y + 24 }, String(i + 1))));
+      bewege(w, 'hopp');
+      await warte(1300);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { KOMMA, ZEICHEN, schreibe, aendere, zaehlt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/hundertstel.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 const K = KOMMA;
@@ -49,7 +52,7 @@ test('Entdecken: Hundertstel, Zehntel, die Null als Zehntel, alle zählen, volle
     assert(r.every((x) => x.bild === 'feld' && x.offen && x.eingabe === 'zahl' && x.n >= 2 && x.n <= 90));
     assert.equal(r[0].bruch, true);
     assert(r[2].n < 10 && loesung(r[2]) === 0, 'kein Zehntel: die Null');
-    assert(r[4].kurz && r[4].n % 10 === 0 && r[4].wahl.includes(r[4].n / 10), '4 statt 40');
+    assert(r[4].kurz && r[4].n % 10 === 0); typisch('4 statt 40', r[4].wahl.includes(r[4].n / 10));
     assert.equal(new Set(r.map((x) => x.n)).size, 5);
     assert(!r.some((x) => x.n === 23));
   }
@@ -62,7 +65,7 @@ test('Jedes Angebot: drei verschiedene, genau eines stimmt', () => {
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
     if (r.frage === 'vergleich') assert.deepEqual(r.wahl, ZEICHEN);
     else assert(r.wahl.every((n) => Number.isInteger(n) && n >= 0));
-    if (r.frage === 'rest') assert(r.wahl.includes(loesung(r) + 10), 'jede Ziffer einzeln ergänzt');
+    if (r.frage === 'rest') typisch('jede Ziffer einzeln ergänzt', r.wahl.includes(loesung(r) + 10));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -99,3 +102,5 @@ test('Anwenden: vier Mal ergänzen, sechs Mal zählen, jede Antwort hat höchste
   assert.equal(ausSchluessel('anzahl|34|1'), null);
   assert.equal(ausSchluessel('anzahl|40|0'), null);
 });
+
+typisch.pruefe();

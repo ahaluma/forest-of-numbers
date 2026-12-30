@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen, fünf plus und fünf minus
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/uebertrag.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 // ---------- Freies Spiel ----------
 // Die feste erste Zahl, dazu höchstens so viele gelbe Stangen und Würfel
@@ -52,8 +53,7 @@ function angebote(z, r) {
   const q = loesung(r), ae = r.a % 10, be = r.b % 10;
   const typisch = r.op === '+' ? [q - 10, ...z.mische([q + 10, q + 1, q - 1])]
     : [(Math.floor(r.a / 10) - Math.floor(r.b / 10)) * 10 + (be - ae), q + 10, ...z.mische([q - 10, q + 1, q - 1])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x <= 109 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: 10, max: 109 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 8 Würfel und 4 Würfel sind eine Stange und 2 Würfel.

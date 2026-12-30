@@ -4,12 +4,11 @@
 // Rechnung untereinander geschrieben, mit Strich. Beim Vorrechnen geht das Bild von rechts nach links: Es zählt die
 // Spalte zusammen, schreibt die Ziffer darunter und setzt bei zehn oder mehr eine grüne Eins in die nächste Spalte.
 // Was ein Rätsel ist, steht in src/orte/schriftlich.mjs.
-import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
+import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import * as logik from '../../src/orte/schriftlich.mjs';
 
 const { BLAU, ANFANG, WERTE_FUER_WEITER, SCHRITTE, aendere, zaehlt, loesung, stellen } = logik;
 const SICHT = '0 0 320 240', SPALTE = [90, 174, 258], BREIT = 78;
-const falschText = (r, erg, x = 262, y = 24) => svg('text', { class: 'marke schlecht', x, y }, `${erg.antwort} ≠ ${loesung(r)}`);
 // Die Schritte einer Rechnung von rechts nach links: je Spalte { i, blau, gelb, merk, summe, ziffer }
 function schritte(a, b) {
   const x = stellen(a), y = stellen(b), aus = [];
@@ -20,6 +19,15 @@ function schritte(a, b) {
     merk = summe >= 10 ? 1 : 0;
   }
   return aus;
+}
+// Eine falsche Antwort, Ziffer für Ziffer unter ihrer Spalte (Mitten x). Wo sie nicht stimmt, ist sie rot und
+// gestrichelt umrahmt: Das Kind sieht, welche Spalte es noch einmal rechnen soll, aber nicht, was dort hingehört.
+function falscheZiffern(r, antwort, x, y) {
+  const soll = stellen(loesung(r)), ist = stellen(antwort);
+  return ist.map((d, i) => {
+    const da = antwort >= 10 ** (2 - i), stimmt = da === (loesung(r) >= 10 ** (2 - i)) && d === soll[i];
+    return [da && svg('text', { class: `marke gross${stimmt ? '' : ' schlecht'}`, x: x[i], y }, String(d)), !stimmt && svg('rect', { class: 'falschrahmen', x: x[i] - 15, y: y - 25, width: 30, height: 32, rx: 6 })];
+  });
 }
 
 // ---------- Die Stellentafel ----------
@@ -47,15 +55,15 @@ function tafelBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'bild' }, ...tafelGrund(r.a, r.b).flat(3), neu), svg('g', { transform: 'translate(22 40) scale(.7) translate(-22 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) return zeigeFalsch(neu, w, falscheZiffern(r, erg.antwort, SPALTE, 214));
       const meiner = laufNr(), alle = schritte(r.a, r.b).filter((s) => s.summe > 0);
       neu.replaceChildren();
       for (const [n, s] of alle.entries()) {
         neu.append(...tafelSchritt(s, n === alle.length - 1));
         await warte(520); if (meiner !== laufNr()) return;
       }
-      if (!erg.richtig) neu.append(falschText(r, erg, 174, 236));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1100 : 2000);
+      bewege(w, 'hopp');
+      await warte(1100);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };
@@ -70,6 +78,7 @@ function schriftBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
+      if (!erg.richtig) return zeigeFalsch(neu, w, falscheZiffern(r, erg.antwort, X, 186));
       const meiner = laufNr(), alle = schritte(r.a, r.b).filter((s) => s.summe > 0);
       neu.replaceChildren();
       for (const s of alle) {
@@ -78,9 +87,8 @@ function schriftBild(r) {
         neu.append(svg('text', { class: 'marke gross gutzahl', x: X[s.i], y: 186 }, String(s.ziffer)));
         await warte(520); if (meiner !== laufNr()) return;
       }
-      if (!erg.richtig) neu.append(falschText(r, erg));
-      bewege(w, erg.richtig ? 'hopp' : 'nein');
-      await warte(erg.richtig ? 1100 : 2000);
+      bewege(w, 'hopp');
+      await warte(1100);
     },
     leere() { neu.replaceChildren(); w.classList.remove('hopp', 'nein'); },
   };

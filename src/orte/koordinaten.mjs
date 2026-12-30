@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: (2|3) + (4|0) = (☐|3), auch nach links und nach unten
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/koordinaten.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['x', 'y', 'geh'], X_MAX = 10, Y_MAX = 8;
 // So steht ein Punkt in der Rechnung: (3|2)
@@ -48,9 +49,7 @@ function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'x' ? [r.y, ...z.mische([q + 1, q - 1])] : r.frage === 'y' ? [r.x, ...z.mische([q + 1, q - 1])]
     : [r.dx ? r.y + r.dx : r.x + r.dy, r.dx ? r.x : r.y, Math.abs(r.dx || r.dy), ...z.mische([q + 1, q - 1])];
-  const falsch = typisch.filter((n, i, alle) => n >= 0 && n !== q && alle.indexOf(n) === i).slice(0, 2);
-  for (let n = q + 2; falsch.length < 2; n++) if (!falsch.includes(n)) falsch.push(n);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { min: 0 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: Der Punkt liegt bei (3|2), gefragt ist die erste Zahl.

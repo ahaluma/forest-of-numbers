@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { RUNDEN, RECHTS_MAX, aendere, neigung, summe, gewicht, passt, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/waage.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -43,7 +46,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, alle Stei
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    assert(r.wahl.includes(r.k === 1 ? summe(r) : summe(r) - r.b), 'der typische Fehler');
+    typisch('der typische Fehler', r.wahl.includes(r.k === 1 ? summe(r) : summe(r) - r.b));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -69,3 +72,5 @@ test('Anwenden: fünf Mal eine Kiste, fünf Mal zwei, lauter verschiedene Rechnu
   assert.equal(ausSchluessel('1|9|5'), null);
   assert.equal(ausSchluessel('2|5|5'), null);
 });
+
+typisch.pruefe();

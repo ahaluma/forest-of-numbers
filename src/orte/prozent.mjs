@@ -11,6 +11,7 @@
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/prozent.mjs.
 import { zufall } from '../zufall.mjs';
 import { schreibe } from './hundertstel.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export { schreibe };
 // Die Prozente, mit denen gerechnet wird, und in wie viele gleiche Teile man das Ganze dafür teilt
@@ -52,8 +53,7 @@ function angebote(z, r) {
   const typisch = r.frage === 'wert' ? [r.p, r.g - r.p, q * 2, Math.round(q / 2), r.g - q]
     : r.frage === 'teil' ? [r.p, 100 - r.p, ...z.mische([2, 4, 5, 10])]
       : [100 - r.p, dreh, ...z.mische([r.p + 10, r.p - 10])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { schritt: q % 10 ? 1 : 10 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 23 von 100 Kästchen sind gefärbt.

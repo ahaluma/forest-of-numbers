@@ -6,6 +6,7 @@
 //   anwenden   10 Rechnungen, nur hier zählt richtig und falsch, mit derselben Regel wie eine Station
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/zehn.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const ZIEL = 10;
 // Freies Spiel: So oft muss das Feld voll gewesen sein, bevor es weitergeht. Einmal kann Zufall sein.
@@ -32,8 +33,7 @@ export const FORMEN = ['a+_', '_+a', '10-a'];
 // Drei Angebote: das richtige und zwei daneben, alle von 1 bis 9. Die falschen liegen nah am richtigen, damit
 // Zählen nötig ist und Raten nicht reicht.
 function angebote(z, richtig) {
-  const nah = z.mische([richtig - 2, richtig - 1, richtig + 1, richtig + 2].filter((n) => n >= 1 && n <= ZIEL - 1));
-  return z.mische([richtig, ...nah.slice(0, 2)]);
+  return dreiAngebote(z, richtig, z.mische([richtig - 2, richtig - 1, richtig + 1, richtig + 2]), { max: ZIEL - 1 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: das einfachste, es fehlt nur einer. Es kommt in den Rätseln nicht vor.

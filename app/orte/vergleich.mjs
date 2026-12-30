@@ -12,9 +12,9 @@ const SICHT = '40 8 240 236', MITTE = 160;
 const zeichenBild = (erg, x, y) => svg('text', { class: erg.richtig ? 'vgl gut rein' : 'vgl schlecht rein', x, y }, erg.antwort);
 
 // ---------- Zwei Reihen, Paar für Paar ----------
-// Bis 10 je Reihe sind die Punkte groß, darüber kleiner. Die erste Zahl liegt oben, die zweite unten.
+// Die Punkte sind so groß, wie die längere Reihe es zulässt. Die erste Zahl liegt oben, die zweite unten.
 function reihen(a, b) {
-  const max = Math.max(a, b, 1), w = max <= 10 ? 20 : 10.5, x = (i) => 56 + i * w + w / 2, r = max <= 10 ? 8 : 4.2;
+  const max = Math.max(a, b, 1), links = MITTE - (Math.min(26, 212 / Math.max(max, 5)) * Math.max(max, 5)) / 2, w = Math.min(26, 212 / max), x = (i) => links + i * w + w / 2, r = w * 0.4;
   const oben = Array.from({ length: a }, (_, i) => svg('circle', { class: 'wuerfel da', cx: x(i), cy: 96, r }));
   const unten = Array.from({ length: b }, (_, i) => svg('circle', { class: 'wuerfel da dazu', cx: x(i), cy: 150, r }));
   const striche = Array.from({ length: Math.min(a, b) }, (_, i) => svg('line', { class: 'paar', x1: x(i), x2: x(i), y1: 96 + r + 2, y2: 150 - r - 2 }));

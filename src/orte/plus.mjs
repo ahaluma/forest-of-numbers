@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: a + b = ☐ und a − b = ☐
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/plus.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const MAX = 10;
 // Freies Spiel: So viele Schritte, davon mindestens einer zurück, bevor es weitergeht.
@@ -31,8 +32,7 @@ export const loesung = (r) => (r.zeile === 'minus' ? r.a - r.b : r.a + r.b);
 // Drei Angebote: das richtige, das Ergebnis der anderen Rechenart (Zeichen verwechselt) und ein Nachbar.
 function angebote(z, r) {
   const n = loesung(r), anders = r.zeile === 'minus' ? r.a + r.b : r.a - r.b;
-  const falsch = [anders, ...z.mische([n - 1, n + 1]), n + 2, n - 2].filter((x, i, alle) => x >= 0 && x <= MAX && x !== n && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([n, ...falsch]);
+  return dreiAngebote(z, n, [anders, ...z.mische([n - 1, n + 1]), n + 2, n - 2], { min: 0, max: MAX });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 2 Punkte, 1 kommt dazu.

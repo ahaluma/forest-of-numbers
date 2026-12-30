@@ -9,6 +9,7 @@
 //   anwenden   10 Rechnungen: vier Tausender zählen, drei zusammenzählen, drei einzelne Stellen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/grosszahl.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const FRAGEN_ARTEN = ['tausend', 'plus', 'stelle'];
 // Eine Zahl mit schmalem Abstand zwischen den Dreiergruppen: 47 000. Der Abstand ist in jeder Sprache lesbar,
@@ -45,8 +46,7 @@ function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'stelle' ? [...z.mische(String(r.n).split('').map(Number)), q + 1, q - 1, q + 2]
     : [...z.mische([q * 10, q % 10 === 0 ? q / 10 : q * 100]), ...z.mische([q + 1, q - 1, q + 10])];
-  const falsch = typisch.filter((x, i, alle) => x >= 1 && x <= 9999 && x !== q && alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { max: r.frage === 'stelle' ? 9 : 9999 });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 3 000 sind 3 Tausender.

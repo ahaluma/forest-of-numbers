@@ -42,14 +42,14 @@ function hunderterBild(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img' }, bild, w),
     async spiele(erg) {
-      // Unter jeder Gruppe steht, wie viele es sind. Sagt die Antwort etwas anderes, steht ihre Ziffer rot daneben.
-      // Fehlt ein Teil der Rechnung (300 + ☐ + 2), steht nur dort etwas: der Wert des Teils oder 7 ≠ 70.
+      // Richtig: Unter jeder Gruppe steht, wie viele es sind. Falsch: Dort stehen die Ziffern der Antwort, rot, wo sie
+      // nicht zum Bild passen. Fehlt ein Teil der Rechnung (300 + ☐ + 2), steht nur dort etwas.
       const platz = PLATZ[r.bild === 'tafel' ? 'tafel' : 'platten'], gefragt = { Z: 'z', H: 'h' }[r.form];
       const schild = (k, text, art) => svg('text', { class: `stellenzahl ${art}`, ...platz[k] }, text);
       neu.replaceChildren(...['h', 'z', 'e'].map((s, k) => {
-        if (gefragt) return s === gefragt ? schild(k, erg.richtig ? String(erg.antwort) : `${erg.antwort} ≠ ${logik.loesung(r)}`, erg.richtig ? 'gut' : 'schlecht') : null;
+        if (gefragt) return s === gefragt ? schild(k, String(erg.antwort), erg.richtig ? 'gut' : 'schlecht') : null;
         const stimmt = erg.ist[s] === soll[s];
-        return schild(k, stimmt ? String(soll[s]) : `${erg.ist[s]} ≠ ${soll[s]}`, stimmt ? (erg.richtig ? 'gut' : '') : 'schlecht');
+        return schild(k, String(erg.ist[s]), stimmt ? (erg.richtig ? 'gut' : '') : 'schlecht');
       }).filter(Boolean));
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 2000);
@@ -92,7 +92,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   male();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'zaehler' }, el('span', { class: 'hunderterzahl' }, el('i'), zahlH), el('span', { class: 'zehnerzahl hoch' }, el('i'), zahlZ), el('span', { class: 'einerzahl' }, el('i'), zahlE), zahl),
+    el('div', { class: 'zaehler eng' }, el('span', { class: 'hunderterzahl' }, el('i'), zahlH), el('span', { class: 'zehnerzahl hoch' }, el('i'), zahlZ), el('span', { class: 'einerzahl' }, el('i'), zahlE), zahl),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));

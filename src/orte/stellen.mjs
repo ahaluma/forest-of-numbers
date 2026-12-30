@@ -7,6 +7,7 @@
 //   anwenden   10 Rechnungen: 30 + 4 = ☐, 30 + ☐ = 34, ☐ + 4 = 34
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/stellen.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const BUENDEL = 10;
 // Freies Spiel: bis 99, und so oft muss gebündelt worden sein, bevor es weitergeht.
@@ -59,10 +60,7 @@ export function dreher(n) {
 // Drei Angebote: das richtige, wenn es geht der Zahlendreher, sonst Nachbarn (einer mehr oder weniger, ein Zehner
 // mehr oder weniger). Alle zweistellig und höchstens max.
 function angebote(z, n, max) {
-  const passt = (x) => x !== null && x !== n && x >= BUENDEL + 1 && x <= max;
-  const nah = z.mische([n - 1, n + 1, n - BUENDEL, n + BUENDEL].filter(passt));
-  const falsch = [dreher(n), ...nah].filter(passt).filter((x, i, alle) => alle.indexOf(x) === i).slice(0, 2);
-  return z.mische([n, ...falsch]);
+  return dreiAngebote(z, n, [dreher(n), ...z.mische([n - 1, n + 1, n - BUENDEL, n + BUENDEL])], { min: BUENDEL + 1, max });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 12 lose Würfel sind eine Stange und 2 Würfel.

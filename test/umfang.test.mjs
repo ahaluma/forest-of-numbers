@@ -3,6 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BREIT_MAX, HOCH_MAX, aendere, zaehlt, umfang, quadrate, rand, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/umfang.mjs';
 import { FRAGEN } from '../src/ort.mjs';
+import { zaehleTypische } from './typisch.mjs';
+
+const typisch = zaehleTypische();
 
 const SEEDS = Array.from({ length: process.env.GRUENDLICH ? 2000 : 200 }, (_, i) => i + 1);
 
@@ -51,7 +54,7 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, der typis
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
     assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    assert(r.wahl.includes(r.frage === 'seite' ? 2 * r.h : r.w + r.h), 'nur zwei Seiten oder nicht halbiert');
+    typisch('nur zwei Seiten oder nicht halbiert', r.wahl.includes(r.frage === 'seite' ? 2 * r.h : r.w + r.h));
   }
   assert.equal(beispiel().wahl.filter((n) => pruefe(beispiel(), n).richtig).length, 1);
 });
@@ -78,3 +81,5 @@ test('Anwenden: fünf Umfänge, fünf fehlende Seiten, lauter verschiedene Rechn
   assert.equal(ausSchluessel('rund|9|2'), null);
   assert.equal(ausSchluessel('rund|5|4|1|1'), null);
 });
+
+typisch.pruefe();

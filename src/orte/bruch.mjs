@@ -8,6 +8,7 @@
 //   anwenden   10 Rechnungen: 3/4 + ☐/4 = 1 und ☐/5 = 1
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/bruch.mjs.
 import { zufall } from '../zufall.mjs';
+import { dreiAngebote } from '../angebote.mjs';
 
 export const TEILE_MIN = 2;
 export const TEILE_MAX = 8;
@@ -41,8 +42,7 @@ export function loesung(r) {
 function angebote(z, r) {
   const q = loesung(r);
   const typisch = r.frage === 'nenner' ? [r.n - r.k, r.k] : [r.n - r.k, r.n];
-  const falsch = [...typisch, ...z.mische([q + 1, q - 1]), q + 2].filter((x, i, alle) => x >= 1 && x !== q && alle.indexOf(x) === i && (r.frage !== 'bild' || x <= r.n)).slice(0, 2);
-  return z.mische([q, ...falsch]);
+  return dreiAngebote(z, q, typisch, { max: r.frage === 'bild' ? r.n : Infinity });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: ein Streifen aus vier Teilen, einer ist gefärbt.
