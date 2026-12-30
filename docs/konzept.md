@@ -191,6 +191,10 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Schriftlich mal mit zwei Stellen | Mal 14 ist mal 10 und mal 4 | Rechteck aus vier Teilen | untereinander in zwei Zeilen | ab 10 Jahren |
 | Zufall | Die Chance ist ein Bruch: was man will von allem, was kommen kann | Beutel mit Kugeln | Glücksrad | ab 11 Jahren |
 | Winkel im Dreieck | Drei Winkel sind zusammen eine Gerade | Dreieck mit farbigen Ecken | Ecken an einer Geraden | ab 11 Jahren |
+| Vierecke sortieren | Eigenschaften statt Aussehen | Viereck auf Kästchenpapier | drei Vierecke zur Wahl | ab 10 Jahren |
+| Spiegelachsen | Beim Falten passt alles aufeinander | Figur falten | Muster aus neun Feldern | ab 10 Jahren |
+| Möglichkeiten zählen | Geordnet zählen ist Malnehmen | Linien verbinden Hüte und Hemden | Tabelle | ab 10 Jahren |
+| Dreiecke sortieren | Nach Seiten und nach dem größten Winkel | Dreieck | Seiten als Stäbe, Winkel an der rechten Ecke | ab 11 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
@@ -205,7 +209,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 84). Neue Ideen kommen hier dazu. |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 88). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.

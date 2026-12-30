@@ -36,7 +36,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   const breit = ort.ziffern >= 4 ? ' breit' : '';
   // Ein Ort mit sehr langen Zahlen in der Rechnung (ort.eng) bekommt noch kleinere Schrift, einer mit vielen kurzen
   // Teilen (ort.knapp) weniger Abstand.
-  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
+  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${typeof ort.zeilenart === 'function' ? ort.zeilenart(r) : ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
   // Hat jede Antwort gleich viele Ziffern (ort.stellen, auch je Rätsel), steht die Null vorn mit da: 07 für 0,7.

@@ -53,6 +53,10 @@ import { ort as drehen } from './orte/drehen.mjs';
 import { ort as grossmal } from './orte/grossmal.mjs';
 import { ort as chance } from './orte/chance.mjs';
 import { ort as winkelsumme } from './orte/winkelsumme.mjs';
+import { ort as vierecke } from './orte/vierecke.mjs';
+import { ort as achsen } from './orte/achsen.mjs';
+import { ort as kombi } from './orte/kombi.mjs';
+import { ort as dreieckarten } from './orte/dreieckarten.mjs';
 import { ort as mittel } from './orte/mittel.mjs';
 import { ort as winkel } from './orte/winkel.mjs';
 import { ort as koordinaten } from './orte/koordinaten.mjs';
@@ -75,7 +79,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
+const OBERFLAECHE = { zehn, vierecke, achsen, kombi, dreieckarten, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------

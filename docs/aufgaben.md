@@ -2595,6 +2595,233 @@ und **bei zwei gleichen Winkeln das Halbieren zu vergessen**. Solche Zahlen steh
 
 Die Winkelsumme im Viereck (360°), Winkel außen am Dreieck, Winkel messen.
 
+## Vierecke sortieren (`vierecke`)
+
+### Was das Kind lernen soll
+
+Vierecke unterscheiden sich durch ihre Eigenschaften: wie viele rechte Ecken sie haben, wie viele Paare paralleler Seiten
+und ob alle Seiten gleich lang sind. Die Lage zählt nicht: Ein Quadrat auf der Spitze bleibt ein Quadrat. Und ein Quadrat
+hat alles, was ein Rechteck hat.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Formen und ihre Ecken. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Formen erkennen“.
+
+### Die Bilder
+
+- **Hauptbild: ein Viereck auf Kästchenpapier.** Es gibt neun: Quadrat, Quadrat auf der Spitze, Rechteck, Raute,
+  Parallelogramm, zwei Trapeze, Drachen und eines ohne besondere Eigenschaft.
+- **Zweites Bild: drei Vierecke nebeneinander.** Eines davon passt zu den Zeichen in der Zeile.
+- **Die Zeichen:** ein kleines blaues Quadrat in einer Ecke für den rechten Winkel, zwei schräge Striche für ein Paar paralleler
+  Seiten, zwei gleich lange Stäbe für gleich lange Seiten.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Viereck mit einer blauen und einer gelben Ecke, oben zählen rechte Ecken und parallele Paare mit | die beiden Ecken nach links und rechts schieben. Punkte gibt es für fünf neue Vierecke | 2 rechte Ecken, 1 paralleles Paar |
+| Entdecken 1 und 2 | ein Viereck auf Kästchenpapier | rechte Ecken zählen: 0, 2 oder 4 | Rechteck: 4 |
+| Entdecken 3 bis 5 | dasselbe | Paare paralleler Seiten zählen: 0, 1 oder 2 | Trapez: 1 |
+| Verbinden 1 bis 4 | drei Vierecke | das Viereck wählen, auf das beide Zeichen passen | 0 rechte Ecken, 4 gleiche Seiten: Raute |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | einmal rechte Ecken, einmal parallele Paare | |
+| Anwenden | nur die Zeile, Bild zugedeckt | dreimal rechte Ecken, dreimal parallele Paare, viermal das passende Viereck | |
+
+### Schwierigkeitsstufen
+
+- **Frage:** erst eine Eigenschaft zählen, dann aus zwei Eigenschaften das Viereck finden.
+- **Stützen:** Kästchenpapier, dann drei Vierecke ohne Papier, dann nur das kleine Bild in der Zeile.
+- **Anwenden:** Alle Antworten sind zum Wählen, denn mehr als drei Möglichkeiten gibt es beim Zählen nicht.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **beim schief liegenden Quadrat die rechten Ecken nicht zu sehen**, **fast rechte Ecken
+mitzuzählen**, **nur ein Paar paralleler Seiten zu finden** und **das Quadrat nicht als Rechteck gelten zu lassen**.
+
+- **Richtig:** In jeder rechten Ecke liegt ein grünes Quadrat, oder parallele Seiten werden zu langen Linien.
+- **Zu viele Ecken:** Ein rotes Quadrat liegt in einer Ecke und passt nicht hinein.
+- **Zu viele Paare:** Die Seiten werden rot verlängert und laufen aufeinander zu.
+- **Zu wenige:** Vergessene Ecken und Seiten sind rot gestrichelt.
+- **Falsches Viereck:** Es steht einmal je Eigenschaft da. Rot umrandet ist die Eigenschaft, die nicht stimmt.
+- **Ohne Bild:** Das Auge öffnet das Papier oder die drei Vierecke.
+
+### Noch nicht enthalten
+
+Die Namen der Vierecke (das Spiel hat keine Wörter), Diagonalen, die Winkelsumme 360°.
+
+## Spiegelachsen (`achsen`)
+
+### Was das Kind lernen soll
+
+Eine Linie ist eine Spiegelachse, wenn beim Falten beide Hälften genau aufeinander liegen. Zwei gleich große Hälften
+reichen nicht: Die Schräge von Ecke zu Ecke teilt ein Rechteck in zwei gleiche Teile, ist aber keine Achse. Eine Figur
+kann keine, eine oder viele Achsen haben.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Spiegelbilder. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Symmetrie“. Dort spiegelt das Kind an einer Achse, die schon da ist. Hier sucht es die Achse selbst.
+
+### Die Bilder
+
+- **Hauptbild: eine Figur**, zum Beispiel Herz, Stern, Pfeil, Blitz oder Rechteck. Beim Lösen wird sie an der Linie
+  gefaltet, und das Spiegelbild erscheint als Umriss.
+- **Zweites Bild: ein Muster aus neun Feldern.** Gefaltet wird Feld für Feld.
+- **Das Zeichen für Achse:** zwei halbe Dreiecke an einer gestrichelten Linie.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine Figur und eine Linie, oben die Zahl der gefundenen Achsen | die Linie um 15° drehen, bis die Faltung aufgeht, und die Figur wechseln. Punkte gibt es für fünf gefundene Achsen | Rechteck: 2 |
+| Entdecken 1 und 2 | eine Figur | unter drei Linien die Achse wählen | Trapez: die senkrechte |
+| Entdecken 3 bis 5 | eine Figur | Achsen zählen: erst eine oder zwei, dann keine, dann mehr als zwei | gleichseitiges Dreieck: 3 |
+| Verbinden 1 und 3 | ein Muster aus neun Feldern | die Achse wählen | |
+| Verbinden 2 und 4 | ein Muster aus neun Feldern | Achsen zählen | |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | einmal zählen und tippen, einmal die Achse wählen | Quadrat: 4 |
+| Anwenden | nur die Zeile, Bild zugedeckt | viermal die Achse wählen, viermal zählen und tippen, zweimal zur Zahl die Figur finden | 5 Achsen: Stern |
+
+### Schwierigkeitsstufen
+
+- **Frage:** erst eine Achse erkennen, dann alle zählen, zuletzt von der Zahl zur Figur.
+- **Zahl der Achsen:** von 0 bis 6. Keine Achse zu haben ist eine richtige Antwort.
+- **Stützen:** große Figur, Muster aus Feldern, dann nur das kleine Bild in der Zeile.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Schräge im Rechteck oder im Parallelogramm für eine Achse zu halten**, **nur die senkrechte
+Achse zu sehen** und **schräge Achsen zu vergessen**. Die falschen Linien im Angebot liegen immer deutlich neben jeder
+echten Achse.
+
+- **Richtig:** Das gefaltete Bild liegt grün genau auf der Figur.
+- **Falsche Linie:** Das gefaltete Bild steht rot gestrichelt über.
+- **Zu viele gezählt:** Eine Linie, an der die Faltung nicht aufgeht, ist rot. Gibt es keine solche Linie, stehen oben
+  leere rote Kästchen.
+- **Zu wenige gezählt:** Vergessene Achsen sind rot gestrichelt.
+- **Ohne Bild:** Das Auge öffnet die Figur.
+
+### Noch nicht enthalten
+
+Der Kreis mit seinen unendlich vielen Achsen, Achsen selbst einzeichnen, Figuren mit Drehsymmetrie.
+
+## Möglichkeiten zählen (`kombi`)
+
+### Was das Kind lernen soll
+
+Wer geordnet zählt, vergisst nichts. Zu jedem von 3 Hüten passen alle 4 Hemden, das sind 3 × 4 Möglichkeiten. Stellt man
+Dinge in eine Reihe, bleibt für jeden Platz eines weniger: 3 × 2 × 1. Gibt jeder jedem einmal die Hand, zählt jedes Paar
+nur einmal: 4 × 3 ÷ 2.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Das Einmaleins. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: Linien.** Vom ersten Hut führen Linien zu allen Hemden. Die Linien der anderen Hüte denkt sich das Kind.
+  Beim Händeschütteln stehen die Wesen im Kreis, beim Umstellen liegen Kugeln über leeren Plätzen.
+- **Zweites Bild: eine Tabelle.** Jedes Feld ist eine Möglichkeit. Beim Händeschütteln sind doppelte Felder grau.
+- **Beim Lösen** liegen alle Möglichkeiten als Karten geordnet da.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | alle Kombinationen aus Hüten und Hemden als Karten, oben die Rechnung | Hüte und Hemden dazunehmen oder wegnehmen. Punkte gibt es für fünf neue Anzahlen | 3 × 2 = 6 |
+| Entdecken 1 und 2 | Hüte, Hemden und Linien | wählen, wie viele Möglichkeiten es gibt | 3 Hüte, 3 Hemden: 9 |
+| Entdecken 3 | 3 Kugeln und 3 leere Plätze | wählen, wie viele Reihenfolgen es gibt | 6 |
+| Entdecken 4 und 5 | 3 oder mehr Wesen im Kreis | wählen, wie oft sie sich die Hand geben | 4 Wesen: 6 |
+| Verbinden 1, 2 und 4 | eine Tabelle | Hüte und Hemden, dann Händeschütteln | 5 Wesen: 10 |
+| Verbinden 3 | Hüte, Hemden und Schuhe | wählen | 2, 3 und 2: 12 |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | tippen | 4 Kugeln: 24 |
+| Anwenden | nur die Zeile, Bild zugedeckt | tippen: fünfmal zwei Dinge, einmal drei Dinge, zweimal eine Reihe, zweimal Händeschütteln | |
+
+### Schwierigkeitsstufen
+
+- **Art:** erst zwei Dinge kombinieren, dann umstellen und Händeschütteln, dann drei Dinge.
+- **Zahlen:** erst bis 8 Möglichkeiten, am Ende bis 24.
+- **Stützen:** Linien, Tabelle, dann nur die Zeile.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **zu addieren statt malzunehmen** (3 Hüte und 4 Hemden sind nicht 7), **jedes Händeschütteln doppelt zu
+zählen** und **ungeordnet zu zählen und welche zu vergessen**. Solche Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Alle Karten sind grün umrandet, darunter steht die Rechnung.
+- **Zu wenig:** Es liegen so viele Karten da, wie gezählt wurden. Für die fehlenden steht ein leerer roter Platz.
+- **Zu viel:** Was es nicht gibt, steht oben als leere rote Kästchen.
+- **Ohne Bild:** Das Auge öffnet die Linien.
+
+### Noch nicht enthalten
+
+Reihen aus gleichen Dingen, Auswahl von zwei oder drei aus vielen, Chancen aus Möglichkeiten berechnen.
+
+## Dreiecke sortieren (`dreieckarten`)
+
+### Was das Kind lernen soll
+
+Dreiecke sortiert man auf zwei Arten. Nach den Seiten: alle drei gleich lang, zwei gleich lang oder alle verschieden. Nach
+dem größten Winkel: kleiner als 90°, genau 90° oder größer. Beides hängt zusammen: Zwei gleiche Winkel bedeuten auch zwei
+gleiche Seiten.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Winkel in Grad. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Winkel“.
+
+### Die Bilder
+
+- **Hauptbild: ein Dreieck**, auch gedreht.
+- **Zweites Bild: dasselbe gemessen.** Die Seiten stehen als Stäbe nebeneinander, gleich lange haben dieselbe Farbe. Oder
+  der größte Winkel liegt neben einer gestrichelten rechten Ecke.
+- **Die Zeichen:** drei Stäbe für die Seiten (drei gleiche, zwei gleiche, keine gleichen) und drei Winkel (kleiner als
+  die rechte Ecke, genau recht, größer).
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Dreieck und seine Seiten als Stäbe, oben seine zwei Zeichen | mit vier Knöpfen den linken oder rechten Winkel um 15° ändern. Punkte gibt es für fünf neue Arten von Dreiecken | zwei gleiche Seiten, rechter Winkel |
+| Entdecken 1 und 2 | ein Dreieck | wählen, wie viele Seiten gleich lang sind | |
+| Entdecken 3 bis 5 | ein Dreieck | den größten Winkel mit der rechten Ecke vergleichen | |
+| Verbinden 1 | Dreieck mit Längen | nach den Seiten sortieren | 5, 7, 9: alle verschieden |
+| Verbinden 2 | Dreieck mit Winkeln | nach dem größten Winkel sortieren | 30°, 45°, 105°: größer |
+| Verbinden 3 und 4 | drei Dreiecke | zum Zeichen das passende Dreieck finden | |
+| Verbinden 5 und 6 | nur die Zahlen, Bild zugedeckt | nach Seiten sortieren, dann aus den Winkeln auf die Seiten schließen | 70°, 70°, 40°: zwei gleich |
+| Anwenden | nur die Zeile, Bild zugedeckt | dreimal Seiten, dreimal Winkel, zweimal von den Winkeln auf die Seiten schließen, zweimal das Dreieck finden | |
+
+### Schwierigkeitsstufen
+
+- **Frage:** erst sehen, dann mit Zahlen, dann das Dreieck zum Zeichen, zuletzt von Winkeln auf Seiten schließen.
+- **Lage:** Dreiecke liegen im Entdecken auch auf der Seite oder auf dem Kopf.
+- **Stützen:** großes Dreieck, Dreieck mit Zahlen, dann nur die Zahlen.
+- **Anwenden:** Alle Antworten sind Zeichen oder Bilder zum Wählen. Die drei Zeichen stehen immer in derselben
+  Reihenfolge, wie Kisten beim Sortieren.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **eine rechte Ecke nur zu erkennen, wenn sie unten links liegt**, **nach einem kleinen Winkel zu
+urteilen statt nach dem größten** und **zwei gleiche Seiten zu übersehen, wenn das Dreieck gedreht ist**.
+
+- **Richtig:** Neben dem Dreieck stehen seine Stäbe oder sein größter Winkel, und das gewählte Zeichen ist grün umrandet.
+- **Falsch:** Dieselbe Messung steht da, aber das gewählte Zeichen ist rot umrandet und passt nicht dazu. Das Kind
+  vergleicht selbst.
+- **Falsches Dreieck gewählt:** Gemessen wird das gewählte Dreieck.
+- **Ohne Bild:** Das Auge öffnet das Dreieck oder die drei Dreiecke.
+
+### Noch nicht enthalten
+
+Seiten und Winkel selbst messen, ob drei Längen überhaupt ein Dreieck ergeben, Dreiecke zeichnen.
+
 ## Die Kraft der Fünf (`fuenf`)
 
 ### Was das Kind lernen soll

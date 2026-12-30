@@ -83,6 +83,12 @@ export const ORTE = [
   // Plus und Minus mit Zehnteln, auch über ein Ganzes
   { id: 'dezimalplus', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
+  // Vierecke nach ihren Eigenschaften: rechte Ecken, parallele Seiten, gleich lange Seiten
+  { id: 'vierecke', ab: 10, braucht: { ort: 'formen', gewachsen: 3 } },
+  // Wo lässt sich eine Figur falten? Baut auf dem Spiegeln auf.
+  { id: 'achsen', ab: 10, braucht: { ort: 'symmetrie', gewachsen: 3 } },
+  // Möglichkeiten zählen ist Malnehmen: jeder Hut mit jedem Hemd
+  { id: 'kombi', ab: 10, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'prozent', ab: 11, braucht: { ort: 'hundertstel', gewachsen: 3 } },
   // Ein Dreieck ist halb so groß wie sein Rechteck.
@@ -96,6 +102,8 @@ export const ORTE = [
   { id: 'winkel', ab: 11, braucht: { ort: 'uhr', gewachsen: 3 } },
   // Die drei Winkel eines Dreiecks sind zusammen 180°.
   { id: 'winkelsumme', ab: 11, braucht: { ort: 'winkel', gewachsen: 3 } },
+  // Dreiecke nach Seiten und nach dem größten Winkel. Braucht Winkel in Grad.
+  { id: 'dreieckarten', ab: 11, braucht: { ort: 'winkel', gewachsen: 3 } },
   { id: 'koordinaten', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
   { id: 'waage', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
 ];
