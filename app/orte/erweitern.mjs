@@ -56,7 +56,7 @@ function strahlBild(r) {
       if (!erg.richtig) {
         // Ein roter Kreis zeigt, wo der Bruch mit der Antwort liegt: nicht dort, wo das Wesen steht.
         const [voll, alle] = mitAntwort(r, erg.antwort), xa = Math.min(272, x(voll / alle));
-        return zeigeFalsch(neu, w, [svg('circle', { class: 'ziel schlecht', cx: xa, cy: Y, r: 9 }), svg('text', { class: 'marke schlecht', x: xa, y: Y + 54 }, `${voll}/${alle}`)]);
+        return zeigeFalsch(neu, w, [svg('circle', { class: 'ziel schlecht', cx: xa, cy: Y, r: 9 }), svg('text', { class: 'marke schlecht', x: Math.min(262, xa), y: Y + 54 }, `${voll}/${alle}`)]);
       }
       // Über dem Strahl die groben Schritte, darunter die feinen: 1, 2 und 1, 2, 3, 4
       neu.replaceChildren(

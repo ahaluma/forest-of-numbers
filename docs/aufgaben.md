@@ -783,7 +783,7 @@ verwechseln.
 ### Noch nicht enthalten
 
 Brüche vergleichen und ordnen, gleichwertige Brüche (1/2 = 2/4), Brüche größer als 1, Brüche am Zahlenstrahl,
-Brüche von Mengen (1/4 von 12), Plus und Minus mit Brüchen über das Ergänzen hinaus.
+Brüche von Mengen (1/4 von 12) und Plus und Minus mit Brüchen haben eigene Orte.
 
 ## Fläche (`flaeche`)
 
@@ -910,7 +910,7 @@ die 7 hinter dem Komma zu nehmen**. Diese Zahlen stehen unter den falschen Angeb
 
 ### Noch nicht enthalten
 
-Hundertstel, Dezimalzahlen vergleichen und ordnen, Plus und Minus mit Dezimalzahlen über das Ergänzen hinaus,
+Hundertstel, Dezimalzahlen vergleichen und ordnen, Plus und Minus über das Ergänzen hinaus (eigener Ort),
 Zahlen ab 3, Geld und Längen als Dezimalzahlen.
 
 ## Unter null (`negativ`)
@@ -1769,7 +1769,198 @@ unter den falschen Angeboten, die unveränderte Zahl immer.
 ### Noch nicht enthalten
 
 Brüche mit mehr als zwölf Teilen, selbst entscheiden, womit gekürzt wird, vollständig kürzen in mehreren Schritten,
-Brüche mit verschiedenen Nennern addieren, unechte Brüche und gemischte Zahlen.
+Brüche mit verschiedenen Nennern addieren (eigener Ort), unechte Brüche und gemischte Zahlen.
+
+## Bruchteil einer Menge (`anteil`)
+
+### Was das Kind lernen soll
+
+3/4 von 12 heißt: 12 in vier gleiche Teile teilen und drei davon nehmen. Das sind 9. Rückwärts geht es auch: Ist ein
+Viertel 3, dann ist das Ganze 12.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Brüche als Teile. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen
+bei „Brüche als Teile“.
+
+### Die Bilder
+
+- **Hauptbild: Punkte in gleichen Teilen.** Die ganze Menge liegt als Punkte in zwei bis fünf Kästen, in jedem gleich
+  viele. Die gefragten Kästen sind blau und ihre Punkte gefüllt, die anderen Punkte sind leere Ringe.
+- **Zweites Bild: der Streifen mit Klammern.** Ein Streifen aus gleich großen Teilen ohne Punkte. Die Klammer darüber
+  trägt die ganze Menge, die Klammer darunter gehört zu den blauen Teilen.
+- **Das Malzeichen** steht für „von“: 3/4 × 12. Das Spiel hat keine Wörter, und so schreibt man es später auch.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | zwölf Punkte in Kästen, oben die Rechnung | mit vier Knöpfen: in weniger oder mehr Teile teilen (2, 3, 4, 6), einen Teil weniger oder mehr färben. Nach fünf verschiedenen Bildern geht es weiter | 2/3 × 12 = 8 |
+| Entdecken 1 und 2 | Punkte in Kästen, einer ist blau | wählen: die Hälfte, dann ein Drittel, Viertel oder Fünftel | 1/3 × 9 = ☐ mit 3, 2, 1 |
+| Entdecken 3 und 4 | mehrere Kästen sind blau | wählen: zwei Drittel, dann drei oder vier Teile | 3/4 × 20 = ☐ mit 5, 15, 16 |
+| Entdecken 5 | nur der erste Kasten hat Punkte, die anderen sind gestrichelt | das Ganze wählen | 1/5 × ☐ = 2 mit 10, 7, 8 |
+| Verbinden 1 und 2 | der Streifen mit Klammern | wählen: ein Teil, dann mehrere | 1/3 × 18 = ☐, 2/3 × 15 = ☐ |
+| Verbinden 3 | der Streifen, das Ganze fehlt | das Ganze wählen | 1/4 × ☐ = 7 |
+| Verbinden 4 | noch einmal Punkte | wählen | 3/4 × 24 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1/5 × 25 = ☐, 4/5 × 25 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2/5 × 35 = ☐, 1/3 × 15 = ☐, 1/2 × ☐ = 8 |
+
+### Schwierigkeitsstufen
+
+- **Brüche:** Halbe, Drittel, Viertel und Fünftel. Erst ein Teil (1/3), dann mehrere (2/3, 3/4), dann rückwärts zum
+  Ganzen, immer von einem Teil aus.
+- **Mengen:** als Punkte höchstens 24, am Streifen höchstens 30, im Anwenden höchstens 50. Es geht immer auf.
+- **Stützen:** Punkte zum Zählen, der Streifen nur mit Zahlen, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: drei Mal ein Teil, vier Mal mehrere Teile, drei Mal rückwärts.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur einen Teil zu nehmen** (3/4 von 12 = 3), **die übrigen Teile zu zählen**, **den Nenner
+abzuziehen oder als Antwort zu nennen** (1/3 von 12 = 3) und rückwärts **den Nenner dazuzuzählen** (1/4 von ☐ = 3, also
+7). Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Die blauen Punkte zählen sich ab. Rückwärts füllen sich alle Kästen gleich voll. Am Streifen zeigt jeder
+  Teil, wie viel in ihm ist.
+- **Falsch, mit Punkten:** So viele Punkte, wie die Antwort sagt, werden rot abgezählt. Blaue bleiben übrig, oder das Rot
+  geht in die anderen Kästen hinein. Rückwärts werden die übrigen Punkte ausgeteilt, und die Kästen sind nicht so voll
+  wie der erste.
+- **Falsch, am Streifen:** Eine rote Linie ist so lang wie die Antwort. Sie endet nicht dort, wo die Klammer endet.
+- **Ohne Bild:** Das Auge öffnet den Streifen. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Rückwärts von mehreren Teilen aus (3/4 von ☐ = 9), Mengen, die nicht aufgehen, Bruchteile von Längen, Zeit und Geld,
+Bruch mal Bruch.
+
+## Brüche addieren und abziehen (`bruchplus`)
+
+### Was das Kind lernen soll
+
+Zusammenzählen und abziehen lassen sich nur gleich große Teile. Sind die Teile verschieden groß, schneidet man sie erst
+in gleiche: 1/2 + 1/4 = 2/4 + 1/4 = 3/4. Gezählt werden dann die Teile. Ihre Größe, der Nenner, bleibt.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Brüche erweitern. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen
+bei „Brüche erweitern“.
+
+### Die Bilder
+
+- **Hauptbild: Stücke und ein Streifen zum Messen.** Oben liegt der erste Bruch in Blau. Darunter liegt das zweite Stück
+  in Gelb: Bei plus beginnt es, wo das blaue endet. Bei minus ist es gestrichelt und nimmt vom Ende des blauen weg. Ganz
+  unten misst ein Streifen im gemeinsamen Schnitt nach.
+- **Zweites Bild: Sprünge von 0 bis 1.** Ein blauer Sprung für den ersten Bruch, ein gelber für den zweiten, bei minus
+  zurück. Die Striche sind der gemeinsame Schnitt.
+- **Die gestrichelte Linie** zeigt, wie weit es zusammen reicht. Sie führt hinunter zum Streifen zum Messen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein blaues und ein gelbes Stück, der gemessene Streifen, oben die Rechnung | mit vier Knöpfen jedes Stück kleiner oder größer machen (1/6, 1/4, 1/3, 1/2). Nach fünf Paaren aus verschieden großen Stücken geht es weiter | 1/2 + 1/3 = 5/6 |
+| Entdecken 1 | gleich große Teile | den Zähler wählen | 2/3 + 1/3 = ☐/3 mit 1, 2, 3 |
+| Entdecken 2 | gleich große Teile | den Nenner wählen: Er bleibt | 1/8 + 3/8 = 4/☐ mit 7, 16, 8 |
+| Entdecken 3 | gleich große Teile, eines geht weg | den Zähler wählen | 4/5 − 1/5 = ☐/5 |
+| Entdecken 4 und 5 | verschieden große Teile, ein Nenner passt in den anderen | den Zähler wählen, plus, dann minus | 1/4 + 1/2 = ☐/4, 7/8 − 1/4 = ☐/8 |
+| Verbinden 1 und 2 | Sprünge von 0 bis 1 | den Zähler wählen, plus, dann minus | 1/6 + 1/3 = ☐/6, 2/3 − 1/12 = ☐/12 |
+| Verbinden 3 und 4 | wieder die Stücke. Keiner der beiden Nenner passt | den Zähler, dann den Nenner wählen | 1/3 + 1/2 = ☐/6, 1/2 + 1/3 = 5/☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 3/8 + 1/4 = ☐/8, 1/3 − 1/6 = ☐/6 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 5/8 − 1/2 = ☐/8, 1/5 + 4/5 = 5/☐, 1/3 + 1/2 = ☐/6 |
+
+### Schwierigkeitsstufen
+
+- **Nenner:** erst gleiche (3/8 + 1/8), dann passt einer in den anderen (1/2 + 1/4), dann keiner (1/2 + 1/3, nur mit
+  Halben, Dritteln und Vierteln). Der gemeinsame Nenner ist höchstens 12.
+- **Rechenart:** erst plus, dann minus. Das Ergebnis liegt über 0 und ist höchstens ein Ganzes.
+- **Frage:** Meist ist der Zähler gefragt und der gemeinsame Nenner steht schon da. Schwerer ist es, den Nenner selbst
+  zu finden.
+- **Stützen:** die Stücke mit dem Streifen zum Messen, die Sprünge, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: zwei mit gleichen Nennern, sechs, bei denen ein Nenner in den anderen
+  passt, zwei, bei denen keiner passt. Vier davon sind minus, zwei Mal ist der Nenner gefragt.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **Zähler und Nenner einfach zusammenzuzählen** (1/2 + 1/3 = 2/5). Andere sind, **nur einen
+der Brüche neu zu schneiden** und **einen der beiden Nenner zu behalten**. Diese Zahlen stehen unter den falschen
+Angeboten.
+
+- **Richtig:** Der Streifen zum Messen färbt sich und zählt seine Teile ab, bei plus erst die blauen, dann die gelben. Ist
+  der Nenner gefragt, zählt er alle Teile bis zum Ganzen.
+- **Falsch, an den Stücken:** Der Streifen wird mit der Antwort neu gezeichnet. Seine roten Teile enden vor oder hinter
+  der gestrichelten Linie.
+- **Falsch, an den Sprüngen:** Ein roter Kreis zeigt, wo der Bruch mit der Antwort liegt. Der Sprung landet woanders.
+- **Ohne Bild:** Das Auge öffnet die Stücke. Nach einer falschen Antwort zeigen sie dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Das Ergebnis kürzen (das übt „Brüche erweitern“), Ergebnisse über einem Ganzen und gemischte Zahlen, drei Brüche,
+gemeinsame Nenner über 12, den Zähler und den Nenner in einem Zug finden.
+
+## Plus und Minus mit Komma (`dezimalplus`)
+
+### Was das Kind lernen soll
+
+Zehntel rechnet man mit Zehnteln und Ganze mit Ganzen. Zehn Zehntel werden ein Ganzes: 0,7 + 0,5 = 1,2. Fehlen Zehntel
+zum Abziehen, wird ein Ganzes in zehn Zehntel gewechselt: 1,2 − 0,5 = 0,7.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Zehntel“.
+
+### Die Bilder
+
+- **Hauptbild: Streifen aus zehn Teilen.** Ein voller Streifen ist ein Ganzes, wie bei „Zehntel“. Blau ist die erste
+  Zahl, Gelb kommt dazu. Bei minus ist gestrichelt, was weggeht.
+- **Zweites Bild: Sprünge am Zahlenstrahl von 0 bis 3** mit einem Strich je Zehntel.
+- **Das Feld mit dem Komma:** Im Feld der Rechnung steht das Komma schon, davor und dahinter ist je ein Strich. Das Kind
+  tippt nur zwei Ziffern, auch die Null vor dem Komma. Vorher lässt sich die Antwort nicht abschicken.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | drei Streifen, oben die Rechnung | mit vier Knöpfen die blaue oder gelbe Zahl um ein Zehntel kleiner oder größer machen (0,1 bis 1,4). Punkte gibt es für fünf verschiedene Rechnungen über dem Ganzen | 0,7 + 0,4 = 1,1 |
+| Entdecken 1 | ein Streifen | das Ergebnis wählen, unter 1 | 0,1 + 0,8 = ☐ mit 0,7, 0,8, 0,9 |
+| Entdecken 2 | zwei Streifen, einer ist voll | wählen, das Ganze bleibt | 1,1 + 0,5 = ☐ mit 1,6, 0,6, 1,5 |
+| Entdecken 3 | die gelben Zehntel füllen den Streifen und gehen weiter | wählen, über das Ganze | 0,7 + 0,7 = ☐ mit 1,3, 1,4, 0,4 |
+| Entdecken 4 und 5 | gestrichelte Zehntel gehen weg | wählen, erst ohne, dann mit Wechseln | 1,6 − 0,4 = ☐, 1,4 − 0,8 = ☐ |
+| Verbinden 1 und 2 | der Zahlenstrahl mit einem Sprung | wählen, plus, dann minus | 0,5 + 0,8 = ☐, 1,1 − 0,5 = ☐ |
+| Verbinden 3 und 4 | drei Streifen, dann der Zahlenstrahl | wählen, mit größeren Zahlen | 1,7 + 0,7 = ☐, 2,2 − 0,9 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | zwei Ziffern tippen | 0,8 + 0,6 = ☐, 1,7 − 0,8 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | zwei Ziffern tippen | 1,1 + 1,6 = ☐, 0,9 + 1,2 = ☐, 2,5 − 0,9 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Übergang:** erst im selben Ganzen (1,1 + 0,5), dann darüber (0,7 + 0,7), dann zurück mit Wechseln (1,4 − 0,8).
+- **Zahlen:** Ergebnisse von 0,1 bis 2,9. Die zweite Zahl ist bis zum Verbinden meist kleiner als 1, im Anwenden bis 1,9.
+- **Stützen:** die Streifen, der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, sechs plus und vier minus. Sieben davon gehen über ein Ganzes.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **das neue Ganze zu vergessen** (0,7 + 0,5 = 0,2), **beim Abziehen die Zehntel umzudrehen** (1,2 −
+0,5 = 1,3, weil 5 − 2 = 3), **das gewechselte Ganze stehen zu lassen** und **sich um ein Zehntel zu verzählen**. Diese
+Zahlen stehen unter den falschen Angeboten. Ein weiterer Fehler ist, die Zahl hinter dem Komma wie eine eigene zu lesen
+(0,7 + 0,5 = 0,12). Dagegen hilft das Feld: Hinter dem Komma ist nur Platz für eine Ziffer.
+
+- **Richtig:** Volle Streifen bekommen einen grünen Rahmen und ihre Nummer, die Zehntel im letzten zählen sich ab. Am
+  Zahlenstrahl teilt sich der Sprung am Ganzen: erst 0,5 bis zur 1, dann noch 0,3.
+- **Falsch, an den Streifen:** Ein roter, gestrichelter Rahmen liegt um so viele Zehntel, wie die Antwort sagt. Er endet
+  zu früh oder reicht zu weit.
+- **Falsch, am Zahlenstrahl:** Ein roter Zeiger zeigt, wo die Antwort liegt. Der Sprung landet woanders.
+- **Ohne Bild:** Das Auge öffnet die Streifen. Nach einer falschen Antwort zeigen sie dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Hundertstel (1,25 + 0,5) und Zahlen mit verschieden vielen Stellen hinter dem Komma, glatte Ergebnisse (0,6 + 0,4 = 1),
+eine fehlende Zahl in der Mitte, Dezimalzahlen untereinander schreiben, Geld mit Komma.
 
 ## Die Kraft der Fünf (`fuenf`)
 

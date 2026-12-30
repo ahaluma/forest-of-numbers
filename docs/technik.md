@@ -30,6 +30,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/fuenf.mjs` | der Ort „Die Kraft der Fünf“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/kette.mjs`, `src/orte/formen.mjs` | die Orte „Muster aus Farben und Formen“ und „Formen erkennen“. Reine Logik |
 | `src/orte/wachsen.mjs`, `src/orte/balken.mjs` | die Orte „Wachsende Folgen“ und „Säulen ablesen“. Reine Logik |
+| `src/orte/anteil.mjs`, `src/orte/bruchplus.mjs`, `src/orte/dezimalplus.mjs` | die Orte „Bruchteil einer Menge“, „Brüche addieren und abziehen“ und „Plus und Minus mit Komma“. Reine Logik |
 | `src/orte/muster.mjs` | der Ort „Muster“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/winkel.mjs` | der Ort „Winkel“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/verhaeltnis.mjs` | der Ort „Verhältnis“: Rätsel und Prüfen. Reine Logik |
@@ -88,7 +89,8 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 2. eine Datei unter `app/orte/`, die `ort = { id, logik, ziffern, zeigeSpielen, bild, knopf }` liefert: `bild(raetsel)`
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen.
    Stehen in der Zeile Bilder statt Zahlen, liefert die Logik dafür Objekte, und `stueck(teil)` zeichnet sie.
-   `feldbild(n, raetsel)` zeichnet eine Antwort, die keine Zahl ist, ins Feld,
+   `feldbild(n, raetsel)` zeichnet eine Antwort, die keine einfache Zahl ist, ins Feld. Mit `stellen` hat jede getippte Antwort
+   genau so viele Ziffern, und `feldbild` zeichnet auch das leere Feld (☐,☐),
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
 4. sein Schild in `app/schilder.mjs` und seine Dateien in `DATEIEN` in `sw.js`,

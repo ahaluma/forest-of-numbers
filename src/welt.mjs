@@ -46,6 +46,8 @@ export const ORTE = [
   { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
+  // Ein Bruchteil einer Menge: 3/4 von 12. Braucht Brüche und das Teilen.
+  { id: 'anteil', ab: 9, braucht: { ort: 'bruch', gewachsen: 3 } },
   // Fläche: Quadrate zählen, im Rechteck Breite mal Höhe.
   { id: 'schriftlich', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'schriftminus', ab: 9, braucht: { ort: 'schriftlich', gewachsen: 3 } },
@@ -61,7 +63,11 @@ export const ORTE = [
   { id: 'grosszahl', ab: 10, braucht: { ort: 'tausender', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },
+  // Brüche mit verschiedenen Nennern addieren: Dafür schneidet man sie in gleich große Teile.
+  { id: 'bruchplus', ab: 10, braucht: { ort: 'erweitern', gewachsen: 3 } },
   { id: 'dezimal', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
+  // Plus und Minus mit Zehnteln, auch über ein Ganzes
+  { id: 'dezimalplus', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'prozent', ab: 11, braucht: { ort: 'hundertstel', gewachsen: 3 } },
