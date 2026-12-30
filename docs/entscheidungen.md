@@ -512,6 +512,16 @@ Repository für sich lesbar ist.
 73. **Ort „Plus und Minus mit Komma“** (30.12.2026): Der achtundvierzigste Ort, ab 10 Jahren, nach „Zehntel“, nur mit
     Zehnteln. Gefragt ist die ganze Zahl, nicht nur eine Ziffer: Stünde das Ganze schon da, wäre der Übergang verraten.
     Deshalb steht im Feld das Komma, und das Kind tippt die Ziffern davor und dahinter (Regel 17).
+74. **Ort „Teilen mit Rest“** (30.12.2026): Der Auftraggeber hat „Weiter“ gesagt, also die nächsten Lücken der Liste (74 bis
+    76). Dies ist der neunundvierzigste Ort, ab 9 Jahren, nach „Das ganze Einmaleins“. Geschrieben wird 14 = 3 × 4 + 2
+    statt „3 Rest 2“, weil das Spiel keine Wörter hat. Im Anwenden sind beide Zahlen zugleich gefragt: Stünde eine da, wäre
+    die Aufgabe nur noch Minus. 14 = 2 × 4 + 6 stimmt als Gleichung, zählt aber als falsch, und das Bild zeigt warum.
+75. **Ort „Punkt vor Strich“** (30.12.2026): Der fünfzigste Ort, ab 10 Jahren, nach „Schriftlich teilen“ auf der Karte. Die
+    Regel ist nicht zum Auswendiglernen: Reihen bleiben zusammen, das sieht man. Die Klammer gehört dazu, weil erst der
+    Gegensatz zeigt, was die Regel ändert.
+76. **Ort „Durchschnitt“** (30.12.2026): Der einundfünfzigste Ort, ab 11 Jahren, der zweite mit Daten. Zuerst Ausgleichen,
+    nicht die Formel: Sonst bleibt der Durchschnitt eine Rechnung ohne Sinn. Zahlen bis 12, damit man die Steine zählen
+    kann.
 
 ## Noch offen
 

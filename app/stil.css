@@ -698,3 +698,18 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .kommafeld { display: inline-flex; align-items: baseline; gap: 1px; padding: 0 8px; }
 .kommafeld .platzhalter { width: 20px; height: 4px; border-radius: 2px; background: #9db8e6; display: inline-block; margin: 0 2px; }
 @media (orientation: landscape) and (max-height: 500px) { .zaehler.kommazeile { gap: 8px; font-size: 2rem; } .zaehler.kommazeile .gesamt { font-size: 2.4rem; } }
+/* Teilen mit Rest, Punkt vor Strich, Durchschnitt (Entscheidungen 74 bis 76) */
+.punkt.fehlpunkt { fill: #fff; stroke: var(--rot); stroke-width: 2; stroke-dasharray: 3 2; }
+.rahmenrot { fill: none; stroke: var(--rot); stroke-width: 3; stroke-dasharray: 6 4; }
+.reststueck { stroke: var(--gelb); stroke-width: 8; stroke-linecap: butt; }
+.kommafeld.beide { gap: 5px; white-space: nowrap; }
+.kommafeld .fest { color: #5b645f; }
+.baustein.leerstein { fill: none; stroke: #9db8e6; stroke-dasharray: 3 2; }
+.baustein.loch { fill: #fff; stroke: var(--rot); stroke-dasharray: 3 2; }
+.stuetze.gut { fill: var(--gruen); }
+.stuetze.schlecht { fill: #fff; stroke: var(--rot); stroke-width: 3; stroke-dasharray: 5 3; }
+.abstand { stroke-width: 5; stroke-linecap: butt; }
+.abstand.links { stroke: var(--gelb); }
+.abstand.rechts { stroke: var(--blau); }
+.zaehler.kommazeile.schmal { gap: 8px; font-size: 2.1rem; }
+.zaehler.kommazeile.schmal .gesamt { font-size: 2.5rem; }

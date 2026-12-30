@@ -665,7 +665,7 @@ Das Bild verteilt die Punkte so, wie die Antwort sagt, Teller für Teller:
 
 ### Noch nicht enthalten
 
-Teilen mit Rest als Aufgabe (der Rest kommt nur im freien Spiel vor), Aufteilen (wie viele Teller mit je 4?), die
+Teilen mit Rest als Aufgabe (eigener Ort, hier kommt der Rest nur im freien Spiel vor), Aufteilen (wie viele Teller mit je 4?), die
 fehlende Zahl (12 ÷ ☐ = 4), Teilen durch 6 bis 9 und durch 1, Mal- und Geteiltaufgaben gemischt.
 
 ## Das ganze Einmaleins (`einmaleins`)
@@ -1962,6 +1962,192 @@ Zahlen stehen unter den falschen Angeboten. Ein weiterer Fehler ist, die Zahl hi
 Hundertstel (1,25 + 0,5) und Zahlen mit verschieden vielen Stellen hinter dem Komma, glatte Ergebnisse (0,6 + 0,4 = 1),
 eine fehlende Zahl in der Mitte, Dezimalzahlen untereinander schreiben, Geld mit Komma.
 
+## Teilen mit Rest (`rest`)
+
+### Was das Kind lernen soll
+
+Nicht jede Menge geht beim Teilen auf. 14 sind drei Vierer, und 2 bleiben übrig: 14 = 3 × 4 + 2. Der Rest ist immer
+kleiner als eine Gruppe, sonst ginge noch eine.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: Punkte in Gruppen.** Jede Gruppe ist ein blauer Kasten mit gleich vielen Punkten. Was übrig bleibt, liegt
+  gelb darunter.
+- **Zweites Bild: gleiche Sprünge am Zahlenstrahl.** Das Stück vom letzten Sprung bis zur Zahl ist gelb: der Rest.
+- **Die Schreibweise** ist 14 = 3 × 4 + 2, nicht „3 Rest 2“, denn das Spiel hat keine Wörter. So sieht man auch gleich
+  die Probe.
+- **Das Feld für beide Zahlen:** Sind Gruppen und Rest gefragt, stehen das Malzeichen, die Gruppengröße und das Plus
+  schon im Feld. Das Kind tippt zwei Ziffern, die erste vor das Malzeichen, die zweite hinter das Plus. Geht es auf, ist
+  der Rest 0.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | Punkte in Gruppen, oben die Rechnung | mit vier Knöpfen: einen Punkt weniger oder mehr (4 bis 24), kleinere oder größere Gruppen (3 bis 6). Wird eine Gruppe voll, springt der Rest auf 0. Punkte gibt es für fünf Bilder mit Rest | 14 = 3 × 4 + 2 |
+| Entdecken 1 und 2 | Gruppen und einzelne Punkte | wählen, wie viele Gruppen es sind | 13 = ☐ × 2 + 1 mit 2, 5, 6 |
+| Entdecken 3 bis 5 | Gruppen und einzelne Punkte | wählen, wie viele übrig sind | 11 = 2 × 4 + ☐ mit 3, 7, 1 |
+| Verbinden 1 und 2 | Sprünge am Zahlenstrahl | die Zahl der Sprünge, dann den Rest wählen | 27 = ☐ × 5 + 2, 20 = 2 × 9 + ☐ |
+| Verbinden 3 und 4 | noch einmal Gruppen, dann der Zahlenstrahl bis 40 | wählen | 19 = ☐ × 4 + 3, 40 = 6 × 6 + ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | beide Zahlen tippen | 19 = ☐ × 5 + ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | beide Zahlen tippen | 52 = ☐ × 6 + ☐, 20 = ☐ × 4 + ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** als Punkte bis 30, am Zahlenstrahl bis 40, im Anwenden von 10 bis 60. Geteilt wird durch 2 bis 9, es sind
+  immer zwei bis neun Gruppen.
+- **Frage:** erst die Gruppen, dann der Rest, dann beide auf einmal.
+- **Stützen:** Gruppen zum Zählen, Sprünge, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, immer mit beiden Zahlen. Genau eine geht auf.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **eine Gruppe zu wenig zu bilden**, sodass der Rest zu groß ist (14 = 2 × 4 + 6), **statt des Restes
+zu nennen, was zur nächsten Gruppe fehlt**, und **die Gruppengröße zu nennen**. Diese Zahlen stehen unter den falschen
+Angeboten. 2 × 4 + 6 ist zwar auch 14, zählt aber nicht: Es geht noch eine Gruppe.
+
+- **Richtig:** Die Gruppen und die übrigen Punkte bekommen Nummern.
+- **Zu wenige Gruppen:** Es bleiben mehr Punkte übrig, und ein roter Rahmen fasst, was noch eine Gruppe wäre.
+- **Zu viele Gruppen:** In der letzten sind rote Löcher, dort fehlen Punkte.
+- **Falscher Rest:** Rote Ringe liegen um so viele Punkte, wie die Antwort sagt.
+- **Am Zahlenstrahl:** Rote Sprünge und ein roter Zeiger zeigen, wohin die Antwort führt. Ist nur der Rest zu groß, zeigt
+  ein roter Bogen, dass noch ein Sprung hineinpasst.
+- **Ohne Bild:** Das Auge öffnet den Zahlenstrahl. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Schriftlich teilen mit Rest, Aufgaben, bei denen man den Rest deuten muss (wie viele Boote braucht man?), den Rest als
+Bruch oder Kommazahl schreiben.
+
+## Punkt vor Strich (`vorrang`)
+
+### Was das Kind lernen soll
+
+Malnehmen packt Dinge in Reihen, und eine Reihe bleibt zusammen. Deshalb rechnet man mal vor plus und minus: 2 + 3 × 4 = 14.
+Will man zuerst zusammenzählen, braucht es eine Klammer: (2 + 3) × 4 = 20.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Das ganze Einmaleins. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: einzelne Punkte und Reihen.** Was malgenommen wird, liegt als blaue Reihen in Kästen. Was dazukommt, sind
+  einzelne gelbe Punkte daneben. Bei minus sind die Reihen gestrichelt, die weggehen. Mit Klammer werden auch die gelben
+  zu ganzen Reihen.
+- **Zweites Bild: Sprünge am Zahlenstrahl.** Ein gelber Sprung für die einzelne Zahl, gleich große blaue für die Reihen.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | gelbe Punkte und blaue Viererreihen, oben die Rechnung | mit vier Knöpfen einen Punkt oder eine Reihe weniger oder mehr. Punkte gibt es für fünf Bilder mit mindestens zwei Reihen | 2 + 2 × 4 = 10 |
+| Entdecken 1 und 2 | einzelne Punkte links, Reihen rechts | das Ergebnis wählen | 5 + 2 × 4 = ☐ mit 9, 11, 13 |
+| Entdecken 3 | die Reihen links, einzelne Punkte rechts | wählen | 4 × 4 + 4 = ☐ mit 20, 32, 12 |
+| Entdecken 4 | gestrichelte Reihen gehen weg | wählen, was bleibt | 18 − 5 × 3 = ☐ |
+| Entdecken 5 | gelbe und blaue Reihen | wählen, mit Klammer | (4 + 2) × 5 = ☐ mit 30, 14, 35 |
+| Verbinden 1 und 2 | der Zahlenstrahl | wählen, plus, dann minus | 8 + 2 × 5 = ☐, 21 − 2 × 9 = ☐ |
+| Verbinden 3 und 4 | Reihen, dann der Zahlenstrahl | wählen, mit Klammer | (2 + 3) × 4 = ☐, (5 + 2) × 4 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen, plus, dann minus | 8 + 2 × 9 = ☐, 20 − 2 × 7 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 56 − 8 × 6 = ☐, 3 + 8 × 5 = ☐, (7 + 2) × 3 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Form:** erst 2 + 3 × 4, dann 3 × 4 + 2, dann minus, zuletzt die Klammer.
+- **Zahlen:** als Punkte höchstens 36, am offenen Zahlenstrahl bis 30, im Anwenden bis 60.
+- **Stützen:** Punkte zum Zählen, Sprünge, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: drei Mal plus vorn, zwei Mal plus hinten, drei Mal minus, zwei Mal Klammer.
+  Rechnet man in der falschen Reihenfolge, kommt immer etwas anderes heraus.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **plus oder minus zuerst zu rechnen** (2 + 3 × 4 = 20). Andere sind, **die Klammer zu übersehen**,
+**alles zusammenzuzählen** (2 + 3 + 4 = 9) und **sich um eine Reihe zu verzählen**. Diese Zahlen stehen unter den falschen
+Angeboten.
+
+- **Richtig:** Alle Punkte zählen sich ab. Am Zahlenstrahl steht über jedem Sprung, wie weit er geht, und das Ergebnis
+  darunter.
+- **Falsch, mit Punkten:** So viele Punkte, wie die Antwort sagt, werden rot. Es bleiben welche übrig, oder unten
+  erscheinen leere rote Punkte, die es gar nicht gibt.
+- **Falsch, am Zahlenstrahl:** Ein roter Zeiger zeigt, wo die Antwort liegt. Die Sprünge landen woanders.
+- **Ohne Bild:** Das Auge öffnet den Zahlenstrahl. Nach einer falschen Antwort zeigt er dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Geteilt neben plus und minus (8 + 12 ÷ 4), zwei Malaufgaben in einer Rechnung, Klammern mit minus, mehrere Klammern,
+selbst eine Klammer setzen.
+
+## Durchschnitt (`mittel`)
+
+### Was das Kind lernen soll
+
+Der Durchschnitt ist die Höhe, wenn man alle Türme gleich hoch macht, ohne etwas dazuzulegen: Aus 2, 7 und 3 werden drei
+Vierer. Gerechnet heißt das: alles zusammenzählen und gerecht verteilen, (2 + 7 + 3) ÷ 3 = 4.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Punkt vor Strich, denn die Rechnung hat eine Klammer. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Punkt vor Strich“.
+
+### Die Bilder
+
+- **Hauptbild: Türme aus Bausteinen.** Beim Ausgleichen wandern die Steine über der Linie in die Lücken darunter. Dort
+  sind sie gelb, oben bleiben leere Umrisse.
+- **Zweites Bild: Punkte am Zahlenstrahl.** Jeder Punkt trägt seine Zahl. Der Durchschnitt ist die Stelle, an der man den
+  Strahl stützen kann: Die Abstände nach links und nach rechts sind zusammen gleich lang.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | zwei Türme mit einer grünen Linie, oben die Rechnung | mit vier Knöpfen jeden Turm niedriger oder höher machen (1 bis 9). Die Linie liegt immer in der Mitte, auch auf halben Steinen. Nach fünf Paaren mit verschieden hohen Türmen geht es weiter | (6 + 5) ÷ 2 = 5,5 |
+| Entdecken 1 und 2 | zwei Türme | den Durchschnitt wählen | (2 + 6) ÷ 2 = ☐ mit 3, 2, 4 |
+| Entdecken 3 und 4 | drei Türme | den Durchschnitt wählen | (5 + 3 + 7) ÷ 3 = ☐ mit 7, 6, 5 |
+| Entdecken 5 | ein Turm, ein gestrichelter Platz und die Linie | wählen, wie hoch der fehlende Turm ist | (7 + ☐) ÷ 2 = 4 mit 3, 1, 4 |
+| Verbinden 1 und 2 | zwei, dann drei Punkte am Zahlenstrahl | den Durchschnitt wählen | (12 + 2) ÷ 2 = ☐ |
+| Verbinden 3 | vier Türme | den Durchschnitt wählen | (7 + 7 + 8 + 2) ÷ 4 = ☐ |
+| Verbinden 4 | zwei Türme und ein gestrichelter Platz | den fehlenden Turm wählen | (1 + 4 + ☐) ÷ 3 = 3 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (3 + 11) ÷ 2 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (5 + 8 + 5 + 6) ÷ 4 = ☐, (9 + ☐) ÷ 2 = 10 |
+
+### Schwierigkeitsstufen
+
+- **Anzahl:** erst zwei Zahlen, dann drei, dann vier.
+- **Zahlen:** von 1 bis 12. In den Rätseln ist der Durchschnitt immer eine ganze Zahl.
+- **Frage:** erst der Durchschnitt, dann rückwärts die fehlende Zahl.
+- **Stützen:** Türme zum Ausgleichen, der Zahlenstrahl, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen: sieben Mal der Durchschnitt, drei Mal die fehlende Zahl.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **eine der Zahlen selbst zu nennen**, zum Beispiel die mittlere oder die größte, **die Mitte zwischen
+der kleinsten und der größten zu nehmen**, **immer durch 2 zu teilen**, **gar nicht zu teilen** und bei der fehlenden Zahl
+**den Durchschnitt zu nennen**. Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Die Türme gleichen sich aus, und eine grüne Linie zeigt die Höhe. Fehlt ein Turm, wird er erst gebaut.
+- **Falsch, an den Türmen:** Eine rote Linie liegt so hoch wie die Antwort. Was darüber ist, ist rot, was darunter fehlt,
+  sind leere rote Steine. Es sind nicht gleich viele.
+- **Falsch, fehlender Turm:** Er wird in Rot so hoch gebaut, wie die Antwort sagt.
+- **Falsch, am Zahlenstrahl:** Die Stütze steht rot unter der Antwort. Die Abstände auf der einen Seite sind länger.
+- **Ohne Bild:** Das Auge öffnet die Türme. Nach einer falschen Antwort zeigen sie dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Rätsel, bei denen der Durchschnitt keine ganze Zahl ist, der Durchschnitt aus einem Diagramm, die mittlere Zahl einer
+geordneten Reihe (Median), Zufall und Wahrscheinlichkeit.
+
 ## Die Kraft der Fünf (`fuenf`)
 
 ### Was das Kind lernen soll
@@ -3068,5 +3254,5 @@ danebenzuliegen** und beim Unterschied **zusammenzuzählen**. Diese Zahlen stehe
 
 ### Noch nicht enthalten
 
-Selbst zählen und ein Diagramm aus Daten bauen, alle Säulen zusammen, der Durchschnitt, Liniendiagramme und
+Selbst zählen und ein Diagramm aus Daten bauen, alle Säulen zusammen, der Durchschnitt (eigener Ort), Liniendiagramme und
 Kreisdiagramme, Werte zwischen den Strichen, die nicht genau in der Mitte liegen.

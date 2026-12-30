@@ -74,6 +74,9 @@ export const SCHILDER = {
   anteil: () => [reihe(3, (i) => eck(3 + i * 14.5, 9, 13, 30, i < 2 ? H : W, { ...RAND, rx: 2 })), ...reihe(3, (i) => punkte(9.5 + i * 14.5, 16, 1, 3, 8, 3, () => (i < 2 ? B : L)))],
   bruchplus: () => [eck(4, 7, 20, 10, B, RAND), eck(24, 7, 10, 10, G, RAND), eck(4, 29, 40, 12, W, RAND), eck(4, 29, 30, 12, H, RAND), linie('M14 29V41M24 29V41M34 29V41', T, 1.5), linie('M34 4V45', R, 2, STRICHEL)],
   dezimalplus: () => [eck(4, 8, 28, 12, B), eck(32, 8, 12, 12, G), eck(4, 27, 8, 12, G), eck(4, 8, 40, 12, 'none', RAND), eck(4, 27, 40, 12, 'none', RAND), linie(reihe(9, (i) => `M${8 + i * 4} 8V20M${8 + i * 4} 27V39`).join(''), T, 1)],
+  rest: () => [[4, 5], [26, 5], [4, 26]].flatMap(([x, y]) => [eck(x, y, 18, 17, H, { ...RAND, rx: 4 }), punkte(x + 5, y + 5, 2, 2, 8, 2.8, () => B)]).concat([kreis(31, 35, 4, G, RAND), kreis(41, 35, 4, G, RAND)]),
+  vorrang: () => [kreis(8, 13, 3.6, G, RAND), kreis(8, 24, 3.6, G, RAND), ...reihe(3, (j) => j).flatMap((j) => [eck(17, 7 + j * 12, 29, 10, H, { stroke: B, 'stroke-width': 1.5, rx: 5 }), punkte(23, 12 + j * 12, 3, 1, 8.5, 2.8, () => B)])],
+  mittel: () => [eck(6, 23, 10, 21, B), eck(19, 9, 10, 35, B), eck(32, 30, 10, 14, B), linie('M2 22H46', R, 3, STRICHEL)],
   waage: () => [linie('M24 12V40M14 41H34', T, 3), linie('M7 18L41 9', T, 3), linie('M7 18L2 29H13ZM41 9L36 20H47Z', T, 1.5), eck(3, 21, 8, 8, W, { stroke: B, 'stroke-width': 1.5, 'stroke-dasharray': '2 1.5' }), kreis(41.5, 17, 3, G)],
 };
 // Das Schild eines Ortes als kleines Bild

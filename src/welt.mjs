@@ -45,6 +45,8 @@ export const ORTE = [
   // Längen brauchen die Hunderter (1 m = 100 cm) und stehen deshalb dahinter.
   { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  // Teilen mit Rest: Nicht alles geht auf. Braucht das Einmaleins.
+  { id: 'rest', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
   // Ein Bruchteil einer Menge: 3/4 von 12. Braucht Brüche und das Teilen.
   { id: 'anteil', ab: 9, braucht: { ort: 'bruch', gewachsen: 3 } },
@@ -60,6 +62,8 @@ export const ORTE = [
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'schriftgeteilt', ab: 10, braucht: { ort: 'schriftmal', gewachsen: 3 } },
+  // Mal vor Plus und Minus, und was eine Klammer ändert
+  { id: 'vorrang', ab: 10, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'grosszahl', ab: 10, braucht: { ort: 'tausender', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },
@@ -73,6 +77,8 @@ export const ORTE = [
   { id: 'prozent', ab: 11, braucht: { ort: 'hundertstel', gewachsen: 3 } },
   { id: 'volumen', ab: 11, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'verhaeltnis', ab: 11, braucht: { ort: 'erweitern', gewachsen: 3 } },
+  // Der Durchschnitt: Türme ausgleichen. Seine Rechnung hat eine Klammer.
+  { id: 'mittel', ab: 11, braucht: { ort: 'vorrang', gewachsen: 3 } },
   { id: 'winkel', ab: 11, braucht: { ort: 'uhr', gewachsen: 3 } },
   { id: 'koordinaten', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
   { id: 'waage', ab: 11, braucht: { ort: 'negativ', gewachsen: 3 } },
