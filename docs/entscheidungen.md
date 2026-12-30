@@ -534,6 +534,17 @@ Repository für sich lesbar ist.
 80. **Ort „Fläche vom Dreieck“** (30.12.2026): Der fünfundfünfzigste Ort, ab 11 Jahren. Das Dreieck ist die Hälfte seines
     Rechtecks. Die Rechnung heißt immer Seite × Höhe ÷ 2, auch rückwärts. Damit sind die am 30.12.2026 gefundenen großen
     Lücken gebaut.
+81. **Ort „Drehen und Schieben“** (30.12.2026): Der sechsundfünfzigste Ort, ab 9 Jahren. Alle Antworten sind Bilder, auch
+    im Anwenden. Eine falsche Antwort wird nicht nur rot: Das Bild zeigt, welche Bewegung zu ihr führt. Gespiegelte
+    Angebote sind nur senkrecht oder waagerecht gespiegelt, damit die gezeigte Achse stimmt.
+82. **Ort „Schriftlich mal mit zwei Stellen“** (30.12.2026): Der siebenundfünfzigste Ort, ab 10 Jahren, ein eigener Ort
+    nach „Schriftlich mal“. Zuerst zwei Streifen im Rechteck, dann zwei Zeilen untereinander, die Einer zuerst.
+83. **Ort „Zufall“** (30.12.2026): Der achtundfünfzigste Ort, ab 11 Jahren. Was man erwarten kann, steht mit ≈, nie mit =:
+    Der Zufall hält sich nicht genau daran. Im freien Spiel zieht das Kind wirklich zufällig und sieht, dass viele Züge
+    näher an die Chance kommen.
+84. **Ort „Winkel im Dreieck“** (30.12.2026): Der neunundfünfzigste Ort, ab 11 Jahren. Die drei Ecken werden aneinander
+    gelegt, die Summe ist keine Regel zum Merken. Dabei repariert: Eine Farbregel von „Formen erkennen“ (68) gab den
+    Bildern am Ort „Winkel“ dicke graue Ränder. Sie heißt jetzt `eckwinkel`.
 
 ## Noch offen
 

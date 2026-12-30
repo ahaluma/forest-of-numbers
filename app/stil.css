@@ -667,8 +667,8 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .eckpunkt { fill: var(--text); }
 .eckpunkt.gut { fill: var(--gruen); }
 .marke.eckzahl { fill: #fff; }
-.winkel { fill: none; stroke: #8a918c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-.winkel.duenn { stroke-width: 2.5; }
+.eckwinkel { fill: none; stroke: #8a918c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.eckwinkel.duenn { stroke-width: 2.5; }
 .stab { stroke: var(--holz); stroke-width: 8; stroke-linecap: round; }
 .stab.gut { stroke: var(--gruen); }
 .stab.zuviel { fill: none; stroke: var(--rot); stroke-width: 8; stroke-dasharray: none; }
@@ -756,3 +756,41 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .dreieckrest { fill: var(--gelb); fill-opacity: .45; stroke: #b98510; stroke-width: 1.5; stroke-linejoin: round; }
 @media (max-width: 340px) { .zeile.teilerzeile.lang { gap: 7px; font-size: 1.15rem; } .teilerliste { gap: 8px; font-size: .68em; } }
 .zaehler.kommazeile.schmal.einheiten { gap: 6px; font-size: 1.6rem; }
+/* Drehen und Schieben, Schriftlich mal mit zwei Stellen, Zufall, Winkel im Dreieck (Entscheidungen 81 bis 84) */
+.bewegt { transition: transform .8s ease-in-out; }
+.drehkreis { fill: none; stroke: #b9b19c; stroke-width: 1.5; stroke-dasharray: 2 3; }
+.drehmitte { fill: var(--text); }
+.drehpfeil { fill: none; stroke: var(--blau); stroke-width: 4; stroke-linecap: butt; }
+.drehspitze { fill: var(--blau); }
+.sinnbild .drehpfeil { stroke-width: 5; }
+.drehpfeil.schlecht { stroke: var(--rot); }
+.drehspitze.schlecht { fill: var(--rot); }
+.scheibenkreuz { fill: none; stroke: #d8d2c2; stroke-width: 1.5; }
+.spiegelachse.schlecht { stroke: var(--rot); stroke-width: 3; stroke-dasharray: 8 5; }
+.beutel { fill: #ead9b8; stroke: var(--holz); stroke-width: 3; stroke-linejoin: round; }
+.beutel.duenn { stroke-width: 1.5; }
+.schnur { stroke: var(--holz); stroke-width: 4; stroke-linecap: round; }
+.radfeld { stroke: #fff; stroke-width: 2; }
+.radfeld.blau { fill: var(--blau); }
+.radfeld.gelb { fill: var(--gelb); }
+.radzeiger { fill: var(--text); }
+.chancenring { fill: none; stroke-width: 3; }
+.chancenring.gut { stroke: var(--gruen); }
+.chancenring.voll { stroke: var(--rot); stroke-width: 4; }
+.chancenring.fehlt { stroke: var(--rot); stroke-dasharray: 4 3; }
+.balkenrest { fill: #fdf1cf; stroke: #b98510; stroke-width: 1; }
+.balkenteil.blau { fill: var(--blau); }
+.balkenteil.hell { fill: #7fa9ea; }
+.balkenteil.schlecht { fill: var(--rot); }
+.zeile.chancen .sinnbild { width: 28px; height: 28px; }
+.zeile.chancen.lang { gap: 5px; }
+.ziehknopf { min-width: 96px; }
+.winkel.gruen { fill: #a9d8b4; stroke: var(--gruen); }
+.winkel.rot { fill: #f3b8b2; stroke: var(--rot); stroke-dasharray: 5 4; }
+.winkel.offen { fill: #fff; stroke: var(--blau); stroke-dasharray: 5 4; }
+.winkeldreieck { fill: #fff; }
+.umriss.duenn { stroke: var(--text); stroke-width: 2.5; stroke-linejoin: round; }
+.gerade { stroke: var(--text); stroke-width: 3; stroke-linecap: round; }
+.zeile.winkelzeile.lang { gap: 4px; font-size: 1.5rem; white-space: nowrap; }
+.zeile.winkelzeile.lang .feld { min-width: 48px; height: 48px; }
+.zeile.winkelzeile .zahl + .feld, .zeile.winkelzeile .feld + .zahl { margin-left: 0; }

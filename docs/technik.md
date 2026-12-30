@@ -33,6 +33,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/anteil.mjs`, `src/orte/bruchplus.mjs`, `src/orte/dezimalplus.mjs` | die Orte „Bruchteil einer Menge“, „Brüche addieren und abziehen“ und „Plus und Minus mit Komma“. Reine Logik |
 | `src/orte/rest.mjs`, `src/orte/vorrang.mjs`, `src/orte/mittel.mjs` | die Orte „Teilen mit Rest“, „Punkt vor Strich“ und „Durchschnitt“. Reine Logik |
 | `src/orte/gewicht.mjs`, `src/orte/koerper.mjs`, `src/orte/teiler.mjs`, `src/orte/dreieck.mjs` | die Orte „Liter und Kilogramm“, „Körper und Netze“, „Teiler und Primzahlen“ und „Fläche vom Dreieck“. Reine Logik |
+| `src/orte/drehen.mjs`, `src/orte/grossmal.mjs`, `src/orte/chance.mjs`, `src/orte/winkelsumme.mjs` | die Orte „Drehen und Schieben“, „Schriftlich mal mit zwei Stellen“, „Zufall“ und „Winkel im Dreieck“. Reine Logik |
 | `src/orte/muster.mjs` | der Ort „Muster“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/winkel.mjs` | der Ort „Winkel“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/verhaeltnis.mjs` | der Ort „Verhältnis“: Rätsel und Prüfen. Reine Logik |
@@ -68,6 +69,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
 | `app/formen.mjs` | gezeichnete Formen und Dinge für Bilder, Rechenzeile und Knöpfe |
 | `app/koerper.mjs` | gezeichnete Körper und ihre Netze |
+| `app/muster.mjs` | Muster aus Kästchen und die Drehpfeile |
 | `app/strahl.mjs` | ein Zahlenstrahl mit Bögen und Zeiger für mehrere Orte |
 | `app/schilder.mjs` | das kleine Bild jedes Ortes für die Karte |
 | `src/zufall.mjs` | Zufall mit Startwert |

@@ -2377,6 +2377,224 @@ nicht zu verdoppeln**. Solche Zahlen stehen unter den falschen Angeboten.
 
 Dreiecke, deren Spitze neben der Seite steht, Parallelogramme und Trapeze, die Winkelsumme im Dreieck, Flächen mit Komma.
 
+## Drehen und Schieben (`drehen`)
+
+### Was das Kind lernen soll
+
+Wer eine Figur dreht oder verschiebt, ändert nur ihre Lage. Die Figur selbst bleibt gleich, sie wird nicht gespiegelt.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Spiegelbilder. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Symmetrie“.
+
+### Die Bilder
+
+- **Hauptbild: ein Muster auf Kästchen.** Beim Lösen bewegt es sich wirklich: Es dreht sich um den Punkt in der Mitte
+  oder rutscht Kästchen für Kästchen.
+- **Zweites Bild: eine runde Scheibe** mit Punkten und einem Kreuz. Sie dreht sich um ihre Mitte.
+- **Die Zeichen:** Ein Pfeil um einen Punkt zeigt die Drehung: eine Vierteldrehung mit der Uhr, eine halbe oder eine
+  Vierteldrehung gegen die Uhr. „2 →“ heißt zwei Kästchen nach rechts.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine Figur, blass liegt sie am Anfang | mit vier Knöpfen drehen und schieben. Oben steht, wie weit sie gedreht und geschoben ist. Punkte gibt es für fünf neue Lagen | eine Vierteldrehung, 1 → |
+| Entdecken 1 und 2 | ein Muster im Feld 5 × 5 | wählen, wo es nach dem Schieben liegt | 3 ← |
+| Entdecken 3 und 4 | ein Muster im Feld 3 × 3 | wählen, wie es nach einer Vierteldrehung aussieht | Pfeil mit der Uhr |
+| Entdecken 5 | dasselbe | eine halbe Drehung | Pfeil halb herum |
+| Verbinden 1 bis 3 | die runde Scheibe | Viertel mit der Uhr, Viertel gegen die Uhr, halb | |
+| Verbinden 4 | Kästchen | in zwei Richtungen schieben | 2 ← 1 ↑ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | einmal drehen, einmal schieben | |
+| Anwenden | nur die Zeile, Bild zugedeckt | sechsmal drehen, viermal in zwei Richtungen schieben | |
+
+### Schwierigkeitsstufen
+
+- **Bewegung:** erst schieben in eine Richtung, dann Vierteldrehung, halbe Drehung, Drehung gegen die Uhr, zuletzt
+  schieben in zwei Richtungen.
+- **Figuren:** im Entdecken drei einfache aus vier oder fünf Kästchen, danach sieben.
+- **Stützen:** Kästchen, dann die Scheibe, dann nur das kleine Muster in der Zeile.
+- **Anwenden:** Alle Antworten sind Bilder zum Wählen, denn ein Muster kann man nicht tippen.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **falsch herum zu drehen**, **zu spiegeln statt zu drehen** und **ein Kästchen zu viel oder zu wenig
+zu schieben**. Genau diese Bilder sind die falschen Angebote.
+
+- **Richtig:** Das Muster bewegt sich an seinen neuen Platz und wird grün.
+- **Falsch:** Links liegt das Muster, rechts die gewählte Antwort in Rot. Dazwischen steht, welche Bewegung dorthin führt:
+  ein anderer Drehpfeil, andere Kästchen oder eine gestrichelte Spiegelachse.
+- **Ohne Bild:** Das Auge öffnet das große Muster.
+
+### Noch nicht enthalten
+
+Drehen um einen Punkt außerhalb der Figur, drehen und schieben nacheinander, Drehungen in Grad.
+
+## Schriftlich mal mit zwei Stellen (`grossmal`)
+
+### Was das Kind lernen soll
+
+Mal 14 ist mal 10 und mal 4. Man rechnet zwei Zeilen und zählt sie zusammen: 23 × 14 = 230 + 92 = 322.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Schriftlich mal mit einer Stelle. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich
+nach drei Phasen bei „Schriftlich mal“.
+
+### Die Bilder
+
+- **Hauptbild: ein Rechteck aus vier Teilen.** Oben steht die erste Zahl in Zehnern und Einern, links die zweite. Rechts
+  steht, wie viel jeder der zwei Streifen ist. Die Teile sind nicht genau im richtigen Verhältnis gezeichnet, damit jede
+  Zahl hineinpasst.
+- **Zweites Bild: die Rechnung untereinander.** Eine Zeile gehört zu den Einern, eine zu den Zehnern. Rechts daneben steht
+  klein, was in der Zeile gerechnet wird.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | das Rechteck mit allen vier Ergebnissen, oben die Rechnung | mit vier Knöpfen die zweite Zahl ändern (11 bis 29). Punkte gibt es für fünf neue Zahlen | 12 × 14 = 120 + 48 = 168 |
+| Entdecken 1 und 2 | Rechteck, beide Streifen stehen da | die Summe wählen | 160 + 96 = ☐ |
+| Entdecken 3 und 4 | Rechteck, der Zehner-Streifen fehlt | ihn wählen | 32 × 19 = ☐ + 288 |
+| Entdecken 5 | Rechteck ohne Ergebnisse | das Ganze wählen | 19 × 19 = ☐ |
+| Verbinden 1 bis 4 | untereinander, einmal noch das Rechteck | das Ganze oder die Zehner-Zeile wählen | 36 × 37 = ☐ + 252 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | tippen | 17 × 19 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | tippen | 51 × 45 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst mal 12 bis 19, dann mal 21 bis 39, im Anwenden bis 49. Keine Zahl endet auf 0. Das Ergebnis ist
+  höchstens 2999.
+- **Frage:** erst zusammenzählen, dann eine Zeile, dann alles.
+- **Stützen:** Rechteck, untereinander, dann die Rechnung allein.
+- **Anwenden:** fünf leichtere und fünf schwerere Rechnungen, gemischt.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Null in der Zehner-Zeile zu vergessen** (23 × 14 = 23 + 92 = 115) und **nur Zehner mal Zehner
+und Einer mal Einer zu rechnen** (200 + 12 = 212). Solche Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Alle vier Teile bekommen ihr Ergebnis, oder die zwei Zeilen erscheinen nacheinander, dann die Summe.
+- **Falsch:** In Rot steht, was zu rechnen wäre und dass die Antwort nicht dazu passt. Untereinander stehen zwei leere
+  Zeilen mit ihren Aufgaben daneben.
+- **Ohne Bild:** Das Auge öffnet die Rechnung untereinander.
+
+### Noch nicht enthalten
+
+Dreistellig mal zweistellig, Zahlen mit Nullen (20 × 34, 105 × 12), Kommazahlen, der Überschlag vorher.
+
+## Zufall (`chance`)
+
+### Was das Kind lernen soll
+
+Die Chance ist ein Bruch: oben, was man haben will, unten alles, was kommen kann. Bei 3 blauen und 5 gelben Kugeln ist sie
+für Blau 3/8. Wer oft zieht, zieht ungefähr so oft Blau, aber selten ganz genau.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Den Bruchteil einer Menge. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Bruchteil einer Menge“.
+
+### Die Bilder
+
+- **Hauptbild: ein Beutel** mit blauen und gelben Kugeln. Jede gezogene Kugel kommt zurück in den Beutel.
+- **Zweites Bild: ein Glücksrad** mit gleich großen blauen und gelben Feldern.
+- **Das Zeichen ≈** heißt ungefähr: 3/8 × 16 ≈ 6. Beim Zufall kommt nicht immer genau 6 heraus, deshalb steht kein =.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | einen Beutel, oben zwei Brüche: die Chance und was wirklich kam | mit drei Knöpfen: eine blaue oder gelbe Kugel dazu, zehnmal ziehen. Zwei Balken zeigen Chance und Ergebnis untereinander. Punkte gibt es für fünfmal zehn Züge | 2/4 ≈ 11/20 |
+| Entdecken 1 und 2 | einen Beutel | wählen, was unten im Bruch steht | 4 blaue, 5 gelbe: 4/☐ mit 5, 9, 10 |
+| Entdecken 3 | einen Beutel | wählen, was oben steht | ☐/10 |
+| Entdecken 4 und 5 | einen Beutel | wählen, wie oft Blau ungefähr kommt | 1/5 × 10 ≈ ☐ |
+| Verbinden 1 bis 4 | ein Glücksrad | oben, unten, dann zweimal ungefähr wie oft | 3/4 × 12 ≈ ☐ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | tippen, was unten steht, dann wie oft | 5/6 × 12 ≈ ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | tippen: fünfmal was unten steht, fünfmal ungefähr wie oft | 5/12 × 48 ≈ ☐ |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst bis 6 Kugeln, dann bis 12. Es sind nie gleich viele blaue und gelbe. Gezogen wird 8- bis 60-mal, immer
+  so, dass die Rechnung aufgeht.
+- **Frage:** erst die Chance als Bruch, dann was man erwarten kann.
+- **Stützen:** Beutel zum Zählen, Glücksrad, dann die Zeile allein.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **unten nur die andere Farbe zu zählen** (3/5 statt 3/8). Andere sind, **die gelben statt der
+blauen zu nehmen** und **immer die Hälfte zu erwarten, weil es zwei Farben gibt**. Solche Zahlen stehen unter den falschen
+Angeboten.
+
+- **Richtig:** Die gezählten Kugeln bekommen Nummern und einen grünen Ring. Bei „wie oft“ liegen so viele Reihen da, wie
+  der ganze Beutel in die Züge passt, und in jeder sind gleich viele grün.
+- **Falsch gezählt:** Vergessene Kugeln haben einen roten gestrichelten Ring.
+- **Falsch erwartet:** Zwei Balken liegen untereinander, oben der blaue Teil des Beutels, unten in Rot die Antwort. Sie
+  sind nicht gleich lang.
+- **Ohne Bild:** Das Auge öffnet den Beutel.
+
+### Noch nicht enthalten
+
+Sicher und unmöglich (1 und 0), zwei Beutel vergleichen, mehr als zwei Farben, zwei Züge nacheinander, Würfel.
+
+## Winkel im Dreieck (`winkelsumme`)
+
+### Was das Kind lernen soll
+
+Die drei Winkel jedes Dreiecks sind zusammen 180°. Legt man die drei Ecken aneinander, wird daraus eine gerade Linie. Wer
+zwei Winkel kennt, kennt auch den dritten.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Winkel und das Ergänzen zu 180°. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach
+drei Phasen bei „Winkel“.
+
+### Die Bilder
+
+- **Hauptbild: ein Dreieck.** Jede Ecke hat ihre Farbe. Die Winkel sind genau gezeichnet.
+- **Zweites Bild: die drei Ecken an einer Geraden.** Zusammen füllen sie genau einen Halbkreis.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Dreieck und darunter seine drei Ecken an einer Geraden, oben die Rechnung | mit vier Knöpfen den blauen oder den gelben Winkel um 10° ändern. Die Summe bleibt gleich. Punkte gibt es für fünf neue Dreiecke | 70° + 60° + 50° = 180° |
+| Entdecken 1 und 4 | Dreieck mit rechter Ecke | den dritten Winkel wählen | 90° + 40° + ☐° = 180° |
+| Entdecken 2, 3 und 5 | andere Dreiecke | den dritten Winkel wählen | 60° + 40° + ☐° = 180° |
+| Verbinden 1 und 2 | drei Winkel an der Geraden | den dritten wählen | 40° + 110° + ☐° = 180° |
+| Verbinden 3 und 4 | Dreieck mit zwei gleichen Winkeln, dann an der Geraden | die gleichen Winkel wählen, in beiden Feldern steht dieselbe Zahl | 100° + ☐° + ☐° = 180° |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | tippen | 120° + 20° + ☐° = 180° |
+| Anwenden | nur die Rechnung, Bild zugedeckt | tippen, dreimal mit zwei gleichen Winkeln | 70° + 85° + ☐° = 180° |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst Zehner, im Anwenden auch Fünfer wie 85°. Kein Winkel ist kleiner als 20°.
+- **Frage:** erst der dritte Winkel, dann zwei gleiche.
+- **Stützen:** Dreieck, Gerade, dann die Rechnung allein.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die zwei Winkel nur zusammenzuzählen**, **einen Winkel zu übersehen**, **sich um 10 zu verrechnen**
+und **bei zwei gleichen Winkeln das Halbieren zu vergessen**. Solche Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Die drei Winkel liegen nebeneinander und füllen genau die Gerade.
+- **Zu klein:** Zwischen dem roten Winkel und der Geraden bleibt eine Lücke.
+- **Zu groß:** Der rote Winkel geht unter die Gerade. Oben steht in Rot, wie viel es zusammen wäre.
+- **Ohne Bild:** Das Auge öffnet das Dreieck.
+
+### Noch nicht enthalten
+
+Die Winkelsumme im Viereck (360°), Winkel außen am Dreieck, Winkel messen.
+
 ## Die Kraft der Fünf (`fuenf`)
 
 ### Was das Kind lernen soll

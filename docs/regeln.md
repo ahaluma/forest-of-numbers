@@ -9,7 +9,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Ohne Wörter
 
-1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, <, >, ☐). Einheitenzeichen, die
+1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, ≈, <, >, →, ☐). Einheitenzeichen, die
    in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm, m, kg, g, ℓ
    und mℓ (Entscheidungen 49 und 77). Ausnahmen sind der Name
    des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
