@@ -522,6 +522,18 @@ Repository für sich lesbar ist.
 76. **Ort „Durchschnitt“** (30.12.2026): Der einundfünfzigste Ort, ab 11 Jahren, der zweite mit Daten. Zuerst Ausgleichen,
     nicht die Formel: Sonst bleibt der Durchschnitt eine Rechnung ohne Sinn. Zahlen bis 12, damit man die Steine zählen
     kann.
+77. **Ort „Liter und Kilogramm“** (30.12.2026): Der zweiundfünfzigste Ort, ab 9 Jahren. Beide Einheiten stehen an einem
+    Ort, weil es dieselbe Idee ist: Tausend kleine sind ein großes. kg, g, ℓ und mℓ gelten als Zeichen, nicht als Wörter
+    (wie cm und m, Entscheidung 49). Liter schreiben wir ℓ, weil ein kleines l aussieht wie eine 1.
+78. **Ort „Körper und Netze“** (30.12.2026): Der dreiundfünfzigste Ort, ab 9 Jahren, mit acht Körpern. Ein Körper heißt im
+    Code nach seinen Flächen (6■, 4▲1■), so kommt auch dort kein Wort auf den Bildschirm. Wer das falsche Netz wählt,
+    sieht, welcher Körper daraus wird.
+79. **Ort „Teiler und Primzahlen“** (30.12.2026): Der vierundfünfzigste Ort, ab 10 Jahren. Teiler sind Seiten von
+    Rechtecken, eine Primzahl hat nur eine Reihe. Unter den Angeboten zur Primzahl steht nie ein Vielfaches von ihr, sonst
+    stünde die Lösung am Rechteck der falschen Antwort.
+80. **Ort „Fläche vom Dreieck“** (30.12.2026): Der fünfundfünfzigste Ort, ab 11 Jahren. Das Dreieck ist die Hälfte seines
+    Rechtecks. Die Rechnung heißt immer Seite × Höhe ÷ 2, auch rückwärts. Damit sind die am 30.12.2026 gefundenen großen
+    Lücken gebaut.
 
 ## Noch offen
 

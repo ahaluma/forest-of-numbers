@@ -76,6 +76,10 @@ export const SCHILDER = {
   dezimalplus: () => [eck(4, 8, 28, 12, B), eck(32, 8, 12, 12, G), eck(4, 27, 8, 12, G), eck(4, 8, 40, 12, 'none', RAND), eck(4, 27, 40, 12, 'none', RAND), linie(reihe(9, (i) => `M${8 + i * 4} 8V20M${8 + i * 4} 27V39`).join(''), T, 1)],
   rest: () => [[4, 5], [26, 5], [4, 26]].flatMap(([x, y]) => [eck(x, y, 18, 17, H, { ...RAND, rx: 4 }), punkte(x + 5, y + 5, 2, 2, 8, 2.8, () => B)]).concat([kreis(31, 35, 4, G, RAND), kreis(41, 35, 4, G, RAND)]),
   vorrang: () => [kreis(8, 13, 3.6, G, RAND), kreis(8, 24, 3.6, G, RAND), ...reihe(3, (j) => j).flatMap((j) => [eck(17, 7 + j * 12, 29, 10, H, { stroke: B, 'stroke-width': 1.5, rx: 5 }), punkte(23, 12 + j * 12, 3, 1, 8.5, 2.8, () => B)])],
+  gewicht: () => [eck(6, 22, 16, 20, '#7fa9ea'), linie('M5 8V43H23V8', T, 2.5), linie('M5 15H10M5 22H10M5 29H10M5 36H10', T, 1.5), svg('path', { d: 'M29 24H43L46 43H26Z', fill: '#5b645f', stroke: T, 'stroke-width': 1.5 }), kreis(36, 19, 4.5, 'none', { stroke: '#5b645f', 'stroke-width': 3 }), text(36, 34, '1', 14, W)],
+  koerper: () => [svg('path', { d: 'M3 13L10 6H24L17 13Z', fill: '#8cc79a', ...RAND }), eck(3, 13, 14, 14, '#5fa36e', RAND), svg('path', { d: 'M17 13L24 6V20L17 27Z', fill: '#3f7d50', ...RAND }), ...[[17, 34], [26, 34], [35, 34], [26, 25], [26, 43]].map(([x, y]) => eck(x, y - 5, 9, 9, '#5fa36e', RAND))],
+  teiler: () => [gitter(4, 5, 6, 2, 6.7, () => G, W), gitter(4, 23, 4, 3, 6.7, () => B, W)].flat(Infinity),
+  dreieck: () => [eck(5, 9, 38, 30, W, { ...RAND, ...STRICHEL }), svg('path', { d: 'M5 39H43L17 9Z', fill: B, ...RAND }), linie('M17 11V38', W, 2, STRICHEL)],
   mittel: () => [eck(6, 23, 10, 21, B), eck(19, 9, 10, 35, B), eck(32, 30, 10, 14, B), linie('M2 22H46', R, 3, STRICHEL)],
   waage: () => [linie('M24 12V40M14 41H34', T, 3), linie('M7 18L41 9', T, 3), linie('M7 18L2 29H13ZM41 9L36 20H47Z', T, 1.5), eck(3, 21, 8, 8, W, { stroke: B, 'stroke-width': 1.5, 'stroke-dasharray': '2 1.5' }), kreis(41.5, 17, 3, G)],
 };

@@ -45,6 +45,8 @@ export const ORTE = [
   // Längen brauchen die Hunderter (1 m = 100 cm) und stehen deshalb dahinter.
   { id: 'laengen', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'tausender', ab: 8, braucht: { ort: 'hunderter', gewachsen: 3 } },
+  // Tausend kleine sind ein großes: 1000 ml und 1 l, 1000 g und 1 kg
+  { id: 'gewicht', ab: 9, braucht: { ort: 'laengen', gewachsen: 3 } },
   // Teilen mit Rest: Nicht alles geht auf. Braucht das Einmaleins.
   { id: 'rest', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'bruch', ab: 9, braucht: { ort: 'teilen', gewachsen: 3 } },
@@ -60,10 +62,14 @@ export const ORTE = [
   { id: 'flaeche', ab: 9, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   // Zehntel: Dezimalzahlen als Ganze und Zehntel.
   { id: 'umfang', ab: 9, braucht: { ort: 'flaeche', gewachsen: 3 } },
+  // Körper bestehen aus Flächen. Aufgeklappt sind sie ein Netz.
+  { id: 'koerper', ab: 9, braucht: { ort: 'formen', gewachsen: 3 } },
   { id: 'runden', ab: 9, braucht: { ort: 'hunderter', gewachsen: 3 } },
   { id: 'schriftgeteilt', ab: 10, braucht: { ort: 'schriftmal', gewachsen: 3 } },
   // Mal vor Plus und Minus, und was eine Klammer ändert
   { id: 'vorrang', ab: 10, braucht: { ort: 'einmaleins', gewachsen: 3 } },
+  // Alle Rechtecke einer Zahl: ihre Teiler, und die Primzahlen
+  { id: 'teiler', ab: 10, braucht: { ort: 'einmaleins', gewachsen: 3 } },
   { id: 'grosszahl', ab: 10, braucht: { ort: 'tausender', gewachsen: 3 } },
   { id: 'bruchvgl', ab: 10, braucht: { ort: 'bruch', gewachsen: 3 } },
   { id: 'erweitern', ab: 10, braucht: { ort: 'bruchvgl', gewachsen: 3 } },
@@ -75,6 +81,8 @@ export const ORTE = [
   { id: 'hundertstel', ab: 10, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'negativ', ab: 11, braucht: { ort: 'dezimal', gewachsen: 3 } },
   { id: 'prozent', ab: 11, braucht: { ort: 'hundertstel', gewachsen: 3 } },
+  // Ein Dreieck ist halb so groß wie sein Rechteck.
+  { id: 'dreieck', ab: 11, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'volumen', ab: 11, braucht: { ort: 'flaeche', gewachsen: 3 } },
   { id: 'verhaeltnis', ab: 11, braucht: { ort: 'erweitern', gewachsen: 3 } },
   // Der Durchschnitt: Türme ausgleichen. Seine Rechnung hat eine Klammer.

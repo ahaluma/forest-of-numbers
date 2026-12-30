@@ -713,3 +713,46 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .abstand.rechts { stroke: var(--blau); }
 .zaehler.kommazeile.schmal { gap: 8px; font-size: 2.1rem; }
 .zaehler.kommazeile.schmal .gesamt { font-size: 2.5rem; }
+/* Liter und Kilogramm, Körper, Teiler, Dreieck (Entscheidungen 77 bis 80) */
+.krug { fill: none; stroke: #5b645f; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.krug.schlecht { stroke: var(--rot); stroke-dasharray: 5 4; }
+.krugstrich { stroke: #5b645f; stroke-width: 1.5; }
+.marke.krugzahl { text-anchor: end; }
+.wasser.da { fill: #7fa9ea; }
+.wasser.gut { fill: var(--gruen); }
+.wasser.schlecht { fill: var(--rot); opacity: .75; }
+.wasser.fehlt { fill: #fff; stroke: var(--rot); stroke-width: 2; stroke-dasharray: 5 4; }
+.becher { fill: none; stroke: #5b645f; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.kilo { fill: #5b645f; stroke: #1f2a24; stroke-width: 1.5; }
+.schale { stroke: #5b645f; stroke-width: 5; stroke-linecap: round; }
+.waagearm { stroke: #5b645f; stroke-width: 5; stroke-linecap: round; }
+.waagefuss { fill: #5b645f; }
+.marke.blockzahl { text-anchor: start; font-weight: 700; }
+.hinterkante { fill: none; stroke: #1f2a24; stroke-width: 1.5; stroke-dasharray: 4 3; opacity: .55; }
+.form.seite { filter: brightness(.82); }
+.form.blass { fill: #ece7da; stroke: #b9b19c; }
+.form.gezaehlt { fill: #cfe3f5; stroke: #1d4fa3; }
+.form.gutform { fill: #a9d8b4; stroke: var(--gruen); stroke-width: 3; }
+.marke.flaechennr { paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.rahmengut { fill: none; stroke: var(--gruen); stroke-width: 3; }
+.koerperbild .form { stroke-width: 1.3; }
+.koerperbild .hinterkante { stroke-width: 1; stroke-dasharray: 2.5 2; }
+.pfeil.dick { stroke: var(--text); stroke-width: 4; }
+.teilerkreis { fill: #e3ecfb; stroke: var(--blau); stroke-width: 2; }
+.teilerkreis.gut { fill: var(--gruen); stroke: #1f4a37; }
+.teilerkreis.schlecht { fill: var(--rot); stroke: #8f2a22; }
+.sprung.gut { stroke: var(--gruen); }
+.marke.hell { fill: #fff; }
+.teilerliste { display: flex; gap: 11px; white-space: nowrap; font-size: .8em; }
+.zeile.lang.einheiten.breit { gap: 5px; font-size: 1.35rem; white-space: nowrap; }
+.zeile.einheiten .zahl + .feld, .zeile.einheiten .feld + .zahl, .zeile.teilerzeile .zahl + .feld, .zeile.teilerzeile .feld + .zahl { margin-left: 0; }
+.zeile.teilerzeile { white-space: nowrap; }
+.zeile.teilerzeile.lang { gap: 10px; font-size: 1.3rem; }
+.zeile.teilerzeile.lang .feld { min-width: 40px; height: 44px; }
+.zaehler .gutzahl { color: var(--gruen); }
+.quadrat.zart { fill: #fff; stroke: #d8d2c2; stroke-width: 1; }
+.dreieckbild { fill: #2f6fd6; fill-opacity: .55; stroke: #1d4fa3; stroke-width: 2.5; stroke-linejoin: round; }
+.dreieckbild.gut { fill: var(--gruen); stroke: #1f4a37; }
+.dreieckrest { fill: var(--gelb); fill-opacity: .45; stroke: #b98510; stroke-width: 1.5; stroke-linejoin: round; }
+@media (max-width: 340px) { .zeile.teilerzeile.lang { gap: 7px; font-size: 1.15rem; } .teilerliste { gap: 8px; font-size: .68em; } }
+.zaehler.kommazeile.schmal.einheiten { gap: 6px; font-size: 1.6rem; }

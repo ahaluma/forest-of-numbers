@@ -2148,6 +2148,235 @@ der kleinsten und der größten zu nehmen**, **immer durch 2 zu teilen**, **gar 
 Rätsel, bei denen der Durchschnitt keine ganze Zahl ist, der Durchschnitt aus einem Diagramm, die mittlere Zahl einer
 geordneten Reihe (Median), Zufall und Wahrscheinlichkeit.
 
+## Liter und Kilogramm (`gewicht`)
+
+### Was das Kind lernen soll
+
+Tausend kleine sind ein großes. 1000 mℓ sind 1 ℓ, und genauso sind 1000 g 1 kg. Wer das einmal verstanden hat, rechnet
+beide Einheiten gleich um: 1 ℓ 300 mℓ = 1300 mℓ und 1 kg 300 g = 1300 g.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Zahlen bis 1000 und Längen mit zwei Einheiten. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere
+öffnet er sich nach drei Phasen bei „Längen“.
+
+### Die Bilder
+
+- **Hauptbild: Krüge.** In jeden passt genau ein Liter. Am Rand steht ein Strich für je 100 mℓ, bei 500 und 1000 eine
+  Zahl.
+- **Zweites Bild: eine Waage.** Links und rechts liegen graue Gewichte von 1 kg und Blöcke von 100 g. Zehn Blöcke sind so
+  hoch und so schwer wie ein Kilogramm. Oben steht, was ein Block wiegt.
+- **Das Zeichen für Liter** ist ℓ, nicht l. Ein kleines l sieht aus wie eine 1.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | drei Krüge, oben die Menge auf zwei Arten | mit vier Knöpfen einen Becher (100 mℓ) oder einen ganzen Krug dazugießen und wegnehmen. Punkte gibt es für fünf Mengen über einem Liter | 1300 mℓ = 1 ℓ 300 mℓ |
+| Entdecken 1 bis 3 | Krüge | wählen: aufteilen, zusammenfassen, bis zum Liter ergänzen | 1300 mℓ = 1 ℓ ☐ mℓ, 1 ℓ 600 mℓ = ☐ mℓ, 900 mℓ + ☐ mℓ = 1 ℓ |
+| Entdecken 4 und 5 | drei Krüge | dasselbe mit zwei vollen Litern | 2 ℓ 500 mℓ = ☐ mℓ |
+| Verbinden 1 bis 4 | die Waage | wählen, bis die Waage gerade steht | 1 kg 300 g = ☐ g, 600 g + ☐ g = 1 kg |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | tippen, erst Liter, dann Kilogramm | 1 ℓ 900 mℓ = ☐ mℓ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | tippen, Liter und Kilogramm gemischt | 1650 g = 1 kg ☐ g |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst ganze Hunderter, im Anwenden auch Fünfziger wie 1650. Es sind immer ein oder zwei Große.
+- **Frage:** aufteilen, zusammenfassen und ergänzen, von Anfang an gemischt.
+- **Stützen:** Krüge mit Strichen, dann die Waage, dann die Rechnung allein.
+- **Anwenden:** zehn verschiedene Rechnungen, fünf mit Litern und fünf mit Kilogramm.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **mit 100 statt mit 1000 zu rechnen** wie bei Metern (1 ℓ 300 mℓ = 400 mℓ), **die Zahlen nur
+zusammenzuzählen** (301) und **beim Ergänzen einen Hunderter zu viel oder zu wenig**. Solche Zahlen stehen unter den
+falschen Angeboten.
+
+- **Richtig:** Das gefragte Wasser wird grün, über den Krügen stehen ihre Mengen. Die Waage steht gerade.
+- **Zu wenig:** Das rote Wasser reicht nicht, was fehlt, ist rot gestrichelt. Die Waage bleibt schief.
+- **Zu viel:** Das Wasser braucht noch einen Krug, er ist rot gestrichelt. Die Waage kippt.
+- **Ohne Bild:** Das Auge öffnet das Bild. Nach einer falschen Antwort zeigt es dasselbe wie oben.
+
+### Noch nicht enthalten
+
+Tonnen und Milligramm, Kommazahlen wie 1,3 kg, Dinge aus dem Alltag schätzen (wie schwer ist ein Apfel?).
+
+## Körper und Netze (`koerper`)
+
+### Was das Kind lernen soll
+
+Ein Körper besteht aus Flächen, auch aus denen, die man gerade nicht sieht. Klappt man ihn auf, liegen alle Flächen
+nebeneinander: Das ist sein Netz.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Formen erkennen. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei
+„Formen erkennen“.
+
+### Die Bilder
+
+- **Hauptbild: der Körper** in Schrägansicht. Verdeckte Kanten sind gestrichelt.
+- **Zweites Bild: sein Netz.** Jede Form hat dieselbe Farbe wie am Körper.
+- **Acht Körper:** Würfel, Quader, Prisma mit drei und mit sechs Seiten, Pyramide, Tetraeder, Zylinder und Kegel. Ihre
+  Namen kommen nicht vor.
+- **Die Zeile** nennt die Flächen als kleine Bilder: Pyramide = 4 ▲ + 1 ■.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | einen Körper, oben seine Flächen | mit drei Knöpfen: den vorigen oder nächsten Körper holen, auf- und zuklappen. Punkte gibt es für fünf aufgeklappte Körper | Würfel = 6 ■ |
+| Entdecken 1 bis 3 | Körper oder Netz | das passende Netz oder den passenden Körper wählen | Quader → ☐ |
+| Entdecken 4 und 5 | ein Netz | wählen, wie viele Flächen von einer Form es sind | Pyramide = ☐ ▲ + 1 ■ |
+| Verbinden 1 und 2 | Netz, dann Körper | noch einmal zuordnen | Netz → ☐ |
+| Verbinden 3 und 4 | den Körper mit verdeckten Kanten | Flächen zählen, auch die verdeckten | Würfel = ☐ ■ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | die Zahl der Flächen tippen | Prisma = ☐ ▬ + 2 ▲ |
+| Anwenden | nur die Zeile, Bild zugedeckt | sechsmal Flächen zählen und tippen, viermal zuordnen | Zylinder → ☐ |
+
+### Schwierigkeitsstufen
+
+- **Körper:** Im Entdecken kommen zuerst Quader, Pyramide, Zylinder und dreiseitiges Prisma, dann alle acht.
+- **Frage:** erst zuordnen, dann Flächen zählen, erst am Netz, dann am Körper.
+- **Angebote:** Der ähnlichste Körper ist immer dabei, zum Beispiel Würfel und Quader oder Pyramide und Tetraeder.
+- **Anwenden:** zehn verschiedene Aufgaben ohne großes Bild.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **nur die sichtbaren Flächen zu zählen**, **alle Flächen zusammenzuzählen statt nur die gefragten**
+und **ähnliche Körper zu verwechseln**.
+
+- **Richtig:** Neben der Frage erscheint das passende Bild im grünen Rahmen. Beim Zählen klappt der Körper auf, und die
+  Flächen bekommen Nummern.
+- **Falsches Netz oder falscher Körper:** Im roten Rahmen steht, was gewählt wurde, und darunter, wozu es gehört. So
+  sieht das Kind, dass dieses Netz einen anderen Körper ergibt.
+- **Zu wenige gezählt:** Die vergessenen Flächen sind rot gestrichelt.
+- **Zu viele gezählt:** Kleine rote Kästchen zeigen, wie viele es nicht gibt.
+- **Ohne Bild:** Das Auge öffnet den Körper oder das Netz.
+
+### Noch nicht enthalten
+
+Verschiedene Netze für denselben Körper, falsche Netze erkennen (geht dieses Netz zu einem Würfel zu?), Ecken und Kanten
+zählen, die Kugel.
+
+## Teiler und Primzahlen (`teiler`)
+
+### Was das Kind lernen soll
+
+Die Teiler einer Zahl sind die Seiten aller Rechtecke, die man aus ihr legen kann. 12 geht als 1 × 12, 2 × 6 und 3 × 4,
+also sind 1, 2, 3, 4, 6 und 12 ihre Teiler. Eine Primzahl geht nur als eine einzige Reihe.
+
+Alter: ab 10 Jahren.
+
+### Was es vorher können muss
+
+Das ganze Einmaleins. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Das ganze Einmaleins“.
+
+### Die Bilder
+
+- **Hauptbild: alle Rechtecke einer Zahl** aus Kästchen. An den Seiten stehen die Teiler.
+- **Zweites Bild: die Teiler in einer Reihe.** Bögen verbinden je zwei, die malgenommen die Zahl ergeben.
+- **Die Zeile** zeigt die Zahl und alle ihre Teiler: 12 → 1 2 3 4 6 12.
+- **Die Frage nach der Primzahl** hat zwei Felder, in denen dieselbe Zahl steht: ☐ → 1 ☐. Gesucht ist die Zahl, die nur
+  1 und sich selbst als Teiler hat.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | alle Rechtecke einer Zahl, oben ihre Teiler | mit zwei Knöpfen die Zahl ändern (2 bis 30). Eine Zahl mit nur einer Reihe wird grün. Punkte gibt es für fünf solche Zahlen | 7 → 1 7 |
+| Entdecken 1, 2 und 4 | Rechtecke, an einem fehlt eine Seite | den fehlenden Teiler wählen | 15 → 1 ☐ 5 15 mit 4, 6, 3 |
+| Entdecken 3 und 5 | drei Zahlen, jede als eine Reihe | die Primzahl wählen | ☐ → 1 ☐ mit 25, 23, 21 |
+| Verbinden 1, 2 und 4 | Teiler in einer Reihe mit Bögen | den fehlenden Teiler wählen | 24 → 1 2 3 4 ☐ 8 12 24 |
+| Verbinden 3 | drei Reihen | die Primzahl wählen | ☐ → 1 ☐ mit 9, 12, 13 |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | den fehlenden Teiler tippen | 12 → 1 2 3 4 ☐ 12 |
+| Anwenden | nur die Zeile, Bild zugedeckt | siebenmal den Teiler tippen, dreimal die Primzahl wählen | 22 → 1 2 ☐ 22 |
+
+### Schwierigkeitsstufen
+
+- **Zahlen:** erst bis 14, dann bis 24, zuletzt bis 32. Jede Zahl hat vier bis acht Teiler. Primzahlen gehen von 5 bis 31.
+- **Frage:** erst ein fehlender Teiler, dann auch Primzahlen.
+- **Stützen:** Rechtecke zum Zählen, Bögen, dann die Zeile allein.
+- **Anwenden:** zehn verschiedene Zahlen. Der Teiler in der Mitte einer Quadratzahl (4 bei 16) ist nicht gefragt, weil er
+  keinen Partner hat.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **eine Zahl in der Nähe zu nehmen, die nicht aufgeht**, **einen Teiler zweimal zu nennen** und
+**ungerade Zahlen wie 9, 15, 21 oder 27 für Primzahlen zu halten**. Solche Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Das Rechteck mit dem Teiler wird grün. Die Primzahl liegt als eine grüne Reihe da.
+- **Kein Teiler:** Die Kästchen liegen in Reihen, so lang wie die Antwort. Die letzte Reihe wird nicht voll: Ihre
+  Kästchen sind rot, die leeren Plätze gestrichelt.
+- **Ein Teiler, der schon dasteht:** Sein Rechteck bekommt einen roten Rand.
+- **Keine Primzahl:** Die gewählte Zahl legt sich zu einem Rechteck mit mehreren Reihen.
+- **Bei den Bögen:** Über dem roten Bogen steht, was die zwei Zahlen wirklich ergeben, etwa 7 × 4 = 28.
+
+### Noch nicht enthalten
+
+Teilerregeln (Quersumme, Endziffer), gemeinsame Teiler und Vielfache zweier Zahlen, eine Zahl in Primzahlen zerlegen.
+
+## Fläche vom Dreieck (`dreieck`)
+
+### Was das Kind lernen soll
+
+Ein Dreieck ist halb so groß wie das Rechteck darum. Man rechnet Seite mal Höhe und nimmt die Hälfte: 6 × 4 ÷ 2 = 12. Wo
+die Spitze steht, ändert daran nichts.
+
+Alter: ab 11 Jahren.
+
+### Was es vorher können muss
+
+Die Fläche vom Rechteck. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere öffnet er sich nach drei
+Phasen bei „Fläche“.
+
+### Die Bilder
+
+- **Hauptbild: das Dreieck in seinem Rechteck** aus Kästchen. Die Höhe ist gestrichelt, unten steht die Seite, links die
+  Höhe.
+- **Zweites Bild: zwei gleiche Dreiecke.** Das zweite ist umgedreht und gelb. Zusammen sind sie ein schiefes Viereck,
+  doppelt so groß wie das Dreieck.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | ein Dreieck im Rechteck, oben die Rechnung | mit vier Knöpfen: die Spitze nach links oder rechts schieben, das Dreieck niedriger oder höher machen. Beim Schieben bleibt die Fläche gleich. Punkte gibt es für fünf neue Dreiecke | 8 × 4 ÷ 2 = 16 |
+| Entdecken 1 und 2 | Dreieck mit rechtem Winkel im Rechteck | die Fläche wählen | 4 × 5 ÷ 2 = ☐ mit 9, 10, 5 |
+| Entdecken 3 und 4 | schiefes Dreieck im Rechteck | die Fläche wählen | 8 × 6 ÷ 2 = ☐ |
+| Entdecken 5 | Dreieck, in dem seine Fläche steht | die Höhe wählen | 6 × ☐ ÷ 2 = 6 |
+| Verbinden 1 bis 3 | zwei gleiche Dreiecke | zweimal die Fläche, dann die Höhe wählen | 4 × 6 ÷ 2 = ☐ |
+| Verbinden 4 | noch einmal das Rechteck | die Höhe wählen | 10 × ☐ ÷ 2 = 20 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Fläche tippen | 5 × 6 ÷ 2 = ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | siebenmal die Fläche, dreimal die Höhe tippen | 10 × 7 ÷ 2 = ☐ |
+
+### Schwierigkeitsstufen
+
+- **Form:** erst ein Dreieck mit rechtem Winkel, da sieht man die Hälfte sofort, dann schiefe.
+- **Zahlen:** Seiten von 3 bis 10, Höhen von 2 bis 7, im Anwenden bis 10. Die Fläche ist immer eine ganze Zahl.
+- **Frage:** erst die Fläche, dann rückwärts die Höhe.
+- **Stützen:** Kästchen, dann das doppelte Dreieck, dann die Rechnung allein.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **das Halbieren zu vergessen** (6 × 4 = 24), **zu addieren statt malzunehmen** und **bei der Höhe
+nicht zu verdoppeln**. Solche Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Das Dreieck wird grün, der Rest des Rechtecks gelb. Links und rechts der Höhe sieht man: Rest und Dreieck
+  sind gleich groß.
+- **Falsche Fläche:** So viele Kästchen, wie die Antwort sagt, sind rot. Wer das Halbieren vergisst, färbt das ganze
+  Rechteck.
+- **Falsche Höhe:** Ein rot gestricheltes Dreieck ist so hoch wie die Antwort. Daneben steht, wie groß es ist.
+- **Ohne Bild:** Das Auge öffnet das Rechteck.
+
+### Noch nicht enthalten
+
+Dreiecke, deren Spitze neben der Seite steht, Parallelogramme und Trapeze, die Winkelsumme im Dreieck, Flächen mit Komma.
+
 ## Die Kraft der Fünf (`fuenf`)
 
 ### Was das Kind lernen soll
