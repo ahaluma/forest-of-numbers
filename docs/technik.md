@@ -31,6 +31,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/kette.mjs`, `src/orte/formen.mjs` | die Orte „Muster aus Farben und Formen“ und „Formen erkennen“. Reine Logik |
 | `src/orte/wachsen.mjs`, `src/orte/balken.mjs` | die Orte „Wachsende Folgen“ und „Säulen ablesen“. Reine Logik |
 | `src/orte/anteil.mjs`, `src/orte/bruchplus.mjs`, `src/orte/dezimalplus.mjs` | die Orte „Bruchteil einer Menge“, „Brüche addieren und abziehen“ und „Plus und Minus mit Komma“. Reine Logik |
+| `src/orte/rest.mjs`, `src/orte/vorrang.mjs`, `src/orte/mittel.mjs` | die Orte „Teilen mit Rest“, „Punkt vor Strich“ und „Durchschnitt“. Reine Logik |
 | `src/orte/muster.mjs` | der Ort „Muster“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/winkel.mjs` | der Ort „Winkel“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/verhaeltnis.mjs` | der Ort „Verhältnis“: Rätsel und Prüfen. Reine Logik |
@@ -65,6 +66,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/plus.mjs`, `src/orte/doppelt.mjs` | die Orte „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“ |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
 | `app/formen.mjs` | gezeichnete Formen und Dinge für Bilder, Rechenzeile und Knöpfe |
+| `app/strahl.mjs` | ein Zahlenstrahl mit Bögen und Zeiger für mehrere Orte |
 | `app/schilder.mjs` | das kleine Bild jedes Ortes für die Karte |
 | `src/zufall.mjs` | Zufall mit Startwert |
 | `src/angebote.mjs` | drei Antworten zur Auswahl, gleich für jeden Ort |
@@ -89,7 +91,7 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 2. eine Datei unter `app/orte/`, die `ort = { id, logik, ziffern, zeigeSpielen, bild, knopf }` liefert: `bild(raetsel)`
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen.
    Stehen in der Zeile Bilder statt Zahlen, liefert die Logik dafür Objekte, und `stueck(teil)` zeichnet sie.
-   `feldbild(n, raetsel)` zeichnet eine Antwort, die keine einfache Zahl ist, ins Feld. Mit `stellen` hat jede getippte Antwort
+   `feldbild(n, raetsel)` zeichnet eine Antwort, die keine einfache Zahl ist, ins Feld. Mit `stellen` (eine Zahl oder eine Funktion des Rätsels) hat jede getippte Antwort
    genau so viele Ziffern, und `feldbild` zeichnet auch das leere Feld (☐,☐),
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,

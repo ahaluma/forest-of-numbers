@@ -39,10 +39,11 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
-  // Hat jede Antwort gleich viele Ziffern (ort.stellen), steht die Null vorn mit da: 07 für 0,7.
-  const volle = (n) => (ort.stellen ? String(n).padStart(ort.stellen, '0') : lies(n));
+  // Hat jede Antwort gleich viele Ziffern (ort.stellen, auch je Rätsel), steht die Null vorn mit da: 07 für 0,7.
+  const stellen = (typeof ort.stellen === 'function' ? ort.stellen(r) : ort.stellen) ?? 0;
+  const volle = (n) => (stellen ? String(n).padStart(stellen, '0') : lies(n));
   // Ist die Antwort eine Form oder eine Zahl mit Komma, zeichnet der Ort sie ins Feld (ort.feldbild).
-  const schreibe = (text, klasse = '') => { for (const f of felder) { const b = (text !== '' || ort.stellen) && ort.feldbild?.(text, r); if (b) f.replaceChildren(b); else f.textContent = text; f.className = `feld ${klasse}`; } };
+  const schreibe = (text, klasse = '') => { for (const f of felder) { const b = (text !== '' || stellen) && ort.feldbild?.(text, r); if (b) f.replaceChildren(b); else f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
   const knoepfe = new Map();
@@ -52,7 +53,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
       if (gesperrt) return;
       wert = zeichen === 'weg' ? wert.slice(0, -1) : (wert + zeichen).slice(0, ort.ziffern);
       schreibe(wert);
-      fertigKnopf.disabled = wert.length < (ort.stellen ?? 1);
+      fertigKnopf.disabled = wert.length < Math.max(1, stellen);
     };
     fertigKnopf = el('button', { class: 'fertig', disabled: true, 'aria-label': '✓', onclick: () => antworte(Number(wert)) }, ZEICHEN.haken());
     for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]) knoepfe.set(n, el('button', { onclick: () => tippe(String(n)) }, String(n)));
@@ -62,7 +63,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     for (const n of r.wahl) knoepfe.set(n, el('button', { 'aria-label': lies(n), onclick: () => antworte(n) }, r.eingabe === 'zahl' ? lies(n) : ort.knopf(n, r)));
     eingabe = el('div', { class: 'wahl' }, [...knoepfe.values()]);
   }
-  if (ort.stellen) schreibe('');
+  if (stellen) schreibe('');
   const markiere = (n) => { for (const [k, knopf] of knoepfe) knopf.classList.toggle('gewaehlt', k === n); };
 
   async function antworte(n) {
@@ -90,7 +91,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     schreibe('');
     // Bei einer Zahl mit zwei Ziffern tippt die Hand auf die erste und schreibt dann die ganze Zahl
     const erste = knoepfe.get(Number(volle(n).at(0)));
-    if (!await handZu(ort.stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return;
+    if (!await handZu(stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return;
     if (r.eingabe !== 'tasten') markiere(n);
     schreibe(volle(n), 'gezeigt');
     await bild.spiele(pruefe(r, n));

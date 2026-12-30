@@ -180,6 +180,9 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Bruchteil einer Menge | 3/4 von 12: in vier gleiche Teile teilen, drei davon nehmen | Punkte in gleichen Kästen | Streifen mit Klammern | ab 9 Jahren |
 | Brüche addieren und abziehen | Nur gleich große Teile lassen sich zusammenzählen | zwei Stücke und ein Streifen zum Messen | Sprünge von 0 bis 1 | ab 10 Jahren |
 | Plus und Minus mit Komma | Zehntel mit Zehnteln, zehn davon sind ein Ganzes | Streifen aus zehn Teilen | Sprünge am Zahlenstrahl | ab 10 Jahren |
+| Teilen mit Rest | Nicht alles geht auf, der Rest ist kleiner als eine Gruppe | Punkte in Gruppen | gleiche Sprünge am Zahlenstrahl | ab 9 Jahren |
+| Punkt vor Strich | Reihen bleiben zusammen, deshalb mal vor plus | einzelne Punkte und Reihen | Sprünge am Zahlenstrahl | ab 10 Jahren |
+| Durchschnitt | Alle Türme gleich hoch machen, ohne etwas dazuzulegen | Türme aus Bausteinen | Punkte am Zahlenstrahl mit Stütze | ab 11 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
@@ -194,7 +197,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 73). Neue Ideen kommen hier dazu. |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 76). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.

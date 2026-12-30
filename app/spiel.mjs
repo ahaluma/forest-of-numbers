@@ -43,6 +43,9 @@ import { ort as balken } from './orte/balken.mjs';
 import { ort as anteil } from './orte/anteil.mjs';
 import { ort as bruchplus } from './orte/bruchplus.mjs';
 import { ort as dezimalplus } from './orte/dezimalplus.mjs';
+import { ort as rest } from './orte/rest.mjs';
+import { ort as vorrang } from './orte/vorrang.mjs';
+import { ort as mittel } from './orte/mittel.mjs';
 import { ort as winkel } from './orte/winkel.mjs';
 import { ort as koordinaten } from './orte/koordinaten.mjs';
 import { ort as verhaeltnis } from './orte/verhaeltnis.mjs';
@@ -64,7 +67,7 @@ import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
-const OBERFLAECHE = { zehn, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
+const OBERFLAECHE = { zehn, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
