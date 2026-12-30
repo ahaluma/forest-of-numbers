@@ -17,28 +17,29 @@ const platz = (i) => ({ x: 56 + (i % 4) * 53, y: 62 + Math.floor(i / 4) * 64 });
 const unten = (viele) => 62 + Math.max(1, Math.ceil(viele / 4)) * 64 + 16;
 const inGruppe = (i, k, d) => { const p = platz(i), reihen = Math.ceil(d / 2); return { x: p.x + BOX / 2 + ((k % 2) - 0.5) * (SCHRITT + 2), y: p.y + HOCH / 2 + (Math.floor(k / 2) - (reihen - 1) / 2) * SCHRITT }; };
 const punkt = (p, klasse) => svg('circle', { class: `punkt ${klasse}`, cx: p.x, cy: p.y, r: R });
-const kasten = (i, klasse) => { const p = platz(i); return svg('rect', { class: klasse, x: p.x, y: p.y, width: BOX, height: HOCH, rx: 8 }); };
-const gruppe = (i, d, klasse, farbe) => [kasten(i, klasse), Array.from({ length: d }, (_, k) => punkt(inGruppe(i, k, d), farbe(k)))];
+// aussehen: Im Abenteuer sind die Gruppen Boote und die Punkte Frösche (Entscheidung 89).
+const SCHLICHT = { punkt, kasten: (p, klasse) => svg('rect', { class: klasse, x: p.x, y: p.y, width: BOX, height: HOCH, rx: 8 }) };
+const gruppe = (i, d, klasse, farbe, a = SCHLICHT) => [a.kasten(platz(i), klasse), Array.from({ length: d }, (_, k) => a.punkt(inGruppe(i, k, d), farbe(k)))];
 const lose = (k, viele) => ({ x: 65 + k * SCHRITT, y: unten(viele) });
-const alles = ({ n, d }) => [Array.from({ length: gruppen({ n, d }) }, (_, i) => gruppe(i, d, 'teil blau', () => 'da')), Array.from({ length: uebrig({ n, d }) }, (_, k) => punkt(lose(k, gruppen({ n, d })), 'gelbpunkt'))].flat(Infinity);
+const alles = ({ n, d }, a = SCHLICHT) => [Array.from({ length: gruppen({ n, d }) }, (_, i) => gruppe(i, d, 'teil blau', () => 'da', a)), Array.from({ length: uebrig({ n, d }) }, (_, k) => a.punkt(lose(k, gruppen({ n, d })), 'gelbpunkt'))].flat(Infinity);
 
-function punkteBild(r) {
-  const w = wesen(MITTE, 34), neu = svg('g'), fest = svg('g', {}, alles(r)), q = gruppen(r), u = uebrig(r);
+export function punkteBild(r, a = SCHLICHT) {
+  const w = wesen(MITTE, 34), neu = svg('g'), fest = svg('g', {}, alles(r, a)), q = gruppen(r), u = uebrig(r);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'bild' }, fest, neu), w),
     async spiele(erg) {
       if (!erg.richtig) {
-        const a = gemeint(r, erg.antwort), viele = Math.min(a.q, 8);
-        if (a.q === q) {
+        const g = gemeint(r, erg.antwort), viele = Math.min(g.q, 8);
+        if (g.q === q) {
           // Die Gruppen stimmen, der Rest nicht: Rote Ringe liegen um so viele Punkte, wie die Antwort sagt.
-          return zeigeFalsch(neu, w, Array.from({ length: Math.max(1, Math.min(a.u, 13)) }, (_, k) => svg('circle', { class: 'ziel schlecht', cx: lose(k, q).x, cy: unten(q), r: a.u ? 9 : 0 })));
+          return zeigeFalsch(neu, w, Array.from({ length: Math.max(1, Math.min(g.u, 13)) }, (_, k) => svg('circle', { class: 'ziel schlecht', cx: lose(k, q).x, cy: unten(q), r: g.u ? 9 : 0 })));
         }
         // So viele Gruppen, wie die Antwort sagt. Reichen die Punkte nicht, bleiben rote Löcher. Bleiben zu viele übrig,
         // fasst ein roter Rahmen, was noch eine Gruppe wäre.
         fest.classList.add('versteckt');
         const mehr = Math.max(0, r.n - viele * r.d);
-        return zeigeFalsch(neu, w, [Array.from({ length: viele }, (_, i) => gruppe(i, r.d, 'teil blau', (k) => (i * r.d + k < r.n ? 'da' : 'fehlpunkt'))),
-          Array.from({ length: Math.min(mehr, 13) }, (_, k) => punkt(lose(k, viele), 'gelbpunkt')),
+        return zeigeFalsch(neu, w, [Array.from({ length: viele }, (_, i) => gruppe(i, r.d, 'teil blau', (k) => (i * r.d + k < r.n ? 'da' : 'fehlpunkt'), a)),
+          Array.from({ length: Math.min(mehr, 13) }, (_, k) => a.punkt(lose(k, viele), 'gelbpunkt')),
           mehr >= r.d && svg('rect', { class: 'rahmenrot', x: lose(0).x - 9, y: unten(viele) - 10, width: (Math.min(r.d, 13) - 1) * SCHRITT + 18, height: 20, rx: 9 })]);
       }
       // Die Gruppen bekommen ihre Nummer, die übrigen Punkte auch.

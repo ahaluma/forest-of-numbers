@@ -56,14 +56,26 @@ export const leer = () => el('span', { class: 'rund leer' });
 // Es hat die Farbe, die das Kind für sein Profil gewählt hat (Entscheidung 8).
 let wesenFarbe = null;
 export const setzeWesenFarbe = (farbe) => { wesenFarbe = farbe; };
-export function wesen(x, y, farbe = wesenFarbe) {
+// Im Abenteuer ist der Fuchs dabei (Entscheidung 89): bild() liefert seine Teile, gezeichnet um 0, 0 herum.
+let wesenBild = null;
+export const setzeWesenBild = (bild) => { wesenBild = bild; };
+export function wesen(x, y, farbe) {
+  if (wesenBild && !farbe) return svg('g', { class: 'wesen sofort' }, svg('g', { class: 'innen' }, svg('g', { transform: `translate(${x} ${y})` }, wesenBild())));
+  return wesenKreis(x, y, farbe ?? wesenFarbe);
+}
+function wesenKreis(x, y, farbe) {
   return svg('g', { class: 'wesen sofort' }, svg('g', { class: 'innen' },
     svg('circle', { class: 'leib', cx: x, cy: y, r: 16, style: farbe ? `fill:${farbe}` : null }),
     svg('circle', { class: 'auge', cx: x - 6, cy: y - 3, r: 2.6 }), svg('circle', { class: 'auge', cx: x + 6, cy: y - 3, r: 2.6 }),
     svg('path', { d: `M${x - 5} ${y + 5}Q${x} ${y + 10} ${x + 5} ${y + 5}`, fill: 'none', stroke: '#1f2a24', 'stroke-width': 2, 'stroke-linecap': 'round' })));
 }
+// Töne gibt es nur im Abenteuer (Entscheidung 90): Es setzt hier sein ton(name). Auf der Karte bleibt es still.
+let ton = null;
+export const setzeTon = (f) => { ton = f; };
+export const klinge = (name, ...rest) => { ton?.(name, ...rest); };
 // Eine Bewegung neu anstoßen, auch wenn dieselbe gerade erst lief
 export function bewege(e, klasse) {
+  klinge(klasse);
   e.classList.remove('hopp', 'nein');
   void e.getBoundingClientRect();
   e.classList.add(klasse);

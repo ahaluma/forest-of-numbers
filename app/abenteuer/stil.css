@@ -1,0 +1,90 @@
+/* Das Abenteuer (Entscheidung 89): die Landschaft füllt den ganzen Bildschirm, die Aufgabe steht davor. */
+#spiel.welt { max-width: none; padding: 0; display: block; background: #3f8f5f; }
+#spiel.welt > .kopf { position: absolute; left: 0; right: 0; top: 0; z-index: 4; padding: calc(8px + env(safe-area-inset-top)) 10px 0; pointer-events: none; }
+#spiel.welt > .kopf > *, #spiel.welt > .kopf button, #spiel.welt > .kopf a { pointer-events: auto; }
+#spiel.welt .ich svg { padding: 3px; }
+.fenster { position: absolute; inset: 0; overflow: hidden; touch-action: manipulation; }
+.landschaft { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+.landschaft .grund { position: absolute; left: 0; top: 0; width: 1100px; height: 2160px; }
+.figur { position: absolute; width: 2px; height: 2px; margin: -1px; overflow: visible; pointer-events: none; }
+.waldrand { fill: #3f8f5f; }
+.gras { fill: #8fd67a; }
+.gras.hell { fill: #a9e08e; }
+.bach, .bachufer, .bachwelle { fill: none; }
+.bachufer { stroke: #e9d6a8; stroke-width: 112; }
+.bach { stroke: #4fc3de; stroke-width: 90; }
+.bachwelle { stroke: #bfeaf5; stroke-width: 4; stroke-dasharray: 34 60; stroke-linecap: round; }
+.hecke { fill: none; stroke: #2f7d4e; stroke-width: 74; stroke-linecap: round; }
+.trampelpfad { fill: none; stroke: #e9d6a8; stroke-width: 20; stroke-linecap: round; opacity: .75; }
+
+/* Hindernisse: gestrichelt heißt „hier fehlt etwas“ */
+.fehlt { fill: rgba(255, 255, 255, .28); stroke: #fff; stroke-width: 4; stroke-dasharray: 9 7; }
+.planke { fill: #c98a55; stroke: #6b4226; stroke-width: 3; }
+.stein { fill: #b9c8d4; stroke: #6f8595; stroke-width: 4; }
+.planke, .stein, .waechst { transform-box: fill-box; transform-origin: center; }
+.frisch .planke, .frisch .stein { animation: rein .4s both; animation-delay: calc(var(--i) * .13s + .2s); }
+.waechst { animation: rein .8s .5s both; }
+.torfluegel { transform-box: fill-box; transform-origin: left center; }
+.torfluegel.auf { transform: scaleX(.18); }
+.frisch .torfluegel.auf { animation: torauf .8s .2s both; }
+@keyframes torauf { from { transform: scaleX(1); } to { transform: scaleX(.18); } }
+.dreht { animation: drehen 9s linear infinite; transform-origin: 0 0; }
+@keyframes drehen { to { transform: rotate(360deg); } }
+
+/* Der Fuchs und die Tiere */
+.fuchs.laeuft > g > *, .freut > g > * { animation: trab .32s ease-in-out infinite; }
+.freut > g > * { animation-iteration-count: 3; }
+@keyframes trab { 50% { transform: translateY(-9px); } }
+.sterne.freut { animation: puls .4s 2; }
+
+/* Sprechblasen: welche Aufgabe hier wartet */
+.blase { position: absolute; width: 76px; height: 76px; margin: -76px 0 0 -38px; padding: 7px; border: 4px solid #24405a; border-radius: 22px; background: #fffaf0; z-index: 3000; box-shadow: 0 5px 0 rgba(11, 53, 80, .25); animation: puls 1.8s ease-in-out infinite; }
+.blase::after { content: ''; position: absolute; left: 50%; bottom: -13px; width: 16px; height: 16px; margin-left: -8px; background: #fffaf0; border: solid #24405a; border-width: 0 4px 4px 0; transform: rotate(45deg); }
+.blase .schild, .randknopf .schild { width: 100%; height: 100%; }
+.blase.gross-blase { border-color: #e08a1c; }
+.stationspunkte { position: absolute; transform: translateX(-50%); z-index: 2500; background: #fffaf0; border-radius: 999px; padding: 5px 9px; pointer-events: none; }
+.stationspunkte .punkte { position: static; transform: none; display: flex; gap: 6px; }
+.stationspunkte .punkte i { width: 15px; height: 15px; border-radius: 50%; border: 2.5px solid #b9a98a; background: #fff; }
+.stationspunkte .punkte i.voll { background: var(--gruen); border-color: var(--gruen); }
+.stationspunkte .schloss { position: static; transform: none; border: none; padding: 0; background: none; }
+.randzeichen { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+.randknopf { position: absolute; left: 0; top: 0; width: 52px; height: 52px; padding: 7px; pointer-events: auto; border-color: #24405a; background: #fffaf0; }
+.randknopf i { position: absolute; left: 50%; top: 50%; width: 0; height: 0; margin: -7px; border: 7px solid transparent; border-left-color: #24405a; transform: rotate(var(--w)) translateX(35px); }
+
+/* Ton an oder aus, unter dem Elternknopf */
+.tonknopf { position: absolute; right: 10px; top: calc(68px + env(safe-area-inset-top)); z-index: 4; }
+.tonknopf .lautsprecher { fill: #24405a; stroke: #24405a; stroke-width: 5; stroke-linejoin: round; }
+.tonknopf .schall { fill: none; stroke: #24405a; stroke-width: 5; stroke-linecap: round; }
+.tonknopf.stumm { background: #e4e4e4; }
+
+/* Sterne und der Weg zum nächsten Geschenk */
+.sterne { display: flex; align-items: center; gap: 5px; height: 48px; padding: 0 10px 0 6px; border-radius: 24px; background: #fffaf0; border: 2px solid var(--rand); font-size: 1.35rem; }
+.sterne > svg { width: 30px; height: 30px; flex: none; }
+.sterne > svg.paket { width: 24px; }
+.sterne .schritte { gap: 3px; flex-wrap: nowrap; }
+.sterne .schritt { width: 10px; height: 10px; }
+.sterne .schritt.stern { background: #ffc93a; border-color: #c98a1c; }
+.flugstern { position: absolute; left: 0; top: 0; width: 56px; height: 56px; z-index: 6; transition: transform .7s ease-in; pointer-events: none; }
+.geschenk { position: absolute; inset: 0; z-index: 7; display: flex; align-items: center; justify-content: center; background: rgba(20, 50, 70, .55); }
+.geschenk svg { width: min(78vw, 52vh); height: min(78vw, 52vh); overflow: visible; }
+.geschenk .schein { fill: #ffe27a; opacity: .55; }
+.geschenk .huelle { animation: huelle 1s both; transform-box: fill-box; transform-origin: center bottom; }
+.geschenk .inhalt { animation: rein .6s .8s both; transform-box: fill-box; transform-origin: center bottom; }
+@keyframes huelle { 20%, 60% { transform: rotate(-6deg); } 40%, 75% { transform: rotate(6deg); opacity: 1; } to { transform: scale(1.5); opacity: 0; } }
+
+/* Die Aufgabe steht vor der Landschaft */
+body:has(#spiel.aufgabe) { background: linear-gradient(#8fd6ee 0 34%, #7cc88f 34% 40%, #8fd67a 40%); }
+#spiel.aufgabe .buehne { background: #fffaf0; border: 4px solid #6b4226; border-radius: 26px; padding: 6px; }
+#spiel.aufgabe .zeile, #spiel.aufgabe .zaehler { background: #fffaf0; border-radius: 18px; padding: 0 8px; }
+.erde { fill: #b9835a; stroke: #7a4e33; stroke-width: 1; }
+.erde.loch { fill: #fff; stroke: var(--rot); stroke-width: 2; stroke-dasharray: 4 3; }
+.mulde { fill: #7a4e33; }
+.pflanze { transform-box: fill-box; transform-origin: center; }
+.bluetenmitte { fill: #24405a; }
+.boot { fill: #d99a5b; stroke: #6b4226; stroke-width: 3; }
+.frosch circle { fill: #4fae5d; }
+.frosch.gelbpunkt circle { fill: #f2b632; }
+.frosch .auge { fill: #1f2a24; }
+@media (max-width: 380px) { .sterne .schritte { display: flex; gap: 2px; } .sterne .schritt { width: 8px; height: 8px; border-width: 1.5px; } #spiel.welt .kopf { gap: 4px; } #spiel.welt .rund { width: 44px; height: 44px; } }
+@media (orientation: landscape) and (max-height: 500px) { #spiel.welt { display: block; max-width: none; padding: 0; } }
+@media (prefers-reduced-motion: reduce) { .blase, .dreht, .fuchs.laeuft > g > *, .freut > g > * { animation: none; } }

@@ -120,6 +120,8 @@
     for (const k of document.querySelectorAll('nav button')) k.setAttribute('aria-pressed', String(k.dataset.sprache === sprache));
     document.documentElement.lang = sprache;
   }
+  // Wer aus dem Abenteuer kommt, geht auch dorthin zurück (Entscheidung 89)
+  if (/\/abenteuer\.html/.test(document.referrer)) for (const a of document.querySelectorAll('a[href="./"]')) a.setAttribute('href', 'abenteuer.html');
   let gemerkt = null;
   try { gemerkt = localStorage.getItem(SCHLUESSEL); } catch { /* ohne Speicher gilt die Sprache des Geräts */ }
   const geraet = (navigator.language || 'en').slice(0, 2);
