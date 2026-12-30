@@ -5,7 +5,7 @@
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/runden.mjs';
 
-const { ANFANG, ARTEN, unten, oben, runde, lage, aendere, art } = logik;
+const { ANFANG, ARTEN, unten, oben, runde, lage, aendere, art, nullen } = logik;
 const SICHT = '0 0 320 240', LINKS = 40, BREIT = 240, GRUND = 178, HOCH = 62, KUPPE = 0.45;
 
 // ---------- Die Strecke zwischen zwei Nachbarn, als Hügel oder gerade ----------
@@ -46,7 +46,7 @@ function streckenBild(r) {
       const ring = (t, klasse) => svg('circle', { class: `ziel ${klasse}`, cx: s.x(t), cy: GRUND + 28, r: a + r.stelle >= 100 ? 26 : 21 });
       if (!erg.richtig) {
         // Der rote Kreis zeigt, wohin die Antwort führt. Das Wesen läuft ein Stück dorthin und kommt zurück.
-        const wert = erg.antwort * r.stelle, t = Math.max(0, Math.min(1, (wert - a) / r.stelle)), aussen = wert !== a && wert !== a + r.stelle;
+        const wert = erg.antwort * nullen(r), t = Math.max(0, Math.min(1, (wert - a) / r.stelle)), aussen = wert !== a && wert !== a + r.stelle;
         neu.replaceChildren(aussen ? svg('text', { class: 'marke gross schlecht', x: s.x(t < 0.5 ? 0.2 : 0.8), y: 40 }, `${r.n} ≈ ${wert}`) : ring(t, 'schlecht'));
         for (let k = 1; k <= 12; k++) { s.setze(t0 + (t - t0) * 0.4 * Math.sin((k / 12) * Math.PI)); await warte(60); if (meiner !== laufNr()) return; }
         bewege(s.w, 'nein');

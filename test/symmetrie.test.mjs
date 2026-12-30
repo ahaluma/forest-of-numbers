@@ -10,9 +10,9 @@ test('Spiegelbild, Lösung und Zeile', () => {
   assert.equal(spiegel(10, 13), 7);
   assert.equal(loesung({ frage: 'spiegel', m: 10, p: 7 }), 13);
   assert.equal(loesung({ frage: 'achse', m: 10, p: 7 }), 10);
-  assert.deepEqual(zeile({ frage: 'spiegel', m: 10, p: 7 }), [10, '−', 7, '=', null, '−', 10]);
-  assert.deepEqual(zeile({ frage: 'spiegel', m: 10, p: 13 }), [13, '−', 10, '=', 10, '−', null]);
-  assert.deepEqual(zeile({ frage: 'achse', m: 10, p: 13 }), [null, '−', 7, '=', 13, '−', null]);
+  assert.deepEqual(zeile({ frage: 'spiegel', m: 10, p: 7 }), [7, 10, null]);
+  assert.deepEqual(zeile({ frage: 'spiegel', m: 10, p: 13 }), [null, 10, 13]);
+  assert.deepEqual(zeile({ frage: 'achse', m: 10, p: 13 }), [7, null, 13]);
   assert.equal(passt('spiegel', 10, 9), false, 'Abstand 1 ist zu leicht');
   assert.equal(passt('spiegel', 4, 9), false, 'das Spiegelbild läge unter 1');
   assert.equal(passt('spiegel', 21, 1), false, `das Spiegelbild läge über ${MAX}`);

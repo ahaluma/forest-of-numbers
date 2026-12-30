@@ -1,5 +1,5 @@
 // Gezeichnete Formen und Dinge, die mehrere Orte, die Rechenzeile und die Knöpfe brauchen (Entscheidungen 67 bis 70).
-import { svg } from './basis.mjs';
+import { el, svg } from './basis.mjs';
 
 const vieleck = (n) => Array.from({ length: n }, (_, i) => { const w = ((i + (n === 4 ? 0.5 : 0)) * 2 * Math.PI) / n - Math.PI / 2; return [Math.cos(w), Math.sin(w)]; });
 // Die Ecken jeder Form in einem Kreis mit Radius 1
@@ -20,6 +20,10 @@ export const formBild = (f, dreh = 0, r = 21) => svg('svg', { viewBox: '0 0 48 4
 
 // Kleine Zeichen: eine Ecke (zwei Seiten und ein Punkt) und ein Stab
 export const ECKE = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('path', { class: 'eckwinkel', d: 'M38 10L12 36H42' }), svg('circle', { class: 'eckpunkt', cx: 12, cy: 36, r: 7 }));
+// Ein Pfeil, auf dem steht, was mit der Zahl geschieht: 18, Pfeil mit 1/3, ☐ (ein Drittel von 18, Entscheidung 96)
+export const vonPfeil = (...inhalt) => el('span', { class: 'vonpfeil' }, el('span', { class: 'vontext' }, ...inhalt),
+  svg('svg', { viewBox: '0 0 64 12', 'aria-hidden': 'true' }, svg('path', { class: 'pfeil', d: 'M3 6H60M54 2L60 6L54 10' })));
+export const bruchBild = (oben, unten) => el('span', { class: 'bruch' }, el('span', { class: 'zahl' }, String(oben)), el('i', { class: 'bruchstrich' }), el('span', { class: 'zahl' }, String(unten)));
 export const STAB = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('line', { class: 'stab', x1: 12, y1: 40, x2: 36, y2: 8 }));
 
 // Vier Dinge aus dem Wald in einem Kästchen von 24 × 24, die Mitte bei cx, cy
@@ -31,3 +35,6 @@ const FORMEN_DER_DINGE = [
 ];
 export const ding = (i, cx, cy, k = 24) => svg('g', { transform: `translate(${cx - k / 2} ${cy - k / 2}) scale(${k / 24})` }, FORMEN_DER_DINGE[i]());
 export const dingBild = (i) => svg('svg', { viewBox: '0 0 24 24', class: 'sinnbild', 'aria-hidden': 'true' }, FORMEN_DER_DINGE[i]());
+// Zwei Dinge zusammen in einem Korb: „Wie viele sind das zusammen?“ ohne Rechenzeichen zwischen Bildern
+export const korbBild = (a, b) => svg('svg', { viewBox: '0 0 72 48', class: 'korbbild', 'aria-hidden': 'true' }, svg('path', { class: 'korbhenkel', d: 'M8 26C8 -4 64 -4 64 26' }),
+  ding(a, 24, 21, 25), ding(b, 48, 21, 25), svg('path', { class: 'korb', d: 'M4 27H68L61 46H11Z' }));

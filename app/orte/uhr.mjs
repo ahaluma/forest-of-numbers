@@ -17,8 +17,10 @@ function blatt() {
     Array.from({ length: 60 }, (_, m) => strich(m % 5 ? 'minutenstrich' : 'minutenstrich dick', m, m % 5 ? R - 4 : R - 8, R - 1)),
     Array.from({ length: 12 }, (_, i) => { const p = punkt((i + 1) * 5, R - 19); return svg('text', { class: 'ziffer', x: p.x, y: p.y + 5 }, String(i + 1)); })];
 }
+// Der große Zeiger hört vor der Zahl auf, damit sie lesbar bleibt. Am Rand zeigt ein blauer Strich, worauf er zeigt.
+const SPITZE = R - 29;
 // Die Zeiger für h:m. Der kleine wandert mit den Minuten zur nächsten Zahl.
-const zeiger = (h, m) => [strich('stundenzeiger', (h % 12) * 5 + m / 12, -6, 40), strich('minutenzeiger', m, -8, R - 12), svg('circle', { class: 'achse', cx: MX, cy: MY, r: 4 })];
+const zeiger = (h, m) => [strich('stundenzeiger', (h % 12) * 5 + m / 12, -6, 30), strich('minutenzeiger', m, -8, SPITZE), strich('minutenzeiger zeigt', m, R - 8, R - 1), svg('circle', { class: 'achse', cx: MX, cy: MY, r: 4 })];
 // Die Fünferschritte von einer Minute zur anderen: ein Bogen außen am Blatt und an jedem Schritt die gezählte Zahl
 function bogen(von, bis, art, zahlen = true) {
   const a = punkt(von, R + 5), b = punkt(bis, R + 5);
@@ -45,7 +47,7 @@ function uhrBild(r) {
       } else {
         // Der Bogen zählt die Fünferschritte ab, bei einer falschen Antwort nur so weit, wie sie reicht. Dort steht der rote Zeiger.
         const hin = erg.richtig ? bis : zeigt(r, erg.antwort);
-        neu.replaceChildren(...bogen(von, Math.max(von, Math.min(hin, von + 60)), art, mitZahlen(r, erg)).flat(3).filter(Boolean), strich(`minutenzeiger ${art}`, hin, erg.richtig ? -8 : 0, R - 12));
+        neu.replaceChildren(...bogen(von, Math.max(von, Math.min(hin, von + 60)), art, mitZahlen(r, erg)).flat(3).filter(Boolean), strich(`minutenzeiger ${art}`, hin, erg.richtig ? -8 : 0, SPITZE), strich(`minutenzeiger zeigt ${art}`, hin, R - 8, R - 1));
       }
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(erg.richtig ? 1300 : 2000);
@@ -121,4 +123,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'uhr', logik, ziffern: 2, zeigeSpielen, bild: (r) => (r.bild === 'band' ? bandBild(r) : uhrBild(r)), knopf: () => null };
+export const ort = { id: 'uhr', logik, ziffern: 2, zeilenart: 'zeitzeile', zeigeSpielen, bild: (r) => (r.bild === 'band' ? bandBild(r) : uhrBild(r)), knopf: () => null };

@@ -11,7 +11,7 @@ const r = { blau: 3, gelb: 5, mal: 1 };
 test('Lösung und Zeile je Frage', () => {
   assert.deepEqual([loesung({ ...r, frage: 'alle' }), loesung({ ...r, frage: 'oben' }), loesung({ ...r, frage: 'oft', mal: 2 })], [8, 3, 6]);
   assert.deepEqual(zeile({ ...r, frage: 'alle' }).at(-1), [3, null]);
-  assert.deepEqual(zeile({ ...r, frage: 'oft', mal: 2 }), [[3, 8], '×', 16, '≈', null, { kugel: 'blau' }]);
+  assert.deepEqual(zeile({ ...r, frage: 'oft', mal: 2 }), [16, { von: [3, 8] }, '≈', null, { kugel: 'blau' }]);
 });
 
 test('Freies Spiel: zehn Kugeln, neuer Beutel fängt neu an, viele Züge nähern sich der Chance', () => {

@@ -31,7 +31,7 @@ export const zaehlt = (lage) => lage.auf;
 // ---------- Rätsel ----------
 // Ein Rätsel: { bild, offen, eingabe, frage, k, i, wahl }
 //   bild    'koerper' (der Körper mit seinen verdeckten Kanten) oder 'netz'
-//   frage   'netz' (Körper → welches Netz?), 'koerper' (Netz → welcher Körper?) oder 'teile' (Prisma = ☐ ▬ + 2 ▲).
+//   frage   'netz' (Körper → welches Netz?), 'koerper' (Netz → welcher Körper?) oder 'teile' (Prisma → ☐ ▬ 2 ▲).
 //           i: welche der Flächen gefragt ist. Bei 'netz' und 'koerper' ist die Antwort ein Körper.
 export const loesung = (r) => (r.frage === 'teile' ? TEILE[r.k][r.i][0] : r.k);
 
@@ -84,7 +84,8 @@ export function pruefe(raetsel, antwort) {
 export function zeile(r) {
   if (r.frage === 'netz') return [{ koerper: r.k }, '→', null];
   if (r.frage === 'koerper') return [{ netz: r.k }, '→', null];
-  return [{ koerper: r.k }, '=', ...TEILE[r.k].flatMap(([n, form], i) => [...(i ? ['+'] : []), i === r.i ? null : n, { form }])];
+  // Die Flächen stehen nebeneinander, ohne Plus: Verschiedene Formen zählt man nicht zusammen (Regel 40).
+  return [{ koerper: r.k }, '→', ...TEILE[r.k].flatMap(([n, form], i) => [i === r.i ? null : n, { form }])];
 }
 
 // Eine Aufgabe wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

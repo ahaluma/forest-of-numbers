@@ -613,8 +613,9 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Über den Zehner
 
 - **Hauptbild: das Punktefeld.** Gleiche Reihen aus Punkten untereinander, jede Reihe mit einem Band hinterlegt. In
   3 × 4 zählt die erste Zahl die Reihen, die zweite die Punkte je Reihe.
-- **Zweites Bild: der Zahlenstrahl.** Gleiche Sprünge hintereinander, von 0 bis höchstens 25. 4 × 5 sind vier
-  Sprünge der Weite 5.
+- **Zweites Bild: der Zahlenstrahl.** Gleiche Sprünge hintereinander. 4 × 5 sind vier Sprünge der Weite 5, über
+  jedem steht +5. Der Strahl reicht nur einen Sprung über das Ende hinaus, damit die Sprünge groß sind. Beschriftet sind
+  die Fünfer vor dem Ende.
 
 ### Ablauf
 
@@ -738,8 +739,9 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Teilen al
 
 - **Hauptbild: das geteilte Punktefeld.** Fünf blaue Reihen in einem blauen Kasten, darunter die übrigen Reihen
   gelb in einem gelben Kasten. Rechts neben jedem Kasten kann stehen, wie viele Punkte er hat.
-- **Zweites Bild: der Zahlenstrahl bis 90.** Ein weiter blauer Sprung für die fünf Reihen, dann für jede weitere
-  Reihe ein kurzer gelber Sprung. Unter dem Ende des weiten Sprungs steht seine Zahl, über den kurzen ihre Weite.
+- **Zweites Bild: der Zahlenstrahl.** Ein weiter blauer Sprung für die fünf Reihen, dann für jede weitere
+  Reihe ein kurzer gelber Sprung. Unter dem Ende des weiten Sprungs steht seine Zahl, darüber 5 × 6, über den
+  kurzen ihre Weite. Der Strahl hört kurz hinter dem Ende auf, damit man die Schilder lesen kann.
 
 ### Ablauf
 
@@ -867,16 +869,16 @@ Phasen bei „Das ganze Einmaleins“.
   eine Ecke fehlen.
 - **Zweites Bild: der Umriss.** Nur der Rand des Rechtecks. Unten steht die Breite, links die Höhe. Ist die Höhe
   gesucht, steht dort ein leeres Feld und im Rechteck seine Fläche.
-- **Das Zeichen ▢** in der Rechnung heißt „wie viele Quadrate?“.
+- **Ein blaues Quadrat mit Pfeil** in der Zeile heißt „wie viele Quadrate?“.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
 | Spielen | ein Rechteck aus nummerierten Quadraten, oben zählt die Rechnung mit | mit vier Knöpfen breiter, schmaler, höher und flacher machen (bis 8 breit und 6 hoch). Nach fünf verschiedenen Rechtecken geht es weiter. | 5 × 4 = 20 |
-| Entdecken 1 und 2 | ein Rechteck im Gitter | die Zahl der Quadrate aus drei Zahlen wählen | ▢ = ☐, zur Wahl stehen 7, 14 und 12 |
+| Entdecken 1 und 2 | ein Rechteck im Gitter | die Zahl der Quadrate aus drei Zahlen wählen | ■ → ☐, zur Wahl stehen 7, 14 und 12 |
 | Entdecken 3 | ein Rechteck im Gitter, jetzt mit Malzeichen | eine von drei Zahlen wählen | 6 × 4 = ☐ |
-| Entdecken 4 und 5 | eine Form mit fehlender Ecke | die Zahl der Quadrate wählen | ▢ = ☐ bei 17 Quadraten |
+| Entdecken 4 und 5 | eine Form mit fehlender Ecke | die Zahl der Quadrate wählen | ■ → ☐ bei 17 Quadraten |
 | Verbinden 1 und 2 | den Umriss mit Breite und Höhe | die Fläche wählen | 6 × 2 = ☐ |
 | Verbinden 3 und 4 | den Umriss mit Breite und Fläche | die Höhe wählen | 3 × ☐ = 12 |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 7 × 5 = ☐, 3 × ☐ = 18 |
@@ -1271,11 +1273,13 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Malnehmen
 ### Die Bilder
 
 - **Hauptbild: das Zifferblatt.** Zwölf Zahlen, ein Strich je Minute, ein dicker Strich je 5 Minuten. Der kleine
-  Zeiger ist dick und schwarz, der große lang und blau.
+  Zeiger ist dick und schwarz, der große lang und blau. Er hört vor der Zahl auf, damit sie lesbar bleibt, und ein
+  blauer Strich am Rand zeigt, worauf er zeigt.
 - **Zweites Bild: das Band.** Die Stunde als gerade Strecke von 0 bis 60 mit einem Strich je 5 Minuten, als wäre
   der Rand der Uhr aufgebogen. Ein blauer Zeiger steht bei den Minuten.
 
-Die Zeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter.
+Die Uhrzeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter. Eine Dauer steht als 20 min da, nicht als 0:20: Das
+sähe aus wie eine Uhrzeit.
 
 ### Ablauf
 
@@ -1287,10 +1291,10 @@ Die Zeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter.
 | Entdecken 4 und 5 | Minuten in Fünferschritten | die Minuten wählen | 10:☐ mit 40, 45, 9 |
 | Verbinden 1 | das Band | die Minuten wählen | 12:☐ mit 5, 10, 2 |
 | Verbinden 2 | die Uhr kurz vor der vollen Stunde | die Stunde wählen | ☐:55 mit 3, 2, 11 |
-| Verbinden 3 | die Uhr und die Rechnung | die Minuten bis zur vollen Stunde wählen | 1:45 + 0:☐ = 2:00 |
-| Verbinden 4 | das Band und die Rechnung | die Minuten bis zur vollen Stunde wählen | 7:40 + 0:☐ = 8:00 |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 4:30 + 0:05 = 4:☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 5:15 + 0:10 = 5:☐, 3:30 + 0:☐ = 4:00 |
+| Verbinden 3 | die Uhr und die Rechnung | die Minuten bis zur vollen Stunde wählen | 1:45 + ☐ min = 2:00 |
+| Verbinden 4 | das Band und die Rechnung | die Minuten bis zur vollen Stunde wählen | 7:40 + ☐ min = 8:00 |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 4:30 + 5 min = 4:☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Minuten tippen | 5:15 + 10 min = 5:☐, 3:30 + ☐ min = 4:00 |
 
 ### Schwierigkeitsstufen
 
@@ -1298,12 +1302,12 @@ Die Zeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter.
 - **Stunde lesen:** erst bei vollen Stunden, dann ab halb, wenn der kleine Zeiger schon nah an der nächsten Zahl steht.
 - **Stützen:** das Zifferblatt, dann das Band, dann die Rechnung allein.
 - **Frage:** erst lesen, dann bis zur vollen Stunde ergänzen, dann später innerhalb derselben Stunde.
-- **Vorrat für das Anwenden:** fünf Mal „später“ (3:15 + 0:20 = 3:☐) und fünf Mal „bis zur vollen Stunde“ (3:40 + 0:☐ =
+- **Vorrat für das Anwenden:** fünf Mal „später“ (3:15 + 20 min = 3:☐) und fünf Mal „bis zur vollen Stunde“ (3:40 + ☐ min =
   4:00). Die Antwort hat immer zwei Ziffern.
 - **Übungsstufen im Anwenden:** drei kurze Runden.
-  1. Zuerst: bis zur vollen Stunde (10:35 + 0:☐ = 11:00).
-  2. Dann: höchstens 15 Minuten später (6:25 + 0:10 = 6:☐).
-  3. Zuletzt: mehr als 15 Minuten später (8:25 + 0:30 = 8:☐).
+  1. Zuerst: bis zur vollen Stunde (10:35 + ☐ min = 11:00).
+  2. Dann: höchstens 15 Minuten später (6:25 + 10 min = 6:☐).
+  3. Zuletzt: mehr als 15 Minuten später (8:25 + 30 min = 8:☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -1322,8 +1326,8 @@ zu nennen** (40 statt 20). Diese Zahlen stehen unter den falschen Angeboten.
 
 ### Noch nicht enthalten
 
-Einzelne Minuten (3:17), Zeitspannen über die volle Stunde hinweg (3:40 + 0:30), Stunden und Minuten umrechnen, die
-Stunden 13 bis 24, Sekunden, die Zeiger selbst mit dem Finger drehen, zurückrechnen (4:00 − 0:20).
+Einzelne Minuten (3:17), Zeitspannen über die volle Stunde hinweg (3:40 + 30 min), Stunden und Minuten umrechnen, die
+Stunden 13 bis 24, Sekunden, die Zeiger selbst mit dem Finger drehen, zurückrechnen (4:00 − 20 min).
 
 ## Tausender (`tausender`)
 
@@ -1630,20 +1634,21 @@ bei „Hundertstel“.
 - **Zweites Bild: das Hunderterquadrat** aus dem Ort „Hundertstel“. Jedes Kästchen ist ein Prozent.
 - **Drittes Bild: der Streifen aus gleichen Teilen.** Zwei, vier, fünf oder zehn Teile, einer ist blau. Die Teile
   tragen ihre Nummer.
-- **Das Wort „von“:** „25 % von 80“ steht als 25 % × 80 da. So kommt die Rechnung ohne Wort aus.
+- **Das Wort „von“:** „25 % von 80“ steht als Pfeil da, mit 25 % darüber: 80 —25 %→ ☐. So kommt die Rechnung ohne
+  Wort aus, und niemand verwechselt sie mit einer Malaufgabe.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
-| Spielen | der Doppelstreifen, oben die Rechnung mit Ergebnis | mit vier Knöpfen: 10 % weniger, 10 % mehr, die vorige und die nächste ganze Zahl (20, 40, 50, 80, 200). Nach fünf verschiedenen Ergebnissen geht es weiter | 60 % × 80 = 48 |
+| Spielen | der Doppelstreifen, oben die Rechnung mit Ergebnis | mit vier Knöpfen: 10 % weniger, 10 % mehr, die vorige und die nächste ganze Zahl (20, 40, 50, 80, 200). Nach fünf verschiedenen Ergebnissen geht es weiter | 80 —60 %→ 48 |
 | Entdecken 1 | das Hunderterquadrat | die Prozentzahl wählen | ☐ % mit 79, 21, 12 |
 | Entdecken 2 | das Quadrat, davor der Bruch | die Prozentzahl wählen | 86/100 = ☐ % |
 | Entdecken 3 | das Quadrat, davor die Dezimalzahl | die Prozentzahl wählen | 0,73 = ☐ % |
 | Entdecken 4 und 5 | der Streifen aus gleichen Teilen | wählen, der wievielte Teil es ist | 50 % = 1/☐, 25 % = 1/☐ |
-| Verbinden 1 bis 4 | der Doppelstreifen und die Rechnung | den Anteil wählen | 50 % × 34 = ☐, 25 % × 52 = ☐, 10 % × 30 = ☐ |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 50 % × 16 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 % × 44 = ☐, 10 % × 70 = ☐ |
+| Verbinden 1 bis 4 | der Doppelstreifen und die Rechnung | den Anteil wählen | 34 —50 %→ ☐, 52 —25 %→ ☐, 30 —10 %→ ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 16 —50 %→ ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 44 —25 %→ ☐, 70 —10 %→ ☐ |
 
 ### Schwierigkeitsstufen
 
@@ -1664,7 +1669,7 @@ bei „Hundertstel“.
 ### Typische Fehler und was das Bild zeigt
 
 Häufige Fehler sind, **die leeren Kästchen zu zählen** (79 statt 21), **Zehner und Einer zu vertauschen** (12 statt
-21), **die Prozentzahl selbst als Antwort zu nennen** (25 % × 52 = 25), **abzuziehen statt zu teilen** (52 − 25) und
+21), **die Prozentzahl selbst als Antwort zu nennen** (52 —25 %→ 25), **abzuziehen statt zu teilen** (52 − 25) und
 **bei 50 % = 1/☐ die 50 einzusetzen**. Diese Zahlen stehen unter den falschen Angeboten.
 
 - **Im Quadrat:** Das Bild zählt die gefärbten Spalten ab: 10, 20, 30 und am Ende die ganze Zahl.
@@ -1680,7 +1685,7 @@ Häufige Fehler sind, **die leeren Kästchen zu zählen** (79 statt 21), **Zehne
 ### Noch nicht enthalten
 
 Beliebige Prozentzahlen an beliebigen Zahlen (17 % von 60), Ergebnisse mit Komma, mehr als 100 %, den Grundwert oder
-den Prozentsatz suchen (☐ % × 80 = 20), Rabatt und Zuwachs, Verhältnisse.
+den Prozentsatz suchen (80 —☐ %→ 20), Rabatt und Zuwachs, Verhältnisse.
 
 ## Runden (`runden`)
 
@@ -1705,21 +1710,22 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
   ihrer Zahl zeigt ein kleiner roter Pfeil nach vorn.
 - **Zweites Bild: der gerade Zahlenstrahl.** Dieselbe Strecke ohne Hügel. Das Kind muss selbst sehen, welcher
   Nachbar näher ist.
-- **Das Zeichen ≈** steht für „ist gerundet“. Das Feld steht vor den Nullen: 347 ≈ ☐0 fragt nach dem Zehner (35),
-  347 ≈ ☐00 nach dem Hunderter (3). So zeigt die Rechnung ohne Wort, auf welche Stelle gerundet wird.
+- **Das Zeichen ≈** steht für „ist gerundet“. Beim Wählen stehen ganze Zahlen zur Wahl (47 ≈ 50), denn
+  das Bild zeigt beide Nachbarn. Beim Tippen ist das Bild zu. Dann stehen die Nullen schon da: 347 ≈ ☐0 fragt nach dem
+  Zehner (35), 347 ≈ ☐00 nach dem Hunderter (3). So sieht das Kind ohne Wort, auf welche Stelle gerundet wird.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
 | Spielen | der Hügel, oben die Zahl und ihr gerundeter Wert | mit vier Knöpfen: −1, +1, −10, +10, von 10 bis 100. Punkte am Hang zeigen, wohin das Wesen rollt. Zu entdecken sind vier Dinge: zurückrollen, vorrollen, die Mitte und eine runde Zahl | 59 ≈ 60, 50 = 50 |
-| Entdecken 1 und 2 | der Hügel, das Wesen steht deutlich auf einer Seite | den Zehner wählen | 37 ≈ ☐0 mit 3, 4, 7 |
-| Entdecken 3 | das Wesen steht knapp neben der Mitte | den Zehner wählen | 84 ≈ ☐0 |
-| Entdecken 4 | das Wesen steht genau in der Mitte | den Zehner wählen | 15 ≈ ☐0 mit 5, 1, 2 |
-| Entdecken 5 | eine Zahl mit drei Ziffern | den Zehner wählen | 931 ≈ ☐0 mit 93, 1, 94 |
-| Verbinden 1 | der gerade Zahlenstrahl | den Zehner wählen | 31 ≈ ☐0 |
-| Verbinden 2 und 3 | der Hügel zwischen zwei Hundertern, einmal mit der Mitte | den Hunderter wählen | 164 ≈ ☐00, 750 ≈ ☐00 |
-| Verbinden 4 | der gerade Zahlenstrahl, die Zahl liegt knapp vor der Mitte | den Hunderter wählen | 449 ≈ ☐00 mit 4, 5, 45 |
+| Entdecken 1 und 2 | der Hügel, das Wesen steht deutlich auf einer Seite | den Zehner wählen | 37 ≈ ☐ mit 30, 40, 50 |
+| Entdecken 3 | das Wesen steht knapp neben der Mitte | den Zehner wählen | 84 ≈ ☐ |
+| Entdecken 4 | das Wesen steht genau in der Mitte | den Zehner wählen | 15 ≈ ☐ mit 10, 20, 30 |
+| Entdecken 5 | eine Zahl mit drei Ziffern | den Zehner wählen | 931 ≈ ☐ mit 930, 900, 940 |
+| Verbinden 1 | der gerade Zahlenstrahl | den Zehner wählen | 31 ≈ ☐ |
+| Verbinden 2 und 3 | der Hügel zwischen zwei Hundertern, einmal mit der Mitte | den Hunderter wählen | 164 ≈ ☐, 750 ≈ ☐ |
+| Verbinden 4 | der gerade Zahlenstrahl, die Zahl liegt knapp vor der Mitte | den Hunderter wählen | 449 ≈ ☐ mit 400, 500, 450 |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 715 ≈ ☐0, 537 ≈ ☐00 |
 | Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 77 ≈ ☐0, 248 ≈ ☐00 |
 
@@ -1741,7 +1747,7 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 ### Typische Fehler und was das Bild zeigt
 
 Häufige Fehler sind, **in die falsche Richtung zu runden** oder einfach abzuschneiden (47 ≈ 40), **die 5
-abzurunden**, **die falsche Stelle zu nehmen** (bei 347 ≈ ☐0 die 3 oder die 7 statt 35) und **zweimal zu runden**
+abzurunden**, **die falsche Stelle zu nehmen** (347 wird 300 statt 350) und **zweimal zu runden**
 (449 ≈ 450 ≈ 500). Diese Zahlen stehen unter den falschen Angeboten.
 
 - **Richtig:** Das Wesen rollt zu seinem Nachbarn. Ein grüner Kreis liegt um diese Zahl.
@@ -1911,21 +1917,22 @@ bei „Brüche als Teile“.
   viele. Die gefragten Kästen sind blau und ihre Punkte gefüllt, die anderen Punkte sind leere Ringe.
 - **Zweites Bild: der Streifen mit Klammern.** Ein Streifen aus gleich großen Teilen ohne Punkte. Die Klammer darüber
   trägt die ganze Menge, die Klammer darunter gehört zu den blauen Teilen.
-- **Das Malzeichen** steht für „von“: 3/4 × 12. Das Spiel hat keine Wörter, und so schreibt man es später auch.
+- **Ein Pfeil** steht für „von“. Über dem Pfeil steht, was mit der Zahl geschieht: 12 —3/4→ 9 heißt „drei Viertel von 12 sind 9“.
+  Ein Malzeichen (3/4 mal 12) würde Kinder in diesem Alter in die Irre führen: Mal macht für sie größer.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
-| Spielen | zwölf Punkte in Kästen, oben die Rechnung | mit vier Knöpfen: in weniger oder mehr Teile teilen (2, 3, 4, 6), einen Teil weniger oder mehr färben. Nach fünf verschiedenen Bildern geht es weiter | 2/3 × 12 = 8 |
-| Entdecken 1 und 2 | Punkte in Kästen, einer ist blau | wählen: die Hälfte, dann ein Drittel, Viertel oder Fünftel | 1/3 × 9 = ☐ mit 3, 2, 1 |
-| Entdecken 3 und 4 | mehrere Kästen sind blau | wählen: zwei Drittel, dann drei oder vier Teile | 3/4 × 20 = ☐ mit 5, 15, 16 |
-| Entdecken 5 | nur der erste Kasten hat Punkte, die anderen sind gestrichelt | das Ganze wählen | 1/5 × ☐ = 2 mit 10, 7, 8 |
-| Verbinden 1 und 2 | der Streifen mit Klammern | wählen: ein Teil, dann mehrere | 1/3 × 18 = ☐, 2/3 × 15 = ☐ |
-| Verbinden 3 | der Streifen, das Ganze fehlt | das Ganze wählen | 1/4 × ☐ = 7 |
-| Verbinden 4 | noch einmal Punkte | wählen | 3/4 × 24 = ☐ |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 1/5 × 25 = ☐, 4/5 × 25 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 2/5 × 35 = ☐, 1/3 × 15 = ☐, 1/2 × ☐ = 8 |
+| Spielen | zwölf Punkte in Kästen, oben die Rechnung | mit vier Knöpfen: in weniger oder mehr Teile teilen (2, 3, 4, 6), einen Teil weniger oder mehr färben. Nach fünf verschiedenen Bildern geht es weiter | 12 —2/3→ 8 |
+| Entdecken 1 und 2 | Punkte in Kästen, einer ist blau | wählen: die Hälfte, dann ein Drittel, Viertel oder Fünftel | 9 —1/3→ ☐ mit 3, 2, 1 |
+| Entdecken 3 und 4 | mehrere Kästen sind blau | wählen: zwei Drittel, dann drei oder vier Teile | 20 —3/4→ ☐ mit 5, 15, 16 |
+| Entdecken 5 | nur der erste Kasten hat Punkte, die anderen sind gestrichelt | das Ganze wählen | ☐ —1/5→ 2 mit 10, 7, 8 |
+| Verbinden 1 und 2 | der Streifen mit Klammern | wählen: ein Teil, dann mehrere | 18 —1/3→ ☐, 15 —2/3→ ☐ |
+| Verbinden 3 | der Streifen, das Ganze fehlt | das Ganze wählen | ☐ —1/4→ 7 |
+| Verbinden 4 | noch einmal Punkte | wählen | 24 —3/4→ ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 —1/5→ ☐, 25 —4/5→ ☐ |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 35 —2/5→ ☐, 15 —1/3→ ☐, ☐ —1/2→ 8 |
 
 ### Schwierigkeitsstufen
 
@@ -1936,9 +1943,9 @@ bei „Brüche als Teile“.
 - **Vorrat für das Anwenden:** zehn verschiedene Rechnungen: drei Mal ein Teil, vier Mal mehrere Teile, drei Mal
   rückwärts.
 - **Übungsstufen im Anwenden:** drei kurze Runden.
-  1. Zuerst: ein Teil (1/3 × 21 = ☐).
-  2. Dann: mehrere Teile (2/5 × 25 = ☐).
-  3. Zuletzt: zurück zum Ganzen (1/3 × ☐ = 6).
+  1. Zuerst: ein Teil (21 —1/3→ ☐).
+  2. Dann: mehrere Teile (25 —2/5→ ☐).
+  3. Zuletzt: zurück zum Ganzen (☐ —1/3→ 6).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -2374,18 +2381,19 @@ Formen erkennen. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für j
 - **Zweites Bild: sein Netz.** Jede Form hat dieselbe Farbe wie am Körper.
 - **Acht Körper:** Würfel, Quader, Prisma mit drei und mit sechs Seiten, Pyramide, Tetraeder, Zylinder und Kegel. Ihre
   Namen kommen nicht vor.
-- **Die Zeile** nennt die Flächen als kleine Bilder: Pyramide = 4 ▲ + 1 ■.
+- **Die Zeile** nennt die Flächen als kleine Bilder: Pyramide → 4 ▲ 1 ■. Ein Plus steht nicht dazwischen, denn verschiedene
+  Formen zählt man nicht zusammen.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
-| Spielen | einen Körper, oben seine Flächen | mit drei Knöpfen: den vorigen oder nächsten Körper holen, auf- und zuklappen. Punkte gibt es für fünf aufgeklappte Körper | Würfel = 6 ■ |
+| Spielen | einen Körper, oben seine Flächen | mit drei Knöpfen: den vorigen oder nächsten Körper holen, auf- und zuklappen. Punkte gibt es für fünf aufgeklappte Körper | 6 ■ |
 | Entdecken 1 bis 3 | Körper oder Netz | das passende Netz oder den passenden Körper wählen | Quader → ☐ |
-| Entdecken 4 und 5 | ein Netz | wählen, wie viele Flächen von einer Form es sind | Pyramide = ☐ ▲ + 1 ■ |
+| Entdecken 4 und 5 | ein Netz | wählen, wie viele Flächen von einer Form es sind | Pyramide → ☐ ▲ 1 ■ |
 | Verbinden 1 und 2 | Netz, dann Körper | noch einmal zuordnen | Netz → ☐ |
-| Verbinden 3 und 4 | den Körper mit verdeckten Kanten | Flächen zählen, auch die verdeckten | Würfel = ☐ ■ |
-| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | die Zahl der Flächen tippen | Prisma = ☐ ▬ + 2 ▲ |
+| Verbinden 3 und 4 | den Körper mit verdeckten Kanten | Flächen zählen, auch die verdeckten | Würfel → ☐ ■ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | die Zahl der Flächen tippen | Prisma → ☐ ▬ 2 ▲ |
 | Anwenden | nur die Zeile, Bild zugedeckt | sechsmal Flächen zählen und tippen, viermal zuordnen | Zylinder → ☐ |
 
 ### Schwierigkeitsstufen
@@ -2434,7 +2442,8 @@ Phasen bei „Das ganze Einmaleins“.
 
 - **Hauptbild: alle Rechtecke einer Zahl** aus Kästchen. An den Seiten stehen die Teiler.
 - **Zweites Bild: die Teiler in einer Reihe.** Bögen verbinden je zwei, die malgenommen die Zahl ergeben.
-- **Die Zeile** zeigt die Zahl und alle ihre Teiler: 12 → 1 2 3 4 6 12.
+- **Die Zeile** zeigt die Zahl und alle ihre Teiler: 12 → 1 2 3 4 6 12. Jeder Teiler steht in
+  seinem eigenen Kreis, damit man die Reihe nicht als eine lange Zahl liest.
 - **Die Frage nach der Primzahl** hat zwei Felder, in denen dieselbe Zahl steht: ☐ → 1 ☐. Gesucht ist die Zahl, die nur
   1 und sich selbst als Teiler hat.
 
@@ -2674,7 +2683,7 @@ Phasen bei „Bruchteil einer Menge“.
 
 - **Hauptbild: ein Beutel** mit blauen und gelben Kugeln. Jede gezogene Kugel kommt zurück in den Beutel.
 - **Zweites Bild: ein Glücksrad** mit gleich großen blauen und gelben Feldern.
-- **Das Zeichen ≈** heißt ungefähr: 3/8 × 16 ≈ 6. Beim Zufall kommt nicht immer genau 6 heraus, deshalb steht kein =.
+- **Das Zeichen ≈** heißt ungefähr: 16 —3/8→ ≈ 6. Beim Zufall kommt nicht immer genau 6 heraus, deshalb steht kein =.
 
 ### Ablauf
 
@@ -2683,10 +2692,10 @@ Phasen bei „Bruchteil einer Menge“.
 | Spielen | einen Beutel, oben zwei Brüche: die Chance und was wirklich kam | mit drei Knöpfen: eine blaue oder gelbe Kugel dazu, zehnmal ziehen. Zwei Balken zeigen Chance und Ergebnis untereinander. Punkte gibt es für fünfmal zehn Züge | 2/4 ≈ 11/20 |
 | Entdecken 1 und 2 | einen Beutel | wählen, was unten im Bruch steht | 4 blaue, 5 gelbe: 4/☐ mit 5, 9, 10 |
 | Entdecken 3 | einen Beutel | wählen, was oben steht | ☐/10 |
-| Entdecken 4 und 5 | einen Beutel | wählen, wie oft Blau ungefähr kommt | 1/5 × 10 ≈ ☐ |
-| Verbinden 1 bis 4 | ein Glücksrad | oben, unten, dann zweimal ungefähr wie oft | 3/4 × 12 ≈ ☐ |
-| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | tippen, was unten steht, dann wie oft | 5/6 × 12 ≈ ☐ |
-| Anwenden | nur die Zeile, Bild zugedeckt | tippen: fünfmal was unten steht, fünfmal ungefähr wie oft | 5/12 × 48 ≈ ☐ |
+| Entdecken 4 und 5 | einen Beutel | wählen, wie oft Blau ungefähr kommt | 10 —1/5→ ≈ ☐ |
+| Verbinden 1 bis 4 | ein Glücksrad | oben, unten, dann zweimal ungefähr wie oft | 12 —3/4→ ≈ ☐ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | tippen, was unten steht, dann wie oft | 12 —5/6→ ≈ ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | tippen: fünfmal was unten steht, fünfmal ungefähr wie oft | 48 —5/12→ ≈ ☐ |
 
 ### Schwierigkeitsstufen
 
@@ -2696,7 +2705,7 @@ Phasen bei „Bruchteil einer Menge“.
 - **Stützen:** Beutel zum Zählen, Glücksrad, dann die Zeile allein.
 - **Übungsstufen im Anwenden:** zwei kurze Runden.
   1. Zuerst: die Chance als Bruch.
-  2. Zuletzt: wie oft es ungefähr kommt (2/5 × 25 ≈ ☐).
+  2. Zuletzt: wie oft es ungefähr kommt (25 —2/5→ ≈ ☐).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3294,7 +3303,7 @@ Phasen bei „Das ganze Einmaleins“.
 
 - **Hauptbild: das Feld und sein Zwilling.** Links ein Feld aus blauen Punkten, rechts dasselbe Feld gedreht aus
   gelben Punkten. Links neben jedem Feld steht die Zahl der Reihen, darüber die Zahl der Punkte je Reihe. Am
-  Zwilling fehlt die gefragte Zahl.
+  Zwilling fehlt die gefragte Zahl. Die Punkte sind so groß, wie es der Platz erlaubt.
 - **Zweites Bild: die Streifen.** Oben ein blauer und ein gelber Streifen hintereinander, darunter dieselben zwei
   vertauscht: erst gelb, dann blau. Über und unter den Streifen stehen ihre Längen. Bei großen Zahlen sind die
   Streifen Balken ohne einzelne Kästchen.
@@ -3625,7 +3634,7 @@ Phasen bei „Plus und Minus bis 100“.
 
 ### Die Bilder
 
-- **Hauptbild: die Münzen.** Kreise mit ihrer Zahl. 10, 20 und 50 sind golden und größer, 1, 2 und 5 kupfern und
+- **Hauptbild: die Münzen.** Kreise mit ihrer Zahl, so groß, wie sie in eine Reihe passen. 10, 20 und 50 sind golden und größer, 1, 2 und 5 kupfern und
   kleiner. Beim Ergänzen steht rechts ein gestricheltes Schild mit dem Ziel.
 - **Zweites Bild: der Streifen.** Jede Münze ist ein Stück, so lang wie ihr Wert. Das fehlende Stück bis zum Ziel ist
   gestrichelt. Unter dem Streifen stehen 0, der Betrag und das Ziel.
@@ -3738,7 +3747,7 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 ### Was das Kind lernen soll
 
 Ein Spiegelbild liegt auf der anderen Seite der Spiegelachse, genauso weit weg. Liegt die Achse bei 10 und der Punkt
-bei 7, dann liegt das Spiegelbild bei 13, weil beide 3 von der Achse entfernt sind: 10 − 7 = 13 − 10.
+bei 7, dann liegt das Spiegelbild bei 13, weil beide 3 von der Achse entfernt sind.
 
 Alter: ab 9 Jahren.
 
@@ -3754,22 +3763,23 @@ Phasen bei „Plus und Minus bis 100“.
 - **Zweites Bild: das Kästchengitter.** Vier Reihen, die Spalten sind unten von 0 bis 10 nummeriert. Auf einer Seite
   der Achse liegt eine blaue Figur, ein Kästchen davon ist dick umrandet. Gefragt ist die Spalte seines
   Spiegelbilds.
-- **Die Rechnung** schreibt beide Abstände zur Achse hin: 10 − 7 = ☐ − 10. Wird die Achse gesucht, steht das Feld
-  zweimal da und bekommt beide Male dieselbe Zahl: ☐ − 4 = 12 − ☐.
+- **Die Zeile** ist ein kleines Stück Zahlenstrahl aus drei Zahlen: 7 ┊10┊ ☐. In der Mitte steht immer die Achse in einem
+  grünen Kasten mit der gestrichelten Linie, links und rechts stehen der blaue Punkt und sein gelbes Spiegelbild. Eine
+  Gleichung wie 10 − 7 = ☐ − 10 kommt nicht vor: Sie ist schwerer als die Aufgabe selbst.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
-| Spielen | ein Zahlenstrahl von 0 bis 12 mit Achse, Punkt und Spiegelbild, zwei Bögen mit dem Abstand, oben die Rechnung | mit vier Knöpfen den Punkt oder die Achse um 1 verschieben. Das Spiegelbild wandert mit. Nach fünf verschiedenen Lagen mit Abstand 2 oder mehr geht es weiter | 6 − 2 = 10 − 6 |
-| Entdecken 1 und 2 | Achse und Punkt, der Punkt liegt links | wählen, wo das Spiegelbild liegt | 7 − 4 = ☐ − 7 mit 9, 10, 11 |
-| Entdecken 3 und 5 | der Punkt liegt rechts von der Achse | das Spiegelbild wählen | 12 − 9 = 9 − ☐ |
-| Entdecken 4 | die Achse liegt bei 10 | das Spiegelbild wählen | 10 − 2 = ☐ − 10 |
-| Verbinden 1 und 2 | das Gitter mit Figur und Achse, einmal links, einmal rechts | die Spalte des Spiegelbilds wählen | 4 − 2 = ☐ − 4 |
-| Verbinden 3 | der Zahlenstrahl mit Punkt und Spiegelbild, ohne Achse | wählen, wo die Achse liegt | ☐ − 1 = 9 − ☐ |
-| Verbinden 4 | das Gitter mit beiden Figuren, ohne Achse | die Spalte der Achse wählen | ☐ − 2 = 8 − ☐ |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 25 − 18 = 18 − ☐, ☐ − 10 = 16 − ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 11 − 3 = ☐ − 11, 17 − 11 = 11 − ☐, ☐ − 2 = 16 − ☐ |
+| Spielen | ein Zahlenstrahl von 0 bis 12 mit Achse, Punkt und Spiegelbild, zwei Bögen mit dem Abstand, oben die drei Zahlen | mit vier Knöpfen den Punkt oder die Achse um 1 verschieben. Das Spiegelbild wandert mit. Nach fünf verschiedenen Lagen mit Abstand 2 oder mehr geht es weiter | 2 ┊6┊ 10 |
+| Entdecken 1 und 2 | Achse und Punkt, der Punkt liegt links | wählen, wo das Spiegelbild liegt | 4 ┊7┊ ☐ mit 9, 10, 11 |
+| Entdecken 3 und 5 | der Punkt liegt rechts von der Achse | das Spiegelbild wählen | ☐ ┊9┊ 12 |
+| Entdecken 4 | die Achse liegt bei 10 | das Spiegelbild wählen | 2 ┊10┊ ☐ |
+| Verbinden 1 und 2 | das Gitter mit Figur und Achse, einmal links, einmal rechts | die Spalte des Spiegelbilds wählen | 2 ┊4┊ ☐ |
+| Verbinden 3 | der Zahlenstrahl mit Punkt und Spiegelbild, ohne Achse | wählen, wo die Achse liegt | 1 ┊☐┊ 9 |
+| Verbinden 4 | das Gitter mit beiden Figuren, ohne Achse | die Spalte der Achse wählen | 2 ┊☐┊ 8 |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | die Zahl tippen | ☐ ┊18┊ 25, 10 ┊☐┊ 16 |
+| Anwenden | nur die Zeile, Bild zugedeckt | die Zahl tippen | 3 ┊11┊ ☐, ☐ ┊11┊ 17, 2 ┊☐┊ 16 |
 
 ### Schwierigkeitsstufen
 
@@ -3830,24 +3840,24 @@ Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jünge
 | --- | --- | --- | --- |
 | Spielen | die Stellentafel mit einer Klammer unter den Tausendern, oben die Rechnung | mit −10 000, +1 000, +10 000 und +100 000 die Zahl ändern. Nach fünf verschiedenen Zahlen ab 10 000 geht es weiter | 223 000 = 223 × 1 000 |
 | Entdecken 1 bis 3 | eine Zahl mit einem, zwei, dann drei Tausender-Stellen | wählen, wie viele Tausender es sind | 15 000 = ☐ × 1 000 mit 15, 150, 1500 |
-| Entdecken 4 und 5 | eine Ziffer ist umrandet: erst die Zehntausender, dann die Hunderttausender | die Ziffer wählen | 94 000 = 4 000 + ☐ × 10 000 |
-| Verbinden 1 und 2 | zwei Bögen am Zahlenstrahl, erst bis 100 000, dann bis zur Million | zusammenzählen | 20 000 + 10 000 = ☐ × 1 000 |
+| Entdecken 4 und 5 | eine Ziffer ist umrandet: erst die Zehntausender, dann die Hunderttausender | die Ziffer wählen | 94 000 = ☐0 000 + 4 000 |
+| Verbinden 1 und 2 | zwei Bögen am Zahlenstrahl, erst bis 100 000, dann bis zur Million | zusammenzählen | 20 000 + 10 000 = ☐ 000 |
 | Verbinden 3 | der Punkt am Ende des Zahlenstrahls | wählen, wie viele Tausender eine Million sind | 1 000 000 = ☐ × 1 000 |
-| Verbinden 4 | die Stellentafel, eine Ziffer umrandet | die Ziffer wählen | 720 000 = 700 000 + ☐ × 10 000 |
+| Verbinden 4 | die Stellentafel, eine Ziffer umrandet | die Ziffer wählen | 720 000 = ☐00 000 + 20 000 |
 | Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 390 000 = ☐ × 1 000 |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 341 000 = ☐ × 1 000, 360 000 + 150 000 = ☐ × 1 000, 273 000 = 73 000 + ☐ × 100 000 |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 341 000 = ☐ × 1 000, 360 000 + 150 000 = ☐ 000, 273 000 = ☐00 000 + 73 000 |
 
 ### Schwierigkeitsstufen
 
 - **Größe:** erst Tausender (5 000), dann Zehntausender, dann Hunderttausender, einmal die Million.
 - **Frage:** Tausender zählen, dann eine einzelne Stelle, dann zusammenzählen.
-- **Einzelne Stelle:** Die gefragte Ziffer ist mindestens 2 und kommt in der Zahl nur einmal vor.
+- **Einzelne Stelle:** Gefragt ist immer die erste Ziffer. Die Nullen dahinter stehen schon da. Sie ist mindestens 2 und kommt in der Zahl nur einmal vor.
 - Die Antwort ist nie größer als 1 000, obwohl die Zahlen in der Rechnung bis zur Million gehen.
 - Im Anwenden vier Rechnungen zum Zählen, drei zum Zusammenzählen und drei mit einer Stelle, gemischt.
 - **Übungsstufen im Anwenden:** drei kurze Runden.
   1. Zuerst: wie viele Tausender (610 000 = ☐ × 1 000).
-  2. Dann: die fehlende Stelle (680 000 = 600 000 + ☐ × 10 000).
-  3. Zuletzt: zusammenzählen (290 000 + 160 000 = ☐ × 1 000).
+  2. Dann: die fehlende Stelle (680 000 = ☐00 000 + 80 000).
+  3. Zuletzt: zusammenzählen (290 000 + 160 000 = ☐ 000).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3886,6 +3896,8 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 - **Zweites Bild: das Gitter mit einem Pfeil.** Der blaue Punkt wandert entlang eines Pfeils und kommt an einem
   gelben Ring an.
 - **Farben:** Die erste Zahl und der Weg nach rechts sind überall blau, die zweite Zahl und der Weg nach oben gelb.
+- **Der Weg** steht als Schild mit Zahl und Pfeil in der Rechnung, in derselben Farbe wie die Pfeile im freien Spiel:
+  5 nach rechts. Zwei Zahlenpaare zusammenzuzählen wäre schwerer als die Aufgabe selbst.
 - **Schreibweise:** (3|2). Ein Komma zwischen den Zahlen könnte man in vielen Ländern als Dezimalzahl lesen.
 
 ### Ablauf
@@ -3895,21 +3907,21 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 | Spielen | das Gitter mit fünf gelben Ringen und dem Wesen, oben seine beiden Zahlen in Blau und Gelb | das Wesen mit vier Pfeilen zu allen fünf Ringen führen. Sein Weg vom Nullpunkt ist blau und gelb eingezeichnet | (9\|2) |
 | Entdecken 1 und 2 | ein Punkt mit gestrichelten Linien zu den Achsen | erst die erste Zahl wählen, dann bei einem neuen Punkt die zweite | (☐\|1) mit 1, 3, 4 |
 | Entdecken 3 bis 5 | ein Punkt ohne Hilfslinien, auch weit außen | die gefragte Zahl wählen | (1\|☐) |
-| Verbinden 1 bis 4 | der Pfeil: nach rechts, nach oben, nach links, nach unten | die Zahl wählen, die sich ändert | (3\|1) + (5\|0) = (☐\|1), (7\|6) − (5\|0) = (☐\|6) |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (2\|6) + (2\|0) = (☐\|6) |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (3\|4) + (0\|4) = (3\|☐) |
+| Verbinden 1 bis 4 | der Pfeil: nach rechts, nach oben, nach links, nach unten | die Zahl wählen, die sich ändert | (3\|1) → 5 = (☐\|1), (7\|6) ← 5 = (☐\|6) |
+| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (2\|6) → 2 = (☐\|6) |
+| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | (3\|4) ↑ 4 = (3\|☐) |
 
 ### Schwierigkeitsstufen
 
 - **Hilfe:** erst mit Hilfslinien, dann ohne.
 - **Lage:** erst nah am Nullpunkt, dann weit außen, wo der Weg zur Achse lang ist.
-- **Richtung:** erst nach rechts und oben (plus), dann nach links und unten (minus).
+- **Richtung:** erst nach rechts und oben, dann nach links und unten.
 - Die beiden Zahlen eines Punktes sind immer verschieden. So zeigt die Antwort, ob das Kind sie vertauscht.
 - Kein Punkt liegt auf einer Achse, und jeder Weg ist mindestens zwei Schritte lang.
 - Im Anwenden drei Wege nach rechts, drei nach oben, zwei nach links und zwei nach unten, gemischt.
 - **Übungsstufen im Anwenden:** zwei kurze Runden.
-  1. Zuerst: nach rechts und nach oben ((3|1) + (0|5) = (3|☐)).
-  2. Zuletzt: nach links und nach unten ((9|6) − (0|4) = (9|☐)).
+  1. Zuerst: nach rechts und nach oben ((3|1) ↑ 5 = (3|☐)).
+  2. Zuletzt: nach links und nach unten ((9|6) ↓ 4 = (9|☐)).
 
 ### Typische Fehler und was das Bild zeigt
 
@@ -3949,7 +3961,8 @@ Anfang an offen.
   Farbe: blauer Kreis, gelbes Dreieck, grünes Quadrat. Die fehlende Perle ist ein gestrichelter Kreis.
 - **Zweites Bild: die Reihen.** Dieselbe Kette, in Gruppen zerschnitten. Jede Gruppe liegt in einer eigenen Reihe,
   deshalb steht in jeder Spalte immer dasselbe.
-- **Zahlen** liegen in beiden Bildern als weiße Perlen mit einer Ziffer.
+- **Zahlen** liegen in beiden Bildern und in der Zeile als weiße Perlen mit einer Ziffer. Ohne Perlen sähe 5 1 1 aus wie
+  die Zahl 511.
 
 ### Ablauf
 
@@ -4103,7 +4116,7 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Muster“
 
 ### Schwierigkeitsstufen
 
-- **Wachsen des Schritts:** erst um 1, dann um 2, im Anwenden bis um 5.
+- **Wachsen des Schritts:** erst um 1, dann um 2, nie um mehr. Sonst rät das Kind, statt die Regel zu sehen.
 - **Zahlen:** an der Treppe bis 32, danach bis 99.
 - **Regel:** erst wachsender Schritt, dann Verdoppeln, dann Halbieren.
 - **Frage:** erst die nächste Zahl, dann eine Lücke an der vierten Stelle.
@@ -4137,7 +4150,7 @@ zusammenzählt, Quadratzahlen als eigene Folge, die zehnte Zahl aus der Regel fi
 ### Was das Kind lernen soll
 
 In einem Säulendiagramm ist die Höhe einer Säule eine Zahl. Die Leiter am Rand sagt, wie viel ein Strich zählt: 1, 2, 5
-oder 10. So kann man ablesen, zusammenzählen und vergleichen, ohne einzelne Dinge zu zählen.
+oder 10. So kann man ablesen, wiederfinden und zusammenzählen, ohne einzelne Dinge zu zählen.
 
 Alter: ab 8 Jahren.
 
@@ -4150,20 +4163,22 @@ jüngere öffnet er sich nach drei Phasen bei „Malnehmen als Reihen“.
 
 - **Hauptbild: gestapelte Dinge.** Vier Stapel mit Äpfeln, Blättern, Eicheln und Blumen. Jedes Ding zählt 1.
 - **Zweites Bild: glatte Säulen.** Links steht eine Leiter mit Zahlen, unter jeder Säule ihr Ding.
-- **Die Rechnung** zeigt die Dinge selbst: Apfel − Eichel = ☐ heißt „Wie viele Äpfel mehr als Eicheln?“
+- **Die Frage** zeigt die Dinge selbst. Apfel → ☐ heißt „Wie viele Äpfel?“, 8 → ☐ heißt „Wovon gibt es 8?“ Zwei Dinge in
+  einem Korb heißen „Wie viele sind das zusammen?“ Zwischen Bildern steht nie ein Plus oder Minus: Apfel + Blatt = 7 wäre
+  für Kinder ein Rätsel für sich.
 
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
 | --- | --- | --- | --- |
 | Spielen | drei leere Säulen, oben drei Zahlen | Dinge dazulegen und wieder wegnehmen, die Zahlen zählen mit. Weiter geht es nach sechs verschiedenen Bildern | 2 Äpfel, 1 Blatt, 1 Eichel |
-| Entdecken 1 und 2 | vier Stapel | wählen, wie viele es von einem Ding sind | Eichel = 2 |
-| Entdecken 3 | vier Stapel | zwei Stapel zusammenzählen | Blume + Blatt = 3 |
-| Entdecken 4 und 5 | vier Stapel | wählen, wie viele es mehr sind | Blume − Eichel = 5 |
-| Verbinden 1 bis 3 | glatte Säulen, ein Strich zählt 2, dann 5, dann 10. Die dritte Säule endet zwischen zwei Strichen | die Höhe wählen | Blume = 25 |
-| Verbinden 4 | glatte Säulen | wählen, wie viele es mehr sind | Eichel − Blatt = 6 |
-| Verbinden 5 und 6 | glatte Säulen ohne Hilfslinien | die Zahl tippen | Eichel + Blatt = 60 |
-| Anwenden | glatte Säulen ohne Hilfslinien, jedes Mal ein neues Bild | die Zahl tippen | Blume = 11 |
+| Entdecken 1 und 2 | vier Stapel | wählen, wie viele es von einem Ding sind | Eichel → 2 |
+| Entdecken 3 und 4 | vier Stapel und eine Zahl | das Ding wählen, von dem es so viele gibt | 5 → Eichel |
+| Entdecken 5 | vier Stapel und ein Korb mit zwei Dingen | beide zusammenzählen | Korb mit Blume und Blatt → 3 |
+| Verbinden 1 bis 3 | glatte Säulen, ein Strich zählt 2, dann 5, dann 10. Die dritte Säule endet zwischen zwei Strichen | die Höhe wählen | Blume → 25 |
+| Verbinden 4 | glatte Säulen und eine Zahl | das Ding wählen | 12 → Apfel |
+| Verbinden 5 und 6 | glatte Säulen ohne Hilfslinien | die Zahl tippen | Korb mit Eichel und Blatt → 60 |
+| Anwenden | glatte Säulen ohne Hilfslinien, jedes Mal ein neues Bild | die Zahl tippen oder das Ding wählen | Blume → 11 |
 
 **Das Diagramm bleibt auch im Anwenden zu sehen**, denn es ist hier die Aufgabe selbst. Zugedeckt sind nur die
 Hilfslinien. Das Auge öffnet sie, und das zählt wie immer als Hilfe.
@@ -4172,29 +4187,29 @@ Hilfslinien. Das Auge öffnet sie, und das zählt wie immer als Hilfe.
 
 - **Leiter:** erst zählt ein Ding 1, dann ein Strich 2, 5 oder 10.
 - **Zwischen den Strichen:** Bei 2 und 10 endet eine Säule auch genau in der Mitte, zum Beispiel bei 11 oder 25.
-- **Frage:** erst ablesen, dann zwei zusammenzählen, dann den Unterschied.
+- **Frage:** erst die Zahl zum Ding, dann das Ding zur Zahl, dann zwei zusammen.
 - **Stützen:** Dinge zum Zählen, Säulen mit Hilfslinien, dann Säulen allein.
-- **Vorrat für das Anwenden:** vier Mal ablesen (zwei Mal zwischen den Strichen), drei Mal zusammenzählen, drei Mal der
-  Unterschied.
+- **Vorrat für das Anwenden:** vier Mal ablesen (zwei Mal zwischen den Strichen), drei Mal das Ding
+  finden, drei Mal zusammenzählen. Zur Wahl stehen das richtige Ding und die zwei mit den ähnlichsten Säulen.
 - **Übungsstufen im Anwenden:** drei kurze Runden.
   1. Zuerst: eine Säule ablesen.
-  2. Dann: zwei Säulen zusammenzählen.
-  3. Zuletzt: den Unterschied finden.
+  2. Dann: das Ding zu einer Zahl finden.
+  3. Zuletzt: zwei Säulen zusammenzählen.
 
 ### Typische Fehler und was das Bild zeigt
 
 Häufige Fehler sind, **die Striche zu zählen, statt die Leiter zu lesen** (2 statt 10), **einen Strich oder einen halben
-danebenzuliegen** und beim Unterschied **zusammenzuzählen**. Diese Zahlen stehen unter den falschen Angeboten.
+danebenzuliegen**, und beim Korb **abzuziehen statt zusammenzuzählen**. Diese Zahlen stehen unter den falschen Angeboten.
 
 - **Ablesen:** Eine Linie liegt in der Höhe der Antwort, grün oder rot gestrichelt. Man sieht, ob sie die Säule oben
   trifft.
 - **Zusammenzählen:** Die zweite Säule steht gelb auf der ersten. Die Linie zeigt, wie hoch beide nach der Antwort wären.
-- **Unterschied:** Auf die Höhe der kleineren Säule kommt ein Kasten, so hoch wie die Antwort. Er endet unter oder über
-  der größeren Säule.
+- **Das Ding finden:** Um die gewählte Säule liegt ein Rahmen, und in der Höhe der Zahl eine Linie. Ist es das falsche
+  Ding, endet seine Säule darüber oder darunter.
 - **Ohne Hilfslinien:** Das Auge zeigt gestrichelte Linien von den gefragten Säulen zur Leiter und kleine Striche für
   die Hälften.
 
 ### Noch nicht enthalten
 
-Selbst zählen und ein Diagramm aus Daten bauen, alle Säulen zusammen, der Durchschnitt (eigener Ort), Liniendiagramme und
+Der Unterschied zweier Säulen (wie viele mehr?), weil er ohne Wörter schwer zu fragen ist. Selbst zählen und ein Diagramm aus Daten bauen, alle Säulen zusammen, der Durchschnitt (eigener Ort), Liniendiagramme und
 Kreisdiagramme, Werte zwischen den Strichen, die nicht genau in der Mitte liegen.

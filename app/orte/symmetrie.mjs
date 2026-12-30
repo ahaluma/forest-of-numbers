@@ -91,7 +91,7 @@ function reglerBild(was, schritt) {
 function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   let lage = { ...ANFANG }, getippt = false;
   const gesehen = new Set(), bild = svg('g'), w = wesen(34, 40), s = strahl(0, STRAHL);
-  const zahlen = Array.from({ length: 4 }, () => el('b', {}, ''));
+  const zahlen = Array.from({ length: 3 }, () => el('b', {}, '')), oben = el('div', { class: 'zaehler rechnung spiegelzeile' }, zahlen);
   const ziel = ziele(WERTE_FUER_WEITER);
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
   const regler = [['p', -1, '●−'], ['p', 1, '●+'], ['m', -1, '┆−'], ['m', 1, '┆+']].map(([was, schritt, name]) =>
@@ -101,8 +101,9 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     const { m, p } = lage, q = spiegel(m, p), d = Math.abs(m - p), links = Math.min(p, q), rechts = Math.max(p, q);
     bild.replaceChildren(...s.teile, achse(s.x(m)), ...(d ? [...bogen(s.x(links), s.x(m), d), ...bogen(s.x(m), s.x(rechts), d)] : []),
       svg('circle', { class: 'punkt gelbpunkt', cx: s.x(q), cy: Y, r: 7 }), svg('circle', { class: 'punkt da', cx: s.x(p), cy: Y, r: 7 }));
-    // Oben stehen beide Abstände: 6 − 2 = 10 − 6
-    [m, links, rechts, m].forEach((n, i) => { zahlen[i].textContent = String(n); });
+    // Oben stehen der Punkt, die Achse und das Spiegelbild, von links nach rechts wie am Strahl
+    [links, m, rechts].forEach((n, i) => { zahlen[i].textContent = String(n); });
+    oben.classList.toggle('links', p <= m); oben.classList.toggle('rechts', p > m);
     for (const x of regler) { const neu = aendere(lage, x.was, x.schritt); x.knopf.disabled = neu.m === lage.m && neu.p === lage.p; }
   }
   function tipp(was, schritt) {
@@ -119,10 +120,9 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
   lockt.classList.add('puls');
   male();
-  const [m1, l, r2, m2] = zahlen;
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'zaehler rechnung eng' }, m1, el('span', {}, '−'), l, el('span', {}, '='), r2, el('span', {}, '−'), m2),
+    oben,
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w))),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));
@@ -132,4 +132,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'symmetrie', logik, ziffern: 2, zeigeSpielen, bild: (r) => (r.bild === 'strahl' ? strahlBild(r) : gitterBild(r)), knopf: () => null };
+export const ort = { id: 'symmetrie', logik, ziffern: 2, zeilenart: (r) => `spiegelzeile ${r.p < r.m ? 'links' : 'rechts'}`, zeigeSpielen, bild: (r) => (r.bild === 'strahl' ? strahlBild(r) : gitterBild(r)), knopf: () => null };

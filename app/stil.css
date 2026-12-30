@@ -844,3 +844,48 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .phase .stufen i.frisch { animation: frisch .7s ease-out; }
 /* Was gesucht ist, sieht aus wie das Feld in der Rechnung (Regel 14) */
 .wuerfel.gesucht { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
+
+/* Einfacher zu lesen (Entscheidung 96) */
+.vonpfeil { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; width: 76px; color: var(--text); font-size: 1.5rem; font-weight: 700; line-height: 1; white-space: nowrap; }
+.vonpfeil > svg { width: 76px; height: 15px; }
+.zeile .vonpfeil .bruch, .zaehler .vonpfeil .bruch { font-size: 1.35rem; }
+.zaehler .vonpfeil b, .zaehler .vonpfeil .bruch b { font-size: 1.35rem; min-width: 1.2em; text-align: center; }
+.korbbild { width: 96px; height: 64px; flex: none; }
+.korb { fill: #c98f4e; stroke: #6d4f33; stroke-width: 2; stroke-linejoin: round; }
+.korbhenkel { fill: none; stroke: #6d4f33; stroke-width: 3; }
+.gutrahmen { fill: none; stroke: var(--gruen); stroke-width: 4; }
+.minutenzeiger.zeigt { stroke-width: 5; }
+.wegschild { display: inline-flex; align-items: center; gap: 2px; border: 3px solid; border-radius: 12px; padding: 4px 6px; background: #fff; }
+.wegschild.farbe-a { border-color: var(--blau); } .wegschild.farbe-b { border-color: var(--gelb); }
+.wegschild svg { width: 24px; height: 24px; }
+.wegschild.farbe-a .vorzeichen-bild { stroke: var(--blau); } .wegschild.farbe-b .vorzeichen-bild { stroke: var(--gelb); }
+/* Punkt, Achse, Spiegelbild: drei Zahlen nebeneinander, durch die mittlere geht die gestrichelte Achse */
+.spiegelzeile { gap: 34px; }
+.spiegelzeile > * { min-width: 58px; height: 50px; border: 3px solid var(--blau); border-radius: 25px; background: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; line-height: 1; }
+.zeile.spiegelzeile > .zahl + .feld, .zeile.spiegelzeile > .feld + .zahl { margin-left: 0; }
+.spiegelzeile.links > :last-child, .spiegelzeile.rechts > :first-child { border-color: var(--gelb); }
+.spiegelzeile > :nth-child(2) { position: relative; border-color: var(--gruen); border-radius: 10px; }
+.spiegelzeile > :nth-child(2)::before, .spiegelzeile > :nth-child(2)::after { content: ''; position: absolute; left: calc(50% - 1.5px); height: 11px; border-left: 3px dashed var(--gruen); }
+.spiegelzeile > :nth-child(2)::before { bottom: calc(100% + 3px); } .spiegelzeile > :nth-child(2)::after { top: calc(100% + 3px); }
+.zeile.spiegelzeile .feld { border-style: dashed; height: 50px; }
+.zeile.spiegelzeile .feld.gut { border: 3px solid var(--gruen); } .zeile.spiegelzeile .feld.schlecht { border-color: var(--rot); } .zeile.spiegelzeile .feld.gezeigt { border: 3px solid var(--gelb); }
+/* Einzelne Zahlen hintereinander: jede in ihrem eigenen Kreis, sonst liest man 5 1 1 als 511 */
+.zeile.perlen .zahl { width: 32px; min-width: 32px; height: 32px; border: 2px solid var(--blau); border-radius: 50%; background: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 1.25rem; line-height: 1; }
+.zeile.perlen.lang { gap: 3px; }
+.zeile.teilerzeile .zahl:nth-child(n + 3), .teilerliste span { min-width: 1.75em; height: 1.75em; border: 2px solid var(--blau); border-radius: 1em; background: #fff; display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0 2px; }
+.zeile.teilerzeile.lang { gap: 4px; }
+.teilerliste { gap: 4px; font-size: .62em; align-items: center; }
+.marke.muenzzahl.gross { font-size: 18px; }
+@media (max-width: 340px) { .zeile.teilerzeile.lang { gap: 3px; } .teilerliste { gap: 3px; font-size: .52em; } .spiegelzeile { gap: 24px; } }
+.zeile.teilerzeile.lang.viele { gap: 3px; font-size: 1rem; }
+.zeile.teilerzeile.lang.viele .feld { min-width: 38px; }
+@media (max-width: 340px) { .zeile.teilerzeile.lang.viele { gap: 2px; font-size: .9rem; } }
+.zeile.zeitzeile.lang { gap: 5px; font-size: 1.75rem; white-space: nowrap; }
+.zeile.zeitzeile.lang .feld { min-width: 48px; }
+@media (max-width: 340px) { .zeile.zeitzeile.lang { gap: 4px; font-size: 1.5rem; } }
+/* Zwei Sorten Flächen nebeneinander: etwas Abstand zwischen den Paaren */
+.zeile.flaechenzeile .sinnbild + .zahl, .zeile.flaechenzeile .sinnbild + .feld, .koerperzeile .sinnbild + b { margin-left: 14px; }
+.zeile.eng .feld + .zahl, .zeile.knapp .feld + .zahl { margin-left: 0; }
+.zeile.lang.eng { font-size: 1.15rem; }
+.zaehler .vonpfeil b { color: var(--text); }
+@media (max-width: 340px) { .zeile.perlen.lang { gap: 2px; } .zeile.perlen .zahl { width: 27px; min-width: 27px; height: 27px; font-size: 1.1rem; } }

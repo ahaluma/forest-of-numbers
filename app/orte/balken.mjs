@@ -3,10 +3,10 @@
 // oder 10. Das Diagramm ist die Aufgabe und bleibt immer zu sehen. In der Gruppe „bild“, die das Auge öffnet, liegen
 // nur die Hilfslinien von der gefragten Säule zur Leiter. Was ein Rätsel ist, steht in src/orte/balken.mjs.
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
-import { ding, dingBild } from '../formen.mjs';
+import { ding, dingBild, korbBild } from '../formen.mjs';
 import * as logik from '../../src/orte/balken.mjs';
 
-const { DINGE, STRICHE, SPIEL_DINGE, WERTE_FUER_WEITER, oben, halbe, hoehen, aendere } = logik;
+const { NAMEN, DINGE, STRICHE, SPIEL_DINGE, WERTE_FUER_WEITER, oben, halbe, hoehen, aendere } = logik;
 const SICHT = '0 0 320 240', BODEN = 202, HOCH = 162, LINKS = 46, RECHTS = 312, BREIT = 34;
 
 // Das Gerüst: wo eine Säule steht und wie hoch ein Wert liegt
@@ -31,14 +31,22 @@ function diagramm(r) {
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'fest' }, leiter, saeulen, g.boden, r.bild === 'saeulen' && g.dinge), bild, svg('g', { transform: 'translate(20 20) scale(.6) translate(-20 -20)' }, w)),
     async spiele(erg) {
+      if (r.frage === 'finde') {
+        // Ein Rahmen um die gewählte Säule. Ist es die falsche, geht von der gesuchten Zahl eine rote Linie bis zu ihr:
+        // Man sieht, dass die Säule darüber oder darunter endet.
+        const k = NAMEN.indexOf(erg.antwort), n = r.w[r.i], rahmen = (klasse) => svg('rect', { class: klasse, x: x(k) - 22, y: y(r.w[k]) - 5, width: 44, height: y(0) - y(r.w[k]) + 8, rx: 6 });
+        if (!erg.richtig) return zeigeFalsch(neu, w, k < 0 ? [] : [rahmen('falschrahmen'), linie(n, 'antwortlinie schlecht', x(k) + 22)]);
+        neu.replaceChildren(rahmen('gutrahmen'), linie(n, 'antwortlinie gut', x(k) + 22));
+        bewege(w, 'hopp');
+        return warte(1500);
+      }
       const a = erg.antwort, vi = r.w[r.i], vj = r.w[r.j], art = erg.richtig ? 'gut' : 'schlecht';
       // wert: eine Linie in der Höhe der Antwort. summe: Die zweite Säule steht auf der ersten, die Linie zeigt, wie hoch
-      // beide nach der Antwort wären. mehr: Auf die Höhe der kleineren kommt die Antwort. Reicht das genau bis oben?
+      // beide nach der Antwort wären.
       const teile = r.frage === 'wert' ? [linie(bis(a), `antwortlinie ${art}`)]
-        : r.frage === 'summe' ? [kasten(r.i, vi, vi + vj, 'saeule geist'), linie(bis(a), `antwortlinie ${art}`)]
-          : [linie(vj, 'hilfslinie'), kasten(r.i, vj, bis(vj + a), `unterschied ${art}`)];
+        : [kasten(r.i, vi, vi + vj, 'saeule geist'), linie(bis(a), `antwortlinie ${art}`)];
       if (!erg.richtig) return zeigeFalsch(neu, w, teile);
-      neu.replaceChildren(...teile, svg('text', { class: 'marke gross gut umrandet', x: x(r.i), y: Math.max(26, r.frage === 'mehr' ? (y(vi) + y(vj)) / 2 + 8 : y(a) - 8) }, String(a)));
+      neu.replaceChildren(...teile, svg('text', { class: 'marke gross gut umrandet', x: x(r.i), y: Math.max(26, y(a) - 8) }, String(a)));
       bewege(w, 'hopp');
       await warte(1500);
     },
@@ -88,4 +96,5 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'balken', logik, ziffern: 2, zeigeSpielen, bild: diagramm, knopf: () => null, stueck: (t) => dingBild(t.ding) };
+export const ort = { id: 'balken', logik, ziffern: 2, zeigeSpielen, bild: diagramm, knopf: (n) => dingBild(NAMEN.indexOf(n)),
+  stueck: (t) => (t.korb ? korbBild(...t.korb) : dingBild(t.ding)), feldbild: (n) => (NAMEN.includes(n) ? dingBild(NAMEN.indexOf(n)) : null) };

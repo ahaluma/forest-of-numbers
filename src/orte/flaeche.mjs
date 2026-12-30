@@ -15,7 +15,6 @@ export const BREIT_MAX = 8;
 export const HOCH_MAX = 6;
 export const RECHTECKE_FUER_WEITER = 5;
 // Das Zeichen für „wie viele Quadrate?“
-export const QUADRAT = '▢';
 
 // ---------- Freies Spiel ----------
 // was: 'w' (eine Spalte dazu oder weg) oder 'h' (eine Reihe dazu oder weg)
@@ -98,7 +97,7 @@ export function pruefe(raetsel, antwort) {
 
 // Die Rechnung als Teile für die Zeile
 export function zeile(r) {
-  if (r.frage === 'zaehlen') return [QUADRAT, '=', null];
+  if (r.frage === 'zaehlen') return [{ quadrat: true }, '→', null];
   if (r.frage === 'seite') return [r.w, '×', null, '=', r.w * r.h];
   return [r.w, '×', r.h, '=', null];
 }

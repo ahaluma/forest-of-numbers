@@ -4,8 +4,8 @@
 // Alle Zahlen eines Rätsels sind in Tausendern gespeichert: n = 47 heißt 47 000.
 // Die vier Phasen, nur als Logik:
 //   spielen    eine Zahl in der Stellentafel bauen (+1 000, +10 000, +100 000), oben steht 347 000 = 347 × 1 000
-//   entdecken  die Stellentafel lesen: 47 000 = ☐ × 1 000, dann eine einzelne Stelle: 47 000 = 7 000 + ☐ × 10 000
-//   verbinden  der Zahlenstrahl bis 100 000 und bis zur Million: 30 000 + 40 000 = ☐ × 1 000, dann ohne Bild
+//   entdecken  die Stellentafel lesen: 47 000 = ☐ × 1 000, dann eine einzelne Stelle: 47 000 = ☐0 000 + 7 000
+//   verbinden  der Zahlenstrahl bis 100 000 und bis zur Million: 30 000 + 40 000 = ☐ 000, dann ohne Bild
 //   anwenden   10 Rechnungen: vier Tausender zählen, drei zusammenzählen, drei einzelne Stellen
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/grosszahl.mjs.
 import { zufall } from '../zufall.mjs';
@@ -27,16 +27,16 @@ export const zaehlt = (n) => n >= 10;
 // ---------- Rätsel ----------
 // Ein Rätsel: { bild, offen, eingabe, frage, n, b, wahl }
 //   bild    'tafel' (die Stellentafel mit zwei Gruppen) oder 'strahl' (ein Zahlenstrahl bis 100 000 oder 1 000 000)
-//   frage   'tausend' (n Tausender: 47 000 = ☐ × 1 000), 'plus' (n + b Tausender: 30 000 + 40 000 = ☐ × 1 000) oder
-//           'stelle' (b ist 10 oder 100: 47 000 = 7 000 + ☐ × 10 000). Bei 'tausend' ist b 0.
+//   frage   'tausend' (n Tausender: 47 000 = ☐ × 1 000), 'plus' (n + b Tausender: 30 000 + 40 000 = ☐ 000) oder
+//           'stelle' (b ist 10 oder 100: 47 000 = ☐0 000 + 7 000). Bei 'tausend' ist b 0.
 const ziffer = (n, b) => Math.floor(n / b) % 10;
 export const loesung = (r) => (r.frage === 'tausend' ? r.n : r.frage === 'plus' ? r.n + r.b : ziffer(r.n, r.b));
 export function passt(frage, n, b) {
   if (![n, b].every(Number.isInteger)) return false;
   if (frage === 'tausend') return b === 0 && n >= 2 && n <= 1000;
   if (frage === 'plus') return n >= 2 && b >= 2 && n + b <= 999 && n !== b;
-  // Die gefragte Ziffer ist mindestens 2 und kommt in der Zahl nur einmal vor, der Rest ist nicht 0.
-  return frage === 'stelle' && (b === 10 || b === 100) && n >= 2 * b && n <= 999 && ziffer(n, b) >= 2 && n - ziffer(n, b) * b > 0
+  // Gefragt ist immer die erste Ziffer: 47 000 = ☐0 000 + 7 000. Sie ist mindestens 2 und kommt in der Zahl nur einmal vor, der Rest ist nicht 0.
+  return frage === 'stelle' && (b === 10 || b === 100) && n >= 2 * b && n < 10 * b && ziffer(n, b) >= 2 && n - ziffer(n, b) * b > 0
     && String(n).split('').filter((z) => z === String(ziffer(n, b))).length === 1;
 }
 
@@ -74,13 +74,13 @@ export function raetselFuer(phase, seed) {
     return [mit('tausend', [4, 9], 0, tafel), mit('tausend', [12, 98], 0, tafel), mit('tausend', [120, 980, 10], 0, tafel), mit('stelle', [21, 99], 10, tafel), mit('stelle', [210, 990, 10], 100, tafel)];
   }
   if (phase === 'verbinden') {
-    return [mit('plus', [10, 60, 10], [10, 40, 10], strahl), mit('plus', [100, 600, 100], [100, 300, 100], strahl), mit('tausend', [1000, 1000], 0, strahl), mit('stelle', [121, 989], 10, tafel),
+    return [mit('plus', [10, 60, 10], [10, 40, 10], strahl), mit('plus', [100, 600, 100], [100, 300, 100], strahl), mit('tausend', [1000, 1000], 0, strahl), mit('stelle', [121, 989], 100, tafel),
       mit('tausend', [105, 995, 5], 0, zu), mit('plus', [15, 400, 5], [15, 400, 5], zu)];
   }
   if (phase === 'anwenden') {
     benutzt.clear();
     return z.mische(['tausend', 'tausend', 'tausend', 'tausend', 'plus', 'plus', 'plus', 'stelle10', 'stelle10', 'stelle100'])
-      .map((art) => (art === 'tausend' ? mit('tausend', [11, 999], 0, zu) : art === 'plus' ? mit('plus', [10, 600, 10], [10, 390, 10], zu) : mit('stelle', [121, 989], art === 'stelle10' ? 10 : 100, zu)));
+      .map((art) => (art === 'tausend' ? mit('tausend', [11, 999], 0, zu) : art === 'plus' ? mit('plus', [10, 600, 10], [10, 390, 10], zu) : mit('stelle', art === 'stelle10' ? [21, 99] : [121, 989], art === 'stelle10' ? 10 : 100, zu)));
   }
   throw new Error(`Keine Rätsel für die Phase ${phase}`);
 }
@@ -91,11 +91,11 @@ export function pruefe(raetsel, antwort) {
   return { richtig: gueltig && a === loesung(raetsel), antwort: gueltig ? a : 0 };
 }
 
-// Die Rechnung als Teile für die Zeile. null ist das Feld.
+// Die Rechnung als Teile für die Zeile. null ist das Feld. Die Nullen stehen schon da: Das Kind tippt nur, was davor fehlt.
 export function zeile(r) {
   if (r.frage === 'tausend') return [T(r.n), '=', null, '×', T(1)];
-  if (r.frage === 'plus') return [T(r.n), '+', T(r.b), '=', null, '×', T(1)];
-  return [T(r.n), '=', T(r.n - ziffer(r.n, r.b) * r.b), '+', null, '×', T(r.b)];
+  if (r.frage === 'plus') return [T(r.n), '+', T(r.b), '=', null, '\u202f000'];
+  return [T(r.n), '=', null, T(r.b).slice(1), '+', T(r.n - ziffer(r.n, r.b) * r.b)];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

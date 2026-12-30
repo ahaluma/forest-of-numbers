@@ -45,23 +45,23 @@ function feldBild(r) {
   };
 }
 
-// ---------- Der Zahlenstrahl bis 90: ein weiter Sprung für 5 × s, dann je Reihe ein kurzer ----------
+// ---------- Der Zahlenstrahl: ein weiter Sprung für 5 × s, dann je Reihe ein kurzer ----------
 function strahlBild(r) {
-  const X0 = 52, WEIT = 2.4, Y = 165, x = (n) => X0 + n * WEIT, { blau } = zerlege(r.r, r.s), ziel = loesung(r), w = wesen(160, 34), neu = svg('g');
-  const sprung = (von, bis, klasse) => svg('path', { class: `sprung ${klasse}`, d: `M${x(von)} ${Y - 3}Q${x((von + bis) / 2)} ${Y - 10 - (bis - von) * 1.5} ${x(bis)} ${Y - 3}` });
+  // Der Strahl hört kurz hinter dem Ziel auf. So sind die kurzen Sprünge breit genug für ihre Schilder.
+  const n = r.r * r.s, ende = n + Math.max(2, Math.ceil(r.s / 2)), X0 = 46, WEIT = 228 / ende, Y = 165, x = (z) => X0 + z * WEIT, { blau } = zerlege(r.r, r.s), ziel = loesung(r), w = wesen(160, 34), neu = svg('g');
+  const sprung = (von, bis, klasse, hoch) => svg('path', { class: `sprung ${klasse}`, d: `M${x(von)} ${Y - 3}Q${x((von + bis) / 2)} ${Y - 3 - 2 * hoch} ${x(bis)} ${Y - 3}` });
   const bild = svg('g', { class: 'bild' },
-    svg('line', { class: 'strahl', x1: x(0) - 4, x2: x(90) + 4, y1: Y, y2: Y }),
-    Array.from({ length: 10 }, (_, k) => svg('line', { class: 'strahl', x1: x(k * 10), x2: x(k * 10), y1: Y - 6, y2: Y + 6 })),
+    svg('line', { class: 'strahl', x1: x(0) - 4, x2: x(ende) + 4, y1: Y, y2: Y }),
+    Array.from({ length: Math.floor(ende / 10) + 1 }, (_, k) => svg('line', { class: 'strahl', x1: x(k * 10), x2: x(k * 10), y1: Y - 6, y2: Y + 6 })),
     svg('text', { class: 'marke klein blass', x: x(0), y: Y + 20 }, '0'),
-    sprung(0, blau, 'weit'), svg('text', { class: 'marke', x: x(blau), y: Y + 24 }, String(blau)),
-    Array.from({ length: r.r - FUENF }, (_, k) => sprung(blau + k * r.s, blau + (k + 1) * r.s, 'kurz gelbsprung')),
-    // Bei kurzen Sprüngen stehen die Schilder abwechselnd höher, damit sie sich nicht überdecken.
-    Array.from({ length: r.r - FUENF }, (_, k) => svg('text', { class: 'marke klein', x: x(blau + (k + 0.5) * r.s), y: Y - 16 - r.s * 0.75 - (r.s < 7 && k % 2 ? 11 : 0) }, `+${r.s}`)),
+    sprung(0, blau, 'weit', 60), svg('text', { class: 'marke klein schrittzahl', x: x(blau / 2), y: Y - 69 }, `${FUENF} × ${r.s}`), svg('text', { class: 'marke', x: x(blau), y: Y + 24 }, String(blau)),
+    Array.from({ length: r.r - FUENF }, (_, k) => sprung(blau + k * r.s, blau + (k + 1) * r.s, 'kurz gelbsprung', 20)),
+    Array.from({ length: r.r - FUENF }, (_, k) => svg('text', { class: 'marke klein schrittzahl', x: x(blau + (k + 0.5) * r.s), y: Y - 29 }, `+${r.s}`)),
     svg('circle', { class: 'ziel offen', cx: x(ziel), cy: Y, r: 6 }), neu);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r.r}×${r.s}` }, bild, w),
     async spiele(erg) {
-      const a = Math.max(0, Math.min(92, erg.antwort));
+      const a = Math.max(0, Math.min(ende, erg.antwort));
       neu.replaceChildren(svg('circle', { class: erg.richtig ? 'ziel gut rein' : 'ziel schlecht rein', cx: x(a), cy: Y, r: 8 }),
         svg('text', { class: erg.richtig ? 'marke gut' : 'marke schlecht', x: x(a), y: Y + 46 }, String(erg.antwort)));
       bewege(w, erg.richtig ? 'hopp' : 'nein');

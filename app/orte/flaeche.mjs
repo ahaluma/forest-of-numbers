@@ -103,4 +103,5 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'flaeche', logik, ziffern: 2, zeigeSpielen, bild: flaecheBild, knopf: () => null };
+export const ort = { id: 'flaeche', logik, ziffern: 2, zeigeSpielen, bild: flaecheBild, knopf: () => null,
+  stueck: () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'aria-hidden': 'true' }, svg('rect', { class: 'quadrat da', x: 6, y: 6, width: 36, height: 36, rx: 5 })) };

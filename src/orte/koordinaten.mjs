@@ -5,7 +5,7 @@
 //   spielen    das Wesen mit vier Pfeilen durch das Gitter zu fünf gelben Zielen führen, oben stehen seine Zahlen
 //   entdecken  einen Punkt im Gitter lesen: erst die erste Zahl, dann die zweite, erst mit Hilfslinien
 //   verbinden  ein Pfeil im Gitter: Der Punkt wandert, wo kommt er an? Dann ohne Bild
-//   anwenden   10 Rechnungen: (2|3) + (4|0) = (☐|3), auch nach links und nach unten
+//   anwenden   10 Rechnungen: (2|3), 4 nach rechts, (☐|3), auch nach links und nach unten
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/koordinaten.mjs.
 import { zufall } from '../zufall.mjs';
 import { dreiAngebote } from '../angebote.mjs';
@@ -107,7 +107,9 @@ export function zeile(r) {
   if (r.frage === 'x') return ['(', null, `|${r.y})`];
   if (r.frage === 'y') return [`(${r.x}|`, null, ')'];
   const d = r.dx || r.dy, z = ziel(r);
-  return [schreibe(r.x, r.y), d > 0 ? '+' : '−', schreibe(Math.abs(r.dx), Math.abs(r.dy)), '=', ...(r.dx ? ['(', null, `|${z.y})`] : [`(${z.x}|`, null, ')'])];
+  // Der Weg steht als Schild mit Zahl und Pfeil da, wie auf den Knöpfen im freien Spiel. Zwei Paare zusammenzuzählen
+  // (2|3) + (4|0) wäre für Kinder ein Umweg.
+  return [schreibe(r.x, r.y), { weg: Math.abs(d), hin: r.dx ? (d > 0 ? '→' : '←') : d > 0 ? '↑' : '↓' }, '=', ...(r.dx ? ['(', null, `|${z.y})`] : [`(${z.x}|`, null, ')'])];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

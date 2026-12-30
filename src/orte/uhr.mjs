@@ -5,8 +5,8 @@
 //   spielen    die Uhr vor- und zurückstellen, oben steht die Zeit als 3:15
 //   entdecken  volle Stunden lesen (☐:00), dann die Minuten in Fünferschritten (4:☐)
 //   verbinden  die Stunde als Band von 0 bis 60, die Stunde lesen, wenn der kleine Zeiger zwischen zwei Zahlen
-//              steht, und bis zur vollen Stunde ergänzen (3:40 + 0:☐ = 4:00), dann ohne Bild
-//   anwenden   10 Rechnungen: 3:15 + 0:20 = 3:☐ und 3:40 + 0:☐ = 4:00
+//              steht, und bis zur vollen Stunde ergänzen (3:40 + ☐ min = 4:00), dann ohne Bild
+//   anwenden   10 Rechnungen: 3:15 + 20 min = 3:☐ und 3:40 + ☐ min = 4:00
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/uhr.mjs.
 import { zufall } from '../zufall.mjs';
 import { dreiAngebote } from '../angebote.mjs';
@@ -29,7 +29,7 @@ export const stundeVoll = (t, schritt) => schritt > 0 && schritt < 60 && (t % 60
 // ---------- Rätsel ----------
 // Ein Rätsel: { bild, offen, eingabe, frage, h, m, d, wahl }: Es ist h:m.
 //   bild    'uhr' (Zifferblatt) oder 'band' (die Stunde als Strecke von 0 bis 60 mit einem Strich je 5 Minuten)
-//   frage   'stunde' (☐:m), 'minuten' (h:☐), 'spaeter' (h:m + 0:d = h:☐) oder 'voll' (h:m + 0:☐ = nächste Stunde)
+//   frage   'stunde' (☐:m), 'minuten' (h:☐), 'spaeter' (h:m + d min = h:☐) oder 'voll' (h:m + ☐ min = nächste Stunde)
 export function loesung(r) {
   if (r.frage === 'stunde') return r.h;
   if (r.frage === 'minuten') return r.m;
@@ -102,12 +102,13 @@ export function pruefe(raetsel, antwort) {
   return { richtig: gueltig && a === loesung(raetsel), antwort: gueltig ? a : 0 };
 }
 
-// Die Rechnung als Teile für die Zeile. null ist das Feld.
+// Die Rechnung als Teile für die Zeile. null ist das Feld. Eine Dauer steht als 20 min da, nicht als 0:20: Das sähe aus
+// wie eine Uhrzeit.
 export function zeile(r) {
   if (r.frage === 'stunde') return [null, `:${String(r.m).padStart(2, '0')}`];
   if (r.frage === 'minuten') return [`${r.h}:`, null];
-  if (r.frage === 'spaeter') return [schreibe(r.h, r.m), '+', schreibe(0, r.d), '=', `${r.h}:`, null];
-  return [schreibe(r.h, r.m), '+', '0:', null, '=', schreibe(danach(r.h), 0)];
+  if (r.frage === 'spaeter') return [schreibe(r.h, r.m), '+', r.d, 'min', '=', `${r.h}:`, null];
+  return [schreibe(r.h, r.m), '+', null, 'min', '=', schreibe(danach(r.h), 0)];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

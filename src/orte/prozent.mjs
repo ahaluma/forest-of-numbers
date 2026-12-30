@@ -3,11 +3,11 @@
 // einfache Teile: 50 % ist die Hälfte, 25 % ein Viertel, 10 % ein Zehntel. Damit rechnet man den Anteil an einer
 // Zahl aus: 25 % von 80 ist ein Viertel von 80, also 20.
 // Die vier Phasen, nur als Logik:
-//   spielen    am Doppelstreifen den Anteil in Zehnerschritten ändern und die ganze Zahl wechseln: 30 % × 40 = 12
+//   spielen    am Doppelstreifen den Anteil in Zehnerschritten ändern und die ganze Zahl wechseln: 40 →(30 %)→ 12
 //   entdecken  das Hunderterquadrat: ☐ %, 34/100 = ☐ %, 0,34 = ☐ %, dann der Streifen aus gleichen Teilen: 25 % = 1/☐
-//   verbinden  der Doppelstreifen: oben Prozent, unten die Zahl: 25 % × 80 = ☐, dann ohne Bild
+//   verbinden  der Doppelstreifen: oben Prozent, unten die Zahl: 80 →(25 %)→ ☐, dann ohne Bild
 //   anwenden   10 Rechnungen mit 50 %, 25 %, 10 %, 20 %, 30 % und 75 %
-// „25 % von 80“ steht als 25 % × 80 da, damit die Rechnung ohne Wort auskommt.
+// „25 % von 80“ steht als Pfeil da: 80, Pfeil mit 25 %, ☐. So kommt die Rechnung ohne Wort und ohne Malzeichen aus.
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/prozent.mjs.
 import { zufall } from '../zufall.mjs';
 import { schreibe } from './hundertstel.mjs';
@@ -38,7 +38,7 @@ export const zaehlt = (lage) => lage.p > 0 && lage.p < 100;
 //   bild    'feld' (Hunderterquadrat mit p gefärbten Kästchen), 'teile' (ein Streifen aus gleichen Teilen, einer
 //           gefärbt) oder 'band' (Doppelstreifen: oben Prozent, unten die Zahl g)
 //   frage   'prozent' (☐ %), 'bruch' (34/100 = ☐ %), 'dezimal' (0,34 = ☐ %), 'teil' (25 % = 1/☐) oder
-//           'wert' (25 % × 80 = ☐)
+//           'wert' (80 →(25 %)→ ☐)
 export function loesung(r) {
   if (r.frage === 'teil') return EIN_TEIL[r.p];
   return r.frage === 'wert' ? anteil(r.p, r.g) : r.p;
@@ -109,7 +109,7 @@ export function zeile(r) {
   if (r.frage === 'bruch') return [[r.p, 100], '=', null, '%'];
   if (r.frage === 'dezimal') return [schreibe(r.p), '=', null, '%'];
   if (r.frage === 'teil') return [`${r.p} %`, '=', [1, null]];
-  return [`${r.p} %`, '×', r.g, '=', null];
+  return [r.g, { von: `${r.p} %` }, null];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

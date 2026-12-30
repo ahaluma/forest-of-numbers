@@ -78,7 +78,7 @@ export function pruefe(raetsel, antwort) {
 
 // Die Aufgabe als Teile für die Zeile, null ist das Feld. { kugel } zeichnet der Ort.
 export function zeile(r) {
-  if (r.frage === 'oft') return [[r.blau, alle(r)], '×', zuegeVon(r), '≈', null, { kugel: 'blau' }];
+  if (r.frage === 'oft') return [zuegeVon(r), { von: [r.blau, alle(r)] }, '≈', null, { kugel: 'blau' }];
   const beutel = [r.blau, { kugel: 'blau' }, r.gelb, { kugel: 'gelb' }, '→'];
   return [...beutel, { kugel: 'blau' }, r.frage === 'alle' ? [r.blau, null] : [null, alle(r)]];
 }

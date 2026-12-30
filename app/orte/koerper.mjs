@@ -54,7 +54,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   function male() {
     const k = KOERPER[lage.nr];
     bild.replaceChildren(...(lage.auf ? netz(k, MITTE, Y, 100, { text: (f, nr) => nr }) : koerper(k, MITTE, Y, 88)));
-    zahlen.replaceChildren(...TEILE[k].flatMap(([n, form], i) => [i > 0 && el('span', {}, '+'), el('b', {}, String(n)), form === '◗' ? netzTeil() : formBild(form)]).filter(Boolean));
+    zahlen.replaceChildren(...TEILE[k].flatMap(([n, form]) => [el('b', {}, String(n)), form === '◗' ? netzTeil() : formBild(form)]));
   }
   function tipp(was, schritt) {
     if (!getippt) getippt = true;
@@ -87,5 +87,5 @@ const netzTeil = () => svg('svg', { viewBox: '0 0 48 48', class: 'sinnbild', 'ar
 const wahlBild = (k, r) => (r.frage === 'netz' ? netzKlein(k) : koerperKlein(k));
 export const ort = {
   id: 'koerper', logik, ziffern: 1, zeigeSpielen, bild: koerperBild, knopf: wahlBild,
-  stueck: (t) => (t.koerper ? koerperKlein(t.koerper) : t.netz ? netzKlein(t.netz) : formBild(t.form)), feldbild: (k, r) => (r.frage !== 'teile' && TEILE[k] ? wahlBild(k, r) : null),
+  zeilenart: 'flaechenzeile', stueck: (t) => (t.koerper ? koerperKlein(t.koerper) : t.netz ? netzKlein(t.netz) : formBild(t.form)), feldbild: (k, r) => (r.frage !== 'teile' && TEILE[k] ? wahlBild(k, r) : null),
 };

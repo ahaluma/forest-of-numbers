@@ -18,8 +18,9 @@ test('Schreibweise, Lösung und Zeile je Frage', () => {
   assert.equal(loesung({ frage: 'stelle', n: 47, b: 10 }), 4);
   assert.equal(loesung({ frage: 'stelle', n: 347, b: 100 }), 3);
   assert.deepEqual(zeile({ frage: 'tausend', n: 47, b: 0 }), [`47${S}000`, '=', null, '×', `1${S}000`]);
-  assert.deepEqual(zeile({ frage: 'plus', n: 30, b: 40 }), [`30${S}000`, '+', `40${S}000`, '=', null, '×', `1${S}000`]);
-  assert.deepEqual(zeile({ frage: 'stelle', n: 47, b: 10 }), [`47${S}000`, '=', `7${S}000`, '+', null, '×', `10${S}000`]);
+  assert.deepEqual(zeile({ frage: 'plus', n: 30, b: 40 }), [`30${S}000`, '+', `40${S}000`, '=', null, `${S}000`]);
+  assert.deepEqual(zeile({ frage: 'stelle', n: 47, b: 10 }), [`47${S}000`, '=', null, `0${S}000`, '+', `7${S}000`]);
+  assert.deepEqual(zeile({ frage: 'stelle', n: 347, b: 100 }), [`347${S}000`, '=', null, `00${S}000`, '+', `47${S}000`]);
   assert.equal(passt('stelle', 40, 10), false, 'der Rest wäre 0');
   assert.equal(passt('stelle', 17, 10), false, 'die Ziffer 1 verrät nichts');
   assert.equal(passt('stelle', 44, 10), false, 'die Ziffer kommt zweimal vor');

@@ -9,10 +9,10 @@ const SEEDS = Array.from({ length: 200 }, (_, i) => i + 1), typisch = zaehleTypi
 test('Lösung und Zeile: ein Bruchteil und rückwärts das Ganze', () => {
   const r = { z: 3, n: 4, q: 3, frage: 'teil' };
   assert.equal(loesung(r), 9);
-  assert.deepEqual(zeile(r), [[3, 4], '×', 12, '=', null]);
+  assert.deepEqual(zeile(r), [12, { von: [3, 4] }, null]);
   const g = { z: 1, n: 4, q: 3, frage: 'ganz' };
   assert.equal(loesung(g), 12);
-  assert.deepEqual(zeile(g), [[1, 4], '×', null, '=', 3]);
+  assert.deepEqual(zeile(g), [null, { von: [1, 4] }, 3]);
   assert.equal(passt(2, 4, 3), false, '2/4 ist nicht gekürzt');
   assert.equal(passt(1, 2, 1), false, 'ein Punkt je Teil ist zu wenig');
 });
