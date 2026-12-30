@@ -35,13 +35,13 @@ test('Freies Spiel: vier Dinge sind zu entdecken, die Zahl bleibt zwischen 10 un
   assert.equal(aendere(90, 10), 100);
 });
 
-test('Lösung und Zeile: Das Feld steht vor den Nullen der Stelle', () => {
-  assert.equal(loesung({ n: 47, stelle: 10 }), 5);
-  assert.equal(loesung({ n: 347, stelle: 10 }), 35);
-  assert.equal(loesung({ n: 347, stelle: 100 }), 3);
-  assert.equal(loesung({ n: 962, stelle: 100 }), 10);
-  assert.deepEqual(zeile({ n: 47, stelle: 10 }), [47, '≈', null, '0']);
-  assert.deepEqual(zeile({ n: 347, stelle: 100 }), [347, '≈', null, '00']);
+test('Lösung und Zeile: beim Wählen die ganze Zahl, beim Tippen steht das Feld vor den Nullen', () => {
+  assert.equal(loesung({ n: 47, stelle: 10, eingabe: 'zahl' }), 50);
+  assert.equal(loesung({ n: 347, stelle: 10, eingabe: 'tasten' }), 35);
+  assert.equal(loesung({ n: 347, stelle: 100, eingabe: 'tasten' }), 3);
+  assert.equal(loesung({ n: 962, stelle: 100, eingabe: 'tasten' }), 10);
+  assert.deepEqual(zeile({ n: 47, stelle: 10, eingabe: 'zahl' }), [47, '≈', null]);
+  assert.deepEqual(zeile({ n: 347, stelle: 100, eingabe: 'tasten' }), [347, '≈', null, '00']);
   assert.equal(passt(47, 10), true);
   assert.equal(passt(40, 10), false, 'schon rund');
   assert.equal(passt(47, 100), false, 'die Antwort wäre 0');
@@ -70,7 +70,7 @@ test('Verbinden: der gerade Strahl, dann Hunderter mit Mitte und Täuschung, dan
     assert.deepEqual(r.map((x) => x.offen), [true, true, true, true, false, false]);
     assert(r.at(2).n % 100 >= 50 && r.at(2).n % 100 <= 59, 'die Mitte');
     assert(r.at(3).n % 100 >= 45 && r.at(3).n % 100 <= 49, 'täuscht');
-    assert.equal(loesung(r.at(3)), Math.floor(r.at(3).n / 100));
+    assert.equal(loesung(r.at(3)), Math.floor(r.at(3).n / 100) * 100);
     assert(r.every((x) => passt(x.n, x.stelle)));
   }
 });
@@ -79,14 +79,14 @@ test('Jedes Angebot: drei verschiedene Zahlen ab 1, genau eine stimmt, die falsc
   for (const seed of SEEDS) for (const phase of ['entdecken', 'verbinden']) for (const r of raetselFuer(phase, seed)) {
     if (r.eingabe === 'tasten') { assert.equal(r.wahl, null); continue; }
     assert.equal(new Set(r.wahl).size, 3, `${schluessel(r)}: ${r.wahl}`);
-    assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1));
+    assert(r.wahl.every((n) => Number.isInteger(n) && n >= 1 && n % r.stelle === 0 || n === runde(r.n, 10)), 'nur runde Zahlen');
     assert.equal(r.wahl.filter((n) => pruefe(r, n).richtig).length, 1);
-    const q = loesung(r), anderer = q === unten(r.n, r.stelle) / r.stelle ? q + 1 : q - 1;
+    const q = loesung(r), anderer = q === unten(r.n, r.stelle) ? q + r.stelle : q - r.stelle;
     if (anderer >= 1) typisch('Fehler 1', r.wahl.includes(anderer));
   }
   const b = beispiel();
   assert.equal(b.wahl.filter((n) => pruefe(b, n).richtig).length, 1);
-  assert.equal(loesung(b), 4);
+  assert.equal(loesung(b), 40);
 });
 
 test('Anwenden: zehn verschiedene Rechnungen, fünf zum Zehner, fünf zum Hunderter, alle wiedererkennbar', () => {
@@ -111,7 +111,7 @@ test('Anwenden: zehn verschiedene Rechnungen, fünf zum Zehner, fünf zum Hunder
 });
 
 test('Prüfen: Leeres und Unsinn sind falsch', () => {
-  const r = { n: 47, stelle: 10 };
+  const r = { n: 47, stelle: 10, eingabe: 'tasten' };
   assert.deepEqual(pruefe(r, 5), { richtig: true, antwort: 5 });
   assert.deepEqual(pruefe(r, '4'), { richtig: false, antwort: 4 });
   assert.equal(pruefe(r, '').richtig, false);

@@ -135,4 +135,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'teiler', logik, ziffern: 2, zeilenart: 'teilerzeile', zeigeSpielen, bild: (r) => (r.bild === 'bogen' ? bogenBild(r) : felderBild(r)), knopf: () => null };
+export const ort = { id: 'teiler', logik, ziffern: 2, zeilenart: (r) => `teilerzeile${logik.zeile(r).length > 8 ? ' viele' : ''}`, zeigeSpielen, bild: (r) => (r.bild === 'bogen' ? bogenBild(r) : felderBild(r)), knopf: () => null };

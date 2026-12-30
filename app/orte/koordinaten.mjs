@@ -94,4 +94,5 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'koordinaten', logik, ziffern: 2, knapp: true, zeigeSpielen, bild: bildFuer, knopf: () => null };
+export const ort = { id: 'koordinaten', logik, ziffern: 2, knapp: true, zeigeSpielen, bild: bildFuer, knopf: () => null,
+  stueck: (t) => el('span', { class: `wegschild ${'→←'.includes(t.hin) ? 'farbe-a' : 'farbe-b'}` }, el('span', { class: 'zahl' }, String(t.weg)), pfeilBild({ '→': 0, '←': 180, '↑': -90, '↓': 90 }[t.hin], 'vorzeichen-bild')) };

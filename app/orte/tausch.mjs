@@ -20,12 +20,12 @@ function feld(cx, reihen, spalten, klasse, d) {
     unten: (text, k = '') => svg('text', { class: `marke ${k}`, x: cx, y: y0 + (reihen - 1) * d + d * 0.5 + 22 }, String(text)),
   };
 }
-const abstand = (a, b) => Math.min(12, 92 / Math.max(a, b));
+const abstand = (a, b) => Math.min(20, 112 / Math.max(a, b));
 
 // ---------- Das Feld und sein Zwilling ----------
 function feldBild(r) {
   const neu = svg('g'), w = wesen(34, 40), d = abstand(r.a, r.b);
-  const eins = feld(88, r.a, r.b, 'da', d), zwei = feld(238, r.b, r.a, 'gelbpunkt', d);
+  const eins = feld(82, r.a, r.b, 'da', d), zwei = feld(248, r.b, r.a, 'gelbpunkt', d);
   // Am Zwilling fehlt die gefragte Zahl: hinten ist die Zahl je Reihe (oben), vorn die Zahl der Reihen (links).
   const bild = svg('g', { class: 'bild' }, eins.punkte, eins.links(r.a), eins.oben(r.b), zwei.punkte,
     r.frage !== 'vorn' && zwei.links(r.b), r.frage !== 'hinten' && zwei.oben(r.a), neu);
@@ -42,7 +42,7 @@ function feldBild(r) {
       }
       // Zwischen den Feldern steht das Gleichheitszeichen, die fehlende Zahl kommt in Grün dazu.
       const e = rechne('mal', r.a, r.b);
-      neu.replaceChildren(svg('text', { class: 'marke gross', x: 163, y: MITTE_Y + 8 }, '='),
+      neu.replaceChildren(svg('text', { class: 'marke gross', x: 160, y: MITTE_Y + 8 }, '='),
         ...(r.frage === 'hinten' ? [zwei.oben(r.a, 'gutzahl')] : r.frage === 'vorn' ? [zwei.links(r.b, 'gutzahl')] : [eins.unten(e, 'gutzahl'), zwei.unten(e, 'gutzahl')]));
       bewege(w, 'hopp');
       await warte(1300);
@@ -97,8 +97,8 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
     ({ was, schritt, knopf: el('button', { class: 'neben', 'aria-label': name, onclick: () => tipp(was, schritt) }, reglerBild(was, schritt)) }));
   const lockt = regler.at(3).knopf;
   function male() {
-    const { a, b } = lage, d = abstand(a, b), eins = feld(88, a, b, 'da', d), zwei = feld(238, b, a, 'gelbpunkt', d), e = a * b;
-    bild.replaceChildren(...eins.punkte, eins.links(a), eins.oben(b), eins.unten(e, 'klein'), svg('text', { class: 'marke gross', x: 163, y: MITTE_Y + 8 }, '='),
+    const { a, b } = lage, d = abstand(a, b), eins = feld(82, a, b, 'da', d), zwei = feld(248, b, a, 'gelbpunkt', d), e = a * b;
+    bild.replaceChildren(...eins.punkte, eins.links(a), eins.oben(b), eins.unten(e, 'klein'), svg('text', { class: 'marke gross', x: 160, y: MITTE_Y + 8 }, '='),
       ...zwei.punkte, zwei.links(b), zwei.oben(a), zwei.unten(e, 'klein'));
     [a, b, b, a].forEach((n, i) => { zahlen[i].textContent = String(n); });
     for (const x of regler) { const neu = aendere(lage, x.was, x.schritt); x.knopf.disabled = neu.a === lage.a && neu.b === lage.b; }

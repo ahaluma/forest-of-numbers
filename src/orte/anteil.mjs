@@ -93,7 +93,7 @@ export function pruefe(raetsel, antwort) {
 }
 
 // Die Rechnung als Teile für die Zeile. Ein Bruch ist ein Paar [oben, unten], null ist das Feld.
-export const zeile = (r) => (r.frage === 'ganz' ? [[r.z, r.n], '×', null, '=', r.z * r.q] : [[r.z, r.n], '×', menge(r), '=', null]);
+export const zeile = (r) => [r.frage === 'ganz' ? null : menge(r), { von: [r.z, r.n] }, r.frage === 'ganz' ? r.z * r.q : null];
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {

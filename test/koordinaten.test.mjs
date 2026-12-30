@@ -18,8 +18,8 @@ test('Lösung und Zeile je Frage', () => {
   assert.equal(loesung(geh(7, 6, 0, -2)), 4);
   assert.deepEqual(zeile({ frage: 'x', x: 3, y: 2, dx: 0, dy: 0 }), ['(', null, '|2)']);
   assert.deepEqual(zeile({ frage: 'y', x: 3, y: 2, dx: 0, dy: 0 }), ['(3|', null, ')']);
-  assert.deepEqual(zeile(geh(2, 3, 4, 0)), ['(2|3)', '+', '(4|0)', '=', '(', null, '|3)']);
-  assert.deepEqual(zeile(geh(7, 6, 0, -2)), ['(7|6)', '−', '(0|2)', '=', '(7|', null, ')']);
+  assert.deepEqual(zeile(geh(2, 3, 4, 0)), ['(2|3)', { weg: 4, hin: '→' }, '=', '(', null, '|3)']);
+  assert.deepEqual(zeile(geh(7, 6, 0, -2)), ['(7|6)', { weg: 2, hin: '↓' }, '=', '(7|', null, ')']);
   assert.equal(passt('x', 3, 3, 0, 0), false, 'gleiche Zahlen zeigen nicht, wer sie vertauscht');
   assert.equal(passt('x', 0, 3, 0, 0), false, 'kein Punkt auf der Achse');
   assert.equal(passt('x', 3, 2, 1, 0), false);

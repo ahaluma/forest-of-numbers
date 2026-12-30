@@ -44,7 +44,7 @@ test('Lösung und Zeile je Frage', () => {
   assert.deepEqual(zeile({ frage: 'bruch', p: 34 }), [[34, 100], '=', null, '%']);
   assert.deepEqual(zeile({ frage: 'dezimal', p: 34 }), [schreibe(34), '=', null, '%']);
   assert.deepEqual(zeile({ frage: 'teil', p: 25 }), ['25 %', '=', [1, null]]);
-  assert.deepEqual(zeile({ frage: 'wert', p: 25, g: 80 }), ['25 %', '×', 80, '=', null]);
+  assert.deepEqual(zeile({ frage: 'wert', p: 25, g: 80 }), [80, { von: '25 %' }, null]);
 });
 
 test('Entdecken: drei Mal das Quadrat, dann die Hälfte, dann ein anderer einfacher Teil', () => {

@@ -4,7 +4,7 @@
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele } from '../basis.mjs';
 import * as logik from '../../src/orte/mal.mjs';
 
-const { REIHEN_MAX, JE_MAX, STRAHL_MAX, FELDER_FUER_WEITER, aendere, zaehlt, produkt } = logik;
+const { REIHEN_MAX, JE_MAX, FELDER_FUER_WEITER, aendere, zaehlt, produkt } = logik;
 
 // ---------- Das Punktefeld ----------
 // SICHT: der Ausschnitt, der zu sehen ist. Bis 5 je Reihe sind die Punkte groß, darüber kleiner, damit 10 passen.
@@ -48,23 +48,26 @@ function feldBild(r, s) {
 
 // ---------- Der Zahlenstrahl: r Sprünge der Weite s ----------
 function strahlBild(r, s) {
-  const n = r * s, X0 = 56, SCHRITT = 8.3, Y = 150, x = (z) => X0 + z * SCHRITT, w = wesen(MITTE, 34), neu = svg('g');
-  const spruenge = Array.from({ length: r }, (_, k) => svg('path', { class: 'sprung',
-    d: `M${x(k * s)} ${Y - 3}Q${x(k * s + s / 2)} ${Y - 16 - s * 7} ${x((k + 1) * s)} ${Y - 3}` }));
+  // Der Strahl reicht einen Sprung über das Ende hinaus. So sind die Sprünge immer so groß, wie es geht.
+  const n = r * s, ende = Math.max(10, n + s), X0 = 56, SCHRITT = 208 / ende, Y = 150, x = (z) => X0 + z * SCHRITT, w = wesen(MITTE, 34), neu = svg('g');
+  const hoch = Math.min(38, 14 + s * SCHRITT * 0.6);
+  const spruenge = Array.from({ length: r }, (_, k) => [svg('path', { class: 'sprung', d: `M${x(k * s)} ${Y - 3}Q${x(k * s + s / 2)} ${Y - 3 - 2 * hoch} ${x((k + 1) * s)} ${Y - 3}` }),
+    svg('text', { class: 'marke klein schrittzahl', x: x(k * s + s / 2), y: Y - 8 - hoch }, `+${s}`)]);
+  // Beschriftet sind die Fünfer vor dem Ziel. Wo der letzte Sprung landet, soll das Kind selbst sagen.
   const bild = svg('g', { class: 'bild' },
-    svg('line', { class: 'strahl', x1: x(0) - 6, x2: x(STRAHL_MAX) + 6, y1: Y, y2: Y }),
-    Array.from({ length: STRAHL_MAX + 1 }, (_, z) => svg('line', { class: 'strahl', x1: x(z), x2: x(z), y1: Y - (z % 5 ? 3 : 7), y2: Y + (z % 5 ? 3 : 7) })),
-    svg('text', { class: 'marke', x: x(0), y: Y + 24 }, '0'), spruenge,
+    svg('line', { class: 'strahl', x1: x(0) - 6, x2: x(ende) + 6, y1: Y, y2: Y }),
+    Array.from({ length: ende + 1 }, (_, z) => svg('line', { class: 'strahl', x1: x(z), x2: x(z), y1: Y - (z % 5 ? 3 : 7), y2: Y + (z % 5 ? 3 : 7) })),
+    Array.from({ length: Math.ceil(n / 5) }, (_, k) => svg('text', { class: 'marke', x: x(k * 5), y: Y + 24 }, String(k * 5))), spruenge,
     // Wo jeder Sprung landet
-    Array.from({ length: r }, (_, k) => svg('circle', { class: 'landung', cx: x((k + 1) * s), cy: Y, r: 3.5 })), neu);
+    Array.from({ length: r }, (_, k) => svg('circle', { class: 'landung', cx: x((k + 1) * s), cy: Y, r: 4.5 })), neu);
   return {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': `${r}×${s}` }, bild, w),
     async spiele(erg) {
       // Die Antwort steht als Zahl an ihrer Stelle am Strahl. Stimmt sie, landet dort der letzte Sprung.
-      const a = Math.min(erg.antwort, STRAHL_MAX + 1);
+      const a = Math.min(erg.antwort, ende);
       neu.replaceChildren(
         svg('circle', { class: erg.richtig ? 'ziel gut rein' : 'ziel schlecht rein', cx: x(a), cy: Y, r: 8 }),
-        svg('text', { class: erg.richtig ? 'marke gut' : 'marke schlecht', x: x(a), y: Y + 28 }, String(erg.antwort)));
+        svg('text', { class: erg.richtig ? 'marke gut' : 'marke schlecht', x: x(a), y: Y + 46 }, String(erg.antwort)));
       if (erg.richtig) bild.classList.add('richtig');
       bewege(w, erg.richtig ? 'hopp' : 'nein');
       await warte(1300);

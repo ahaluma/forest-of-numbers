@@ -9,29 +9,32 @@ const { SPIEL_MUENZEN, WERTE_FUER_WEITER, lege, nimm, zaehlt, loesung, summe, ze
 const SICHT = '0 0 320 240', RADIUS = { 1: 11, 2: 12, 5: 13, 10: 15, 20: 17, 50: 19 };
 
 // Eine Münze um (x, y)
-const muenze = (m, x, y, klasse = '') => [svg('circle', { class: `muenze ${m >= 10 ? 'gold' : 'kupfer'} ${klasse}`, cx: x, cy: y, r: RADIUS[m] }),
-  svg('text', { class: 'marke muenzzahl', x, y: y + 5 }, String(m))];
-// Münzen in Reihen, um mitteX zentriert, ab y. breit: die größte Breite einer Reihe. Gibt Elemente und Plätze zurück.
-function reihen(muenzen, mitteX, y, breit, klasse = '') {
+const muenze = (m, x, y, klasse = '', k = 1) => [svg('circle', { class: `muenze ${m >= 10 ? 'gold' : 'kupfer'} ${klasse}`, cx: x, cy: y, r: RADIUS[m] * k }),
+  svg('text', { class: `marke muenzzahl${k > 1.2 ? ' gross' : ''}`, x, y: y + 5 * k }, String(m))];
+// Münzen in Reihen, um mitteX zentriert, ab y. breit: die größte Breite einer Reihe, k: so viel
+// größer als sonst sind die Münzen. Gibt Elemente und Plätze zurück.
+function reihen(muenzen, mitteX, y, breit, klasse = '', k = 1) {
   const zeilen = [[]];
   let w = 0;
   for (const m of muenzen) {
-    const d = RADIUS[m] * 2 + 6;
+    const d = (RADIUS[m] * 2 + 6) * k;
     if (w + d > breit && zeilen.at(-1).length) { zeilen.push([]); w = 0; }
     zeilen.at(-1).push(m); w += d;
   }
   const elemente = [], plaetze = [];
   zeilen.forEach((zl, j) => {
-    let x = mitteX - zl.reduce((s, m) => s + RADIUS[m] * 2 + 6, -6) / 2;
-    for (const m of zl) { const cx = x + RADIUS[m], cy = y + j * 44; elemente.push(...muenze(m, cx, cy, klasse)); plaetze.push({ x: cx, y: cy, m }); x += RADIUS[m] * 2 + 6; }
+    let x = mitteX - zl.reduce((s, m) => s + (RADIUS[m] * 2 + 6) * k, -6 * k) / 2;
+    for (const m of zl) { const cx = x + RADIUS[m] * k, cy = y + j * 44 * k; elemente.push(...muenze(m, cx, cy, klasse, k)); plaetze.push({ x: cx, y: cy, m, r: RADIUS[m] * k }); x += (RADIUS[m] * 2 + 6) * k; }
   });
-  return { elemente, plaetze, hoch: zeilen.length * 44 };
+  return { elemente, plaetze, hoch: zeilen.length * 44 * k };
 }
 
 // ---------- Die Münzen ----------
 function muenzenBild(r) {
   const neu = svg('g'), w = wesen(34, 40), fehlt = r.frage === 'fehlt';
-  const lage = reihen(r.muenzen, fehlt ? 110 : 160, 110, fehlt ? 150 : 250);
+  // So groß, wie es in einer Reihe geht, höchstens anderthalbmal so groß wie die Münzen der Antwort
+  const platz = fehlt ? 196 : 280, gross = Math.max(1, Math.min(1.5, platz / r.muenzen.reduce((b, m) => b + RADIUS[m] * 2 + 6, 0)));
+  const lage = reihen(r.muenzen, fehlt ? 116 : 160, 110, platz, '', gross);
   const bild = svg('g', { class: 'bild' }, lage.elemente,
     // Beim Ergänzen: rechts das Schild mit dem Ziel
     fehlt && [svg('rect', { class: 'zielschild', x: 226, y: 88, width: 64, height: 44, rx: 10 }), svg('text', { class: 'marke gross', x: 258, y: 119 }, String(r.ziel))], neu);
@@ -50,7 +53,7 @@ function muenzenBild(r) {
       let s = 0;
       for (const p of lage.plaetze) {
         s += p.m;
-        neu.append(svg('text', { class: 'marke klein', x: p.x, y: p.y - RADIUS[p.m] - 5 }, String(s)));
+        neu.append(svg('text', { class: 'marke klein', x: p.x, y: p.y - p.r - 5 }, String(s)));
         await warte(200); if (meiner !== laufNr()) return;
       }
       // Beim Ergänzen kommen die fehlenden Münzen grün umrandet unter das Schild.

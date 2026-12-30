@@ -2,6 +2,7 @@
 // Bild 1 ist ein Beutel mit blauen und gelben Kugeln. Bild 2 ist ein Glücksrad mit blauen und gelben Feldern.
 // Was ein Rätsel ist, steht in src/orte/chance.mjs.
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch, zuViel } from '../basis.mjs';
+import { bruchBild, vonPfeil } from '../formen.mjs';
 import * as logik from '../../src/orte/chance.mjs';
 
 const { ANFANG, WERTE_FUER_WEITER, ZIEHEN, aendere, zaehlt, ziehe, alle, zuegeVon } = logik;
@@ -110,4 +111,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'chance', logik, ziffern: 2, zeilenart: 'chancen', zeigeSpielen, bild: chanceBild, knopf: () => null, stueck: (t) => kugel(t.kugel) };
+export const ort = { id: 'chance', logik, ziffern: 2, zeilenart: 'chancen', zeigeSpielen, bild: chanceBild, knopf: () => null, stueck: (t) => (t.von ? vonPfeil(bruchBild(...t.von)) : kugel(t.kugel)) };

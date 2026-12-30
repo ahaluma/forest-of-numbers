@@ -1,7 +1,7 @@
 // Forest of Numbers, Ort „Fläche“ (Entscheidung 22): die Logik der vier Phasen.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BREIT_MAX, HOCH_MAX, QUADRAT, aendere, zaehlt, quadrate, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/flaeche.mjs';
+import { BREIT_MAX, HOCH_MAX, aendere, zaehlt, quadrate, raetselFuer, beispiel, loesung, pruefe, zeile, schluessel, ausSchluessel } from '../src/orte/flaeche.mjs';
 import { FRAGEN } from '../src/ort.mjs';
 import { zaehleTypische } from './typisch.mjs';
 
@@ -23,10 +23,9 @@ test('Quadrate zählen, Lösung und Zeile je Frage', () => {
   assert.equal(quadrate({ w: 4, h: 3, ecke: { w: 2, h: 1 } }), 10);
   assert.equal(loesung({ frage: 'flaeche', w: 5, h: 3 }), 15);
   assert.equal(loesung({ frage: 'seite', w: 5, h: 3 }), 3);
-  assert.deepEqual(zeile({ frage: 'zaehlen', w: 5, h: 3 }), [QUADRAT, '=', null]);
+  assert.deepEqual(zeile({ frage: 'zaehlen', w: 5, h: 3 }), [{ quadrat: true }, '→', null]);
   assert.deepEqual(zeile({ frage: 'flaeche', w: 5, h: 3 }), [5, '×', 3, '=', null]);
   assert.deepEqual(zeile({ frage: 'seite', w: 5, h: 3 }), [5, '×', null, '=', 15]);
-  assert.doesNotMatch(QUADRAT, /\p{L}/u);
 });
 
 test('Entdecken: Quadrate im Rechteck zählen, dann mit Malzeichen, dann zwei Formen mit fehlender Ecke', () => {

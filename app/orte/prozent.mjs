@@ -4,6 +4,7 @@
 // die Zahl von 0 bis zum Ganzen. Was ein Rätsel ist, steht in src/orte/prozent.mjs.
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
 import { quadrat } from './hundertstel.mjs';
+import { vonPfeil } from '../formen.mjs';
 import * as logik from '../../src/orte/prozent.mjs';
 
 const { TEILE, EIN_TEIL, ANFANG, WERTE_FUER_WEITER, anteil, aendere, zaehlt, loesung } = logik;
@@ -132,7 +133,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   male();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'zaehler rechnung eng' }, zahlP, el('span', {}, '×'), zahlG, el('span', {}, '='), zahlW),
+    el('div', { class: 'zaehler rechnung' }, zahlG, vonPfeil(zahlP), zahlW),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));
@@ -142,4 +143,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'prozent', logik, ziffern: 3, zeigeSpielen, bild: (r) => (r.bild === 'band' ? bandBild(r) : r.bild === 'teile' ? teileBild(r) : feldBild(r)), knopf: () => null };
+export const ort = { id: 'prozent', logik, ziffern: 3, zeigeSpielen, bild: (r) => (r.bild === 'band' ? bandBild(r) : r.bild === 'teile' ? teileBild(r) : feldBild(r)), knopf: () => null, stueck: (t) => vonPfeil(t.von) };

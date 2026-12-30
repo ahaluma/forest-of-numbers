@@ -17,7 +17,7 @@ export const folge = (r) => Array.from({ length: LAENGE }, (_, i) => (r.art === 
 export const schritte = (r) => folge(r).slice(1).map((n, i) => n - folge(r)[i]);
 export function passt(r) {
   if (!ARTEN.includes(r.art) || ![r.a, r.d, r.e].every(Number.isInteger)) return false;
-  if (r.art === 'plus' ? r.d < 1 || r.d > 5 || r.e < 1 || r.e > 5 : r.d !== 0 || r.e !== 0) return false;
+  if (r.art === 'plus' ? r.d < 1 || r.d > 5 || r.e < 1 || r.e > 2 : r.d !== 0 || r.e !== 0) return false;
   return folge(r).every((n) => Number.isInteger(n) && n >= 1 && n <= 99);
 }
 export const fehlt = (r) => (r.frage === 'weiter' ? 4 : 3);
@@ -68,11 +68,12 @@ export function raetselFuer(phase, seed) {
   }
   benutzt.clear();
   if (phase === 'verbinden') {
-    return [mit('weiter', 'plus', offen('strahl'), { d: [2, 4] }), mit('weiter', 'mal', offen('strahl'), { a: [3, 5] }), mit('luecke', 'plus', offen('strahl'), { a: [10, 40], d: [2, 5], e: [2, 5] }),
+    return [mit('weiter', 'plus', offen('strahl'), { d: [2, 4] }), mit('weiter', 'mal', offen('strahl'), { a: [3, 5] }), mit('luecke', 'plus', offen('strahl'), { a: [10, 40], d: [2, 5], e: [1, 2] }),
       mit('weiter', 'halb', offen('strahl')), mit('weiter', 'plus', zu), mit('luecke', 'mal', zu, { a: [1, 6] })];
   }
   if (phase === 'anwenden') {
-    const weit = { a: [1, 40], d: [1, 5], e: [1, 5] };
+    // Der Schritt wächst nur um 1 oder 2, wie im freien Spiel: Sonst rät das Kind, statt die Regel zu sehen.
+    const weit = { a: [1, 40], d: [1, 5], e: [1, 2] };
     return z.mische([mit('weiter', 'plus', zu), mit('weiter', 'plus', zu), mit('weiter', 'plus', zu, weit), mit('weiter', 'plus', zu, weit), mit('luecke', 'plus', zu), mit('luecke', 'plus', zu, weit),
       mit('weiter', 'mal', zu, { a: [1, 6] }), mit('weiter', 'mal', zu, { a: [1, 6] }), mit('luecke', 'mal', zu, { a: [1, 6] }), mit('weiter', 'halb', zu)]);
   }

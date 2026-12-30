@@ -3,6 +3,7 @@
 // aus denselben Teilen ohne Punkte, darüber eine Klammer mit der ganzen Menge.
 // Was ein Rätsel ist, steht in src/orte/anteil.mjs.
 import { el, svg, zeige, laufNr, warte, leer, ZEICHEN, wesen, bewege, handZu, ziele, zeigeFalsch } from '../basis.mjs';
+import { bruchBild, vonPfeil } from '../formen.mjs';
 import * as logik from '../../src/orte/anteil.mjs';
 
 const { ANFANG, WERTE_FUER_WEITER, MENGE, aendere, bruch, zaehlt, menge } = logik;
@@ -128,7 +129,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   male();
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()), ziel, leer()),
-    el('div', { class: 'zaehler rechnung' }, el('span', { class: 'bruch' }, oben, el('i', { class: 'bruchstrich' }), unten), el('span', {}, '×'), el('b', {}, String(MENGE)), el('span', {}, '='), ergebnis),
+    el('div', { class: 'zaehler rechnung' }, el('b', {}, String(MENGE)), vonPfeil(el('span', { class: 'bruch' }, oben, el('i', { class: 'bruchstrich' }), unten)), ergebnis),
     el('div', { class: 'buehne' }, svg('svg', { viewBox: SICHT }, bild, w)),
     el('div', { class: 'regler' }, regler.map((x) => x.knopf)),
     el('div', { class: 'weiter' }, weiter));
@@ -138,4 +139,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'anteil', logik, ziffern: 2, zeigeSpielen, bild: (r) => (r.bild === 'punkte' ? punkteBild(r) : streifenBild(r)), knopf: () => null };
+export const ort = { id: 'anteil', logik, ziffern: 2, zeigeSpielen, bild: (r) => (r.bild === 'punkte' ? punkteBild(r) : streifenBild(r)), knopf: () => null, stueck: (t) => vonPfeil(bruchBild(...t.von)) };

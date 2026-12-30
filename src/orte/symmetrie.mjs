@@ -1,6 +1,6 @@
 // Forest of Numbers, Ort „Symmetrie“ (Entscheidung 50, docs/aufgaben.md).
 // Die Idee: Ein Spiegelbild liegt auf der anderen Seite der Spiegelachse, genauso weit weg. Liegt die Achse bei 10
-// und der Punkt bei 7, dann liegt das Spiegelbild bei 13: 10 − 7 = 13 − 10.
+// und der Punkt bei 7, dann liegt das Spiegelbild bei 13: beide sind 3 von der Achse weg.
 // Die vier Phasen, nur als Logik:
 //   spielen    einen Punkt und die Achse am Zahlenstrahl verschieben, das Spiegelbild wandert mit
 //   entdecken  am Zahlenstrahl: Wo liegt das Spiegelbild? Erst links von der Achse, dann rechts
@@ -88,12 +88,12 @@ export function pruefe(raetsel, antwort) {
   return { richtig: gueltig && a === loesung(raetsel), antwort: gueltig ? a : 0 };
 }
 
-// Die Rechnung als Teile für die Zeile: Beide Abstände zur Achse sind gleich. null ist das Feld.
-// Bei der Achse steht das Feld zweimal da und bekommt beide Male dieselbe Zahl.
+// Die Zeile ist ein kleines Stück Zahlenstrahl: links, Achse, rechts. In der Mitte steht immer die Achse, links und rechts
+// der Punkt und sein Spiegelbild. null ist das Feld. Eine Gleichung (10 − 7 = ☐ − 10) wäre für Kinder ein Umweg.
 export function zeile(r) {
   const q = spiegel(r.m, r.p), links = Math.min(r.p, q), rechts = Math.max(r.p, q);
-  if (r.frage === 'achse') return [null, '−', links, '=', rechts, '−', null];
-  return r.p < r.m ? [r.m, '−', r.p, '=', null, '−', r.m] : [r.p, '−', r.m, '=', r.m, '−', null];
+  if (r.frage === 'achse') return [links, null, rechts];
+  return r.p < r.m ? [r.p, r.m, null] : [null, r.m, r.p];
 }
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).

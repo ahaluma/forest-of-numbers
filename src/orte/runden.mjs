@@ -3,10 +3,11 @@
 // der Mitte steht, rollt zurück, wer hinter der Mitte steht, rollt vor. Genau in der Mitte, bei der 5, geht es vor.
 // Die vier Phasen, nur als Logik:
 //   spielen    das Wesen am Hügel hin- und herschieben, oben steht 47 ≈ 50
-//   entdecken  am Hügel zum Zehner runden: 43 ≈ ☐0, 47 ≈ ☐0, 45 ≈ ☐0, dann 347 ≈ ☐0
-//   verbinden  am geraden Zahlenstrahl, dann zum Hunderter: 347 ≈ ☐00, dann ohne Bild
+//   entdecken  am Hügel zum Zehner runden: 43 ≈ ☐, 47 ≈ ☐, 45 ≈ ☐, dann 347 ≈ ☐
+//   verbinden  am geraden Zahlenstrahl, dann zum Hunderter: 347 ≈ ☐, dann ohne Bild
 //   anwenden   10 Rechnungen: fünf zum Zehner, fünf zum Hunderter
-// Das Feld steht vor den Nullen: 347 ≈ ☐0 fragt nach dem Zehner (35), 347 ≈ ☐00 nach dem Hunderter (3). So zeigt die
+// Beim Wählen steht im Feld die ganze Zahl (47 ≈ 50): Der Hügel zeigt beide Nachbarn. Beim Tippen ist das Bild zugedeckt,
+// deshalb stehen die Nullen schon da: 347 ≈ ☐0 fragt nach dem Zehner (35), 347 ≈ ☐00 nach dem Hunderter (3). So zeigt die
 // Rechnung ohne Wort, auf welche Stelle gerundet wird.
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/runden.mjs.
 import { zufall } from '../zufall.mjs';
@@ -35,22 +36,22 @@ export function art(n, stelle = 10) {
 // Ein Rätsel: { bild, offen, eingabe, n, stelle, wahl }: n wird auf stelle (10 oder 100) gerundet.
 //   bild    'huegel' (zwischen den beiden Nachbarn liegt ein Hügel, die Kuppe kurz vor der Mitte) oder
 //           'strahl' (dieselbe Strecke als gerader Zahlenstrahl)
-// Die Antwort ist die Zahl vor den Nullen: bei 347 ≈ ☐0 die 35, bei 347 ≈ ☐00 die 3.
-export const loesung = (r) => runde(r.n, r.stelle) / r.stelle;
+// Beim Wählen ist die Antwort die gerundete Zahl. Beim Tippen ist sie die Zahl vor den Nullen: bei 347 ≈ ☐0 die 35, bei
+// 347 ≈ ☐00 die 3. nullen(r): wofür die Eingabe steht.
+export const nullen = (r) => (r.eingabe === 'tasten' ? r.stelle : 1);
+export const loesung = (r) => runde(r.n, r.stelle) / nullen(r);
 // Passt diese Zahl? Sie ist nicht schon rund, und die Antwort ist nicht 0.
 export const passt = (n, stelle) => STELLEN.includes(stelle) && Number.isInteger(n) && n > stelle && n < 1000 && n % stelle !== 0;
 
 // Drei Angebote: das richtige und typische Fehler: in die falsche Richtung gerundet (abgeschnitten), die falsche
-// Stelle genommen (bei 347 ≈ ☐0 die 3 oder die 7), einen zu weit.
+// Stelle genommen (347 wird 300 statt 350), einen zu weit. Alle sind runde Zahlen, sonst fielen sie sofort auf.
 function angebote(z, r) {
-  const q = loesung(r), anderer = (q === unten(r.n, r.stelle) / r.stelle ? oben(r.n, r.stelle) : unten(r.n, r.stelle)) / r.stelle;
-  const ziffern = String(r.n).split('').map(Number);
-  const typisch = [anderer, ...z.mische(r.stelle === 10 ? [ziffern.at(-1), ziffern.at(0)] : [ziffern.at(1), Math.round(r.n / 10)]), q + 2, q + 3];
-  return dreiAngebote(z, q, typisch);
+  const q = runde(r.n, r.stelle), anderer = q === unten(r.n, r.stelle) ? oben(r.n, r.stelle) : unten(r.n, r.stelle);
+  return dreiAngebote(z, q, [anderer, ...(r.n > 100 ? [runde(r.n, r.stelle === 10 ? 100 : 10)] : [])], { schritt: r.stelle });
 }
 
 // Das Beispiel, das die Hand stumm vormacht: 42 rollt zurück zur 40.
-export const beispiel = () => ({ bild: 'huegel', offen: true, eingabe: 'zahl', n: 42, stelle: 10, wahl: [5, 4, 2] });
+export const beispiel = () => ({ bild: 'huegel', offen: true, eingabe: 'zahl', n: 42, stelle: 10, wahl: [50, 40, 20] });
 
 export const schluessel = (r) => `${r.stelle}|${r.n}`;
 
@@ -95,8 +96,8 @@ export function pruefe(raetsel, antwort) {
   return { richtig: gueltig && a === loesung(raetsel), antwort: gueltig ? a : 0 };
 }
 
-// Die Rechnung als Teile für die Zeile. null ist das Feld, dahinter stehen die Nullen der Stelle.
-export const zeile = (r) => [r.n, '≈', null, r.stelle === 10 ? '0' : '00'];
+// Die Rechnung als Teile für die Zeile. null ist das Feld. Beim Tippen stehen dahinter die Nullen der Stelle.
+export const zeile = (r) => [r.n, '≈', null, ...(r.eingabe === 'tasten' ? [r.stelle === 10 ? '0' : '00'] : [])];
 
 // Eine Rechnung wiedererkennen, damit das Spiel sich merkt, was schwerfällt (src/ort.mjs).
 export function ausSchluessel(text) {

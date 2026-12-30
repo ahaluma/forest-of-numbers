@@ -10,8 +10,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 ## Ohne Wörter
 
 1. **Das Kind sieht keine Wörter.** Nur Bilder, Zahlen und Zeichen (+, −, ×, ÷, =, ≈, <, >, →, ☐). Einheitenzeichen, die
-   in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm, m, kg, g, ℓ
-   und mℓ (Entscheidungen 49 und 77). Eigenschaften von Figuren haben gezeichnete Zeichen: rechter Winkel, parallele
+   in jeder Sprache gleich sind, gelten als Zeichen: °, %, cm, m, kg, g, ℓ,
+   mℓ und min (Entscheidungen 49, 77 und 96). Eigenschaften von Figuren haben gezeichnete Zeichen: rechter Winkel, parallele
    Seiten, gleich lange Seiten, Spiegelachse (Entscheidungen 85 bis 87). Ausnahmen sind der Name
    des Spiels und der Name, den ein Kind für sein Profil tippt. Test: `test/app.test.mjs`.
 2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
@@ -29,6 +29,17 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 40. **Rechenzeichen stehen nur, wo wirklich gerechnet wird.** Zwei Figuren stehen nie mit einem Plus da, wenn ihre Ecken
     gemeint sind: Viereck + Viereck sieht aus, als ergäbe es ein Achteck. Zwischen einer Figur und ihrer Eigenschaft steht
     ein Pfeil (Quadrat → 4 Ecken), kein Gleichheitszeichen (Entscheidung 95). Test: `test/formen.test.mjs`.
+    Auch zwei Bilder von Dingen stehen nie mit Plus oder Minus da. Gehören sie zusammen, liegen sie in einem Korb.
+
+41. **Die leichteste Schreibweise gewinnt** (Entscheidung 96). Vor jedem neuen oder geänderten Ort jede Aufgabe mit den Augen
+    eines Kindes ansehen, das keine Erklärung bekommt: Was könnte es falsch lesen? Geht es einfacher? Dabei gilt:
+    - Die Schreibweise ist nie schwerer als die Idee. Beim Spiegeln stehen drei Zahlen da, keine Gleichung.
+    - „Von“ ist ein Pfeil, über dem steht, was mit der Zahl geschieht: 18 —1/3→ 6. Es ist kein Malzeichen.
+    - Eine Dauer sieht nie aus wie eine Uhrzeit: 20 min, nicht 0:20.
+    - Mehrere Zahlen hintereinander stehen jede in ihrem eigenen Kreis: 5 1 1 ist sonst 511.
+    - Zur Wahl stehen ganze Antworten: 38 ≈ 40, nicht 38 ≈ ☐0 mit der 4.
+    - Bilder und Schilder sind so groß, wie der Platz es erlaubt, und kein Zeiger oder Schild verdeckt eine Zahl.
+    Tests: `test/regeln.test.mjs` (Bilder ohne Rechenzeichen) und die Tests der Orte.
 
 ## Eine Idee, vier Phasen
 

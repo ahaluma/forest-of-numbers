@@ -27,7 +27,7 @@ test('Das gezeichnete Netz hat genau die Flächen des Körpers', async () => {
 test('Lösung und Zeile je Frage', () => {
   assert.equal(loesung({ frage: 'teile', k: '4▲1■', i: 0 }), 4);
   assert.equal(loesung({ frage: 'netz', k: '4▲1■', i: 0 }), '4▲1■');
-  assert.deepEqual(zeile({ frage: 'teile', k: '4▲1■', i: 0 }), [{ koerper: '4▲1■' }, '=', null, { form: '▲' }, '+', 1, { form: '■' }]);
+  assert.deepEqual(zeile({ frage: 'teile', k: '4▲1■', i: 0 }), [{ koerper: '4▲1■' }, '→', null, { form: '▲' }, 1, { form: '■' }]);
   assert.deepEqual(zeile({ frage: 'koerper', k: '6■' }), [{ netz: '6■' }, '→', null]);
 });
 

@@ -582,6 +582,17 @@ Repository für sich lesbar ist.
     irreführend: Es sieht aus, als ergäben zwei Vierecke ein Achteck. Die Aufgabe ist weg, denn sie übte Plus und nicht das
     Erkennen von Formen. An ihre Stelle kommt die Umkehrung des Zählens: Welche Form hat 5 Ecken? Zwischen einer Form
     und ihrer Zahl von Ecken steht jetzt ein Pfeil statt eines Gleichheitszeichens, wie schon bei den Vierecken.
+96. **Jede Aufgabe mit den Augen eines Kindes** (30.12.2026): Der Auftraggeber bat nach Entscheidung 95, alle Aufgaben aus
+    pädagogischer Sicht zu prüfen: „Je leichter, desto besser.“ Jede Aufgabenart aller 63 Orte wurde auf Handygröße
+    angesehen. 45 Orte blieben, 18 wurden einfacher. **Irreführend waren:** Bilder mit Plus und Minus bei den Säulen (jetzt
+    ein Korb, und neu: Wovon gibt es 8?), Plus zwischen den Flächen eines Körpers, die Dauer 0:25 neben der Uhrzeit 9:05
+    (jetzt 25 min), „von“ als Malzeichen bei Bruchteil, Prozent und Zufall (jetzt ein Pfeil), Zahlenreihen, die wie eine
+    lange Zahl aussahen (Muster, Teiler), und ein graues Quadrat, das wie ein leeres Feld aussah (Fläche). **Zu schwer
+    waren:** Gleichungen beim Spiegeln (jetzt drei Zahlen mit der Achse in der Mitte), Zahlenpaare mit Plus bei den
+    Koordinaten (jetzt ein Schild wie 5 →), ☐ × 100 000 bei den großen Zahlen (jetzt ☐00 000), halbe Antworten beim Runden
+    und Folgen, deren Schritt um bis zu 5 wuchs. **Zu klein oder verdeckt waren:** die Zahlenstrahlen beim Malnehmen, die
+    Punkte bei den Tauschaufgaben, die Spielmünzen und die Zahl unter dem großen Zeiger. Der Unterschied zweier Säulen
+    entfällt, bis es dafür ein klares Bild gibt. Daraus wurde Regel 41.
 
 ## Noch offen
 

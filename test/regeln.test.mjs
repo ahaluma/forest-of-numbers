@@ -97,6 +97,15 @@ test('Jeder Ort: Das freie Spiel zeigt den Fortschritt als Punkte, und die Antwo
   }
 });
 
+test('Jeder Ort: Zwischen Bildern steht nie ein Plus oder Minus (Regel 40)', () => {
+  // Nur die Mathematik selbst darf Dinge verbinden. Kisten auf der Waage stehen für eine Zahl.
+  const bild = (t) => t !== null && typeof t === 'object' && !Array.isArray(t);
+  for (const [id, l] of Object.entries(logik)) for (const seed of SEEDS.slice(0, 40)) for (const phase of ['entdecken', 'verbinden', 'anwenden']) for (const r of l.raetselFuer(phase, seed)) {
+    const teile = l.zeile(r) ?? [];
+    teile.forEach((t, i) => { if (['+', '−'].includes(t)) assert(!(bild(teile[i - 1]) && bild(teile[i + 1])), `${id}: ${l.schluessel(r)}`); });
+  }
+});
+
 test('Jeder Ort steht in der Liste der Dateien für offline', () => {
   const sw = lies('sw.js');
   for (const { id } of ORTE) for (const ordner of ['app', 'src']) assert(sw.includes(`'${ordner}/orte/${id}.mjs'`), `${ordner}/orte/${id}.mjs fehlt in sw.js`);

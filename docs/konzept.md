@@ -157,7 +157,7 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Schriftlich minus | Stelle für Stelle abziehen, wenn es nicht reicht, links eins holen und zu zehn machen | Stellentafel mit Plättchen | Rechnung untereinander | ab 9 Jahren |
 | Schriftlich mal | Jede Stelle einzeln malnehmen und die Teile zusammenzählen: 34 × 6 = 180 + 24 | Rechteck, nach Stellen geteilt | Rechnung untereinander | ab 9 Jahren |
 | Schriftlich geteilt | In Stücken teilen: 72 ÷ 3 = 60 ÷ 3 + 12 ÷ 3 = 20 + 4 | Rechteck, in Stücke geteilt | Rechnung untereinander, Stück für Stück abziehen | ab 10 Jahren |
-| Symmetrie | Das Spiegelbild liegt genauso weit von der Achse weg: 10 − 7 = 13 − 10 | Zahlenstrahl mit Spiegelachse | Kästchengitter mit Figur | ab 9 Jahren |
+| Symmetrie | Das Spiegelbild liegt genauso weit von der Achse weg: 7 und 13 bei der Achse 10 | Zahlenstrahl mit Spiegelachse | Kästchengitter mit Figur | ab 9 Jahren |
 | Fläche | Quadrate zählen, im Rechteck Breite mal Höhe | Gitter aus Quadraten | Umriss mit Seitenlängen | ab 9 Jahren |
 | Uhr | Der große Zeiger zählt die Minuten in Fünferschritten, eine Runde sind 60 | Zifferblatt mit zwei Zeigern | die Stunde als Band von 0 bis 60 | ab 8 Jahren |
 | Hunderter | Zehn Zehner sind ein Hunderter, jede Ziffer zählt an ihrer Stelle | Platten, Stangen und Würfel | Stellentafel | ab 8 Jahren |

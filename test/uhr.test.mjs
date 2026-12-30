@@ -37,8 +37,8 @@ test('Lösung, Zeiger und Zeile je Frage', () => {
   assert.deepEqual(zeile({ ...r, frage: 'stunde' }), [null, ':40']);
   assert.deepEqual(zeile({ h: 7, m: 0, d: 0, frage: 'stunde' }), [null, ':00']);
   assert.deepEqual(zeile({ ...r, frage: 'minuten' }), ['3:', null]);
-  assert.deepEqual(zeile({ h: 3, m: 15, d: 20, frage: 'spaeter' }), ['3:15', '+', '0:20', '=', '3:', null]);
-  assert.deepEqual(zeile({ ...r, frage: 'voll' }), ['3:40', '+', '0:', null, '=', '4:00']);
+  assert.deepEqual(zeile({ h: 3, m: 15, d: 20, frage: 'spaeter' }), ['3:15', '+', 20, 'min', '=', '3:', null]);
+  assert.deepEqual(zeile({ ...r, frage: 'voll' }), ['3:40', '+', null, 'min', '=', '4:00']);
   assert.deepEqual(zeile({ h: 12, m: 40, d: 0, frage: 'voll' }).at(-1), '1:00');
 });
 
