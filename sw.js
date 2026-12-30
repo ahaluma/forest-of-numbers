@@ -5,7 +5,7 @@
 // Auf derselben Domain (ahaluma.github.io) liegen noch andere Seiten mit eigenen Vorräten. Dieser Service Worker
 // räumt nur Vorräte mit seinem eigenen Vorsatz weg.
 const VORSATZ = 'forest-of-numbers-';
-const SPEICHER = `${VORSATZ}53`;
+const SPEICHER = `${VORSATZ}54`;
 // So lange wartet das Spiel auf das Netz, bevor es den Vorrat nimmt. Bei sehr schlechtem Netz hinge es sonst, bis
 // der Browser aufgibt.
 const GEDULD_MS = 3000;
@@ -51,6 +51,7 @@ const DATEIEN = [
   'app/orte/erweitern.mjs',
   'app/orte/fuenf.mjs',
   'app/formen.mjs',
+  'app/koerper.mjs',
   'app/strahl.mjs',
   'app/orte/muster.mjs',
   'app/orte/kette.mjs',
@@ -62,6 +63,10 @@ const DATEIEN = [
   'app/orte/dezimalplus.mjs',
   'app/orte/rest.mjs',
   'app/orte/vorrang.mjs',
+  'app/orte/gewicht.mjs',
+  'app/orte/koerper.mjs',
+  'app/orte/teiler.mjs',
+  'app/orte/dreieck.mjs',
   'app/orte/mittel.mjs',
   'app/orte/winkel.mjs',
   'app/orte/koordinaten.mjs',
@@ -119,6 +124,10 @@ const DATEIEN = [
   'src/orte/dezimalplus.mjs',
   'src/orte/rest.mjs',
   'src/orte/vorrang.mjs',
+  'src/orte/gewicht.mjs',
+  'src/orte/koerper.mjs',
+  'src/orte/teiler.mjs',
+  'src/orte/dreieck.mjs',
   'src/orte/mittel.mjs',
   'src/orte/winkel.mjs',
   'src/orte/koordinaten.mjs',

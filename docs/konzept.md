@@ -183,6 +183,10 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Teilen mit Rest | Nicht alles geht auf, der Rest ist kleiner als eine Gruppe | Punkte in Gruppen | gleiche Sprünge am Zahlenstrahl | ab 9 Jahren |
 | Punkt vor Strich | Reihen bleiben zusammen, deshalb mal vor plus | einzelne Punkte und Reihen | Sprünge am Zahlenstrahl | ab 10 Jahren |
 | Durchschnitt | Alle Türme gleich hoch machen, ohne etwas dazuzulegen | Türme aus Bausteinen | Punkte am Zahlenstrahl mit Stütze | ab 11 Jahren |
+| Liter und Kilogramm | Tausend kleine sind ein großes | Krüge mit Strichen | Waage mit Blöcken und Gewichten | ab 9 Jahren |
+| Körper und Netze | Ein Körper besteht aus Flächen, aufgeklappt sind sie sein Netz | Körper in Schrägansicht | Netz | ab 9 Jahren |
+| Teiler und Primzahlen | Teiler sind die Seiten aller Rechtecke einer Zahl | Rechtecke aus Kästchen | Teiler in einer Reihe mit Bögen | ab 10 Jahren |
+| Fläche vom Dreieck | Ein Dreieck ist halb so groß wie sein Rechteck | Dreieck im Kästchengitter | zwei gleiche Dreiecke | ab 11 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
@@ -197,7 +201,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 76). Neue Ideen kommen hier dazu. |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 80). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.
