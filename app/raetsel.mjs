@@ -2,7 +2,7 @@
 // Der Ort liefert die Logik (src/orte/…) und seine Bilder: ort.logik, ort.bild(raetsel) und ort.knopf(zahl, raetsel).
 // Eine Antwort bekommt kein Kreuz: Das Bild spielt aus, was sie bewirkt. Nach zwei falschen Versuchen zeigt die Hand
 // die Lösung.
-import { el, zeige, laufNr, warte, leer, ZEICHEN, handZu, schritte, klinge } from './basis.mjs';
+import { el, zeige, laufNr, warte, leer, ZEICHEN, handZu, schritte } from './basis.mjs';
 import { VERSUCHE, wertung } from '../src/ort.mjs';
 
 // rd: { phase, liste, nr, ergebnis }. vormachen: Die Hand löst das Beispiel, das Kind schaut zu, danach kommt das
@@ -76,7 +76,6 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     buehne.classList.remove('zu');
     await bild.spiele(erg);
     if (meiner !== laufNr()) return;
-    if (erg.richtig) klinge('gewonnen');
     if (erg.richtig) return weiter(wertung({ versuche, hilfe, gezeigt: false }));
     await warte(300);
     if (meiner !== laufNr()) return;

@@ -15,9 +15,6 @@ aussehen.
 Eine Aufgabenart heißt im Spiel **Ort**. Ein Ort lehrt genau eine mathematische Idee. Das Kind sieht keine Wörter,
 nur Bilder, Zahlen und Zeichen.
 
-**Zwei Wege zu den Aufgaben:** auf der Karte mit den Bäumen und im Abenteuer mit dem Fuchs. Die Aufgaben sind dieselben.
-Wie sie im Abenteuer verteilt sind, steht in [abenteuer.md](abenteuer.md).
-
 **Drei Fassungen:** Das Spiel gibt es in deutscher, englischer und nepalischer Schreibweise. Die Beispiele in diesem
 Dokument stehen in der Grundform (2 × 3, 6 ÷ 2, 0,5). Im Spiel sieht das Kind je nach Fassung 2 · 3, 6 : 2 und 0,5
 (Deutsch), 2 × 3, 6 ÷ 2 und 0.5 (Englisch) oder २ × ३, ६ ÷ २ und ०.५ (Nepali). Die Aufgaben selbst sind in allen
@@ -810,8 +807,6 @@ Phasen bei „Das ganze Einmaleins“.
 - **Zweites Bild: der Umriss.** Nur der Rand des Rechtecks. Unten steht die Breite, links die Höhe. Ist die Höhe
   gesucht, steht dort ein leeres Feld und im Rechteck seine Fläche.
 - **Das Zeichen ▢** in der Rechnung heißt „wie viele Quadrate?“.
-
-Im Abenteuer ist das Gitter ein Beet: Jedes Quadrat bekommt eine Blume, was nicht passt, liegt daneben.
 
 ### Ablauf
 
@@ -1991,8 +1986,6 @@ Phasen bei „Das ganze Einmaleins“.
 - **Das Feld für beide Zahlen:** Sind Gruppen und Rest gefragt, stehen das Malzeichen, die Gruppengröße und das Plus
   schon im Feld. Das Kind tippt zwei Ziffern, die erste vor das Malzeichen, die zweite hinter das Plus. Geht es auf, ist
   der Rest 0.
-
-Im Abenteuer sind die Gruppen Boote und die Punkte Frösche. Wer keinen Platz findet, bleibt gelb am Ufer.
 
 ### Ablauf
 

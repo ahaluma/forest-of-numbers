@@ -11,9 +11,6 @@ Das Konzept steht in [docs/konzept.md](docs/konzept.md), ausführlich mit Bilder
 
 Spielen: <https://ahaluma.github.io/forest-of-numbers/>
 
-Ein Versuch daneben: das **Abenteuer**, dieselben Ideen in einer Landschaft mit einem Fuchs, nach dem Vorbild von Fuchsinseln:
-<https://ahaluma.github.io/forest-of-numbers/abenteuer.html>. Beschrieben in [docs/abenteuer.md](docs/abenteuer.md).
-
 Gebaut sind dreiundsechzig Orte als rohes Spielzeug mit einfachen Formen: **„Ergänzen zur 10“**, **„Plus und Minus bis 10“**,
 **„Verdoppeln und Halbieren“**, **„Vergleichen“**, **„Zehner und Einer“**, **„Über den Zehner“**, **„Im Hunderterfeld“**, **„Plus und Minus bis 100“**, **„Malnehmen als
 Reihen“**, **„Teilen als Verteilen“**, **„Das ganze Einmaleins“**, **„Brüche als Teile“**, **„Fläche“**, **„Zehntel“**, **„Unter null“**, **„Waage“**, **„Umfang“**, **„Hunderter“**, **„Uhr“**, **„Tausender“**, **„Über den Zehner bis 100“**, **„Brüche vergleichen“**, **„Hundertstel“**, **„Prozent“**, **„Runden“**, **„Volumen“**, **„Brüche erweitern“**, **„Die Kraft der Fünf“** und **„Muster“**, **„Winkel“**, **„Verhältnis“**, **„Tauschaufgaben“**, **„Schriftlich plus“**, **„Spielmünzen“**, **„Längen“**, **„Symmetrie“**, **„Große Zahlen“**, **„Koordinaten“**, **„Schriftlich minus“**, **„Schriftlich mal“**, **„Schriftlich geteilt“**, **„Muster aus Farben und Formen“**, **„Formen erkennen“**, **„Wachsende Folgen“**, **„Bruchteil einer Menge“**, **„Brüche addieren und abziehen“**, **„Plus und Minus mit Komma“**, **„Teilen mit Rest“**, **„Punkt vor Strich“**, **„Durchschnitt“**, **„Liter und Kilogramm“**, **„Körper und Netze“**, **„Teiler und Primzahlen“**, **„Fläche vom Dreieck“**, **„Drehen und Schieben“**, **„Schriftlich mal mit zwei Stellen“**, **„Zufall“**, **„Winkel im Dreieck“**, **„Vierecke sortieren“**, **„Spiegelachsen“**, **„Möglichkeiten zählen“**, **„Dreiecke sortieren“**, **„Säulen ablesen“**. Jeder ist in [docs/aufgaben.md](docs/aufgaben.md) beschrieben. Das Spiel beginnt in einer Welt, die jeden Ort als Baum zeigt. Ein Ort öffnet sich, wenn
@@ -91,7 +88,6 @@ npm start   # Spiel lokal unter http://localhost:8080
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |
 | `docs/konzept.md` | das Konzept in Kurzfassung |
-| `docs/abenteuer.md` | das Abenteuer: Landschaft, Aufgaben, Sterne, Ton |
 | `docs/regeln.md` | die Regeln, denen jeder Ort folgt, auch jeder künftige |
 | `docs/aufgaben.md` | jede Aufgabenart in einfachen Worten: Ziel, Ablauf, Stufen |
 | `docs/entscheidungen.md` | alle Entscheidungen mit Datum |

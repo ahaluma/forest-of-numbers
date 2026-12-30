@@ -10,17 +10,85 @@ import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setz
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { starteFassung, sprachknopf, elternknopf } from './land.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
-import { OBERFLAECHE } from './orte.mjs';
-import { SCHLUESSEL, speicher } from './speicher.mjs';
+import { ort as zehn } from './orte/zehn.mjs';
+import { ort as plus } from './orte/plus.mjs';
+import { ort as doppelt } from './orte/doppelt.mjs';
+import { ort as vergleich } from './orte/vergleich.mjs';
+import { ort as stellen } from './orte/stellen.mjs';
+import { ort as zwanzig } from './orte/zwanzig.mjs';
+import { ort as hundert } from './orte/hundert.mjs';
+import { ort as bis100 } from './orte/bis100.mjs';
+import { ort as mal } from './orte/mal.mjs';
+import { ort as teilen } from './orte/teilen.mjs';
+import { ort as einmaleins } from './orte/einmaleins.mjs';
+import { ort as uhr } from './orte/uhr.mjs';
+import { ort as prozent } from './orte/prozent.mjs';
+import { ort as hundertstel } from './orte/hundertstel.mjs';
+import { ort as bruchvgl } from './orte/bruchvgl.mjs';
+import { ort as uebertrag } from './orte/uebertrag.mjs';
+import { ort as hunderter } from './orte/hunderter.mjs';
+import { ort as tausender } from './orte/tausender.mjs';
+import { ort as bruch } from './orte/bruch.mjs';
+import { ort as flaeche } from './orte/flaeche.mjs';
+import { ort as umfang } from './orte/umfang.mjs';
+import { ort as runden } from './orte/runden.mjs';
+import { ort as volumen } from './orte/volumen.mjs';
+import { ort as erweitern } from './orte/erweitern.mjs';
+import { ort as fuenf } from './orte/fuenf.mjs';
+import { ort as muster } from './orte/muster.mjs';
+import { ort as kette } from './orte/kette.mjs';
+import { ort as formen } from './orte/formen.mjs';
+import { ort as wachsen } from './orte/wachsen.mjs';
+import { ort as balken } from './orte/balken.mjs';
+import { ort as anteil } from './orte/anteil.mjs';
+import { ort as bruchplus } from './orte/bruchplus.mjs';
+import { ort as dezimalplus } from './orte/dezimalplus.mjs';
+import { ort as rest } from './orte/rest.mjs';
+import { ort as vorrang } from './orte/vorrang.mjs';
+import { ort as gewicht } from './orte/gewicht.mjs';
+import { ort as koerper } from './orte/koerper.mjs';
+import { ort as teiler } from './orte/teiler.mjs';
+import { ort as dreieck } from './orte/dreieck.mjs';
+import { ort as drehen } from './orte/drehen.mjs';
+import { ort as grossmal } from './orte/grossmal.mjs';
+import { ort as chance } from './orte/chance.mjs';
+import { ort as winkelsumme } from './orte/winkelsumme.mjs';
+import { ort as vierecke } from './orte/vierecke.mjs';
+import { ort as achsen } from './orte/achsen.mjs';
+import { ort as kombi } from './orte/kombi.mjs';
+import { ort as dreieckarten } from './orte/dreieckarten.mjs';
+import { ort as mittel } from './orte/mittel.mjs';
+import { ort as winkel } from './orte/winkel.mjs';
+import { ort as koordinaten } from './orte/koordinaten.mjs';
+import { ort as verhaeltnis } from './orte/verhaeltnis.mjs';
+import { ort as tausch } from './orte/tausch.mjs';
+import { ort as schriftlich } from './orte/schriftlich.mjs';
+import { ort as schriftminus } from './orte/schriftminus.mjs';
+import { ort as schriftmal } from './orte/schriftmal.mjs';
+import { ort as schriftgeteilt } from './orte/schriftgeteilt.mjs';
+import { ort as muenzen } from './orte/muenzen.mjs';
+import { ort as laengen } from './orte/laengen.mjs';
+import { ort as symmetrie } from './orte/symmetrie.mjs';
+import { ort as grosszahl } from './orte/grosszahl.mjs';
+import { ort as dezimal } from './orte/dezimal.mjs';
+import { ort as negativ } from './orte/negativ.mjs';
+import { ort as waage } from './orte/waage.mjs';
 import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
 import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
+const OBERFLAECHE = { zehn, vierecke, achsen, kombi, dreieckarten, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
 let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
+// Ohne localStorage (etwa im privaten Modus mancher Browser) spielt das Spiel, merkt sich aber nichts.
+const SCHLUESSEL = 'forest-of-numbers-profile';
+const speicher = (() => {
+  try { localStorage.setItem('forest-of-numbers-probe', '1'); localStorage.removeItem('forest-of-numbers-probe'); return localStorage; }
+  catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
+})();
 let ablage = leseAblage(speicher.getItem(SCHLUESSEL));
 function sichere(neu) {
   ablage = neu;
