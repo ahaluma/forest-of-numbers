@@ -5,6 +5,7 @@
 // (app/raetsel.mjs). Was ein Rätsel ist und was richtig ist, entscheidet die Logik unter src/.
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte,
 // ?runde=40 tut so, als hätte das Kind schon 40 Runden gespielt (für Tests der gemischten Runde).
+import { schild } from './schilder.mjs';
 import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { starteFassung, sprachknopf, elternknopf } from './land.mjs';
@@ -50,10 +51,10 @@ import { ort as grosszahl } from './orte/grosszahl.mjs';
 import { ort as dezimal } from './orte/dezimal.mjs';
 import { ort as negativ } from './orte/negativ.mjs';
 import { ort as waage } from './orte/waage.mjs';
-import { leseStand, neuerStand, nachPhase, naechstePhase, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
+import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
-import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde } from '../src/profile.mjs';
+import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
 const OBERFLAECHE = { zehn, plus, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
@@ -131,15 +132,16 @@ function zeigeWelt() {
     const schloss = !auf && el('span', { class: 'schloss' }, ZEICHEN.schloss(),
       [1, 2, 3].map((n) => el('i', { class: stand(o.braucht.ort).gewachsen >= n ? 'voll' : '' })));
     const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, 'aria-disabled': auf ? null : 'true',
-      'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schloss,
-      auf && el('span', { class: 'punkte' }, PHASEN.map((_, n) => el('i', { class: stand(o.id).gewachsen > n ? 'voll' : '' }))));
+      'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schild(o.id), schloss,
+      auf && el('span', { class: 'punkte' }, PHASEN.map((_, n) => el('i', { class: stand(o.id).gewachsen > n ? 'voll' : PHASEN.indexOf(stand(o.id).mitten?.phase) === n ? 'halb' : '' }))));
     knoepfe.set(o.id, knopf);
     return knopf;
   });
   const ziel = knoepfe.get(lockt);
   const ich = el('button', { class: 'rund ich', 'aria-label': '☺', onclick: zeigeStart }, svg('svg', { viewBox: '0 0 44 44', 'aria-hidden': 'true' }, wesen(22, 22)));
   // Sind Orte nach ihrer Pause wieder dran, lockt oben rechts die gemischte Runde (Entscheidung 28). Sonst fehlt der Knopf.
-  const gemischt = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), gespielt()).length
+  // Auch eine angefangene Runde bleibt erreichbar (Entscheidung 65).
+  const gemischt = angefangeneMischung() || orteDerRunde(alleStaende(), ORTE.map((o) => o.id), gespielt()).length
     ? el('button', { class: 'rund gemischt puls', 'aria-label': '↻', onclick: starteGemischt }, ZEICHEN.wieder()) : null;
   // Der Sprachknopf und der Weg zur Elternseite stehen auch hier (Entscheidungen 57 und 58): Ein einzelnes Kind kommt
   // gleich in seine Welt und sieht die Seite mit den Kindern sonst nie.
@@ -154,13 +156,14 @@ function zeigeWelt() {
 // gewachsen: Der Baum ist gerade größer geworden. letzte: die Wertung der zehn Rechnungen aus Anwenden, als Punkte.
 // neuerWeg: Gerade hat sich ein Weg zu einem anderen Ort geöffnet, der Pfeil zurück zur Welt lockt.
 function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false) {
-  const s = stand(id);
-  const los = el('button', { class: neuerWeg ? 'gross' : 'gross puls', 'aria-label': '▶', onclick: () => starte(id, naechstePhase(s)) }, ZEICHEN.los());
+  // Eine angefangene Runde zeigt oben ihre Punkte: So weit ist das Kind schon, hier geht es weiter (Entscheidung 65).
+  const s = stand(id), phase = naechstePhase(s), mitten = angefangen(s, phase);
+  const los = el('button', { class: neuerWeg ? 'gross' : 'gross puls', 'aria-label': '▶', onclick: () => starte(id, phase) }, ZEICHEN.los());
   // Das freie Spiel bleibt offen, sobald es einmal gespielt ist
   const frei = s.gewachsen >= 1 ? el('button', { class: 'neben', 'aria-label': '○', onclick: () => starte(id, 'spielen') }, ZEICHEN.feld()) : el('span', { class: 'neben versteckt' });
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: neuerWeg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
-      letzte ? schritte(letzte.length, -1, letzte, true) : null, leer()),
+      letzte ? schritte(letzte.length, -1, letzte, true) : mitten ? schritte(mitten.von, mitten.ergebnis.length, phase === 'anwenden' ? mitten.ergebnis : mitten.ergebnis.map(() => 'ohne')) : null, el('span', { class: 'rund schildplatz' }, schild(id))),
     el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen), gewachsen && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
     phasenLeiste(s.gewachsen, PHASEN.length, gewachsen),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
@@ -170,14 +173,19 @@ function starte(id, phase) {
   seed += 1;
   const ort = OBERFLAECHE[id], zurueck = () => zeigeOrt(id);
   if (phase === 'spielen') return ort.zeigeSpielen({ erstesMal: stand(id).gewachsen === 0, zurueck, fertig: () => phaseFertig(id, 'spielen') });
-  let liste = ort.logik.raetselFuer(phase, seed);
+  // Eine angefangene Runde geht dort weiter, wo das Kind sie verlassen hat, mit denselben Rätseln (Entscheidung 65)
+  const alt = angefangen(stand(id), phase), rundenSeed = alt?.seed ?? seed;
+  let liste = ort.logik.raetselFuer(phase, rundenSeed);
   // Anwenden passt sich an: Was diesem Kind schwerfällt, kommt wieder (Entscheidung 9)
-  if (phase === 'anwenden') liste = passeAn(liste, stand(id).schwer, ort.logik, zufall(seed + 1));
+  if (phase === 'anwenden') liste = passeAn(liste, stand(id).schwer, ort.logik, zufall(rundenSeed + 1));
   // Anwenden endet früh: nach vier Rechnungen hintereinander ohne Hilfe, oder wenn es nicht mehr zu bestehen ist
-  const rd = { phase, liste, nr: 0, ergebnis: [], genug: phase === 'anwenden' ? (ergebnis) => urteil(ergebnis) !== null : null };
+  const genug = phase === 'anwenden' ? (ergebnis) => urteil(ergebnis) !== null : null;
+  const ergebnis = alt && alt.von === liste.length && !genug?.(alt.ergebnis) ? [...alt.ergebnis] : [];
+  const sichereRunde = (e) => sichere(mitStand(ablage, kind().id, id, { ...stand(id), mitten: { phase, seed: rundenSeed, von: liste.length, ergebnis: [...e] } }));
+  const rd = { phase, liste, nr: ergebnis.length, ergebnis, genug, sichere: sichereRunde };
   const fertig = () => phaseFertig(id, phase, phase !== 'anwenden' || urteil(rd.ergebnis) === 'gekonnt', rd);
   // Vor den ersten Rätseln macht die Hand stumm ein Beispiel vor
-  return zeigeRaetsel(ort, rd, { vormachen: phase === 'entdecken', zurueck, fertig });
+  return zeigeRaetsel(ort, rd, { vormachen: phase === 'entdecken' && rd.nr === 0, zurueck, fertig });
 }
 
 // Eine Phase ist zu Ende: Stand und Verlauf des Kindes sichern, dann zurück zum Baum.
@@ -197,14 +205,24 @@ function phaseFertig(id, phase, geschafft = true, rd = null) {
 function starteGemischt() {
   seed += 1;
   const vorher = gespielt(), ids = orteDerRunde(alleStaende(), ORTE.map((o) => o.id), vorher);
-  if (ids.length === 0) return zeigeWelt();
-  const folge = abwechselnd(ids.map((id, i) => {
+  const alt = angefangeneMischung();
+  if (ids.length === 0 && !alt) return zeigeWelt();
+  const folge = alt?.folge ?? abwechselnd(ids.map((id, i) => {
     const { logik } = OBERFLAECHE[id], { schwer } = stand(id);
     const liste = passeAn(logik.raetselFuer('anwenden', seed + i), schwer, logik, zufall(seed + 100 + i));
     return aufgabenAus(liste, schwer, logik).map((r) => ({ id, r }));
   }));
-  const rd = { phase: 'anwenden', liste: folge.map((x) => x.r), orte: folge.map((x) => OBERFLAECHE[x.id]), nr: 0, ergebnis: [] };
+  const rd = { phase: 'anwenden', liste: folge.map((x) => x.r), orte: folge.map((x) => OBERFLAECHE[x.id]), nr: alt?.ergebnis.length ?? 0, ergebnis: alt?.ergebnis ?? [],
+    sichere: (e) => sichere(mitGemischt(ablage, kind().id, { folge: folge.map((x) => [x.id, OBERFLAECHE[x.id].logik.schluessel(x.r)]), ergebnis: [...e] })) };
   return zeigeRaetsel(null, rd, { zurueck: zeigeWelt, fertig: () => gemischtFertig(folge, rd, vorher) });
+}
+// Eine gemischte Runde, die das Kind verlassen hat: dieselben Aufgaben, aus ihren Schlüsseln neu gebaut. Gibt es einen
+// Ort oder eine Aufgabe nicht mehr, beginnt eine neue Runde.
+function angefangeneMischung() {
+  const g = kind().gemischt;
+  if (!g) return null;
+  const folge = g.folge.map(([id, schluessel]) => ({ id, r: OBERFLAECHE[id]?.logik.ausSchluessel(schluessel) }));
+  return folge.every((x) => x.r) ? { folge, ergebnis: [...g.ergebnis] } : null;
 }
 // Die Runde ist zu Ende: Jeder Ort merkt sich, was schwerfiel, und ruht länger oder wieder kurz.
 function gemischtFertig(folge, rd, vorher) {
@@ -219,6 +237,7 @@ function gemischtFertig(folge, rd, vorher) {
     });
     neu = mitStand(neu, k.id, id, nachRunde(s, werte, vorher));
   }
+  neu = mitGemischt(neu, k.id, null);
   sichere(mitRunde(neu, k.id, { ort: 'gemischt', phase: 'gemischt', ergebnis: rd.ergebnis, jetzt: heute() * 86400000 }));
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()), schritte(rd.ergebnis.length, -1, rd.ergebnis, true), leer()),

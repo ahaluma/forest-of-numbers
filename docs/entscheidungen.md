@@ -467,6 +467,15 @@ Repository für sich lesbar ist.
     aufgeht. Bei schriftlichem Plus und Minus sind die Spalten umrahmt, die nicht stimmen. Zählt das Bild etwas ab und
     ist die Antwort zu groß, fehlen die Nummern, weil die letzte die Lösung wäre. Erst nach dem zweiten Fehler zeigt
     die Hand die Lösung. `test/falsch.test.mjs` spielt an jedem Ort falsche Antworten durch.
+64. **Jeder Ort hat sein Schild** (30.12.2026): Auf der Karte sahen alle Orte gleich aus, ein Kind fand die Uhr nicht
+    wieder. Jetzt steht links unten an jedem Baum ein kleines Bild vom Hauptbild des Ortes: ein Zifferblatt, zwei
+    Münzen, ein Lineal. Dasselbe Schild steht oben rechts am Ort. Auch geschlossene Orte zeigen es, so sieht das Kind,
+    was noch kommt. Der Baum bleibt, denn er zeigt den Fortschritt (`app/schilder.mjs`).
+65. **Eine angefangene Runde geht nicht verloren** (30.12.2026): Wer mitten in einer Runde ging, fing wieder von vorn
+    an. Jetzt wird nach jedem Rätsel gesichert, und die Runde geht mit denselben Rätseln weiter, auch nach dem Schließen
+    des Spiels. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist der Punkt der Phase halb voll. Das gilt
+    auch für die gemischte Runde. Das freie Spiel beginnt weiter neu: Es ist kurz und hat keine Aufgaben. Ändert sich
+    zwischendurch, was dem Kind schwerfällt, beginnt ein angefangenes Anwenden neu.
 
 ## Noch offen
 

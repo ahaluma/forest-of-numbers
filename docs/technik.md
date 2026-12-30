@@ -61,10 +61,11 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/orte/teilen.mjs` | der Ort „Teilen als Verteilen“: Rätsel und Prüfen. Reine Logik |
 | `src/orte/plus.mjs`, `src/orte/doppelt.mjs` | die Orte „Plus und Minus bis 10“ und „Verdoppeln und Halbieren“ |
 | `src/regeln.mjs` | wann Anwenden bestanden ist (Regel der Station) |
+| `app/schilder.mjs` | das kleine Bild jedes Ortes für die Karte |
 | `src/zufall.mjs` | Zufall mit Startwert |
 | `src/angebote.mjs` | drei Antworten zur Auswahl, gleich für jeden Ort |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
-| `test/` | Tests mit `node:test` |
+| `test/` | Tests mit `node:test`. `dom.mjs` ersetzt darin den Browser, `typisch.mjs` prüft typische Fehler |
 | `werkzeug/server.mjs` | kleiner Webserver für `npm start` |
 
 Logik und Oberfläche sind getrennt: Alles unter `src/` läuft ohne Browser und ist getestet. Die Dateien unter `app/` fragen die
@@ -85,7 +86,7 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen,
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
-4. seine Dateien in `DATEIEN` in `sw.js`,
+4. sein Schild in `app/schilder.mjs` und seine Dateien in `DATEIEN` in `sw.js`,
 5. seinen Abschnitt in [aufgaben.md](aufgaben.md),
 6. einen eigenen Test unter `test/`. `test/regeln.test.mjs` prüft ihn außerdem von selbst mit.
 
@@ -104,6 +105,10 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 - `gewachsen`: Zahl der geschafften Phasen (0 bis 4). `zurueck`: Das letzte Anwenden war nicht bestanden.
 - `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
   (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).
+- `mitten`: eine angefangene Runde, `{ phase, seed, von, ergebnis }`. Aus `phase` und `seed` entstehen dieselben Rätsel
+  noch einmal, `von` ist ihre Anzahl. Fehlt, wenn keine Runde angefangen ist (Entscheidung 65).
+- `gemischt` (am Kind): eine angefangene gemischte Runde, `{ folge, ergebnis }`. `folge` nennt je Aufgabe den Ort und
+  den Schlüssel der Rechnung.
 - `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970 und dient nur der Auskunft.
 - `runden`: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein ausgewachsener Ort wiederkommt:
   Sein Stand merkt sich in `runde`, die wievielte Runde seine letzte Übung war. Ein alter Stand mit einem Tag

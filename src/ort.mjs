@@ -43,18 +43,28 @@ export function urteil(antworten) {
 //   runde      die wievielte gespielte Runde des Kindes es war, als der Ort zuletzt im Anwenden oder in einer
 //              gemischten Runde dran war (src/profile.mjs zählt die Runden). Fehlt, solange Anwenden noch nie
 //              bestanden wurde. Früher stand hier ein Tag (geuebt): Solche Stände gelten als sofort fällig.
+//   mitten     eine angefangene Runde (Entscheidung 65): { phase, seed, von, ergebnis }. von: wie viele Rätsel sie hat.
+//              Aus phase und seed entstehen dieselben Rätsel noch einmal. Fehlt, wenn keine Runde angefangen ist.
 //   stufe      wie lange der Ort bis zur nächsten gemischten Runde ruht (src/wiederholen.mjs)
 export const SCHWER_MAX = 3;
 // So viele schwere Rechnungen kommen höchstens in eine Runde Anwenden. Der Rest bleibt gemischt.
 export const SCHWER_JE_RUNDE = 3;
 export const neuerStand = () => ({ gewachsen: 0, zurueck: false, schwer: {} });
+const WERTE = ['ohne', 'mit', 'falsch'];
+export const istErgebnis = (e, von) => Array.isArray(e) && e.length >= 1 && e.length < von && e.every((w) => WERTE.includes(w));
+function pruefeMitten(m) {
+  const gut = PHASEN.indexOf(m?.phase) >= 1 && Number.isInteger(m.seed) && Number.isInteger(m.von) && m.von <= FRAGEN && istErgebnis(m.ergebnis, m.von);
+  return gut ? { mitten: { phase: m.phase, seed: m.seed, von: m.von, ergebnis: [...m.ergebnis] } } : {};
+}
 export function pruefeStand(s) {
   if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
   const schwer = Object.fromEntries(Object.entries(s.schwer && typeof s.schwer === 'object' ? s.schwer : {})
     .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
   const ruhe = Number.isInteger(s.runde) && s.runde >= 0 && s.gewachsen === PHASEN.length ? { runde: s.runde, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
-  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe };
+  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe, ...pruefeMitten(s.mitten) };
 }
+// Die angefangene Runde, wenn es die Phase ist, die gerade gespielt werden soll
+export const angefangen = (stand, phase) => (stand.mitten?.phase === phase ? stand.mitten : null);
 export function leseStand(text) {
   try { return pruefeStand(JSON.parse(text ?? 'null')); } catch { return neuerStand(); }
 }
@@ -62,7 +72,9 @@ export function leseStand(text) {
 // Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
 // runde: die wievielte gespielte Runde des Kindes das war. Ein bestandenes Anwenden merkt sie sich, damit der Ort erst
 // nach einer Pause von einigen Runden in einer gemischten Runde wiederkommt.
-export function nachPhase(stand, phase, geschafft = true, runde = null) {
+export function nachPhase(alt, phase, geschafft = true, runde = null) {
+  // Die Runde ist zu Ende gespielt, also nicht mehr angefangen
+  const { mitten, ...ohne } = alt, stand = angefangen(alt, phase) ? ohne : alt;
   const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
   if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
   const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
@@ -75,8 +87,10 @@ export function nachPhase(stand, phase, geschafft = true, runde = null) {
 export const naechstePhase = (stand) => (stand.zurueck ? 'verbinden' : PHASEN.at(Math.min(stand.gewachsen, PHASEN.length - 1)));
 
 // ---------- Anpassen: was schwerfällt, kommt wieder ----------
-// Nach jeder Rechnung im Anwenden: Ohne Hilfe gelöst macht sie leichter, alles andere schwerer.
-export function merke(stand, schluessel, wert) {
+// Nach jeder Rechnung im Anwenden: Ohne Hilfe gelöst macht sie leichter, alles andere schwerer. Eine angefangene Runde
+// Anwenden fällt dabei weg: Ihre Rechnungen hingen davon ab, was vorher schwerfiel.
+export function merke({ mitten, ...rest }, schluessel, wert) {
+  const stand = mitten && mitten.phase !== 'anwenden' ? { ...rest, mitten } : rest;
   const alt = stand.schwer[schluessel] ?? 0, neu = wert === 'ohne' ? alt - 1 : Math.min(alt + 1, SCHWER_MAX);
   const schwer = { ...stand.schwer };
   if (neu > 0) schwer[schluessel] = neu; else delete schwer[schluessel];

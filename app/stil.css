@@ -126,6 +126,10 @@ svg { display: block; width: 100%; height: 100%; }
 .ortknopf:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--rand); }
 .ortknopf.zu { border-style: dashed; background: var(--hell); box-shadow: none; }
 .ortknopf.zu svg { opacity: .4; }
+/* Das Schild des Ortes (Entscheidung 64): links unten am Baum, wo nie Laub ist. Auch ein geschlossener Ort zeigt es klar. */
+.ortknopf .schild { position: absolute; left: -20px; bottom: -8px; width: 68px; height: 68px; padding: 6px; background: #fff; border: 3px solid #b9a98a; border-radius: 16px; }
+.ortknopf.zu .schild { opacity: 1; border-color: var(--rand); border-style: dashed; }
+.schildplatz { padding: 5px; border-radius: 14px; }
 .ortknopf.nein { animation: wackeln .4s 2; }
 .ortknopf.wink { animation: puls .5s 3; }
 .schloss { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); display: flex; align-items: center; gap: 5px; background: #fff;
@@ -241,8 +245,9 @@ svg .versteckt { visibility: hidden; }
 .funken i { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: var(--gelb); opacity: 0;
   animation: funke 1s .25s ease-out; transform: rotate(var(--w)) translateY(0); }
 @keyframes funke { 0% { opacity: 1; transform: rotate(var(--w)) translateY(-30px) scale(.6); } 100% { opacity: 0; transform: rotate(var(--w)) translateY(-130px) scale(1.2); } }
-.ortknopf .punkte { position: absolute; left: 0; right: 0; bottom: -20px; display: flex; justify-content: center; gap: 5px; }
+.ortknopf .punkte { position: absolute; left: 48px; right: 0; bottom: -20px; display: flex; justify-content: center; gap: 5px; }
 .ortknopf .punkte i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--rand); background: #fff; }
+.ortknopf .punkte i.halb { background: linear-gradient(90deg, var(--gruen) 50%, #fff 50%); border-color: var(--gruen); }
 .ortknopf .punkte i.voll { background: var(--gruen); border-color: var(--gruen); }
 @media (prefers-reduced-motion: reduce) { .funken { display: none; } .schritt.frisch, .phase.frisch { animation: none; } }
 .zelle.duenn { stroke-width: 1.5; }

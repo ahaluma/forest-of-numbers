@@ -90,6 +90,13 @@ geschafft sind. Das Anwenden muss dafür nicht bestanden sein.
 die am Ort davor geschafft ist. Sind alle drei voll, ist der Ort offen. Tippt das Kind auf einen geschlossenen Ort,
 wackelt er, und die Hand zeigt auf den Ort, an dem es weitergeht.
 
+**Das Schild:** Auf der Karte steht an jedem Baum ein kleines Bild. Es zeigt, worum es an diesem Ort geht, zum Beispiel
+ein Zifferblatt oder zwei Münzen. Dasselbe Bild steht oben rechts am Ort.
+
+**Mitten in der Runde aufhören:** Das Spiel merkt sich jedes gelöste Rätsel. Kommt das Kind wieder, geht die Runde beim
+nächsten Rätsel weiter. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist ein Punkt halb voll. Nur das
+freie Spiel beginnt neu.
+
 **So passt sich das Spiel an das Kind an:**
 
 - **Was schwerfällt, kommt wieder.** Eine Rechnung, die das Kind im Anwenden nicht ohne Hilfe gelöst hat, merkt sich

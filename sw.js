@@ -24,6 +24,7 @@ const DATEIEN = [
   'app/bilder/symbol-512.png',
   'app/basis.mjs',
   'app/land.mjs',
+  'app/schilder.mjs',
   'app/orte/bruch.mjs',
   'app/orte/bruchvgl.mjs',
   'app/orte/dezimal.mjs',

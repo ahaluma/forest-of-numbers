@@ -73,11 +73,14 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     gibt. Sind alle voll, erscheint der Knopf zum Weitergehen. Er erscheint nie ohne Ankündigung. Test:
     `test/regeln.test.mjs`.
 21. **In den Rätseln** zeigen Punkte oben, das wievielte Rätsel dran ist. **Am Ort** zeigt eine Leiste die vier
-    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte.
+    Phasen, und der Baum wächst mit jeder Phase. **Auf der Karte** hat jeder offene Ort vier kleine Punkte
+    und jeder Ort sein eigenes Schild, ein kleines Bild seines Hauptbilds (`app/schilder.mjs`). Test:
+    `test/schilder.test.mjs`.
 22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
     Ein Tipp darauf lässt die Hand auf diesen Ort zeigen.
 23. **Nichts wird weggenommen.** Ein Baum schrumpft nicht. Es gibt keine Punkte, Münzen, Leben oder Serien, die
-    reißen, und keine Zeitmessung.
+    reißen, und keine Zeitmessung. Verlässt das Kind eine Runde, geht sie später beim nächsten Rätsel weiter. Test:
+    `test/mitten.test.mjs`.
 
 ## Üben
 

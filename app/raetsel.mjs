@@ -92,6 +92,8 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   function weiter(wert) {
     if (vormachen) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
     rd.ergebnis.push(wert); rd.nr += 1;
+    // Nach jedem Rätsel ist die Runde gesichert: Wer jetzt geht, macht später hier weiter (Entscheidung 65)
+    if (rd.nr < rd.liste.length && !rd.genug?.(rd.ergebnis)) rd.sichere?.(rd.ergebnis);
     if (rd.nr < rd.liste.length && !rd.genug?.(rd.ergebnis)) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
     return fertig(rd);
   }
