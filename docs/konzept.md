@@ -173,6 +173,10 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Waage | Eine Kiste versteckt eine Zahl, beide Seiten sind gleich schwer | Waage mit Kisten und Steinen | zwei gleich lange Streifen | ab 11 Jahren |
 | Verhältnis | Eine Mischung aus gleichen Gruppen: 2 : 3 = 6 : 9 | Kästen mit blauen und gelben Punkten | Tabelle mit zwei Zeilen | ab 11 Jahren |
 | Winkel | Ein Winkel ist eine Drehung. Zwei Winkel ergänzen sich zu 90°, 180° oder 360° | Scheibe mit Zeiger | Ecke, Gerade und Kreis, in zwei Winkel geteilt | ab 11 Jahren |
+| Muster aus Farben und Formen | Eine Gruppe wiederholt sich immer gleich, aus Formen oder aus Zahlen | Kette aus Perlen | jede Gruppe in einer eigenen Reihe | ab 6 Jahren |
+| Formen erkennen | Eine Form erkennt man an Ecken und Seiten, nicht an Größe oder Lage | gefüllte Form | dieselbe Form aus Stäben | ab 6 Jahren |
+| Säulen ablesen | Die Höhe einer Säule ist eine Zahl, die Leiter sagt, was ein Strich zählt | gestapelte Dinge | glatte Säulen mit Leiter | ab 8 Jahren |
+| Wachsende Folgen | Der Schritt hat selbst eine Regel: Er wächst, oder die Zahl verdoppelt sich | Treppe, das Neue ist gelb | immer weitere Sprünge am Zahlenstrahl | ab 9 Jahren |
 | Koordinaten | Zwei Zahlen sagen, wo ein Punkt liegt: erst nach rechts, dann nach oben | Gitter mit Punkt | Gitter mit Pfeil | ab 11 Jahren |
 
 Die Welt ist eine Karte zum Schieben: jeder Ort ein Baum an einem Weg (Entscheidungen 4 und 8), mit
@@ -187,7 +191,7 @@ mit einem Hauptbild.
 
 | Alter | Orte |
 | --- | --- |
-| – | Alle Orte dieser Liste sind gebaut (Entscheidung 55). Neue Ideen kommen hier dazu. |
+| – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 70). Neue Ideen kommen hier dazu. |
 
 Danach: der Begleiter, der schlüpft, die eigene Lichtung, die
 eine Ansicht für Eltern.

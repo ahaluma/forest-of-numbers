@@ -1891,8 +1891,8 @@ falschen Angeboten.
 
 ### Noch nicht enthalten
 
-Folgen mit wachsendem Schritt (1, 2, 4, 7), Verdoppeln als Regel (1, 2, 4, 8), Muster aus Farben und Formen, zwei
-Lücken, die Regel für eine beliebige Stelle der Folge.
+Zwei Lücken, die Regel für eine beliebige Stelle der Folge. Folgen mit wachsendem Schritt und Verdoppeln haben einen
+eigenen Ort („Wachsende Folgen“), Muster aus Farben und Formen auch.
 
 ## Winkel (`winkel`)
 
@@ -2630,3 +2630,252 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 - Schräge Wege, bei denen sich beide Zahlen ändern.
 - Einen Punkt selbst ins Gitter setzen: Das Kind tippt bisher nur Zahlen.
 - Die Schreibweise mit Komma, (3, 2), die in vielen Ländern üblich ist.
+
+---
+
+## Muster aus Farben und Formen (`kette`)
+
+### Was das Kind lernen soll
+
+Ein Muster ist eine Gruppe, die sich immer gleich wiederholt: Kreis, Dreieck, Kreis, Dreieck. Wer die Gruppe findet,
+weiß, was als Nächstes kommt und was fehlt. Dieselbe Regel gilt, wenn statt Formen Zahlen dastehen: 1 1 2 1 1 2.
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Nichts außer Hinsehen. Für die Zahlenmuster muss es die Ziffern bis 9 lesen. Für Kinder ab 6 Jahren ist der Ort von
+Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: die Kette.** Bis zu neun Perlen auf einer Schnur. Jede Perle hat ihre eigene Form und ihre eigene
+  Farbe: blauer Kreis, gelbes Dreieck, grünes Quadrat. Die fehlende Perle ist ein gestrichelter Kreis.
+- **Zweites Bild: die Reihen.** Dieselbe Kette, in Gruppen zerschnitten. Jede Gruppe liegt in einer eigenen Reihe,
+  deshalb steht in jeder Spalte immer dasselbe.
+- **Zahlen** liegen in beiden Bildern als weiße Perlen mit einer Ziffer.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | drei Schnüre, oben Platz für eine Gruppe aus vier Perlen | die Gruppe Perle für Perle bauen, die Kette wiederholt sie von selbst. Weiter geht es nach vier verschiedenen Mustern | ● ▲ ▲ |
+| Entdecken 1, 2 und 4 | die Kette, am Ende fehlt eine Perle | eine von drei Perlen wählen | ▲ ■ ▲ ■ ▲ ☐ |
+| Entdecken 3 und 5 | die Kette, mittendrin fehlt eine Perle | eine von drei Perlen wählen | ■ ▲ ■ ▲ ☐ ▲ |
+| Verbinden 1 und 2 | die Reihen, erst am Ende, dann mittendrin eine Lücke | eine von drei Perlen wählen | ● ● ■ ● ● ■ ● ☐ |
+| Verbinden 3 und 4 | ein Muster aus Zahlen, erst als Kette, dann in Reihen | eine von drei Zahlen wählen | 7 4 7 4 7 ☐ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | eine Perle wählen, dann eine Zahl tippen | 1 8 6 1 8 6 1 8 ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | bei Formen wählen, bei Zahlen tippen | 8 8 3 3 8 ☐ 3 3 8 |
+
+### Schwierigkeitsstufen
+
+- **Gruppe:** erst zwei verschiedene im Wechsel (● ▲), dann drei Stellen (● ● ▲, ● ▲ ▲ und ● ▲ ■), zuletzt vier
+  (● ● ▲ ▲).
+- **Frage:** erst die nächste Stelle, dann eine Lücke. Die erste Gruppe ist immer ganz zu sehen.
+- **Stoff:** erst Formen, dann Zahlen.
+- **Stützen:** die Kette, die Reihen, dann nur die Zeile.
+- **Anwenden:** zehn verschiedene Muster, sechs aus Formen und vier aus Zahlen. Vier davon haben eine Lücke.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die letzte Perle zu wiederholen**, **nur zwischen zweien abzuwechseln**, auch wenn eine doppelt
+kommt, und bei Zahlen **weiterzuzählen**. Bei Formen stehen immer alle drei Perlen zur Wahl.
+
+- **Richtig:** Die Perle liegt an ihrem Platz mit einem grünen Ring. An der Kette fasst eine Klammer jede Gruppe
+  zusammen.
+- **Falsch:** Die gewählte Perle liegt mit einem roten, gestrichelten Ring in der Lücke. Eine Klammer zeigt die erste
+  Gruppe zum Vergleichen.
+- **Ohne Bild:** Das Auge öffnet die Reihen.
+
+### Noch nicht enthalten
+
+Muster aus Bewegungen oder Tönen, Muster, die sich spiegeln, zwei Lücken, ein Muster selbst erfinden und fragen lassen.
+Folgen, die wachsen, stehen bei „Muster“ und „Wachsende Folgen“.
+
+---
+
+## Formen erkennen (`formen`)
+
+### Was das Kind lernen soll
+
+Eine Form erkennt man an ihren Ecken und Seiten. Größe, Farbe und Lage ändern sie nicht: Ein Quadrat auf der Spitze
+bleibt ein Quadrat, und ein schiefes Dreieck ist auch ein Dreieck.
+
+Alter: ab 6 Jahren.
+
+### Was es vorher können muss
+
+Bis 10 zählen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
+
+### Die Bilder
+
+- **Hauptbild: die Form.** Kreis, Dreieck (gleichmäßig oder schief), Quadrat, Rechteck, Fünfeck und Sechseck, gerade
+  oder gedreht.
+- **Zweites Bild: die Stäbe.** Dieselbe Form aus Holzstäben, die an den Ecken zusammenstoßen. Beim Bauen liegen die
+  Stäbe noch lose nebeneinander.
+- **Zwei kleine Zeichen:** eine Ecke mit einem Punkt heißt „so viele Ecken“, ein Stab heißt „so viele Stäbe“.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | eine Form, jede Ecke hat eine Nummer, oben die Zahl der Ecken | Ecken geben, Ecken nehmen, drehen. Weiter geht es, wenn alle fünf Dinge entdeckt sind: Kreis, Viereck, Fünfeck, Sechseck und dass Drehen die Zahl nicht ändert | 5 Ecken |
+| Entdecken 1, 3 und 5 | eine Form, auch schief oder gedreht | wählen, wie viele Ecken sie hat | Rechteck = 4 Ecken |
+| Entdecken 2 und 4 | eine gedrehte Form | aus drei Formen dieselbe wählen. Sie ist kleiner und liegt anders | ein Quadrat auf der Spitze |
+| Verbinden 1 | eine Form aus Stäben | wählen, wie viele Ecken sie hat | Sechseck = 6 Ecken |
+| Verbinden 2 und 3 | lose Stäbe | wählen, welche Form daraus wird | 4 Stäbe = Quadrat |
+| Verbinden 4 | zwei Formen nebeneinander | die Ecken zusammenzählen | Dreieck + Rechteck = 7 Ecken |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | eine Form wählen, dann eine Zahl tippen | 6 Stäbe = ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | Zahlen tippen, Formen wählen | Kreis = 0 Ecken |
+
+### Schwierigkeitsstufen
+
+- **Lage:** erst gerade, dann gedreht. Um 45° gedreht steht das Quadrat auf der Spitze.
+- **Form:** erst Vierecke, dann ein schiefes Dreieck, dann Fünfeck und Sechseck, im Anwenden auch der Kreis.
+- **Frage:** erst Ecken zählen, dann dieselbe Form finden, dann aus einer Zahl von Stäben die Form erkennen, zuletzt
+  die Ecken von zwei Formen (höchstens 10).
+- **Anwenden:** vier Mal Ecken, zwei Mal zwei Formen zusammen, zwei Mal dieselbe Form, zwei Mal bauen.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **eine Ecke doppelt zu zählen oder zu vergessen**, **eine gedrehte Form für eine andere zu halten**
+und **die Form mit einer Ecke mehr oder weniger zu wählen**. Eine solche Zahl oder Form steht immer zur Wahl. Quadrat
+und Rechteck stehen nie zusammen zur Wahl, denn jedes Quadrat ist auch ein Rechteck.
+
+- **Richtig:** Jede Ecke bekommt ihre Nummer. Beim Bauen stoßen die Stäbe grün zur Form zusammen.
+- **Zu wenige Ecken:** Das Bild zählt so weit, wie die Antwort sagt. Vergessene Ecken bekommen einen roten,
+  gestrichelten Ring.
+- **Zu viele Ecken:** Alle Ecken bekommen einen Punkt ohne Nummer. Was es nicht gibt, steht als rotes Kästchen darüber.
+- **Andere Form gewählt:** Ihr Umriss liegt rot gestrichelt über der Form und passt nicht.
+- **Falsch gebaut:** Die gewählte Form wird aus den Stäben gebaut. Fehlende Stäbe sind rot gestrichelt, übrige liegen
+  rot daneben.
+- **Ohne Bild:** Das Auge öffnet die Form oder die losen Stäbe.
+
+### Noch nicht enthalten
+
+Quadrat und Rechteck unterscheiden (gleich lange Seiten, rechte Ecken), Raute, Parallelogramm und Trapez, Körper wie
+Würfel und Kugel, Formen aus anderen Formen zusammensetzen.
+
+---
+
+## Wachsende Folgen (`wachsen`)
+
+### Was das Kind lernen soll
+
+Der Schritt einer Folge kann sich selbst nach einer Regel ändern. Er wächst jedes Mal um gleich viel (1, 2, 4, 7: erst
++1, dann +2, dann +3), oder jede Zahl ist das Doppelte oder die Hälfte der vorigen (1, 2, 4, 8). Das Kind soll auf die
+Schritte schauen, nicht nur auf die Zahlen.
+
+Alter: ab 9 Jahren.
+
+### Was es vorher können muss
+
+Den Ort „Muster“ mit festem Schritt, Plus und Minus bis 100 und Verdoppeln. Für Kinder ab 9 Jahren ist der Ort von
+Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Muster“.
+
+### Die Bilder
+
+- **Hauptbild: die Treppe.** Fünf Türme. Der blaue Teil ist so hoch wie der Turm davor, der gelbe Teil ist neu. So
+  sieht man den Schritt wachsen. Beim Verdoppeln sind Blau und Gelb gleich hoch.
+- **Zweites Bild: der Zahlenstrahl.** Vier Sprünge, die immer weiter oder immer kürzer werden.
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | die Treppe, oben die fünf Zahlen, über jedem Turm der Schritt | mit vier Knöpfen: den ersten Schritt ändern (1 bis 3) und wie stark er wächst (0 bis 2). Weiter geht es nach fünf verschiedenen Treppen, die wachsen | 1 → 3 → 7 → 13 → 21 |
+| Entdecken 1 und 4 | die Treppe, der letzte Turm fehlt. Der Schritt wächst um 1, dann um 2 | eine von drei Zahlen wählen | 2 → 4 → 7 → 11 → ☐ |
+| Entdecken 2 | die Treppe beim Verdoppeln | eine von drei Zahlen wählen | 1 → 2 → 4 → 8 → ☐ |
+| Entdecken 3 und 5 | der vierte Turm fehlt, einmal wachsend, einmal verdoppelt | eine von drei Zahlen wählen | 3 → 5 → 8 → ☐ → 17 |
+| Verbinden 1 bis 4 | Sprünge am Zahlenstrahl, auch mit Halbieren | eine von drei Zahlen wählen | 96 → 48 → 24 → 12 → ☐ |
+| Verbinden 5 und 6 | nur die Zeile, Bild zugedeckt | die Zahl tippen | 15 → 19 → 25 → 33 → ☐ |
+| Anwenden | nur die Zeile, Bild zugedeckt | die Zahl tippen | 13 → 17 → 24 → ☐ → 47 |
+
+### Schwierigkeitsstufen
+
+- **Wachsen des Schritts:** erst um 1, dann um 2, im Anwenden bis um 5.
+- **Zahlen:** an der Treppe bis 32, danach bis 99.
+- **Regel:** erst wachsender Schritt, dann Verdoppeln, dann Halbieren.
+- **Frage:** erst die nächste Zahl, dann eine Lücke an der vierten Stelle.
+- **Anwenden:** sechs Folgen mit wachsendem Schritt, drei mit Verdoppeln, eine mit Halbieren. Drei davon haben eine
+  Lücke.
+
+### Typische Fehler und was das Bild zeigt
+
+Der häufigste Fehler ist, **den letzten Schritt noch einmal zu gehen** (1, 2, 4, 8 und dann 12). Dazu kommt, **nur um
+eins weiterzuzählen**. Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Richtig:** Über jedem Turm oder Sprung steht der Schritt. Das neue Stück des Turms ist grün.
+- **An der Treppe falsch:** Der Turm wird in Rot so hoch gebaut, wie die Antwort sagt. Darüber steht der Schritt, der
+  dadurch entsteht: +1, +2, +4 und dann noch einmal +4.
+- **Am Zahlenstrahl falsch:** Ein roter Sprung führt zur Antwort, mit seinem Schritt.
+- **Ohne Bild:** Das Auge öffnet den Zahlenstrahl.
+
+### Noch nicht enthalten
+
+Verdreifachen, Folgen, deren Schritt kleiner wird, Zahlen wie 1, 1, 2, 3, 5, bei denen man die zwei vorigen
+zusammenzählt, Quadratzahlen als eigene Folge, die zehnte Zahl aus der Regel finden, ohne alle davor zu nennen.
+
+---
+
+## Säulen ablesen (`balken`)
+
+### Was das Kind lernen soll
+
+In einem Säulendiagramm ist die Höhe einer Säule eine Zahl. Die Leiter am Rand sagt, wie viel ein Strich zählt: 1, 2, 5
+oder 10. So kann man ablesen, zusammenzählen und vergleichen, ohne einzelne Dinge zu zählen.
+
+Alter: ab 8 Jahren.
+
+### Was es vorher können muss
+
+Plus und Minus bis 60 und die Reihen von 2, 5 und 10. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für
+jüngere öffnet er sich nach drei Phasen bei „Malnehmen als Reihen“.
+
+### Die Bilder
+
+- **Hauptbild: gestapelte Dinge.** Vier Stapel mit Äpfeln, Blättern, Eicheln und Blumen. Jedes Ding zählt 1.
+- **Zweites Bild: glatte Säulen.** Links steht eine Leiter mit Zahlen, unter jeder Säule ihr Ding.
+- **Die Rechnung** zeigt die Dinge selbst: Apfel − Eichel = ☐ heißt „Wie viele Äpfel mehr als Eicheln?“
+
+### Ablauf
+
+| Phase | Was das Kind sieht | Was es tut | Beispiel |
+| --- | --- | --- | --- |
+| Spielen | drei leere Säulen, oben drei Zahlen | Dinge dazulegen und wieder wegnehmen, die Zahlen zählen mit. Weiter geht es nach sechs verschiedenen Bildern | 2 Äpfel, 1 Blatt, 1 Eichel |
+| Entdecken 1 und 2 | vier Stapel | wählen, wie viele es von einem Ding sind | Eichel = 2 |
+| Entdecken 3 | vier Stapel | zwei Stapel zusammenzählen | Blume + Blatt = 3 |
+| Entdecken 4 und 5 | vier Stapel | wählen, wie viele es mehr sind | Blume − Eichel = 5 |
+| Verbinden 1 bis 3 | glatte Säulen, ein Strich zählt 2, dann 5, dann 10. Die dritte Säule endet zwischen zwei Strichen | die Höhe wählen | Blume = 25 |
+| Verbinden 4 | glatte Säulen | wählen, wie viele es mehr sind | Eichel − Blatt = 6 |
+| Verbinden 5 und 6 | glatte Säulen ohne Hilfslinien | die Zahl tippen | Eichel + Blatt = 60 |
+| Anwenden | glatte Säulen ohne Hilfslinien, jedes Mal ein neues Bild | die Zahl tippen | Blume = 11 |
+
+**Das Diagramm bleibt auch im Anwenden zu sehen**, denn es ist hier die Aufgabe selbst. Zugedeckt sind nur die
+Hilfslinien. Das Auge öffnet sie, und das zählt wie immer als Hilfe.
+
+### Schwierigkeitsstufen
+
+- **Leiter:** erst zählt ein Ding 1, dann ein Strich 2, 5 oder 10.
+- **Zwischen den Strichen:** Bei 2 und 10 endet eine Säule auch genau in der Mitte, zum Beispiel bei 11 oder 25.
+- **Frage:** erst ablesen, dann zwei zusammenzählen, dann den Unterschied.
+- **Stützen:** Dinge zum Zählen, Säulen mit Hilfslinien, dann Säulen allein.
+- **Anwenden:** vier Mal ablesen (zwei Mal zwischen den Strichen), drei Mal zusammenzählen, drei Mal der Unterschied.
+
+### Typische Fehler und was das Bild zeigt
+
+Häufige Fehler sind, **die Striche zu zählen, statt die Leiter zu lesen** (2 statt 10), **einen Strich oder einen halben
+danebenzuliegen** und beim Unterschied **zusammenzuzählen**. Diese Zahlen stehen unter den falschen Angeboten.
+
+- **Ablesen:** Eine Linie liegt in der Höhe der Antwort, grün oder rot gestrichelt. Man sieht, ob sie die Säule oben
+  trifft.
+- **Zusammenzählen:** Die zweite Säule steht gelb auf der ersten. Die Linie zeigt, wie hoch beide nach der Antwort wären.
+- **Unterschied:** Auf die Höhe der kleineren Säule kommt ein Kasten, so hoch wie die Antwort. Er endet unter oder über
+  der größeren Säule.
+- **Ohne Hilfslinien:** Das Auge zeigt gestrichelte Linien von den gefragten Säulen zur Leiter und kleine Striche für
+  die Hälften.
+
+### Noch nicht enthalten
+
+Selbst zählen und ein Diagramm aus Daten bauen, alle Säulen zusammen, der Durchschnitt, Liniendiagramme und
+Kreisdiagramme, Werte zwischen den Strichen, die nicht genau in der Mitte liegen.

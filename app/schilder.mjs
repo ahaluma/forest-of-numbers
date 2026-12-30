@@ -67,6 +67,10 @@ export const SCHILDER = {
   verhaeltnis: () => [4, 26].map((x) => [eck(x, 6, 18, 36, W, { ...RAND, rx: 4 }), kreis(x + 9, 14, 3.4, B), kreis(x + 5.5, 26, 3, G), kreis(x + 12.5, 26, 3, G), kreis(x + 9, 35, 3, G)]),
   winkel: () => [svg('path', { d: 'M8 38H30A22 22 0 0 0 23.6 22.4Z', fill: H, stroke: B, 'stroke-width': 1.5 }), linie('M8 38H44', T, 3), linie('M8 38L34 12', B, 3)],
   koordinaten: () => [linie('M16 6V40M25 6V40M34 6V40M8 31H43M8 22H43M8 13H43', L, 1.5), linie('M8 40H44', B, 3), linie('M8 40V5', G, 3), kreis(34, 13, 5, R)],
+  kette: () => [linie('M2 24H46', L, 2), kreis(8, 24, 5.5, B), svg('path', { d: 'M20 17L26 29H14Z', fill: G }), kreis(32, 24, 5.5, B), svg('path', { d: 'M42 17L47 29H37Z', fill: G })],
+  formen: () => [svg('path', { d: 'M13 4L23 21H3Z', fill: G, ...RAND }), eck(28, 5, 16, 16, '#5fa36e', RAND), kreis(13, 35, 9, B, RAND), svg('path', { d: 'M36 26L45 32.5L41.5 43H30.5L27 32.5Z', fill: '#e98b80', ...RAND })],
+  wachsen: () => [1, 2, 4, 7].map((n, i) => [stange(4 + i * 11, 44, i ? [0, 1, 2, 4][i] : 1, B), i > 0 && stange(4 + i * 11, 44 - [0, 1, 2, 4][i] * 6, [0, 1, 2, 3][i], G)]),
+  balken: () => [linie('M6 5V42H45', T, 2.5), eck(11, 24, 8, 17, B), eck(23, 10, 8, 31, B), eck(35, 30, 8, 11, B)],
   waage: () => [linie('M24 12V40M14 41H34', T, 3), linie('M7 18L41 9', T, 3), linie('M7 18L2 29H13ZM41 9L36 20H47Z', T, 1.5), eck(3, 21, 8, 8, W, { stroke: B, 'stroke-width': 1.5, 'stroke-dasharray': '2 1.5' }), kreis(41.5, 17, 3, G)],
 };
 // Das Schild eines Ortes als kleines Bild
