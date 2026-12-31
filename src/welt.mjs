@@ -112,7 +112,9 @@ export const ORTE = [
 export function offen(id, staende, alter = 0) {
   const ort = ORTE.find((o) => o.id === id);
   if (!ort) return false;
-  return !ort.braucht || alter >= ort.ab || (staende[ort.braucht.ort] ?? neuerStand()).gewachsen >= ort.braucht.gewachsen;
+  // Wo das Kind schon etwas geschafft hat, bleibt offen, auch wenn sein Alter später kleiner eingestellt wird.
+  const eigener = staende[id], begonnen = eigener?.gewachsen > 0 || eigener?.ebenen > 0;
+  return !ort.braucht || begonnen || alter >= ort.ab || (staende[ort.braucht.ort] ?? neuerStand()).gewachsen >= ort.braucht.gewachsen;
 }
 
 // Wo es für dieses Kind weitergeht: der erste offene Ort, der zum Alter passt und dessen Baum noch wächst. So beginnt

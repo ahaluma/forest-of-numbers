@@ -59,7 +59,7 @@ test('Verbinden: untereinander geschrieben, dann ohne Bild', () => {
   for (const seed of SEEDS) {
     const r = raetselFuer('verbinden', seed);
     assert.deepEqual(r.map((x) => art(x.a, x.b)), ['einer', 'zehner', 'beide', 'beide', 'einer', 'beide']);
-    assert.deepEqual(r.map((x) => x.bild), ['schrift', 'schrift', 'schrift', 'tafel', 'schrift', 'schrift']);
+    assert.deepEqual(r.map((x) => x.bild), ['schrift', 'schrift', 'schrift', 'tafel', 'tafel', 'tafel']);
     assert.deepEqual(r.map((x) => x.offen), [true, true, true, true, false, false]);
     assert(r.every((x) => passt(x.a, x.b)));
     assert.equal(new Set(r.map(schluessel)).size, 6);
@@ -71,7 +71,7 @@ test('Anwenden: zehn verschiedene Rechnungen, in jeder wird entbündelt', () => 
     const r = raetselFuer('anwenden', seed);
     assert.equal(r.length, 10);
     assert.equal(new Set(r.map(schluessel)).size, 10);
-    assert(r.every((x) => !x.offen && x.eingabe === 'tasten' && x.wahl === null && passt(x.a, x.b) && x.bild === 'schrift'));
+    assert(r.every((x) => !x.offen && x.eingabe === 'tasten' && x.wahl === null && passt(x.a, x.b) && x.bild === 'tafel'));
     assert.deepEqual(['einer', 'zehner', 'beide'].map((a) => r.filter((x) => art(x.a, x.b) === a).length), [3, 3, 4]);
     for (const x of r) assert.deepEqual(ausSchluessel(schluessel(x)), x);
   }

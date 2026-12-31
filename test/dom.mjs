@@ -9,11 +9,13 @@ class Knoten extends Node {
       toggle: (k, an = !liste().includes(k)) => (an ? this.classList.add(k) : this.classList.remove(k)), replace: (a, b) => { if (liste().includes(a)) { this.classList.remove(a); this.classList.add(b); } } };
   }
   setAttribute(k, v) { this.attr[k] = String(v); }
+  get className() { return this.attr.class ?? ''; }
+  set className(k) { this.attr.class = k; }
   append(...neu) { for (const k of neu) { if (k instanceof Knoten) { k.remove(); k.eltern = this; } this.kinder.push(k); } }
   remove() { if (this.eltern) this.eltern.kinder = this.eltern.kinder.filter((k) => k !== this); this.eltern = null; }
   replaceChildren(...neu) { this.kinder = []; this.append(...neu); }
   getBoundingClientRect() { return { left: 0, top: 0, width: 0, height: 0 }; }
-  addEventListener() {}
+  addEventListener(was, wie) { (this.hoerer ??= {})[was] = wie; }
   get textContent() { return this.kinder.map((k) => (k instanceof Knoten ? k.textContent : k)).join(''); }
   set textContent(t) { this.kinder = [String(t)]; }
   get children() { return this.kinder.filter((k) => k instanceof Knoten); }

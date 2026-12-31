@@ -60,6 +60,9 @@ export function entferne(ablage, id) {
 }
 const aendere = (ablage, id, wie) => ({ ...ablage, profile: ablage.profile.map((p) => (p.id === id ? wie(p) : p)) });
 
+// Das Alter ändern (Entscheidung 103). Es bestimmt, welche Orte offen sind und wo es weitergeht. Der Stand bleibt.
+export const mitAlter = (ablage, id, alter) => (ALTER.includes(alter) ? aendere(ablage, id, (p) => ({ ...p, alter })) : ablage);
+
 // Der Stand eines Ortes für ein Kind
 export const mitStand = (ablage, id, ort, stand) => aendere(ablage, id, (p) => ({ ...p, staende: { ...p.staende, [ort]: stand } }));
 

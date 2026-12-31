@@ -1,13 +1,13 @@
 # Technik
 
-Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](konzept.md) und
+Stand: 31. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](konzept.md) und
 [entscheidungen.md](entscheidungen.md).
 
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
-| `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali, ohne weitere Dateien |
+| `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali. Zeigt den Fortschritt je Kind und ändert das Alter, mit der Logik aus `src/` (Entscheidung 103) |
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
@@ -23,6 +23,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
 | `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens: wie viele ein Ort hat, welche Rechnungen in eine Stufe kommen, was die Hand vormacht |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
+| `src/fortschritt.mjs`, `src/ortsnamen.mjs` | für die Elternseite: was geschafft ist und was schwerfällt, eine Rechnung als Text, die Namen der Orte in drei Sprachen |
 | `src/land.mjs` | die drei Fassungen Deutsch, Englisch, Nepali: Ziffern und Zeichen, Wahl nach Gerätesprache, Übersetzen. Reine Logik |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
@@ -104,20 +105,24 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
    gibt `{ svg, spiele(ergebnis), leere() }` zurück, `knopf(n, raetsel)` das Bild auf einem Knopf zum Auswählen.
    Stehen in der Zeile Bilder statt Zahlen, liefert die Logik dafür Objekte, und `stueck(teil)` zeichnet sie.
    `feldbild(n, raetsel)` zeichnet eine Antwort, die keine einfache Zahl ist, ins Feld. Mit `stellen` (eine Zahl oder eine Funktion des Rätsels) hat jede getippte Antwort
-   genau so viele Ziffern, und `feldbild` zeichnet auch das leere Feld (☐,☐),
+   genau so viele Ziffern, und `feldbild` zeichnet auch das leere Feld (☐,☐).
+   Mit `spalten` (schriftlich plus und minus) steht eine getippte Rechnung untereinander, mit einem Feld je Ziffer, und
+   die erste getippte Ziffer kommt nach rechts (Entscheidung 102),
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
 4. sein Schild in `app/schilder.mjs` und seine Dateien in `DATEIEN` in `sw.js`,
 5. eine oder zwei weitere Ebenen für das freie Spiel unter `app/ebenen/`. Eine Ebene ist nur eine Beschreibung: Anfang,
    Knöpfe, Sätze, Bild und was als Entdeckung zählt. Die Felder erklärt der Kopf von `app/ebenen.mjs`,
 6. seinen Abschnitt in [aufgaben.md](aufgaben.md),
-7. einen eigenen Test unter `test/`. `test/regeln.test.mjs` prüft ihn außerdem von selbst mit.
+7. einen eigenen Test unter `test/` und eine Zeile in `LIES` in `test/bild.test.mjs`: Wie liest man die Antwort aus
+   seinem Bild ab? `test/regeln.test.mjs` und `test/nachrechnen.test.mjs` prüfen ihn außerdem von selbst mit.
 
 ## Speicher
 
 `localStorage`, ein Schlüssel für alle Kinder: `forest-of-numbers-profile`. Dazu `forest-of-numbers-fassung` mit `de`,
 `en` oder `ne` für das ganze Gerät (Entscheidung 56). Die Elternseite liest und schreibt denselben Schlüssel
-(Entscheidung 58). Der Wert ist die Ablage aus `src/profile.mjs`:
+(Entscheidung 58). Sie liest auch die Ablage der Kinder und schreibt darin nur das Alter. Ein Spiel, das in einem anderen
+Fenster offen ist, lädt sich dann neu, damit es das Alter nicht überschreibt (Entscheidung 103). Der Wert ist die Ablage aus `src/profile.mjs`:
 
 ```json
 { "aktiv": 1, "profile": [ { "id": 1, "name": "Mira", "alter": 7, "farbe": "#f28b6f",
@@ -166,8 +171,12 @@ npm start   # Spiel lokal unter http://localhost:8080
 - **Tests:** Dass es drei verschiedene Angebote sind, genau eines stimmt, jede Antwort tippbar ist und jede Runde ihre
   volle Zahl verschiedener Aufgaben hat, prüfen die Tests für einige hundert Startwerte je Ort.
   `GRUENDLICH=1 npm test` nimmt zehnmal so viele (Entscheidung 34).
-- **Nicht geprüft:** Kein Test vergleicht das gezeichnete Bild mit der Lösung. Die Rechenregel `loesung` hat keine
-  zweite, unabhängige Kontrolle außer den Beispielen in den Tests.
+  Auf GitHub laufen die Tests immer so, auch bei jedem Pull Request (Entscheidung 104).
+- **Bild gegen Lösung:** `test/bild.test.mjs` liest an jedem Ort die Antwort aus dem gezeichneten Bild ab (Punkte zählen, am
+  Zahlenstrahl ablesen, Winkel messen) und vergleicht sie mit `loesung`.
+- **Rechnung gegen Lösung:** `test/nachrechnen.test.mjs` setzt die Lösung in die Rechenzeile ein und rechnet sie aus wie ein
+  Taschenrechner, ohne `src/orte/` zu fragen.
+- **Nicht geprüft:** ob ein Bild gut aussieht und ob sich etwas überdeckt. Das braucht das Auge.
 
 Hinter der Adresse: `?seed=5` bringt immer dieselben Rätsel, `?schnell` kürzt die Wartezeiten (für Tests im Browser),
 `?offen` öffnet alle Orte.

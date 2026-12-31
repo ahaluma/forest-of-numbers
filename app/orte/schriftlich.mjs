@@ -20,6 +20,8 @@ function schritte(a, b) {
   }
   return aus;
 }
+// Eine leere Spalte links zählt nicht mit. Eine leere in der Mitte schon: 202 + 502 = 704, die 0 steht da.
+const zaehltMit = (s, i, alle) => alle.slice(i).some((x) => x.summe > 0);
 // Eine falsche Antwort, Ziffer für Ziffer unter ihrer Spalte (Mitten x). Wo sie nicht stimmt, ist sie rot und
 // gestrichelt umrahmt: Das Kind sieht, welche Spalte es noch einmal rechnen soll, aber nicht, was dort hingehört.
 function falscheZiffern(r, antwort, x, y) {
@@ -56,7 +58,7 @@ function tafelBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, svg('g', { class: 'bild' }, ...tafelGrund(r.a, r.b).flat(3), neu), svg('g', { transform: 'translate(22 40) scale(.7) translate(-22 -40)' }, w)),
     async spiele(erg) {
       if (!erg.richtig) return zeigeFalsch(neu, w, falscheZiffern(r, erg.antwort, SPALTE, 214));
-      const meiner = laufNr(), alle = schritte(r.a, r.b).filter((s) => s.summe > 0);
+      const meiner = laufNr(), alle = schritte(r.a, r.b).filter(zaehltMit);
       neu.replaceChildren();
       for (const [n, s] of alle.entries()) {
         neu.append(...tafelSchritt(s, n === alle.length - 1));
@@ -79,7 +81,7 @@ function schriftBild(r) {
     svg: svg('svg', { viewBox: SICHT, role: 'img', 'aria-label': logik.schluessel(r) }, bild, svg('g', { transform: 'translate(34 40) scale(.7) translate(-34 -40)' }, w)),
     async spiele(erg) {
       if (!erg.richtig) return zeigeFalsch(neu, w, falscheZiffern(r, erg.antwort, X, 186));
-      const meiner = laufNr(), alle = schritte(r.a, r.b).filter((s) => s.summe > 0);
+      const meiner = laufNr(), alle = schritte(r.a, r.b).filter(zaehltMit);
       neu.replaceChildren();
       for (const s of alle) {
         // Die gemerkte Eins steht klein über der Spalte, die Ziffer unter dem Strich.
@@ -105,7 +107,7 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   const regler = SCHRITTE.map((schritt) => ({ schritt, knopf: el('button', { class: 'neben schritt-knopf farbe-b', 'aria-label': name(schritt), onclick: () => tipp(schritt) }, name(schritt)) }));
   const lockt = regler.find((x) => x.schritt === 1).knopf;
   function male() {
-    const alle = schritte(BLAU, b).filter((s) => s.summe > 0);
+    const alle = schritte(BLAU, b).filter(zaehltMit);
     bild.replaceChildren(...tafelGrund(BLAU, b).flat(3), ...alle.flatMap((s, n) => tafelSchritt(s, n === alle.length - 1)));
     gelb.textContent = String(b); summe.textContent = String(BLAU + b);
     for (const x of regler) x.knopf.disabled = aendere(b, x.schritt) === b;
@@ -135,4 +137,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'schriftlich', logik, ziffern: 3, zeigeSpielen, bild: (r) => (r.bild === 'tafel' ? tafelBild(r) : schriftBild(r)), knopf: () => null };
+export const ort = { id: 'schriftlich', logik, ziffern: 3, spalten: 3, zeigeSpielen, bild: (r) => (r.bild === 'tafel' ? tafelBild(r) : schriftBild(r)), knopf: () => null };
