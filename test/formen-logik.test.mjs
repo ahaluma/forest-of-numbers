@@ -25,6 +25,14 @@ test('Falsche Linien liegen mindestens 12° neben jeder echten Achse', () => {
   for (const f of A.ALLE) for (const w of A.falscheVon(f)) for (const e of A.achsenVon(f)) { const d = Math.abs(w - e); assert(Math.min(d, 180 - d) >= 11.5, `${f} ${w} ${e}`); }
 });
 
+test('Dreiecke sortieren: Auch wenn alle passenden Dreiecke schon dran waren, gibt es genau eine richtige Wahl', () => {
+  // Bei diesen Startwerten waren alle Dreiecke mit rechter Ecke verbraucht (Entscheidung 98)
+  for (const seed of [6597, 15034, 18329, 25505, 28654]) for (const r of D.raetselFuer('anwenden', seed).filter((x) => x.frage === 'finde')) {
+    assert(r.wahl.every((t) => D.NACH_WINKELN.includes(t)) && new Set(r.wahl).size === 3, `${seed}: ${r.wahl}`);
+    assert.equal(r.wahl.filter((t) => D.gehoert(r.t, t)).length, 1, `${seed}`);
+  }
+});
+
 test('Dreiecke: Winkel sind zusammen 180°, Seiten ergeben ein Dreieck, nichts ist nur fast recht oder fast gleich', () => {
   for (const t of D.NACH_WINKELN) {
     const w = D.winkelVon(t), m = Math.max(...w);

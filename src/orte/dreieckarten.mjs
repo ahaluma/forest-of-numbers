@@ -62,7 +62,8 @@ export function raetselFuer(phase, seed) {
     return { bild, offen, eingabe: 'bild', frage, t, dreh: z.wahl([0, 0, 90, 180, 270]) * (offen ? 1 : 0), wahl: zeichenFuer(frage) };
   };
   const finde = (zeichen, offen = true) => {
-    const ja = NACH_WINKELN.filter((t) => gehoert(zeichen, t) && !benutzt.has(t)), nein = z.mische(NACH_WINKELN.filter((t) => !gehoert(zeichen, t)));
+    // Sind in dieser Runde schon alle passenden Dreiecke dran gewesen, darf eines noch einmal kommen (Entscheidung 98).
+    const alle = NACH_WINKELN.filter((t) => gehoert(zeichen, t)), frei = alle.filter((t) => !benutzt.has(t)), ja = frei.length ? frei : alle, nein = z.mische(NACH_WINKELN.filter((t) => !gehoert(zeichen, t)));
     const t = z.wahl(ja), wahl = z.mische([t, ...nein.slice(0, 2)]);
     benutzt.add(t);
     return { bild: 'vergleich', offen, eingabe: 'bild', frage: 'finde', t: zeichen, dreh: 0, wahl };
