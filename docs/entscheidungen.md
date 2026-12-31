@@ -351,7 +351,7 @@ Repository für sich lesbar ist.
     fünf blauen und fünf gelben Perlen, zweites Bild sind zwei Würfel. Blau ist in beiden Bildern die Fünf, Gelb
     der Rest. Auf ein kurzes Aufblitzen der Menge verzichtet der Ort, weil das Spiel keinen Zeitdruck kennt.
     → [aufgaben.md](aufgaben.md)
-44. **Ort „Muster“** (29.12.2026): Der neunundzwanzigste Ort, ab 7 Jahren, nach „Im Hunderterfeld“. Zahlenfolgen
+43. **Ort „Muster“** (29.12.2026): Der neunundzwanzigste Ort, ab 7 Jahren, nach „Im Hunderterfeld“. Zahlenfolgen
     mit festem Schritt, aufwärts und abwärts: fortsetzen, eine Lücke füllen, den Schritt nennen. Hauptbild ist eine
     Treppe aus vier Türmen, zweites Bild sind gleich weite Sprünge am Zahlenstrahl. In der Rechnung stehen die
     Zahlen mit Pfeilen (2 → 5 → 8 → ☐), weil nebeneinander stehende Ziffern sonst wie eine einzige Zahl aussehen.
