@@ -6,6 +6,8 @@
 // runden: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein Ort wiederkommt (src/wiederholen.mjs).
 import { pruefeStand, istErgebnis } from './ort.mjs';
 
+// Unter diesem Namen liegt die Ablage im localStorage. Das Spiel und die Elternseite (Sicherung) nutzen ihn.
+export const SCHLUESSEL = 'forest-of-numbers-profile';
 export const ALTER = [6, 7, 8, 9, 10, 11, 12];
 export const NAME_MAX = 12;
 export const PROFILE_MAX = 8;

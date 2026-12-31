@@ -78,7 +78,7 @@ import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUe
 import { stufenZahl, uebungsrunde, vorgemacht } from '../src/uebungsstufen.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
-import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
+import { SCHLUESSEL, leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
 const OBERFLAECHE = { zehn, vierecke, achsen, kombi, dreieckarten, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
@@ -86,16 +86,23 @@ let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
 // Ohne localStorage (etwa im privaten Modus mancher Browser) spielt das Spiel, merkt sich aber nichts.
-const SCHLUESSEL = 'forest-of-numbers-profile';
 const speicher = (() => {
   try { localStorage.setItem('forest-of-numbers-probe', '1'); localStorage.removeItem('forest-of-numbers-probe'); return localStorage; }
   catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
 })();
-let ablage = leseAblage(speicher.getItem(SCHLUESSEL));
+// gespeichert: der Text, wie diese Seite ihn zuletzt gelesen oder geschrieben hat
+let gespeichert = speicher.getItem(SCHLUESSEL), ablage = leseAblage(gespeichert);
 function sichere(neu) {
   ablage = neu;
-  try { speicher.setItem(SCHLUESSEL, JSON.stringify(ablage)); } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
+  const text = JSON.stringify(ablage);
+  try { speicher.setItem(SCHLUESSEL, text); gespeichert = text; } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
 }
+// Die Elternseite kann eine Sicherung laden (Entscheidung 99), während das Spiel in einem anderen Fenster offen ist oder
+// der Browser es für „Zurück“ aufhebt. Dann beginnt das Spiel neu, sonst überschriebe es den geladenen Stand.
+const pruefeSpeicher = () => { if (speicher.getItem(SCHLUESSEL) !== gespeichert) location.reload(); };
+addEventListener('storage', pruefeSpeicher);
+addEventListener('pageshow', (e) => { if (e.persisted) pruefeSpeicher(); });
+
 // Vor den Profilen hatte jeder Ort seinen eigenen Eintrag. Das erste Kind, das angelegt wird, bekommt diesen Stand.
 function alterStand() {
   const alt = Object.fromEntries(ORTE.map((o) => [o.id, speicher.getItem(`forest-of-numbers-${o.id}`)]).filter(([, text]) => text).map(([id, text]) => [id, leseStand(text)]));
