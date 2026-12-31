@@ -24,10 +24,20 @@ Fassungen gleich.
 
 | Phase | Was passiert | Zählt richtig und falsch? |
 | --- | --- | --- |
-| 1. Spielen | Das Kind probiert das Bild frei aus. Es gibt keine Frage. | nein |
+| 1. Spielen | Das Kind probiert das Bild frei aus. Danach sieht es dieselbe Idee noch ein- oder zweimal anders (Ebenen). Es gibt keine Frage. | nein |
 | 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
 | 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. Davor macht die Hand wieder ein Beispiel vor. | nein |
 | 4. Anwenden | Zwei oder drei Übungsstufen, jede eine Runde mit höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
+
+**Das freie Spiel hat zwei oder drei Ebenen** (Entscheidung 97). Die erste ist das Hauptbild zum Ausprobieren. Die zweite und
+dritte erklären dieselbe Idee anders: als kleine Geschichte mit Dingen, in einem anderen Bild oder in anders geschriebenen
+Sätzen. Auf jeder Ebene tippt das Kind selbst, und die Sätze über dem Bild ändern sich mit. Nichts ist richtig oder
+falsch. Nach drei bis sechs Entdeckungen geht es weiter. Nach der letzten Ebene wächst der Baum. Was die Ebenen eines
+Ortes zeigen, steht unten bei jedem Ort. Der Abschnitt „Ablauf“ beschreibt beim Spielen die erste Ebene.
+
+**Der Knopf mit den Blättern** oben rechts zeigt, auf welcher Ebene das Kind ist: blau ist hier, grün ist geschafft,
+gestrichelt ist noch zu. Ein Tipp wechselt zwischen den offenen Ebenen. Hört das Kind auf, geht es bei der ersten
+Ebene weiter, die es noch nicht geschafft hat.
 
 **Anwenden ist kurz.** Löst das Kind vier Rechnungen hintereinander beim ersten Versuch und ohne das Bild zu öffnen,
 ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann das Kind sie nicht mehr bestehen,
@@ -85,7 +95,8 @@ beliebig oft wiederholen, mit neuen Rechnungen.
   Punkt. Sind alle voll, erscheint der Knopf zum Weitergehen.
 - **In den Rätseln** steht oben ein Punkt je Rätsel. Der gerade geschaffte springt kurz auf.
 - **Am Ort** zeigt eine Leiste die vier Phasen: geschafft mit Haken, die nächste gelb umrandet. Wächst der Baum,
-  sprühen Funken. Unter dem letzten Kreis steht ein kleiner Punkt je Übungsstufe, geschaffte sind voll.
+  sprühen Funken. Unter dem ersten Kreis steht ein kleiner Punkt je Ebene des freien Spiels, unter dem letzten einer je
+  Übungsstufe. Geschaffte sind voll.
 - **Auf der Karte** stehen unter jedem offenen Ort vier kleine Punkte für die vier Phasen. Der vierte ist halb voll,
   solange noch eine Übungsstufe fehlt.
 
@@ -104,8 +115,8 @@ wackelt er, und die Hand zeigt auf den Ort, an dem es weitergeht.
 ein Zifferblatt oder zwei Münzen. Dasselbe Bild steht oben rechts am Ort.
 
 **Mitten in der Runde aufhören:** Das Spiel merkt sich jedes gelöste Rätsel. Kommt das Kind wieder, geht die Runde beim
-nächsten Rätsel weiter. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist ein Punkt halb voll. Nur das
-freie Spiel beginnt neu.
+nächsten Rätsel weiter. Am Ort stehen die Punkte der Runde schon oben, auf der Karte ist ein Punkt halb voll. Im
+freien Spiel bleiben geschaffte Ebenen geschafft, nur die angefangene beginnt neu.
 
 **So passt sich das Spiel an das Kind an:**
 
@@ -138,6 +149,14 @@ Bis 10 zählen und die Ziffern 0 bis 9 lesen. Der Ort ist für jedes Kind von An
 
 - **Hauptbild: das Zehnerfeld.** Zwei Reihen mit je fünf Plätzen. Blaue Punkte sind schon da, leere Plätze fehlen.
 - **Zweites Bild: die Brücke.** Zehn Bretter über Wasser, einige fehlen. Ein Wesen will hinüber.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkte ins leere Zehnerfeld tippen und wieder herausnehmen.
+2. Zehn Blätter liegen in zwei Körben. Das Kind verschiebt, wie viele in jedem sind: 10 = 7 + 3. Die Zehn bleibt, nur
+   die Teile ändern sich.
+3. Alle Zerlegungen stehen als Treppe nebeneinander. Zu jeder Säule stehen drei Sätze: 7 + 3 = 10, 3 + 7 = 10, 10 − 7
+   = 3.
 
 ### Ablauf
 
@@ -197,6 +216,14 @@ Bis 10 zählen und das Zehnerfeld kennen. Für Kinder ab 6 Jahren ist der Ort vo
   die Punkte, die weggehen, blass und durchgestrichen.
 - **Zweites Bild: der Zahlenstrahl von 0 bis 10.** Ein voller Punkt zeigt den Start. Jeder Schritt ist ein kleiner
   Bogen: blau nach vorn, rot zurück.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Schritt für Schritt im Zehnerfeld und am Zahlenstrahl vor und zurück.
+2. Vorher, was geschieht, nachher: ein Korb, ein Pfeil mit + 2 oder − 2, noch ein Korb. So wird die Rechnung zu einer
+   kleinen Geschichte.
+3. Ein ganzer Streifen und darunter seine zwei Teile. Dazu drei Sätze: 5 + 2 = 7, 7 − 2 = 5, 7 − 5 = 2. Plus und Minus
+   gehören zusammen.
 
 ### Ablauf
 
@@ -261,6 +288,13 @@ Plus bis 10 als „dazu“ verstehen und Zahlen bis 20 lesen. Für Kinder ab 6 J
   Spiegelbild. Beim Halbieren sind beide Seiten gleich kräftig: Das Ganze ist schon da, die Linie teilt es.
 - **Zweites Bild: zwei Türme.** Zwei gleich hohe Türme aus Steinen nebeneinander.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkte vor den Spiegel legen, dahinter liegen gleich viele.
+2. Eicheln gerecht auf zwei Teller verteilen. Manche Zahlen gehen auf, bei anderen bleibt eine Eichel übrig: 7 = 3 + 3
+   + 1.
+3. Zwei Reihen mit Punkten, die ersten fünf blau, der Rest gelb: 8 + 8 = 5 + 5 + 3 + 3. Fünf und fünf sind schon zehn.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -319,6 +353,12 @@ Bis 20 zählen und die Zahlen bis 20 lesen. Für Kinder ab 6 Jahren ist der Ort 
 - **Zweites Bild: der Zahlenstrahl bis 20.** Die erste Zahl ist eine blaue Stelle, die zweite eine gelbe. Was weiter
   hinten liegt, ist mehr.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Reihen Punkte, Paar für Paar verbunden.
+2. Dieselben Zahlen auf einer Waage. Die Seite mit mehr ist schwerer und sinkt.
+3. Zwei Türme nebeneinander. Was dem kleineren fehlt, ist gestrichelt: 7 − 4 = 3 und 4 + 3 = 7.
+
 ### Ablauf
 
 Die Antwort ist hier keine Zahl. Das Kind wählt immer eines der drei Zeichen.
@@ -375,6 +415,13 @@ Die volle 10 kennen. Für Kinder ab 7 Jahren ist der Ort von Anfang an offen, f�
 - **Hauptbild: Würfel und Stangen.** Einzelne Würfel sind Einer. Zehn Würfel rasten zu einer Stange ein, das ist ein
   Zehner.
 - **Zweites Bild: Zehnerfelder.** Ein volles Zehnerfeld ist ein Zehner. Das Kind kennt das Feld vom ersten Ort.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Würfel sammeln, der zehnte rastet zur Stange ein.
+2. Zwei Zahlenkarten schieben sich übereinander: 30 und 4 wird 34. So sieht das Kind, warum die 3 vorn dreißig wert
+   ist.
+3. Am Zahlenstrahl: drei weite Sprünge zu je 10, dann vier kleine Schritte.
 
 ### Ablauf
 
@@ -437,6 +484,13 @@ für jüngere öffnet er sich nach drei Phasen bei „Zehner und Einer“.
   die weggehen, durchgestrichen.
 - **Zweites Bild: der Zahlenstrahl bis 20.** Zwei Sprünge, einer bis zur 10 und einer weiter. Über jedem Sprung steht
   seine Weite.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Blaue und gelbe Punkte ins Zwanzigerfeld legen.
+2. Zwei Sprünge am Zahlenstrahl mit Halt bei der 10: 8 + 5 = 8 + 2 + 3.
+3. Zwei Zehnerfelder. Einzelne Punkte wandern vom einen ins andere, die Summe bleibt: 8 + 5 = 9 + 4 = 10 + 3. Punkte
+   oben gibt es für die volle Zehn.
 
 ### Ablauf
 
@@ -501,6 +555,13 @@ jüngere öffnet er sich nach drei Phasen bei „Über den Zehner“.
 - **Zweites Bild: Stangen und Würfel.** Die Zahl als blaue Zehnerstangen und einzelne Würfel, wie bei „Zehner und
   Einer“. Bei plus kommen gelbe Stangen dazu, bei minus sind die letzten Stangen rot durchgestrichen.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das Wesen geht im Hunderterfeld zu fünf Zielen.
+2. Die Zahl aus Stangen und Würfeln, darüber ihre zwei Ziffern. Bei + 10 leuchtet nur die Zehnerziffer auf, bei + 1
+   nur die Einerziffer.
+3. Derselbe Schritt am Zahlenstrahl: + 10 ist weit, + 1 ist kurz.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -560,6 +621,12 @@ für jüngere öffnet er sich nach drei Phasen bei „Im Hunderterfeld“.
 - **Zweites Bild: der Zahlenstrahl bis 100.** Zwei Sprünge vom Start: ein weiter für die Zehner, ein kurzer für die
   Einer. Über jedem Sprung steht seine Weite, etwa +40 und +1. Das Ziel ist ein gestrichelter Kreis.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Gelbe Stangen und Würfel zu 32 dazulegen.
+2. Sprünge am Zahlenstrahl, erst weit für die Zehner, dann kurz für die Einer: 23 + 20 + 4.
+3. Zwei Kästen: links alle Zehner, rechts alle Einer. 30 + 20 = 50 und 4 + 3 = 7 stehen als eigene Sätze da.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -616,6 +683,12 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Über den Zehner
 - **Zweites Bild: der Zahlenstrahl.** Gleiche Sprünge hintereinander. 4 × 5 sind vier Sprünge der Weite 5, über
   jedem steht +5. Der Strahl reicht nur einen Sprung über das Ende hinaus, damit die Sprünge groß sind. Beschriftet sind
   die Fünfer vor dem Ende.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Ein Punktefeld aus gleichen Reihen bauen.
+2. Gleich volle Körbe. Die erste Zahl zählt die Körbe, die zweite, was in jedem liegt.
+3. Gleich weite Sprünge am Zahlenstrahl: 3 × 4 ist dreimal ein Sprung über 4.
 
 ### Ablauf
 
@@ -678,6 +751,12 @@ nach drei Phasen bei „Malnehmen als Reihen“.
   Menge aller Punkte, die zweite die Zahl der Teller. Punkte, die sich nicht gerecht verteilen lassen, liegen rot
   unter den Tellern.
 - **Zweites Bild: das Punktefeld.** Dasselbe als gleiche Reihen, wie beim Malnehmen. Jede Reihe ist ein Teller.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkte auf Teller verteilen.
+2. Immer gleich viele wegnehmen: Wie oft geht das? Das ist die zweite Bedeutung von Teilen.
+3. Ein Punktefeld und seine Sätze mit Mal und Geteilt. Teilen ist Malnehmen rückwärts.
 
 ### Ablauf
 
@@ -743,6 +822,12 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Teilen al
   Reihe ein kurzer gelber Sprung. Unter dem Ende des weiten Sprungs steht seine Zahl, darüber 5 × 6, über den
   kurzen ihre Weite. Der Strahl hört kurz hinter dem Ende auf, damit man die Schilder lesen kann.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Gelbe Reihen unter fünf blaue Reihen legen.
+2. Zehn Reihen sind leicht. Von dort nimmt man Reihen weg: 9 × 6 = 60 − 6.
+3. Die Tafel mit allen Ergebnissen bis 100. Tippt das Kind auf ein Feld, erscheint sein Rechteck.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -803,6 +888,12 @@ jüngere öffnet er sich nach drei Phasen bei „Teilen als Verteilen“.
 - **Zweites Bild: der Kreis.** Dasselbe als gleiche Stücke eines Kreises.
 - **Der Bruch** steht mit Bruchstrich da: obere Zahl, Strich, untere Zahl. Das Feld für die Antwort kann oben oder
   unten stehen.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einen Streifen teilen und färben.
+2. Ein Kuchen, dazu 3/5 = 1/5 + 1/5 + 1/5. Ein Bruch zählt gleiche Stücke.
+3. Derselbe Bruch in vier Bildern zugleich: Kreis, Streifen, Punkte und Zahlenstrahl. Auf die Form kommt es nicht an.
 
 ### Ablauf
 
@@ -871,6 +962,13 @@ Phasen bei „Das ganze Einmaleins“.
   gesucht, steht dort ein leeres Feld und im Rechteck seine Fläche.
 - **Ein blaues Quadrat mit Pfeil** in der Zeile heißt „wie viele Quadrate?“.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Ein Rechteck breiter und höher machen.
+2. Selbst eine Fläche malen, Kästchen für Kästchen. Sie ist so groß wie die Zahl ihrer Kästchen, egal wie sie
+   aussieht.
+3. Zwei Rechtecke zusammen ergeben eine Form mit einer Ecke mehr: 4 × 5 + 4 × 3 = 32.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -936,6 +1034,12 @@ nach drei Phasen bei „Brüche als Teile“.
 - **Zweites Bild: der Zahlenstrahl von 0 bis 3.** Ein kleiner Strich je Zehntel, ein großer je Ganzes. Ein blauer
   Zeiger steht auf der Zahl.
 - **Komma oder Punkt:** Das Zeichen zwischen Ganzen und Zehnteln folgt der gewählten Fassung. Hier steht das Komma.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Streifen aus zehn Teilen füllen.
+2. Sprünge am Zahlenstrahl: Zwischen den ganzen Zahlen ist noch Platz für zehn kleine Schritte.
+3. Ein Meterstab: 1,5 m = 150 cm. Ein Zehntel Meter sind zehn Zentimeter.
 
 ### Ablauf
 
@@ -1006,6 +1110,12 @@ Plus und Minus bis 20 und den Zahlenstrahl. Für Kinder ab 11 Jahren ist der Ort
 - **Der Weg:** Bei einer Rechnung liegt auf jedem Strich, über den das Wesen geht, ein blauer Punkt. Am Ende steht
   ein offener Kreis.
 - **Das Minuszeichen** vor einer Zahl ist dasselbe Zeichen wie beim Abziehen.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das Wesen im Turm über und unter dem Wasser bewegen.
+2. Plus- und Minusplättchen. Je eines von beiden hebt sich auf, was übrig bleibt, ist das Ergebnis: 2 − 5 = −3.
+3. Zwei Zahlen auf einem Strahl vergleichen. Weiter links ist immer weniger, auch unter null: −5 < −2.
 
 ### Ablauf
 
@@ -1078,6 +1188,12 @@ jüngere öffnet er sich nach drei Phasen bei „Unter null“.
 - **Zwei Kisten** enthalten immer dieselbe Zahl. In der Rechnung stehen dann zwei Felder, und beide bekommen
   dieselbe Zahl.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Steine auflegen, bis die Waage gerade steht.
+2. Auf beiden Seiten einen Stein wegnehmen. Die Waage bleibt gerade, bis die Kiste allein steht.
+3. Vorwärts und zurück: Was + 4 macht, macht − 4 rückgängig. Zwei Pfeile zeigen beide Wege.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1147,6 +1263,12 @@ sich nach drei Phasen bei „Fläche“.
 - **Zweites Bild: der Umriss.** Nur der Rand, an allen vier Seiten steht ihre Länge. Ist eine Seite gesucht, steht
   links und rechts ein leeres Feld.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Ein Rechteck mit nummerierten Schritten am Rand.
+2. Der Rand als Faden: Abgewickelt liegt er gerade da und lässt sich messen.
+3. Ein Faden, der immer 12 lang ist. Das Rechteck ändert sich, der Rand bleibt, die Fläche nicht.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1208,6 +1330,12 @@ er sich nach drei Phasen bei „Plus und Minus bis 100“.
   einer. Oben liegen die Platten, darunter links die Stangen und rechts die Würfel.
 - **Zweites Bild: die Stellentafel.** Drei Spalten mit Plättchen. Über jeder Spalte steht klein, was ein Plättchen
   dort wert ist: eine Platte, eine Stange, ein Würfel. Alle Plättchen sehen gleich aus, nur die Spalte entscheidet.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Stangen und Würfel sammeln, zehn Stangen rasten zur Platte ein.
+2. Zahlenkarten und Stellentafel: 200 + 10 + 4 = 214. Jede Stelle hat ihre Karte und ihre Farbe.
+3. Eine Lupe am Zahlenstrahl: oben 0 bis 1000, unten der Hunderter, in dem die Zahl liegt.
 
 ### Ablauf
 
@@ -1281,6 +1409,12 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Malnehmen
 Die Uhrzeit steht immer als 3:15 da, mit Doppelpunkt und ohne Wörter. Eine Dauer steht als 20 min da, nicht als 0:20: Das
 sähe aus wie eine Uhrzeit.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Die Uhr in Schritten stellen.
+2. Der Rand der Uhr, gerade gebogen: Eine Stunde ist eine Strecke von 0 bis 60 Minuten.
+3. Anfang, Dauer und Ende an einem Zeitstrahl, auch über die volle Stunde hinweg.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1351,6 +1485,12 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
   Stangen und rechts die Würfel.
 - **Zweites Bild: die Stellentafel mit vier Spalten.** Über jeder Spalte steht klein, was ein Plättchen dort wert
   ist: ein Block, eine Platte, eine Stange, ein Würfel. Alle Plättchen sehen gleich aus, nur die Spalte entscheidet.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Platten sammeln, zehn Platten rasten zum Block ein.
+2. Zahlenkarten und Stellentafel mit vier Stellen: 2000 + 100 + 30 + 4 = 2134.
+3. Eine Lupe am Zahlenstrahl bis 10 000: Zwischen welchen Tausendern liegt die Zahl?
 
 ### Ablauf
 
@@ -1423,6 +1563,13 @@ von Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Plus 
   Zahl. Ein weiter Sprung für die Zehner, dann ein kurzer bis zum Zehner, dann der Rest. Über jedem Sprung steht
   seine Weite. Der Zehner, an dem angehalten wird, ist dunkel beschriftet. Das Ziel ist ein gestrichelter Kreis.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Gelbe Stangen und Würfel zu 36 dazulegen, bis die Säule voll ist.
+2. Ein Sprung bis zum nächsten Zehner, dann weiter: 36 + 7 = 36 + 4 + 3.
+3. Würfel wandern von der gelben zur blauen Zahl, bis dort ein voller Zehner steht: 38 + 25 = 40 + 23. Die Summe
+   bleibt.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1487,6 +1634,12 @@ offen, für jüngere öffnet er sich nach drei Phasen bei „Brüche als Teile�
 - **Zweites Bild: der Zahlenstrahl von 0 bis 1.** Der erste Bruch ist ein blauer Punkt über dem Strahl, der zweite
   ein gelber Punkt darunter. Über dem Strahl stehen die Teilstriche des ersten Bruchs, darunter die des zweiten.
   Bei jedem Punkt steht sein Bruch.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Streifen vergleichen.
+2. Die Mauer aus Streifen von 1 bis 1/8. Je mehr Teile, desto kleiner ist jeder.
+3. Zwei Kuchen und was bis zum Ganzen fehlt. Wo weniger fehlt, ist mehr da.
 
 ### Ablauf
 
@@ -1554,6 +1707,12 @@ Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere
 - **Drittes Bild: der vergrößerte Zahlenstrahl.** Oben der Strahl von 0 bis 1 mit einem Strich je Zehntel. Ein
   Zehntel ist hervorgehoben und darunter groß gezeichnet, mit einem Strich je Hundertstel und einem blauen Zeiger.
 - **Komma oder Punkt:** Das Zeichen folgt der gewählten Fassung, wie bei „Zehntel“. Hier steht das Komma.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das Hunderterquadrat füllen.
+2. Die Stellentafel geht hinter dem Komma weiter: 2,35 = 2 + 3/10 + 5/100.
+3. Meter und Zentimeter mit einer Lupe: 1,46 m = 1 m 46 cm.
 
 ### Ablauf
 
@@ -1637,6 +1796,12 @@ bei „Hundertstel“.
 - **Das Wort „von“:** „25 % von 80“ steht als Pfeil da, mit 25 % darüber: 80 —25 %→ ☐. So kommt die Rechnung ohne
   Wort aus, und niemand verwechselt sie mit einer Malaufgabe.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Den Doppelstreifen in Schritten zu 10 % füllen.
+2. Das Hunderterquadrat: 45 % = 45/100 = 9/20. Prozent heißt „von hundert“.
+3. Dieselben Prozent von zwei verschieden langen Streifen. 50 % kann viel oder wenig sein.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1714,6 +1879,13 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
   das Bild zeigt beide Nachbarn. Beim Tippen ist das Bild zu. Dann stehen die Nullen schon da: 347 ≈ ☐0 fragt nach dem
   Zehner (35), 347 ≈ ☐00 nach dem Hunderter (3). So sieht das Kind ohne Wort, auf welche Stelle gerundet wird.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das Wesen rollt den Hügel zum näheren Zehner hinunter.
+2. Zwei Bögen am Zahlenstrahl, einer zurück und einer vor. Der kürzere wird grün. Genau in der Mitte geht es nach
+   vorn.
+3. Dieselbe Zahl zweimal gerundet, auf den Hunderter und auf den Zehner. Es kommt darauf an, wie genau man es braucht.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1784,6 +1956,12 @@ Fläche. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für jüngere
   jede Schicht gleich ist.
 - **Die Zahlen neben dem Bild:** Rechts neben jeder Schicht steht, wie viele Würfel es bis dorthin sind: 6, 12, 18.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einen Quader aus Schichten stapeln.
+2. Die Schichten liegen einzeln nebeneinander, von oben gesehen, und zählen mit: 8, 16, 24, 32.
+3. Derselbe Quader auf eine andere Seite gestellt. Die Zahlen tauschen den Platz, die Zahl der Würfel bleibt.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1849,6 +2027,13 @@ Phasen bei „Brüche vergleichen“.
 - **Zweites Bild: der Zahlenstrahl von 0 bis 1.** Lange Striche für die großen Teile, kurze für die feinen. Ein
   blauer Punkt und das Wesen stehen beim Bruch.
 - **Die gestrichelte Linie:** Sie geht am Ende des gefärbten Teils durch beide Streifen und zeigt: gleich weit.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einen Streifen feiner schneiden.
+2. Ein Kuchen bekommt mehr Schnitte. Oben steht, dass sich beide Zahlen im Bruch mit derselben Zahl vervielfachen. Es
+   ist genauso viel Kuchen.
+3. Gleich große Brüche untereinander. Ihre Kante liegt immer an derselben Linie.
 
 ### Ablauf
 
@@ -1920,6 +2105,12 @@ bei „Brüche als Teile“.
 - **Ein Pfeil** steht für „von“. Über dem Pfeil steht, was mit der Zahl geschieht: 12 —3/4→ 9 heißt „drei Viertel von 12 sind 9“.
   Ein Malzeichen (3/4 mal 12) würde Kinder in diesem Alter in die Irre führen: Mal macht für sie größer.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkte in gleiche Kästen teilen und Kästen färben.
+2. Zwei Schritte in zwei Sätzen: erst ein Teil (12 ÷ 6 = 2), dann mehrere (2 × 2 = 4).
+3. Ein Strahl mit zwei Leitern: oben die Brüche, unten die Menge.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -1989,6 +2180,12 @@ bei „Brüche erweitern“.
   zurück. Die Striche sind der gemeinsame Schnitt.
 - **Die gestrichelte Linie** zeigt, wie weit es zusammen reicht. Sie führt hinunter zum Streifen zum Messen.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Stücke aneinanderlegen und messen.
+2. Ein Kuchen mit gleich großen Stücken. Sie lassen sich einfach zählen: 3/8 + 3/8 = 6/8, weil 3 + 3 = 6.
+3. Zwei Kuchen mit verschieden großen Stücken. Erst werden beide gleich fein geschnitten, dann wird gezählt.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2057,6 +2254,12 @@ Zehntel. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jüngere
 - **Zweites Bild: Sprünge am Zahlenstrahl von 0 bis 3** mit einem Strich je Zehntel.
 - **Das Feld mit dem Komma:** Im Feld der Rechnung steht das Komma schon, davor und dahinter ist je ein Strich. Das Kind
   tippt nur zwei Ziffern, auch die Null vor dem Komma. Vorher lässt sich die Antwort nicht abschicken.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Zahlen aus Zehnteln zusammenlegen.
+2. Am Zahlenstrahl über das Ganze springen: 0,9 + 0,1 + 0,2 = 1,2.
+3. Die Stellentafel: Zehn Zehntel werden ein Ganzes. Als Brüche gelesen ist es ein gewöhnliches Plus.
 
 ### Ablauf
 
@@ -2129,6 +2332,12 @@ Phasen bei „Das ganze Einmaleins“.
   schon im Feld. Das Kind tippt zwei Ziffern, die erste vor das Malzeichen, die zweite hinter das Plus. Geht es auf, ist
   der Rest 0.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkte zu Gruppen zusammenlegen.
+2. Gleich weite Sprünge am Zahlenstrahl. Was nach dem letzten ganzen Sprung bleibt, ist der Rest.
+3. Eine Geschichte: Wesen fahren in Booten, in jedes passen gleich viele. Auch wer übrig bleibt, braucht ein Boot.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2192,6 +2401,12 @@ Phasen bei „Das ganze Einmaleins“.
   einzelne gelbe Punkte daneben. Bei minus sind die Reihen gestrichelt, die weggehen. Mit Klammer werden auch die gelben
   zu ganzen Reihen.
 - **Zweites Bild: Sprünge am Zahlenstrahl.** Ein gelber Sprung für die einzelne Zahl, gleich große blaue für die Reihen.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einzelne Punkte und ganze Reihen dazulegen.
+2. Einzelne Münzen und volle Tüten. Eine Tüte bleibt zusammen, deshalb kommt Mal zuerst.
+3. Dieselben Zahlen mit und ohne Klammer, zwei Bilder nebeneinander. Die Klammer ändert, was zusammengehört.
 
 ### Ablauf
 
@@ -2257,6 +2472,12 @@ jüngere öffnet er sich nach drei Phasen bei „Punkt vor Strich“.
   sind sie gelb, oben bleiben leere Umrisse.
 - **Zweites Bild: Punkte am Zahlenstrahl.** Jeder Punkt trägt seine Zahl. Der Durchschnitt ist die Stelle, an der man den
   Strahl stützen kann: Die Abstände nach links und nach rechts sind zusammen gleich lang.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Türme mit einer Linie in der Mitte.
+2. Alles in einen Korb legen und auf drei Kästen gerecht verteilen. Deshalb rechnet man erst plus und dann geteilt.
+3. Der Durchschnitt ist die Stelle, an der ein Balken im Gleichgewicht liegt: Zu beiden Zahlen ist es gleich weit.
 
 ### Ablauf
 
@@ -2324,6 +2545,12 @@ Zahlen bis 1000 und Längen mit zwei Einheiten. Für Kinder ab 9 Jahren ist der 
   hoch und so schwer wie ein Kilogramm. Oben steht, was ein Block wiegt.
 - **Das Zeichen für Liter** ist ℓ, nicht l. Ein kleines l sieht aus wie eine 1.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Wasser in Krüge gießen.
+2. Eine Waage mit Blöcken zu 100 g. Zehn davon sind so schwer wie ein Kilogramm.
+3. Ein Krug mit zwei Beschriftungen, links Liter, rechts Milliliter.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2383,6 +2610,12 @@ Formen erkennen. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für j
   Namen kommen nicht vor.
 - **Die Zeile** nennt die Flächen als kleine Bilder: Pyramide → 4 ▲ 1 ■. Ein Plus steht nicht dazwischen, denn verschiedene
   Formen zählt man nicht zusammen.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Körper auf- und zuklappen und die Flächen zählen.
+2. Körper aus Kugeln und Stäben, wie aus Knete und Hölzchen gebaut. So lassen sich Ecken und Kanten zählen, auch
+   hinten.
 
 ### Ablauf
 
@@ -2447,6 +2680,12 @@ Phasen bei „Das ganze Einmaleins“.
 - **Die Frage nach der Primzahl** hat zwei Felder, in denen dieselbe Zahl steht: ☐ → 1 ☐. Gesucht ist die Zahl, die nur
   1 und sich selbst als Teiler hat.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Alle Rechtecke einer Zahl ansehen.
+2. Reihen legen: Geht es auf, ist die Zahl ein Teiler. Sonst bleibt die letzte Reihe unvollständig.
+3. Teiler kommen als Paare: 15 = 1 × 15 = 3 × 5. Wer einen findet, hat seinen Partner gleich mit.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2509,6 +2748,11 @@ Phasen bei „Fläche“.
 - **Zweites Bild: zwei gleiche Dreiecke.** Das zweite ist umgedreht und gelb. Zusammen sind sie ein schiefes Viereck,
   doppelt so groß wie das Dreieck.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Die Spitze des Dreiecks schieben.
+2. Das Dreieck auf halber Höhe abschneiden und die Spitze umlegen. Es wird ein Rechteck, halb so hoch.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2569,6 +2813,12 @@ Spiegelbilder. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jü
 - **Die Zeichen:** Ein Pfeil um einen Punkt zeigt die Drehung: eine Vierteldrehung mit der Uhr, eine halbe oder eine
   Vierteldrehung gegen die Uhr. „2 →“ heißt zwei Kästchen nach rechts.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Eine Figur drehen und schieben.
+2. Selbst ein Muster malen. Daneben sieht das Kind es nach einer, zwei und drei Vierteldrehungen.
+3. Ein Blatt wird immer gleich weit gedreht, bis es wieder am Anfang ist. Eine Blume entsteht: 5 × 72° = 360°.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2628,6 +2878,12 @@ nach drei Phasen bei „Schriftlich mal“.
 - **Zweites Bild: die Rechnung untereinander.** Eine Zeile gehört zu den Einern, eine zu den Zehnern. Rechts daneben steht
   klein, was in der Zeile gerechnet wird.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Die zweite Zahl am Rechteck aus vier Teilen ändern.
+2. Dasselbe Rechteck im richtigen Maßstab. Jedes Kästchen ist wirklich da, und die vier Teile sind verschieden groß.
+3. Untereinander geschrieben: zwei Zeilen, dann die Summe.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2684,6 +2940,12 @@ Phasen bei „Bruchteil einer Menge“.
 - **Hauptbild: ein Beutel** mit blauen und gelben Kugeln. Jede gezogene Kugel kommt zurück in den Beutel.
 - **Zweites Bild: ein Glücksrad** mit gleich großen blauen und gelben Feldern.
 - **Das Zeichen ≈** heißt ungefähr: 16 —3/8→ ≈ 6. Beim Zufall kommt nicht immer genau 6 heraus, deshalb steht kein =.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Kugeln aus dem Beutel ziehen.
+2. Ein Glücksrad und daneben eine Leiter von 0 (nie) über 1/2 bis 1 (immer). Je größer der blaue Teil, desto höher auf
+   der Leiter.
 
 ### Ablauf
 
@@ -2742,6 +3004,12 @@ drei Phasen bei „Winkel“.
 
 - **Hauptbild: ein Dreieck.** Jede Ecke hat ihre Farbe. Die Winkel sind genau gezeichnet.
 - **Zweites Bild: die drei Ecken an einer Geraden.** Zusammen füllen sie genau einen Halbkreis.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Winkel ändern, die drei Ecken liegen an einer Geraden.
+2. Eine Gerade oben an der Spitze des Dreiecks. Die beiden unteren Winkel kommen dort noch einmal vor. Das zeigt,
+   warum es immer 180° sind.
 
 ### Ablauf
 
@@ -2802,6 +3070,12 @@ Phasen bei „Formen erkennen“.
 - **Die Zeichen:** ein kleines blaues Quadrat in einer Ecke für den rechten Winkel, zwei schräge Striche für ein Paar paralleler
   Seiten, zwei gleich lange Stäbe für gleich lange Seiten.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Zwei Ecken eines Vierecks schieben.
+2. Ein Rahmen aus vier Stäben. Das Kind drückt ihn schief oder zieht ihn länger und sieht, welche Eigenschaften
+   bleiben.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2860,6 +3134,11 @@ Spiegelbilder. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für j�
   gefaltet, und das Spiegelbild erscheint als Umriss.
 - **Zweites Bild: ein Muster aus neun Feldern.** Gefaltet wird Feld für Feld.
 - **Das Zeichen für Achse:** zwei halbe Dreiecke an einer gestrichelten Linie.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Eine Linie drehen, bis die Faltung aufgeht.
+2. Selbst ein Muster malen. Jede der vier Linien, an denen es sich falten lässt, wird grün.
 
 ### Ablauf
 
@@ -2922,6 +3201,13 @@ Das Einmaleins. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für j
 - **Zweites Bild: eine Tabelle.** Jedes Feld ist eine Möglichkeit. Beim Händeschütteln sind doppelte Felder grau.
 - **Beim Lösen** liegen alle Möglichkeiten als Karten geordnet da.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Hüte und Hemden dazunehmen, alle Karten erscheinen.
+2. Ein Baum: Jeder Hut verzweigt sich zu jedem Hemd. Gezählt werden die Spitzen.
+3. Der Reihe nach aufstellen: Für den ersten Platz gibt es 4, für den nächsten nur noch 3. Alle Reihenfolgen liegen
+   als Karten da.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -2980,6 +3266,11 @@ Winkel in Grad. Für Kinder ab 11 Jahren ist der Ort von Anfang an offen, für j
   der größte Winkel liegt neben einer gestrichelten rechten Ecke.
 - **Die Zeichen:** drei Stäbe für die Seiten (drei gleiche, zwei gleiche, keine gleichen) und drei Winkel (kleiner als
   die rechte Ecke, genau recht, größer).
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Die Winkel eines Dreiecks ändern.
+2. Drei Stäbe, zwei davon werden länger oder kürzer. Manche schließen sich zu einem Dreieck, andere sind zu kurz.
 
 ### Ablauf
 
@@ -3040,6 +3331,12 @@ Ergänzen zur 10. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
   nach links geschoben, die anderen warten rechts hinter einer Lücke. Die blauen sind immer die Fünf.
 - **Zweites Bild: zwei Würfel.** Der linke zeigt die Fünf in Blau, der rechte den Rest in Gelb.
 - **Die Farben** sind in beiden Bildern gleich: Blau ist die Fünf, Gelb ist der Rest.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Perlen auf der Kette schieben.
+2. Punkte im Zehnerfeld: eine volle Reihe und etwas dazu. 7 = 5 + 2, und bis zur 10 fehlen 3.
+3. Eine Strichliste bis 20. Jedes volle Bündel mit dem Querstrich ist fünf.
 
 ### Ablauf
 
@@ -3104,6 +3401,12 @@ Phasen bei „Im Hunderterfeld“.
 - **Zweites Bild: der Zahlenstrahl mit Sprüngen.** Vier Punkte in gleichem Abstand, dazwischen Bögen. Die Lücke ist
   ein offener Kreis. Damit gehen auch große Zahlen.
 - **Der Pfeil →** heißt: Von hier geht es weiter zur nächsten Zahl.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Eine Treppe aus vier Türmen verändern.
+2. Gleich weite Sprünge am Zahlenstrahl. Das Kind ändert den Anfang und die Weite.
+3. Dieselbe Folge im Hunderterfeld. Aus der Regel wird ein Muster aus Spalten oder schrägen Linien.
 
 ### Ablauf
 
@@ -3175,6 +3478,12 @@ jüngere öffnet er sich nach drei Phasen bei „Uhr“.
   oder ein ganzer Kreis, geteilt in einen blauen Winkel mit seiner Zahl und einen gelben ohne Zahl.
 - **Das Zeichen °** steht hinter jeder Zahl, auch hinter dem Feld für die Antwort.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Den Zeiger auf der Scheibe drehen.
+2. Die Uhr als Winkelmesser: Von einer Zahl zur nächsten sind es 30°.
+3. Ein Stab auf einer Geraden. Was links kleiner wird, wird rechts größer, zusammen sind es immer 180°.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3242,6 +3551,12 @@ für jüngere öffnet er sich nach drei Phasen bei „Brüche erweitern“.
 - **Das Zeichen :** steht zwischen Blau und Gelb. Geteilt wird im Spiel mit ÷ geschrieben, damit es keine
   Verwechslung gibt.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Kästen mit gleich vielen Punkten dazustellen.
+2. Farbe mischen: Gleiches Verhältnis ergibt denselben Farbton, auch wenn es mehr ist.
+3. Eine Tabelle mit zwei Zeilen. Beide wachsen mit demselben Faktor: 2 : 5 = 6 : 15.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3307,6 +3622,12 @@ Phasen bei „Das ganze Einmaleins“.
 - **Zweites Bild: die Streifen.** Oben ein blauer und ein gelber Streifen hintereinander, darunter dieselben zwei
   vertauscht: erst gelb, dann blau. Über und unter den Streifen stehen ihre Längen. Bei großen Zahlen sind die
   Streifen Balken ohne einzelne Kästchen.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Ein Feld und daneben sein gedrehter Zwilling.
+2. Ein einziges Feld, das sich dreht. Eine gelbe Reihe steht danach senkrecht, kein Punkt kommt dazu.
+3. Auch bei Plus: Zwei Teile tauschen den Platz, der ganze Streifen bleibt gleich lang.
 
 ### Ablauf
 
@@ -3376,6 +3697,12 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 - **Die grüne Eins** ist der Übertrag: in der Tafel ein grünes Plättchen in der nächsten Spalte, in der
   geschriebenen Rechnung eine kleine 1 über der nächsten Ziffer.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Plättchen in der Stellentafel dazulegen.
+2. Beide Zahlen in Karten zerlegt: Hunderter, Zehner und Einer werden einzeln zusammengezählt.
+3. Untereinander geschrieben. Die kleine 1 steht genau über der Spalte, in die der volle Zehner wandert.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3439,6 +3766,12 @@ bei „Schriftlich plus“.
 - **Entbündeln im Bild:** In der Spalte links wird ein Plättchen zu einem leeren gestrichelten Ring. In der Spalte
   rechts erscheinen dafür zehn grüne Plättchen. Was weggeht, verblasst. In der geschriebenen Rechnung wird die
   Ziffer durchgestrichen, und der neue Wert steht klein und grün darüber.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Plättchen in der Stellentafel wegnehmen und entbündeln.
+2. Untereinander geschrieben: Eine Ziffer wird durchgestrichen und gewechselt, darüber steht die neue Zahl.
+3. Minus als Abstand: von der kleinen zur großen Zahl ergänzen, 289 + 1 + 10 + 52 = 352.
 
 ### Ablauf
 
@@ -3504,6 +3837,12 @@ Schriftlich plus und das ganze Einmaleins. Für Kinder ab 9 Jahren ist der Ort v
 - **Zweites Bild: die Rechnung untereinander.** Oben die Zahl, darunter × und die zweite Zahl, dann ein Strich.
   Unter dem Strich bekommt jeder Teil eine eigene Zeile, von den Einern an. Rechts daneben steht klein, was
   gerechnet wurde (4 × 6, 30 × 6). Darunter ein Strich und die Summe.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das nach Stellen geteilte Rechteck verändern.
+2. Dieselbe Zahl mehrmals untereinander aus Stangen und Würfeln. Alle Stangen zusammen, alle Würfel zusammen.
+3. Untereinander geschrieben, jeder Teil in seiner eigenen Zeile, darunter die Summe.
 
 ### Ablauf
 
@@ -3572,6 +3911,12 @@ drei Phasen bei „Schriftlich mal“.
   es bleiben 12, − 12, es bleibt 0. Rechts neben jedem Stück steht klein und grün, was es ist (20 × 3, 4 × 3).
   Links steht am Ende die Summe: 20 + 4 = 24.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Große und kleine Stücke eines Rechtecks nehmen.
+2. Gerecht verteilen: erst die Zehnerstangen. Was dabei übrig bleibt, wird in Einer gewechselt und auch verteilt.
+3. Die Probe: Malnehmen führt zur Zahl am Anfang zurück.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3639,6 +3984,12 @@ Phasen bei „Plus und Minus bis 100“.
 - **Zweites Bild: der Streifen.** Jede Münze ist ein Stück, so lang wie ihr Wert. Das fehlende Stück bis zum Ziel ist
   gestrichelt. Unter dem Streifen stehen 0, der Betrag und das Ziel.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Münzen in einen leeren Beutel legen.
+2. Zwanzig bleibt zwanzig: Ein Tipp wechselt die Münzen, der Balken darunter bleibt gleich lang.
+3. Ein Betrag mit möglichst wenigen Münzen: 19 = 10 + 5 + 2 + 2.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3699,6 +4050,12 @@ Hunderter. Für Kinder ab 8 Jahren ist der Ort von Anfang an offen, für jünger
 - **Zweites Bild: der Meterstab.** Von 0 bis 3 m, ein Strich alle 10 cm, bei jedem Meter ein langer Strich mit
   „1 m“, „2 m“, „3 m“. Darüber der blaue Stab. Beim Ergänzen ist das Stück bis 1 m gestrichelt.
 - **Die Zeichen cm und m** sind Einheitenzeichen wie ° und %. Sie gelten nicht als Wörter (Regel 1).
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einen Stab am Lineal verschieben.
+2. Zentimeter und Meter: 130 cm = 1 m 30 cm an einem langen Band.
+3. Zwei Stäbe vergleichen: Um wie viel ist einer länger?
 
 ### Ablauf
 
@@ -3767,6 +4124,11 @@ Phasen bei „Plus und Minus bis 100“.
   grünen Kasten mit der gestrichelten Linie, links und rechts stehen der blaue Punkt und sein gelbes Spiegelbild. Eine
   Gleichung wie 10 − 7 = ☐ − 10 kommt nicht vor: Sie ist schwerer als die Aufgabe selbst.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Punkt und Achse am Zahlenstrahl verschieben.
+2. Auf der einen Seite Kästchen antippen, auf der anderen malt der Spiegel mit.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3834,6 +4196,12 @@ Tausender. Für Kinder ab 10 Jahren ist der Ort von Anfang an offen, für jünge
 - **Schreibweise:** Zwischen den Dreiergruppen steht ein schmaler Abstand (47 000). Punkt und Komma bedeuten je nach
   Land etwas anderes und kommen nicht vor.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Die Zahl in der Stellentafel mit zwei Gruppen ändern.
+2. Immer das Zehnfache: Ein kleiner Balken passt genau zehnmal in den großen. Das Kind geht von 1 bis zur Million.
+3. Eine Lupe am Zahlenstrahl bis zur Million, dazu 350 000 = 350 × 1 000.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3900,6 +4268,12 @@ an offen, für jüngere öffnet er sich nach drei Phasen bei „Unter null“.
   5 nach rechts. Zwei Zahlenpaare zusammenzuzählen wäre schwerer als die Aufgabe selbst.
 - **Schreibweise:** (3|2). Ein Komma zwischen den Zahlen könnte man in vielen Ländern als Dezimalzahl lesen.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Das Wesen zu fünf Ringen führen.
+2. Zwei Punkte mit vertauschten Zahlen, (4\|6) und (6\|4). Die Reihenfolge zählt.
+3. Ein ganzes Dreieck schieben. Alle drei Ecken gehen denselben Weg.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -3963,6 +4337,12 @@ Anfang an offen.
   deshalb steht in jeder Spalte immer dasselbe.
 - **Zahlen** liegen in beiden Bildern und in der Zeile als weiße Perlen mit einer Ziffer. Ohne Perlen sähe 5 1 1 aus wie
   die Zahl 511.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Eine Gruppe aus Perlen bauen, die Kette wiederholt sie.
+2. Dieselbe Regel in drei Bildern untereinander: als Perlen, als Türme und als Zahlen 1, 2, 3. Das Muster ist die
+   Regel, nicht die Farbe.
 
 ### Ablauf
 
@@ -4031,6 +4411,12 @@ Bis 10 zählen. Für Kinder ab 6 Jahren ist der Ort von Anfang an offen.
 - **Der Pfeil** steht zwischen einer Form und ihrer Zahl von Ecken: Quadrat → 4 Ecken. Ein Gleichheitszeichen steht nur
   zwischen zwei gleichen Formen. Zwei Formen stehen nie mit einem Plus da, denn „Viereck + Viereck = 8“ sieht aus, als
   ergäben zwei Vierecke ein Achteck.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Einer Form Ecken geben und nehmen und sie drehen.
+2. Ein Bild mit Haus, Sonne, Blume und Stein. Das Kind sucht darin die Formen und tippt sie an.
+3. Formen aus Stäben gebaut: so viele Stäbe, so viele Ecken.
 
 ### Ablauf
 
@@ -4102,6 +4488,12 @@ Anfang an offen, für jüngere öffnet er sich nach drei Phasen bei „Muster“
   sieht man den Schritt wachsen. Beim Verdoppeln sind Blau und Gelb gleich hoch.
 - **Zweites Bild: der Zahlenstrahl.** Vier Sprünge, die immer weiter oder immer kürzer werden.
 
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Den ersten Schritt und das Wachsen der Treppe ändern.
+2. Figuren aus Punkten. Jede neue Schicht ist größer als die letzte und ist gelb.
+3. Immer das Doppelte: Zu allem, was da ist, kommt noch einmal so viel.
+
 ### Ablauf
 
 | Phase | Was das Kind sieht | Was es tut | Beispiel |
@@ -4166,6 +4558,12 @@ jüngere öffnet er sich nach drei Phasen bei „Malnehmen als Reihen“.
 - **Die Frage** zeigt die Dinge selbst. Apfel → ☐ heißt „Wie viele Äpfel?“, 8 → ☐ heißt „Wovon gibt es 8?“ Zwei Dinge in
   einem Korb heißen „Wie viele sind das zusammen?“ Zwischen Bildern steht nie ein Plus oder Minus: Apfel + Blatt = 7 wäre
   für Kinder ein Rätsel für sich.
+
+### Ebenen im freien Spiel
+
+1. **Ausprobieren.** Dinge auf drei Säulen legen.
+2. Erst Striche in einer Liste machen, daneben wachsen die Säulen. Beide zeigen dieselben Zahlen.
+3. Dieselben Säulen mit einer anderen Leiter: Ein Strich kann 1, 2 oder mehr zählen.
 
 ### Ablauf
 

@@ -15,6 +15,9 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
+| `app/ebenen.mjs` | die weiteren Ebenen im freien Spiel: zeigen, Entdeckungen zählen, der Knopf mit den Blättern (Entscheidung 97) |
+| `app/ebenen/` | die Ebenen aller Orte als Beschreibungen, nach Themen: `zahlen`, `rechnen`, `brueche`, `formen`, `messen` |
+| `app/bausteine.mjs` | der Bilderkasten für die Ebenen: Zahlenstrahl, Körbe, Karten, Waage, Kuchen, Stellentafel und mehr |
 | `app/stil.css` | Aussehen und Bewegungen |
 | `app/bilder/` | Symbole für die Installation |
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
@@ -105,8 +108,10 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
 4. sein Schild in `app/schilder.mjs` und seine Dateien in `DATEIEN` in `sw.js`,
-5. seinen Abschnitt in [aufgaben.md](aufgaben.md),
-6. einen eigenen Test unter `test/`. `test/regeln.test.mjs` prüft ihn außerdem von selbst mit.
+5. eine oder zwei weitere Ebenen für das freie Spiel unter `app/ebenen/`. Eine Ebene ist nur eine Beschreibung: Anfang,
+   Knöpfe, Sätze, Bild und was als Entdeckung zählt. Die Felder erklärt der Kopf von `app/ebenen.mjs`,
+6. seinen Abschnitt in [aufgaben.md](aufgaben.md),
+7. einen eigenen Test unter `test/`. `test/regeln.test.mjs` prüft ihn außerdem von selbst mit.
 
 ## Speicher
 
@@ -122,6 +127,7 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 
 - `gewachsen`: Zahl der geschafften Phasen (0 bis 4). `zurueck`: Das letzte Anwenden war nicht bestanden.
 - `uebung`: Zahl der geschafften Übungsstufen. Fehlt sie, gilt ein ausgewachsener Ort als eine Stufe weit.
+- `ebenen`: Zahl der geschafften Ebenen im freien Spiel. Fehlt sie an einem Baum, der schon wächst, gilt eine.
 - `ruht`: die Runde, in der zuletzt eine Übungsstufe geschafft wurde. Zwei Runden lang lockt die Karte woanders hin.
 - `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
   (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).

@@ -60,6 +60,17 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 9. **Ein Hauptbild und ein zweites Bild je Idee.** Das zweite zeigt dieselbe Idee anders, damit das Kind sie nicht
    an ein einziges Bild bindet.
+42. **Das freie Spiel hat zwei oder drei Ebenen** (Entscheidung 97). Die erste ist das Hauptbild zum Ausprobieren. Jede weitere
+    erklärt dieselbe Idee anders. Dabei gilt:
+    - Sie zeigt etwas, das die erste nicht zeigt: eine Geschichte mit Dingen, ein anderes Bild oder andere Sätze. Dasselbe
+      Bild mit größeren Zahlen ist keine Ebene. Hilft eine dritte Darstellung nicht, bleibt es bei zwei.
+    - Ein Bildschirm zeigt eine Darstellung. Das Kind tippt selbst, und Bild und Sätze ändern sich zusammen.
+    - Höchstens drei Sätze stehen über dem Bild, und jeder stimmt in jedem Zustand. Zusammengehörige Zahlen haben im
+      Satz und im Bild dieselbe Farbe.
+    - Nichts ist richtig oder falsch. Drei bis sechs Entdeckungen genügen, dann geht es weiter.
+    - Eine geschaffte Ebene bleibt geschafft und offen. Der Knopf mit den Blättern zeigt, wo das Kind ist.
+
+    Test: `test/ebenen.test.mjs` rechnet jeden Satz nach und prüft, dass jede Ebene zu schaffen ist.
 10. **Das Bild spielt die Antwort aus.** Es gibt kein Kreuz und keinen Ton für falsch. Das Bild zeigt, was die Antwort
     bewirkt: was fehlt, was zu viel ist, wo das Wesen landet. **Die Lösung zeigt es nach dem ersten Fehler nie**, weder
     als Zahl noch in Grün. Danach darf das Kind noch einmal. Test: `test/falsch.test.mjs`.
@@ -96,8 +107,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     gibt. Sind alle voll, erscheint der Knopf zum Weitergehen. Er erscheint nie ohne Ankündigung. Test:
     `test/regeln.test.mjs`.
 21. **In den Rätseln** zeigen Punkte oben, das wievielte Rätsel dran ist. **Am Ort** zeigt eine Leiste die vier
-    Phasen, und der Baum wächst mit jeder Phase. Kleine Punkte unter dem letzten Kreis zeigen die Übungsstufen. **Auf der Karte** hat jeder offene Ort vier kleine Punkte
-    und jeder Ort sein eigenes Schild, ein kleines Bild seines Hauptbilds (`app/schilder.mjs`). Test:
+    Phasen, und der Baum wächst mit jeder Phase. Kleine Punkte zeigen unter dem ersten Kreis die Ebenen des freien
+    Spiels und unter dem letzten die Übungsstufen. **Auf der Karte** hat jeder offene Ort vier kleine Punkte und jeder Ort sein eigenes Schild, ein kleines Bild seines Hauptbilds (`app/schilder.mjs`). Test:
     `test/schilder.test.mjs`.
 22. **Ein geschlossener Ort zeigt, wie er sich öffnet:** ein Schloss mit drei Punkten für die Phasen am Ort davor.
     Ein Tipp darauf lässt die Hand auf diesen Ort zeigen.

@@ -593,6 +593,15 @@ Repository für sich lesbar ist.
     und Folgen, deren Schritt um bis zu 5 wuchs. **Zu klein oder verdeckt waren:** die Zahlenstrahlen beim Malnehmen, die
     Punkte bei den Tauschaufgaben, die Spielmünzen und die Zahl unter dem großen Zeiger. Der Unterschied zweier Säulen
     entfällt, bis es dafür ein klares Bild gibt. Daraus wurde Regel 41.
+97. **Mehr Ebenen im freien Spiel** (31.12.2026): Der Auftraggeber bat, an jedem Ort zu prüfen, ob eine zweite oder dritte Ebene
+    der Beobachtung das Konzept besser erklärt, mit anderen Formulierungen und Darstellungen. Die Prüfung aller 63 Orte
+    ergab: ja, überall. Bisher zeigte das freie Spiel jedes Ortes nur ein Bild und meist nur einen Satz. Neu sind 117
+    Ebenen: 54 Orte haben jetzt drei, 9 haben zwei. Bei Kette, Körper, Symmetrie, Spiegelachsen, Vierecke, Dreiecksfläche,
+    Dreiecksarten, Winkelsumme und Zufall hätte eine dritte nur wiederholt. Die Ebenen kommen nacheinander, denn mehrere
+    Bilder zugleich verwirren. Der Baum wächst nach der letzten Ebene, und die ganze Phase zählt weiter als eine Runde.
+    Bäume, die schon wachsen, bleiben, wie sie sind: Die neuen Ebenen stehen diesen Kindern über den Knopf „frei spielen“
+    offen. Verworfen: Text oder Ton als Erklärung (Regeln 1 und 38) und eine Hand, die alles vormacht, denn hier
+    soll das Kind selbst entdecken. Daraus wurde Regel 42.
 
 ## Noch offen
 

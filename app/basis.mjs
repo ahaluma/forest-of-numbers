@@ -128,11 +128,12 @@ export function ziele(anzahl) {
 }
 
 // Die vier Phasen eines Ortes als Leiste: geschafft, jetzt dran, noch offen.
+// ebenen: { geschafft, von }: Das freie Spiel hat mehrere Ebenen. Sie stehen als kleine Punkte unter der ersten Phase.
 // stufen: { geschafft, von, neu }: Das Anwenden hat mehrere Stufen. Sie stehen als kleine Punkte unter der letzten Phase.
-export const phasenLeiste = (geschafft, anzahl, neu = false, stufen = null) => el('div', { class: 'phasen' },
+const kleinePunkte = (p) => (p && p.von > 1 ? el('span', { class: 'stufen' }, Array.from({ length: p.von }, (_, k) => el('i', { class: `${k < p.geschafft ? 'voll' : ''}${p.neu && k === p.geschafft - 1 ? ' frisch' : ''}` }))) : null);
+export const phasenLeiste = (geschafft, anzahl, neu = false, stufen = null, ebenen = null) => el('div', { class: 'phasen' },
   Array.from({ length: anzahl }, (_, i) => el('span', { class: `phase${i < geschafft ? ' voll' : i === geschafft ? ' jetzt' : ''}${neu && i === geschafft - 1 ? ' frisch' : ''}` },
-    i < geschafft ? ZEICHEN.haken() : null,
-    stufen && stufen.von > 1 && i === anzahl - 1 ? el('span', { class: 'stufen' }, Array.from({ length: stufen.von }, (__, k) => el('i', { class: `${k < stufen.geschafft ? 'voll' : ''}${stufen.neu && k === stufen.geschafft - 1 ? ' frisch' : ''}` }))) : null)));
+    i < geschafft ? ZEICHEN.haken() : null, i === 0 ? kleinePunkte(ebenen) : i === anzahl - 1 ? kleinePunkte(stufen) : null)));
 
 // ---------- Eine falsche Antwort ausspielen (Entscheidung 63) ----------
 // Das Bild zeigt nach einem Fehler nur, was die Antwort bewirkt, nie die Lösung: Das Kind soll noch einmal denken

@@ -47,6 +47,8 @@ export function urteil(antworten) {
 //              Aus phase und seed entstehen dieselben Rätsel noch einmal. Fehlt, wenn keine Runde angefangen ist.
 //   uebung     wie viele Stufen des Anwendens geschafft sind (src/uebungsstufen.mjs). Erst nach der letzten ist der Baum
 //              ausgewachsen. Fehlt es an einem ausgewachsenen Baum, stammt er aus der Zeit mit nur einer Stufe.
+//   ebenen     wie viele Ebenen des freien Spiels geschafft sind (app/ebenen.mjs, Entscheidung 97). Fehlt es an einem
+//              Baum, der schon wächst, stammt er aus der Zeit mit nur einer Ebene.
 //   ruht       die Runde, in der zuletzt eine Stufe geschafft wurde: Der Ort lockt erst nach einer kurzen Pause wieder.
 //   stufe      wie lange der Ort bis zur nächsten gemischten Runde ruht (src/wiederholen.mjs)
 export const SCHWER_MAX = 3;
@@ -68,7 +70,7 @@ export function pruefeStand(s) {
     .filter(([, n]) => Number.isInteger(n) && n >= 1).map(([k, n]) => [k, Math.min(n, SCHWER_MAX)]));
   const ruhe = Number.isInteger(s.runde) && s.runde >= 0 && s.gewachsen === PHASEN.length ? { runde: s.runde, stufe: Number.isInteger(s.stufe) && s.stufe >= 0 ? s.stufe : 0 } : {};
   const uebung = s.gewachsen >= PHASEN.length - 1 && istStufe(s.uebung) && s.uebung > 0 ? { uebung: s.uebung, ...(istStufe(s.ruht) && s.gewachsen < PHASEN.length ? { ruht: s.ruht } : {}) } : {};
-  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...ruhe, ...uebung, ...pruefeMitten(s.mitten) };
+  return { gewachsen: s.gewachsen, zurueck: s.zurueck === true && s.gewachsen === PHASEN.length - 1, schwer, ...(istStufe(s.ebenen) && s.ebenen > 0 ? { ebenen: s.ebenen } : {}), ...ruhe, ...uebung, ...pruefeMitten(s.mitten) };
 }
 // Die angefangene Runde, wenn es die Phase ist, die gerade gespielt werden soll
 export const angefangen = (stand, phase) => (stand.mitten?.phase === phase ? stand.mitten : null);
@@ -95,6 +97,9 @@ export function nachPhase(alt, phase, geschafft = true, runde = null, stufen = 1
   const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(runde) ? { runde, stufe: stand.stufe ?? 0 } : {};
   return { ...stand, zurueck, gewachsen, ...ruhe };
 }
+// Wie viele Ebenen des freien Spiels geschafft sind, und der Stand, wenn das Kind die Ebene nr (ab 0) geschafft hat
+export const ebenenVon = (stand) => stand.ebenen ?? (stand.gewachsen > 0 ? 1 : 0);
+export const nachEbene = (stand, nr) => ({ ...stand, ebenen: Math.max(ebenenVon(stand), nr + 1) });
 // Wie viele Stufen des Anwendens geschafft sind
 export const uebungVon = (stand) => stand.uebung ?? (stand.gewachsen === PHASEN.length ? 1 : 0);
 // Welche Stufe als Nächstes geübt wird, ab 0. Sind alle geschafft, bleibt es die letzte.

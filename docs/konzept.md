@@ -27,7 +27,7 @@ Jeder Ort im Wald ist eine Idee, etwa „zehn Einer sind ein Zehner“ oder „M
 
 | Phase | Was das Kind tut | Zählt für „gekonnt“ |
 | --- | --- | --- |
-| Spielen | bewegt das Bild frei, nichts ist richtig oder falsch | nein |
+| Spielen | bewegt das Bild frei und sieht dieselbe Idee dann noch ein- oder zweimal anders (Ebenen), nichts ist richtig oder falsch | nein |
 | Entdecken | löst Rätsel, die nur schafft, wer die Regel sieht (Feld drehen: Bleibt die Zahl?) | nein |
 | Verbinden | sieht dieselbe Idee in einem zweiten Bild und dann in Zeichen | nein |
 | Anwenden | übt kurz und gemischt | ja, mit der Regel aus dem Modell |
@@ -49,7 +49,13 @@ den ersten Schritt, dann löst sie die Aufgabe, und eine Zwillingsaufgabe folgt.
 
 Zahlen, die beim Tippen mitzählen, stehen immer über dem, was das Kind antippt, damit der Finger sie nicht verdeckt.
 
-Zu viele Bilder auf einmal verwirren. Jede Idee hat ein Hauptbild, ein zweites kommt erst in der Phase Verbinden.
+Zu viele Bilder auf einmal verwirren. Jede Idee hat ein Hauptbild, und auf einem Bildschirm steht immer nur eine
+Darstellung.
+
+**Ebenen im freien Spiel (Entscheidung 97).** Wer eine Idee nur in einem Bild kennt, hält leicht das Bild für die Idee.
+Deshalb folgt auf das Hauptbild dieselbe Idee noch ein- oder zweimal anders, nacheinander und zum Ausprobieren: als kleine
+Geschichte mit Dingen, in einem anderen Bild oder in anders geschriebenen Sätzen (7 + 3 = 10, 10 − 7 = 3). Rätsel dazu
+gibt es dort keine. Das zweite Bild, in dem das Kind Rätsel löst, kommt weiter erst in der Phase Verbinden.
 
 | Idee | Bild |
 | --- | --- |

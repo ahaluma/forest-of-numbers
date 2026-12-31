@@ -889,3 +889,54 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .zeile.lang.eng { font-size: 1.15rem; }
 .zaehler .vonpfeil b { color: var(--text); }
 @media (max-width: 340px) { .zeile.perlen.lang { gap: 2px; } .zeile.perlen .zahl { width: 27px; min-width: 27px; height: 27px; font-size: 1.1rem; } }
+
+/* Die weiteren Ebenen im freien Spiel (Entscheidung 97): Flächen (.fl), Linien (.li) und die Sätze über dem Bild */
+.ebenenknopf { padding: 3px; }
+.ebenenknopf.aus { border-color: transparent; background: none; }
+.blatt { stroke-width: 2.5; stroke-linejoin: round; }
+.blatt.hier { fill: var(--blau); stroke: #1d4fa3; }
+.blatt.auf { fill: #a9d8b4; stroke: var(--gruen); }
+.blatt.zu { fill: #fff; stroke: #b9b19c; stroke-dasharray: 3 3; }
+.zaehler.saetze { flex-direction: column; justify-content: center; gap: 4px; min-height: 64px; --schrift: 1; font-size: calc(1.75rem * var(--schrift)); }
+.saetze .satz { display: flex; align-items: center; gap: .24em; white-space: nowrap; line-height: 1.15; max-width: 100%; }
+.saetze .satz span { gap: 0; }
+.saetze .satz .bruch { gap: 2px; font-size: .8em; line-height: 1; }
+.saetze .satz .bruch b { min-width: 1em; text-align: center; }
+.saetze .bruch .bruchstrich { width: 100%; min-width: 0; height: 3px; border: 0; }
+.saetze .zeichen { color: #5b645f; }
+.saetze .sinnbild { width: 1.3em; height: 1.3em; }
+.saetze .einheit { margin-left: -.1em; }
+.saetze .blau { color: #1d4fa3; } .saetze .gelb { color: #946400; } .saetze .gruen { color: var(--gruen); }
+.neben.ohnerand { border: none; background: none; padding: 0; }
+.fl { fill: #fff; stroke: #8f8872; stroke-width: 1.5; }
+.fl.blau { fill: var(--blau); stroke: #1d4fa3; } .fl.gelb { fill: var(--gelb); stroke: #b98510; } .fl.gruen { fill: #4c9a6d; stroke: #1f4a37; }
+.fl.rot { fill: #e98b80; stroke: #8f2a22; } .fl.lila { fill: #c9a0e8; stroke: #7d55a0; } .fl.grau { fill: #b9c0bb; stroke: #5b645f; }
+.fl.weiss { fill: #fff; stroke: #c9c2ae; } .fl.hell { fill: #dbe7fb; stroke: #a9c4f0; } .fl.hellgelb { fill: #fdf0c8; stroke: #e5c66e; } .fl.hellgruen { fill: #d6ecdd; stroke: #8fc3a2; }
+.fl.leise { fill: #fff; stroke: #8a918c; stroke-width: 2; } .fl.leer { fill: none; stroke: #b9b19c; stroke-dasharray: 3 2; }
+.fl.fehlt { fill: #fff; stroke: var(--blau); stroke-width: 2; stroke-dasharray: 4 3; }
+.fl.holz { fill: #a98458; stroke: #6d4f33; } .fl.dunkel { fill: #1f2a24; stroke: none; } .fl.gold { fill: #f6cf5a; stroke: #b98510; } .fl.kupfer { fill: #e9a876; stroke: #a85f2c; }
+.fl.licht { fill-opacity: .5; } .fl.schatten { filter: brightness(.75); } .fl.blass { opacity: .3; } .fl.durchscheinend { fill-opacity: .45; }
+.fl.wasser, .fl.wasserfarbe { fill: var(--wasser); stroke: none; }
+.fl.wasserfarbe { fill: #7fa9ea; }
+.fl.rahmen, .fl.nurrand { fill: none; stroke: var(--text); stroke-width: 3; } .fl.rahmen.leise { stroke: #b9b19c; stroke-width: 2; stroke-dasharray: 4 3; }
+.fl.treffer { stroke: var(--gruen); stroke-width: 4; } .fl.faden { fill: none; stroke: var(--rot); stroke-width: 5; }
+.fl.gesucht { fill: none; stroke: var(--text); stroke-width: 3; }
+.fl.unsichtbar { fill: transparent; stroke: none; } .fl.unsichtbar.treffer { stroke: var(--text); stroke-width: 6; }
+.tippbar { cursor: pointer; } .durchlaessig { pointer-events: none; }
+.fl.lockt { animation: aufleuchten 1.6s ease-in-out infinite; }
+@keyframes aufleuchten { 50% { fill: rgba(255, 255, 255, .4); } }
+.li { fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.li.duenn { stroke-width: 1.2; } .li.dick { stroke-width: 3.5; } .li.sehrdick { stroke-width: 6; } .li.balken { stroke: #8a6a4a; stroke-width: 7; }
+.li.zart { stroke: rgba(31, 42, 36, .35); stroke-width: 1; } .li.zartgrau { stroke: #d8d2c2; stroke-width: 1.5; } .li.gestrichelt { stroke-dasharray: 5 4; }
+.li.blau { stroke: var(--blau); } .li.gelb { stroke: #d99a12; } .li.gruen { stroke: var(--gruen); } .li.rot { stroke: var(--rot); } .li.blass { stroke: #b9b19c; } .li.schnur { stroke: #b9a98a; stroke-width: 3; }
+.li.achse { stroke: var(--gruen); stroke-width: 5; stroke-dasharray: 9 6; } .li.hemd { stroke-width: 1.5; } .li.hemd.blau { stroke: #1d4fa3; }
+.marke { pointer-events: none; }
+.marke.blautext { fill: #1d4fa3; } .marke.gelbtext { fill: #946400; } .marke.gruentext { fill: var(--gruen); } .marke.riesig { font-size: 38px; } .marke.schrift { font-size: 27px; text-anchor: end; font-variant-numeric: tabular-nums; }
+.marke.start-links { text-anchor: start; }
+.stab.duenner { stroke-width: 6; } .stab.blaustab { stroke: var(--blau); } .stab.gelbstab { stroke: #d99a12; }
+@media (max-width: 340px) { .regler .neben.schritt-knopf { width: 64px; } }
+@media (orientation: landscape) and (max-height: 500px) { .zaehler.saetze { font-size: calc(1.4rem * var(--schrift)); gap: 2px; } }
+@media (prefers-reduced-motion: reduce) { .fl.lockt { animation: none; } }
+.saetze .leerfeld { width: 1.25em; height: 1.2em; border: 3px dashed var(--blau); border-radius: 8px; background: #fff; }
+.saetze .luecke { width: .5em; }
+.regler .schritt-knopf { white-space: nowrap; }
