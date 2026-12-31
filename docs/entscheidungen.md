@@ -607,6 +607,16 @@ Repository für sich lesbar ist.
     hängen. Jetzt darf in diesem Fall ein Dreieck noch einmal vorkommen. Gefunden hat es der gründliche Testlauf auf main,
     der seit dem 30.12.2026 rot war. Die schnelle Fassung bei Pull Requests prüft zu wenige Startwerte für so
     seltene Fälle.
+99. **Raten bringt nicht weiter** (31.12.2026): Wunsch des Auftraggebers. Entdecken und Verbinden galten immer als geschafft, auch
+    wenn jede Antwort falsch war. So ließen sich alle Orte öffnen, ohne einmal richtig zu rechnen. Jetzt müssen in beiden
+    Phasen alle Rätsel bis auf eines beim ersten Versuch stimmen. Sonst kommt die Phase mit neuen Rätseln wieder, und die Hand
+    macht wieder etwas vor. Der Baum schrumpft dabei nicht. Die Punkte oben zeigen auch dort, was beim ersten Versuch stimmte.
+    Wo das Kind im Anwenden aus drei Antworten wählt („Vergleichen“, „Brüche vergleichen“, „Drehen und Schieben“ und
+    andere), kam Raten in bis zu 15 von 100 Runden durch. Dort braucht es jetzt sechs richtige hintereinander statt vier. Und wer nach
+    einem Fehler wegging und wiederkam, hatte wieder einen ersten Versuch: Jetzt merkt sich das Spiel den Fehler und das
+    geöffnete Auge. Eine Runde Entdecken oder Verbinden endet nicht vorzeitig, sonst käme schneller zur nächsten, wer rät.
+    Verworfen: eine Wartezeit nach Fehlern, denn sie straft auch das Kind, das nachdenkt, und alle Rätsel fehlerlos zu
+    verlangen, denn ein Vertippen darf keine Runde kosten. → [regeln.md](regeln.md), Regel 43
 
 ## Noch offen
 

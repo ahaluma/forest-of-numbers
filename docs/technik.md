@@ -131,7 +131,8 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
 - `ruht`: die Runde, in der zuletzt eine Übungsstufe geschafft wurde. Zwei Runden lang lockt die Karte woanders hin.
 - `schwer`: Rechnungen, die schwerfallen, mit einem Zähler von 1 bis 3. Der Schlüssel einer Rechnung kommt vom Ort
   (`schluessel(raetsel)`, zurück mit `ausSchluessel(text)`).
-- `mitten`: eine angefangene Runde, `{ phase, seed, von, ergebnis }`. Aus `phase` und `seed` entstehen dieselben Rätsel
+- `mitten`: eine angefangene Runde, `{ phase, seed, von, ergebnis }`, dazu `versuche` und `hilfe`, wenn am nächsten Rätsel
+  schon falsch geantwortet oder das Auge geöffnet wurde (Entscheidung 99). Aus `phase` und `seed` entstehen dieselben Rätsel
   noch einmal, `von` ist ihre Anzahl. Im Anwenden steht
   in `uebung` die Stufe. Fehlt, wenn keine Runde angefangen ist (Entscheidung 65).
 - `gemischt` (am Kind): eine angefangene gemischte Runde, `{ folge, ergebnis }`. `folge` nennt je Aufgabe den Ort und

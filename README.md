@@ -21,7 +21,9 @@ am Ort davor Entdecken und Verbinden geschafft sind. Jeder Ort führt durch vier
 2. **Entdecken:** Eine Hand macht ein Beispiel vor, dann Rätsel: Welches Bündel Punkte macht die 10 voll?
 3. **Verbinden:** dieselbe Idee an einer Brücke aus 10 Brettern, dann mit der Rechnung 7 + ☐ = 10.
 4. **Anwenden:** zwei oder drei Übungsstufen, vom Leichten zum Schweren. Jede ist eine kurze Runde mit höchstens 10
-   Rechnungen, vier hintereinander sofort richtig beenden sie. Nur hier zählt richtig und falsch.
+   Rechnungen, vier hintereinander sofort richtig beenden sie (sechs, wenn das Kind Antworten auswählt).
+
+Raten bringt nicht weiter: Entdecken und Verbinden sind erst geschafft, wenn fast alle Rätsel beim ersten Versuch stimmen.
 
 Eine falsche Antwort bekommt kein Kreuz. Das Bild spielt sie aus: Plätze bleiben leer, Punkte passen nicht hinein, das
 Wesen fällt ins Wasser. Der Ort ist ein Baum, der mit jeder Phase wächst.

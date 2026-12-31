@@ -8,18 +8,22 @@ import { VERSUCHE, wertung } from '../src/ort.mjs';
 // rd: { phase, liste, nr, ergebnis }. vormachen: Die Hand löst das Beispiel, das Kind schaut zu, danach kommt das
 // erste Rätsel der Runde. zurueck(): zum Ort. fertig(rd): Die Runde ist zu Ende.
 // rd.beispiel: was die Hand vormacht. Fehlt es, ist es das Beispiel des Ortes.
+// rd.schon: { versuche, hilfe }, was am ersten Rätsel nach dem Wiederkommen schon geschehen ist (Entscheidung 99).
 // rd.orte: In einer gemischten Runde hat jedes Rätsel seinen eigenen Ort. rd.genug(ergebnis): Die Runde endet früh.
 export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig }) {
   const ort = (!vormachen && rd.orte?.at(rd.nr)) || einOrt;
   const { loesung, pruefe, zeile } = ort.logik;
   const r = vormachen ? rd.beispiel ?? ort.logik.beispiel() : rd.liste.at(rd.nr);
   const bild = ort.bild(r);
-  let versuche = 0, hilfe = false, wert = '', gesperrt = vormachen;
-  const buehne = el('div', { class: r.offen ? 'buehne' : 'buehne zu' }, bild.svg);
+  // Wer mitten im Rätsel weggegangen ist, hat seine Versuche schon gebraucht
+  const schon = vormachen ? {} : rd.schon ?? {};
+  let versuche = schon.versuche ?? 0, hilfe = schon.hilfe === true, wert = '', gesperrt = vormachen;
+  const buehne = el('div', { class: r.offen || hilfe ? 'buehne' : 'buehne zu' }, bild.svg);
   // Das Auge öffnet die Rechnung als Bild. Das zählt als Hilfe.
-  const auge = r.offen ? leer() : el('button', { class: 'rund', 'aria-label': '👁', onclick: () => {
+  const auge = r.offen || hilfe ? leer() : el('button', { class: 'rund', 'aria-label': '👁', onclick: () => {
     if (gesperrt) return;
     hilfe = true; buehne.classList.remove('zu'); auge.classList.add('leer');
+    rd.sichere?.(rd.ergebnis, { versuche, hilfe });
   } }, ZEICHEN.auge());
 
   // Die Felder der Rechnung. Meist ist es eines. Gibt es zwei (☐ + ☐ = 8), steht in beiden dieselbe Zahl.
@@ -73,11 +77,13 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     const meiner = laufNr(), erg = pruefe(r, n);
     if (r.eingabe !== 'tasten') markiere(n);
     schreibe(volle(n), erg.richtig ? 'gut' : 'schlecht');
+    // Ein Fehler ist sofort gesichert: Weggehen und Wiederkommen macht ihn nicht ungeschehen
+    if (!erg.richtig) rd.sichere?.(rd.ergebnis, { versuche, hilfe });
     // Das Bild spielt die Antwort aus, auch wenn es bis jetzt zu war
     buehne.classList.remove('zu');
     await bild.spiele(erg);
     if (meiner !== laufNr()) return;
-    if (erg.richtig) return weiter(wertung({ versuche, hilfe, gezeigt: false }));
+    if (erg.richtig) return weiter(wertung({ versuche, hilfe: hilfe && rd.phase === 'anwenden', gezeigt: false }));
     await warte(300);
     if (meiner !== laufNr()) return;
     bild.leere(); markiere(null); wert = '';
@@ -106,7 +112,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   }
   function weiter(wert) {
     if (vormachen) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
-    rd.ergebnis.push(wert); rd.nr += 1;
+    rd.ergebnis.push(wert); rd.nr += 1; rd.schon = null;
     // Nach jedem Rätsel ist die Runde gesichert: Wer jetzt geht, macht später hier weiter (Entscheidung 65)
     if (rd.nr < rd.liste.length && !rd.genug?.(rd.ergebnis)) rd.sichere?.(rd.ergebnis);
     if (rd.nr < rd.liste.length && !rd.genug?.(rd.ergebnis)) return zeigeRaetsel(einOrt, rd, { zurueck, fertig });
@@ -115,9 +121,11 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
 
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zurueck }, ZEICHEN.zurueck()),
-      vormachen ? null : schritte(rd.liste.length, rd.nr, rd.phase === 'anwenden' ? rd.ergebnis : rd.ergebnis.map(() => 'ohne')), auge),
+      vormachen ? null : schritte(rd.liste.length, rd.nr, rd.ergebnis), auge),
     buehne, zeileEl, el('div', { class: `eingabe${breit}` }, eingabe));
 
+  // Beide Versuche waren vor dem Weggehen schon falsch: Die Hand zeigt gleich die Lösung
+  if (versuche >= VERSUCHE) { gesperrt = true; const meiner = laufNr(); warte(700).then(() => meiner === laufNr() && zeigeLoesung()); }
   if (vormachen) {
     const meiner = laufNr();
     warte(700).then(() => meiner === laufNr() && machVor()).then(async (da) => {
