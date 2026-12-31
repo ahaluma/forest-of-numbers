@@ -31,6 +31,10 @@ Bei „Zehner und Einer“ rasten zehn Würfel zu einer Stange ein. Die Rechnung
 Jedes Kind hat ein Profil mit Name, Alter und einem Wesen in seiner Farbe. Mehrere Kinder können an einem Gerät
 spielen. Das Spiel speichert je Kind auf dem Gerät, was geschafft ist und was schwerfällt, und passt sich damit an.
 
+Am Anfang schlüpft der Begleiter aus einem Ei. Jeder Ort hat ein eigenes Wesen, das mit dem Baum wächst, vom Ei bis zum
+großen Wesen mit Blüten. Auf **„Meine Lichtung“** stellt das Kind seine Wesen auf und packt Päckchen mit Fundstücken aus.
+Nichts davon läuft ab oder geht verloren.
+
 Bei „Malnehmen als Reihen“ baut das Kind Punktefelder aus gleichen Reihen. Aus 4 + 4 + 4 wird 3 × 4.
 
 Bei „Im Hunderterfeld“ geht das Wesen mit +1, −1, +10 und −10 durch die Zahlen bis 100.

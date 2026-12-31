@@ -116,6 +116,11 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     reißen, und keine Zeitmessung. Verlässt das Kind eine Runde, geht sie später beim nächsten Rätsel weiter. Test:
     `test/mitten.test.mjs`.
 
+44. **Der Grund wiederzukommen ist Neugier, nicht Druck** (Entscheidung 101). Jeder Ort hat ein eigenes Wesen, das mit seinem
+    Baum wächst (`AUSSEHEN` in `src/lichtung.mjs`). Keine zwei sehen gleich aus, und ein eingetragenes Aussehen ändert sich
+    nie. Was auf der Lichtung steht oder im Päckchen wartet, geht nicht verloren und läuft nicht ab, und keine Aufgabe hängt
+    davon ab. Test: `test/lichtung.test.mjs`.
+
 ## Üben
 
 24. **Kurz.** Eine Runde Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen. Die

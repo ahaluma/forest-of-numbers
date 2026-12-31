@@ -3,8 +3,10 @@
 // Die Ablage ist ein Wert, der als Ganzes gespeichert wird: { profile: [ … ], aktiv: id oder null }.
 // Ein Profil: { id, name, alter, farbe, staende: { ort: Stand }, verlauf: [ Runde ], runden }.
 // gemischt: eine angefangene gemischte Runde (Entscheidung 65), { folge: [ [Ort, Schlüssel der Rechnung] ], ergebnis }.
+// lichtung: was auf der Lichtung des Kindes steht (src/lichtung.mjs). Fehlt, solange es noch nie dort war.
 // runden: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein Ort wiederkommt (src/wiederholen.mjs).
 import { pruefeStand, istErgebnis } from './ort.mjs';
+import { pruefeLichtung } from './lichtung.mjs';
 
 export const ALTER = [6, 7, 8, 9, 10, 11, 12];
 export const NAME_MAX = 12;
@@ -30,7 +32,7 @@ function pruefeProfil(p) {
   const folge = p.gemischt?.folge;
   const gut = Array.isArray(folge) && folge.every((x) => Array.isArray(x) && x.length === 2 && x.every((t) => typeof t === 'string')) && istErgebnis(p.gemischt.ergebnis, folge.length);
   const gemischt = gut ? { gemischt: { folge, ergebnis: p.gemischt.ergebnis } } : {};
-  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf, runden, ...gemischt };
+  return { id: p.id, name: putzeName(p.name), alter: p.alter, farbe: FARBEN.includes(p.farbe) ? p.farbe : FARBEN.at(0), staende, verlauf, runden, ...gemischt, ...(p.lichtung ? { lichtung: pruefeLichtung(p.lichtung) } : {}) };
 }
 
 // Gespeicherten Text lesen. Was nicht lesbar ist, fängt leer an. Ein einzelnes kaputtes Profil fällt heraus.
@@ -65,6 +67,9 @@ export const mitStand = (ablage, id, ort, stand) => aendere(ablage, id, (p) => (
 
 // Eine angefangene gemischte Runde merken, oder mit null vergessen
 export const mitGemischt = (ablage, id, gemischt) => aendere(ablage, id, ({ gemischt: alt, ...p }) => (gemischt ? { ...p, gemischt } : p));
+
+// Die Lichtung eines Kindes merken (Entscheidung 101)
+export const mitLichtung = (ablage, id, lichtung) => aendere(ablage, id, (p) => ({ ...p, lichtung }));
 
 // Eine gespielte Runde in den Verlauf schreiben: { tag, ort, phase, ohne, mit, falsch }. tag: Tage seit 1970.
 // Der Verlauf merkt sich nur die letzten Runden, der Zähler runden zählt alle.

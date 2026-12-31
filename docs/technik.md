@@ -12,6 +12,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
 | `app/land.mjs` | die drei Fassungen in der Oberfläche: merken, jeden Text übersetzen, der Sprachknopf und der Elternknopf (Entscheidungen 56 und 58) |
+| `app/lichtung.mjs` | „Meine Lichtung“, die Wesen der Orte, die Fundstücke und das Ei des Begleiters (Entscheidung 101) |
 | `app/raetsel.mjs` | ein Rätsel zeigen, die Antwort im Bild ausspielen, die Hand führen. Gilt für jeden Ort |
 | `app/basis.mjs` | Bausteine: Elemente, Zeichen, Wesen, Hand, Baum |
 | `app/orte/zehn.mjs`, `app/orte/stellen.mjs`, `app/orte/mal.mjs` | die Bilder und das freie Spiel eines Ortes |
@@ -24,6 +25,7 @@ Stand: 28. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens: wie viele ein Ort hat, welche Rechnungen in eine Stufe kommen, was die Hand vormacht |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
 | `src/land.mjs` | die drei Fassungen Deutsch, Englisch, Nepali: Ziffern und Zeichen, Wahl nach Gerätesprache, Übersetzen. Reine Logik |
+| `src/lichtung.mjs` | was auf der Lichtung steht, was im Regal liegt, wann ein Päckchen kommt, das Aussehen der Wesen. Reine Logik |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
 | `src/welt.mjs` | die Orte in ihrer Reihenfolge und wann sich ein Weg öffnet |
 | `src/orte/hundertstel.mjs` | der Ort „Hundertstel“: Rätsel und Prüfen. Reine Logik |
@@ -107,7 +109,7 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
    genau so viele Ziffern, und `feldbild` zeichnet auch das leere Feld (☐,☐),
 3. einen Eintrag in `ORTE` in `src/welt.mjs` (mit `ab`: das passende Alter, und `braucht`: welcher Ort wie weit gewachsen sein muss) und in
    `OBERFLAECHE` in `app/spiel.mjs`,
-4. sein Schild in `app/schilder.mjs` und seine Dateien in `DATEIEN` in `sw.js`,
+4. sein Schild in `app/schilder.mjs`, das Aussehen seines Wesens in `AUSSEHEN` in `src/lichtung.mjs` und seine Dateien in `DATEIEN` in `sw.js`,
 5. eine oder zwei weitere Ebenen für das freie Spiel unter `app/ebenen/`. Eine Ebene ist nur eine Beschreibung: Anfang,
    Knöpfe, Sätze, Bild und was als Entdeckung zählt. Die Felder erklärt der Kopf von `app/ebenen.mjs`,
 6. seinen Abschnitt in [aufgaben.md](aufgaben.md),
@@ -136,7 +138,10 @@ Ein neuer Ort folgt den Regeln in [regeln.md](regeln.md) und bekommt:
   in `uebung` die Stufe. Fehlt, wenn keine Runde angefangen ist (Entscheidung 65).
 - `gemischt` (am Kind): eine angefangene gemischte Runde, `{ folge, ergebnis }`. `folge` nennt je Aufgabe den Ort und
   den Schlüssel der Rechnung.
-- `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970 und dient nur der Auskunft.
+- `lichtung` (am Kind): `{ plaetze, funde, wartet, runde, gesehen }`, erklärt im Kopf von `src/lichtung.mjs`. Fehlt, solange
+  das Kind noch nie dort war. Welche Wesen es hat, steht nicht darin, sondern folgt aus `gewachsen`.
+- `verlauf`: die letzten 200 Runden. `tag` zählt die Tage seit 1970 und dient der Auskunft und dem Päckchen für einen
+  neuen Tag.
 - `runden`: wie viele Runden das Kind je gespielt hat. Danach richtet sich, wann ein ausgewachsener Ort wiederkommt:
   Sein Stand merkt sich in `runde`, die wievielte Runde seine letzte Übung war. Ein alter Stand mit einem Tag
   (`geuebt`) gilt als sofort fällig.

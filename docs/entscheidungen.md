@@ -351,7 +351,7 @@ Repository für sich lesbar ist.
     fünf blauen und fünf gelben Perlen, zweites Bild sind zwei Würfel. Blau ist in beiden Bildern die Fünf, Gelb
     der Rest. Auf ein kurzes Aufblitzen der Menge verzichtet der Ort, weil das Spiel keinen Zeitdruck kennt.
     → [aufgaben.md](aufgaben.md)
-43. **Ort „Muster“** (29.12.2026): Der neunundzwanzigste Ort, ab 7 Jahren, nach „Im Hunderterfeld“. Zahlenfolgen
+44. **Ort „Muster“** (29.12.2026): Der neunundzwanzigste Ort, ab 7 Jahren, nach „Im Hunderterfeld“. Zahlenfolgen
     mit festem Schritt, aufwärts und abwärts: fortsetzen, eine Lücke füllen, den Schritt nennen. Hauptbild ist eine
     Treppe aus vier Türmen, zweites Bild sind gleich weite Sprünge am Zahlenstrahl. In der Rechnung stehen die
     Zahlen mit Pfeilen (2 → 5 → 8 → ☐), weil nebeneinander stehende Ziffern sonst wie eine einzige Zahl aussehen.
@@ -607,6 +607,22 @@ Repository für sich lesbar ist.
     hängen. Jetzt darf in diesem Fall ein Dreieck noch einmal vorkommen. Gefunden hat es der gründliche Testlauf auf main,
     der seit dem 30.12.2026 rot war. Die schnelle Fassung bei Pull Requests prüft zu wenige Startwerte für so
     seltene Fälle.
+101. **Meine Lichtung: ein Grund wiederzukommen** (31.12.2026): Der Auftraggeber berichtete, dass der Test mit Kindern bestanden
+    ist, und bat um einen Grund zum Wiederkommen. Das Konzept sah ihn schon vor: Begleiter, Wesen zum Sammeln, eigene
+    Lichtung. Gebaut ist jetzt:
+    - **Der Begleiter schlüpft.** Ein neues Kind tippt dreimal auf ein Ei in der Farbe, die es gewählt hat.
+    - **Jeder Ort hat ein eigenes Wesen,** das mit dem Baum wächst: Ei nach dem Spielen, offenes Ei nach dem Entdecken,
+      geschlüpft nach dem Verbinden, groß mit Blüten nach der letzten Übungsstufe. Das Konzept sagte „jede Stufe bringt ein
+      Wesen“. Vier je Ort wären 252 und keines davon besonders. Ein Ei, das noch nicht geschlüpft ist, lockt mehr.
+    - **Meine Lichtung.** Ein Knopf auf der Karte führt hin. Das Kind stellt Wesen und Fundstücke auf, wohin es will. Ein
+      Tipp auf ein Wesen zeigt das Schild seines Ortes und führt dorthin zurück.
+    - **Päckchen mit Fundstücken.** Eines nach jeder gemischten Runde, damit sich das Wiederholen lohnt, gleich wie viel
+      richtig war. Und eines, wenn das Kind an einem neuen Tag wiederkommt und seit dem letzten gespielt hat.
+    - **Geliebt, nicht gefesselt.** Wer eine Woche fehlt, verliert nichts und bekommt dasselbe wie nach einem Tag. Keine
+      Serie, kein Ablaufen, keine Erinnerung, kein pulsierender Knopf, nur ein Punkt, wenn es Neues gibt. Der Tag zählt
+      nur für das Päckchen, nicht für das Üben (Entscheidung 38 gilt weiter).
+    - **Kinder, die schon spielen,** finden alle ihre Wesen gleich im Regal. Ihr Begleiter ist schon da und schlüpft nicht noch einmal.
+    Verworfen: Sterne, Münzen und Käufe (Regel 23, Entscheidung 91). Daraus wurde Regel 44.
 
 ## Noch offen
 
