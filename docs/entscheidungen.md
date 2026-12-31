@@ -602,6 +602,11 @@ Repository für sich lesbar ist.
     Bäume, die schon wachsen, bleiben, wie sie sind: Die neuen Ebenen stehen diesen Kindern über den Knopf „frei spielen“
     offen. Verworfen: Text oder Ton als Erklärung (Regeln 1 und 38) und eine Hand, die alles vormacht, denn hier
     soll das Kind selbst entdecken. Daraus wurde Regel 42.
+98. **Fehler bei „Dreiecke sortieren“ behoben** (31.12.2026): In etwa einer von 7000 Runden Anwenden waren alle Dreiecke mit
+    rechter Ecke schon verbraucht, wenn noch eines zu finden war. Dann fehlte die richtige Antwort, und das Spiel blieb
+    hängen. Jetzt darf in diesem Fall ein Dreieck noch einmal vorkommen. Gefunden hat es der gründliche Testlauf auf main,
+    der seit dem 30.12.2026 rot war. Die schnelle Fassung bei Pull Requests prüft zu wenige Startwerte für so
+    seltene Fälle.
 
 ## Noch offen
 
