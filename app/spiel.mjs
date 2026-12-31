@@ -6,10 +6,11 @@
 // Adresse: ?seed=5 bringt immer dieselben Rätsel, ?schnell kürzt die Wartezeiten (für Tests), ?offen öffnet alle Orte,
 // ?runde=40 tut so, als hätte das Kind schon 40 Runden gespielt (für Tests der gemischten Runde).
 import { schild } from './schilder.mjs';
-import { el, svg, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
+import { el, svg, wurzel, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wesen, setzeWesenFarbe, laufNr, warte, handZu, phasenLeiste } from './basis.mjs';
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { starteFassung, sprachknopf, elternknopf } from './land.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
+import { EBENEN, ebenenKnopf, ebenenZahl, zeigeEbene } from './ebenen.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as plus } from './orte/plus.mjs';
 import { ort as doppelt } from './orte/doppelt.mjs';
@@ -73,7 +74,7 @@ import { ort as grosszahl } from './orte/grosszahl.mjs';
 import { ort as dezimal } from './orte/dezimal.mjs';
 import { ort as negativ } from './orte/negativ.mjs';
 import { ort as waage } from './orte/waage.mjs';
-import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUebung, uebungVon, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
+import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUebung, uebungVon, ebenenVon, nachEbene, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { stufenZahl, uebungsrunde, vorgemacht } from '../src/uebungsstufen.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
@@ -191,14 +192,15 @@ function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false, neueSt
     el('div', { class: 'kopf' }, el('button', { class: weg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
       letzte ? schritte(letzte.length, -1, letzte, true) : mitten ? schritte(mitten.von, mitten.ergebnis.length, phase === 'anwenden' ? mitten.ergebnis : mitten.ergebnis.map(() => 'ohne')) : null, el('span', { class: 'rund schildplatz' }, schild(id))),
     el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen), (gewachsen || neueStufe) && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
-    phasenLeiste(s.gewachsen, PHASEN.length, gewachsen, s.gewachsen >= PHASEN.length - 1 ? { geschafft: uebungVon(s), von: stufen, neu: neueStufe } : null),
+    phasenLeiste(s.gewachsen, PHASEN.length, gewachsen, s.gewachsen >= PHASEN.length - 1 ? { geschafft: uebungVon(s), von: stufen, neu: neueStufe } : null, { geschafft: ebenenVon(s), von: ebenenZahl(id) }),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
 }
 
 function starte(id, phase) {
   seed += 1;
   const ort = OBERFLAECHE[id], zurueck = () => zeigeOrt(id);
-  if (phase === 'spielen') return ort.zeigeSpielen({ erstesMal: stand(id).gewachsen === 0, zurueck, fertig: () => phaseFertig(id, 'spielen') });
+  // Das freie Spiel beginnt bei der ersten Ebene, die noch offen ist. Sind alle geschafft, wieder bei der ersten.
+  if (phase === 'spielen') return spieleEbene(id, ebenenVon(stand(id)) % ebenenZahl(id));
   // Eine angefangene Runde geht dort weiter, wo das Kind sie verlassen hat, mit denselben Rätseln (Entscheidung 65)
   const alt = angefangen(stand(id), phase), rundenSeed = alt?.seed ?? seed;
   const anwenden = phase === 'anwenden', uebung = anwenden ? alt?.uebung ?? naechsteUebung(stand(id), stufenZahl(ort.logik)) : 0;
@@ -215,6 +217,21 @@ function starte(id, phase) {
   // ausgewachsenen Ort noch einmal spielt und alle Stufen kennt, beginnt gleich.
   const neu = !anwenden || uebungVon(stand(id)) < stufenZahl(ort.logik);
   return zeigeRaetsel(ort, rd, { vormachen: rd.beispiel !== null && neu && rd.nr === 0, zurueck, fertig });
+}
+
+// Das freie Spiel hat mehrere Ebenen (Entscheidung 97): zuerst das Hauptbild des Ortes, dann dieselbe Idee in anderen
+// Bildern und Sätzen. Jede geschaffte Ebene bleibt geschafft. Nach der letzten ist die Phase zu Ende.
+function spieleEbene(id, nr) {
+  const von = ebenenZahl(id), geschafft = ebenenVon(stand(id)), zurueck = () => zeigeOrt(id), erstesMal = geschafft <= nr;
+  const anzeige = ebenenKnopf({ nr, von, offen: Math.min(von, geschafft + 1), wechsle: (n) => spieleEbene(id, n) });
+  const fertig = () => {
+    sichere(mitStand(ablage, kind().id, id, nachEbene(stand(id), nr)));
+    if (nr + 1 < von) spieleEbene(id, nr + 1); else phaseFertig(id, 'spielen');
+  };
+  if (nr > 0) return zeigeEbene(EBENEN[id][nr - 1], { anzeige, erstesMal, zurueck, fertig });
+  OBERFLAECHE[id].zeigeSpielen({ erstesMal, zurueck, fertig });
+  // Das Hauptbild zeichnet der Ort selbst. Rechts oben ist dort ein Platz frei.
+  wurzel.querySelector('.kopf > .leer:last-child')?.replaceWith(anzeige);
 }
 
 // Eine Phase ist zu Ende: Stand und Verlauf des Kindes sichern, dann zurück zum Baum.
