@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { FARBEN, PROFILE_MAX, neueAblage, legeAn, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
+import { FARBEN, PROFILE_MAX, neueAblage, legeAn, mitAlter, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { neuerStand } from '../src/ort.mjs';
 import { ART, FASSUNG, packe, dateiname, liesSicherung, vergleiche, uebernimm } from '../src/sicherung.mjs';
 
@@ -42,6 +42,18 @@ test('Dasselbe Kind wird ersetzt, ein neues kommt dazu, alle anderen bleiben', (
 test('Wer am Gerät schon weiter ist, wird nicht von selbst überschrieben', () => {
   const alt = legeAn(neueAblage(), mira);
   assert.equal(vergleiche(spiele(alt, 1, 3), liesSicherung(packe(alt))).at(0).vor, false);
+});
+
+test('Ein geändertes Alter macht kein zweites Kind, und bei zwei passenden zählt das gleiche Alter zuerst', () => {
+  const datei = liesSicherung(packe(legeAn(neueAblage(), mira)));
+  const aelter = mitAlter(legeAn(neueAblage(), mira), 1, 8);
+  assert.equal(vergleiche(aelter, datei).at(0).hier.id, 1);
+  assert.deepEqual(uebernimm(aelter, vergleiche(aelter, datei)).profile.map((p) => p.alter), [7]);
+  const beide = legeAn(aelter, mira);
+  assert.equal(vergleiche(beide, datei).at(0).hier.id, 2);
+  // In der Datei steht das Kind ohne genaues Gegenstück vorn: Es darf dem anderen seinen Platz nicht nehmen
+  const zwei = liesSicherung(packe(legeAn(legeAn(neueAblage(), { ...mira, alter: 9 }), mira)));
+  assert.deepEqual(vergleiche(beide, zwei).map((z) => z.hier.id), [1, 2]);
 });
 
 test('Mehr als acht Kinder passen nicht: Dann ändert sich nichts', () => {

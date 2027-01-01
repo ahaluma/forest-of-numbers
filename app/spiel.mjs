@@ -90,19 +90,21 @@ const speicher = (() => {
   try { localStorage.setItem('forest-of-numbers-probe', '1'); localStorage.removeItem('forest-of-numbers-probe'); return localStorage; }
   catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
 })();
-// gespeichert: der Text, wie diese Seite ihn zuletzt gelesen oder geschrieben hat
-let gespeichert = speicher.getItem(SCHLUESSEL), ablage = leseAblage(gespeichert);
+let ablage = leseAblage(speicher.getItem(SCHLUESSEL));
 function sichere(neu) {
   ablage = neu;
-  const text = JSON.stringify(ablage);
-  try { speicher.setItem(SCHLUESSEL, text); gespeichert = text; } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
+  try { speicher.setItem(SCHLUESSEL, JSON.stringify(ablage)); } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
 }
-// Die Elternseite kann eine Sicherung laden (Entscheidung 99), während das Spiel in einem anderen Fenster offen ist oder
-// der Browser es für „Zurück“ aufhebt. Dann beginnt das Spiel neu, sonst überschriebe es den geladenen Stand.
-const pruefeSpeicher = () => { if (speicher.getItem(SCHLUESSEL) !== gespeichert) location.reload(); };
-addEventListener('storage', pruefeSpeicher);
-addEventListener('pageshow', (e) => { if (e.persisted) pruefeSpeicher(); });
-
+// Die Elternseite ändert das Alter eines Kindes (Entscheidung 103) oder lädt eine Sicherung (Entscheidung 99).
+// Kommt das Spiel danach aus dem Gedächtnis des Browsers zurück oder ist es in einem anderen Fenster offen, darf es den
+// neuen Stand nicht mit seinem alten überschreiben.
+window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
+window.addEventListener('storage', (e) => {
+  if (e.key !== SCHLUESSEL) return;
+  const neu = leseAblage(e.newValue);
+  if (neu.profile.some((p) => p.id === ablage.aktiv)) ablage = { ...neu, aktiv: ablage.aktiv };
+  else location.reload();                   // Es spielt gerade niemand: Die Auswahl zeigt die neuen Kinder
+});
 // Vor den Profilen hatte jeder Ort seinen eigenen Eintrag. Das erste Kind, das angelegt wird, bekommt diesen Stand.
 function alterStand() {
   const alt = Object.fromEntries(ORTE.map((o) => [o.id, speicher.getItem(`forest-of-numbers-${o.id}`)]).filter(([, text]) => text).map(([id, text]) => [id, leseStand(text)]));

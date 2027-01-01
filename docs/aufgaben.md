@@ -3696,6 +3696,8 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
   ein Strich.
 - **Die grüne Eins** ist der Übertrag: in der Tafel ein grünes Plättchen in der nächsten Spalte, in der
   geschriebenen Rechnung eine kleine 1 über der nächsten Ziffer.
+- **Getippt wird wie gerechnet:** Die erste Ziffer kommt zu den Einern, die nächste zu den Zehnern. Das nächste Feld ist
+  hervorgehoben, ⌫ nimmt die zuletzt getippte Ziffer weg (Entscheidung 102).
 
 ### Ebenen im freien Spiel
 
@@ -3714,8 +3716,8 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 | Entdecken 5 | zwei Überträge | das Ergebnis wählen | 178 + 563 = ☐ |
 | Verbinden 1 bis 3 | die Rechnung untereinander: Übertrag bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 708 + 274 = ☐ |
 | Verbinden 4 | noch einmal die Tafel, zwei Überträge | das Ergebnis wählen | 186 + 796 = ☐ |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 183 + 508 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 362 + 381 = ☐, 486 + 235 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, untereinander, mit einem Feld je Ziffer. Unter dem Auge liegt die Tafel | die Ziffern tippen, von rechts nach links | 183 + 508 = ☐ |
+| Anwenden | nur die Rechnung, untereinander, mit einem Feld je Ziffer. Unter dem Auge liegt die Tafel | die Ziffern tippen, von rechts nach links | 362 + 381 = ☐, 486 + 235 = ☐ |
 
 ### Schwierigkeitsstufen
 
@@ -3739,7 +3741,6 @@ Hunderter. Für Kinder ab 9 Jahren ist der Ort von Anfang an offen, für jünger
 ### Noch nicht enthalten
 
 - Summen über 999 und mehr als zwei Zahlen.
-- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 - Die zehn Plättchen einer Spalte werden nicht sichtbar gebündelt. Nur die grüne Eins erscheint.
 
 ## Schriftlich minus (`schriftminus`)
@@ -3766,6 +3767,8 @@ bei „Schriftlich plus“.
 - **Entbündeln im Bild:** In der Spalte links wird ein Plättchen zu einem leeren gestrichelten Ring. In der Spalte
   rechts erscheinen dafür zehn grüne Plättchen. Was weggeht, verblasst. In der geschriebenen Rechnung wird die
   Ziffer durchgestrichen, und der neue Wert steht klein und grün darüber.
+- **Getippt wird wie gerechnet:** Die erste Ziffer kommt zu den Einern, die nächste zu den Zehnern. Das nächste Feld ist
+  hervorgehoben, ⌫ nimmt die zuletzt getippte Ziffer weg (Entscheidung 102).
 
 ### Ebenen im freien Spiel
 
@@ -3784,8 +3787,8 @@ bei „Schriftlich plus“.
 | Entdecken 5 | zweimal entbündeln | das Ergebnis wählen | 340 − 264 = ☐ |
 | Verbinden 1 bis 3 | die Rechnung untereinander: Entbündeln bei den Einern, bei den Zehnern, bei beiden | das Ergebnis wählen | 296 − 129 = ☐ |
 | Verbinden 4 | noch einmal die Tafel, zweimal entbündeln | das Ergebnis wählen | 512 − 397 = ☐ |
-| Verbinden 5 und 6 | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 243 − 208 = ☐ |
-| Anwenden | nur die Rechnung, Bild zugedeckt | die Zahl tippen | 649 − 273 = ☐, 711 − 368 = ☐, zuletzt 304 − 128 = ☐ |
+| Verbinden 5 und 6 | nur die Rechnung, untereinander, mit einem Feld je Ziffer. Unter dem Auge liegt die Tafel | die Ziffern tippen, von rechts nach links | 243 − 208 = ☐ |
+| Anwenden | nur die Rechnung, untereinander, mit einem Feld je Ziffer. Unter dem Auge liegt die Tafel | die Ziffern tippen, von rechts nach links | 649 − 273 = ☐, 711 − 368 = ☐, zuletzt 304 − 128 = ☐ |
 
 ### Schwierigkeitsstufen
 
@@ -3813,7 +3816,6 @@ bei „Schriftlich plus“.
 
 - Über eine Null hinweg holen schon in den Rätseln mit Bild, und Zahlen über 999.
 - Das Ergänzungsverfahren, das in manchen Ländern und Schulen statt des Entbündelns gelehrt wird.
-- Das Kind tippt das Ergebnis als ganze Zahl von links nach rechts, nicht Ziffer für Ziffer von rechts.
 
 ## Schriftlich mal (`schriftmal`)
 

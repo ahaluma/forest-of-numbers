@@ -1,7 +1,8 @@
 <!doctype html>
 <!-- Die Seite für Eltern (Entscheidung 18). Nur hier steht Text, in Deutsch, Englisch und Nepali. Das Spiel selbst
-     bleibt ohne Wörter. Die Seite braucht kein Netz. Sie speichert die gewählte Sprache, dieselbe wie im Spiel, und sichert
-     und lädt den Spielstand als Datei (Entscheidung 99). -->
+     bleibt ohne Wörter. Die Seite braucht kein Netz. Sie zeigt aus dem Spielstand auf diesem Gerät, wie weit jedes Kind
+     ist (Entscheidung 103), und speichert die gewählte Sprache, dieselbe wie im Spiel, und das Alter.
+     Den Spielstand sichert und lädt sie als Datei (Entscheidung 99). -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -32,6 +33,15 @@
   .zeilen input { width: 24px; height: 24px; flex: none; accent-color: #2e6b4f; }
   .zeilen small { display: block; font-size: .9rem; }
   .meldung p { background: #fff; border-left: 5px solid #f2b632; border-radius: 8px; padding: 10px 16px; }
+  .profil { background: #fff; border: 2px solid #d8d2c2; border-radius: 16px; padding: 12px 16px; margin: 12px 0; }
+  .profil header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .profil h3 { font-size: 1.15rem; margin: 0; display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; }
+  .profil h3 i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #1f2a24; flex: none; }
+  .profil h4 { font-size: 1rem; margin: 14px 0 2px; }
+  .profil select { font: inherit; padding: 6px 10px; border-radius: 10px; border: 2px solid #d8d2c2; background: #fff; color: inherit; }
+  .profil .rechnung { white-space: nowrap; font-weight: 700; }
+  .profil .rechnung + .rechnung { margin-left: 14px; }
+  .klein { font-size: .9rem; color: #5b645f; }
 </style>
 </head>
 <body>
@@ -49,6 +59,8 @@
 <p><strong>Viele von uns können rechnen, ohne zu wissen, warum es stimmt.</strong> Wir haben Regeln gelernt: „Eins gemerkt“, „mal 10 heißt Null anhängen“. Erklären können wir sie oft nicht, und dann fällt es schwer, dem eigenen Kind zu helfen.</p>
 <p>Dieses Spiel zeigt jede Idee als Bild. Wenn Sie Ihrem Kind zusehen, sehen Sie das Warum gleich mit. Das Spiel ist für Ihr Kind gemacht, aber es erklärt auch Ihnen etwas.</p>
 </div>
+<h2>Der Fortschritt Ihres Kindes</h2>
+<div class="fortschritt"></div>
 <h2>Wie das Spiel lehrt</h2>
 <ul>
 <li>Jeder Baum im Wald ist eine Idee, zum Beispiel „zehn Einzelne sind ein Zehner“.</li>
@@ -72,7 +84,7 @@
 <div class="wahl" hidden>
 <p>Welche Kinder möchten Sie aus der Datei übernehmen? Bei einem Kind, das es hier schon gibt, ersetzt die Datei den Stand auf diesem Gerät.</p>
 <div class="zeilen"></div>
-<template data-text="neu">neu auf diesem Gerät, {datei} Runden gespielt</template><template data-text="da">in der Datei {datei} Runden gespielt, hier {hier}</template>
+<template data-text="neu">neu auf diesem Gerät, {datei} Runden gespielt</template><template data-text="da">in der Datei {datei} Runden gespielt, hier {hier} (Alter {alter})</template>
 <div class="knoepfe"><button type="button" data-tu="nehmen">Übernehmen</button><button type="button" data-tu="abbrechen">Abbrechen</button></div>
 </div>
 <div class="meldung" role="status">
@@ -92,6 +104,8 @@
 <p><strong>Many of us can calculate without knowing why it works.</strong> We learned rules: “carry the one”, “to multiply by 10, add a zero”. Often we cannot explain them, and then it is hard to help our own child.</p>
 <p>This game shows every idea as a picture. When you watch your child play, you see the why as well. The game is made for your child, but it explains something to you too.</p>
 </div>
+<h2>Your child’s progress</h2>
+<div class="fortschritt"></div>
 <h2>How the game teaches</h2>
 <ul>
 <li>Every tree in the forest is one idea, for example “ten ones make one ten”.</li>
@@ -115,7 +129,7 @@
 <div class="wahl" hidden>
 <p>Which children do you want to take from the file? For a child who is already here, the file replaces the progress on this device.</p>
 <div class="zeilen"></div>
-<template data-text="neu">new on this device, {datei} rounds played</template><template data-text="da">{datei} rounds played in the file, {hier} here</template>
+<template data-text="neu">new on this device, {datei} rounds played</template><template data-text="da">{datei} rounds played in the file, {hier} here (age {alter})</template>
 <div class="knoepfe"><button type="button" data-tu="nehmen">Use selected</button><button type="button" data-tu="abbrechen">Cancel</button></div>
 </div>
 <div class="meldung" role="status">
@@ -135,6 +149,8 @@
 <p><strong>हामीमध्ये धेरैलाई हिसाब गर्न आउँछ, तर त्यो किन मिल्छ भन्ने थाहा हुँदैन।</strong> हामीले नियम सिक्यौँ: “हातमा एक राख्ने”, “१० ले गुणन गर्दा शून्य थप्ने”। तर ती नियम किन काम गर्छन् भनेर बुझाउन प्रायः सक्दैनौँ, र त्यसैले आफ्नै बच्चालाई सघाउन गाह्रो हुन्छ।</p>
 <p>यो खेलले हरेक विचारलाई चित्रमा देखाउँछ। बच्चाले खेलेको हेर्दा तपाईंले पनि “किन” देख्नुहुन्छ। खेल बच्चाका लागि बनाइएको हो, तर यसले तपाईंलाई पनि केही बुझाउँछ।</p>
 </div>
+<h2>तपाईंको बच्चाको प्रगति</h2>
+<div class="fortschritt"></div>
 <h2>खेलले कसरी सिकाउँछ</h2>
 <ul>
 <li>जङ्गलको हरेक रूख एउटा विचार हो, जस्तै “दस वटा एकले एउटा दस बन्छ”।</li>
@@ -158,7 +174,7 @@
 <div class="wahl" hidden>
 <p>फाइलबाट कुन बच्चाको प्रगति ल्याउने? यहाँ पहिल्यै भएको बच्चाको हकमा फाइलको प्रगतिले यस उपकरणको प्रगतिलाई बदल्छ।</p>
 <div class="zeilen"></div>
-<template data-text="neu">यस उपकरणमा नयाँ, {datei} पटक खेलेको</template><template data-text="da">फाइलमा {datei} पटक खेलेको, यहाँ {hier} पटक</template>
+<template data-text="neu">यस उपकरणमा नयाँ, {datei} पटक खेलेको</template><template data-text="da">फाइलमा {datei} पटक खेलेको, यहाँ {hier} पटक (उमेर {alter})</template>
 <div class="knoepfe"><button type="button" data-tu="nehmen">छानिएका ल्याउनुहोस्</button><button type="button" data-tu="abbrechen">रद्द गर्नुहोस्</button></div>
 </div>
 <div class="meldung" role="status">
@@ -192,14 +208,76 @@
   });
 </script>
 <script type="module">
+  // Der Fortschritt (Entscheidung 103). Alles kommt aus dem Spielstand auf diesem Gerät, nichts geht ins Netz.
+  import { SCHLUESSEL, leseAblage, mitAlter, ALTER } from './src/profile.mjs';
+  import { fortschritt, alsText } from './src/fortschritt.mjs';
+  import { ORTSNAMEN } from './src/ortsnamen.mjs';
+  import { uebersetze } from './src/land.mjs';
+  import { packe, dateiname, liesSicherung, vergleiche, uebernimm } from './src/sicherung.mjs';
+
+  const TEXTE = {
+    de: { leer: 'Hier steht, wie weit Ihr Kind ist, sobald es auf diesem Gerät gespielt hat.', alter: 'Alter',
+      stand: (f) => `${f.geschafft.length} von ${f.orte} Ideen geschafft, ${f.dabei.length} angefangen. Gespielte Runden: ${f.runden}.`,
+      schwer: 'Das fällt gerade schwer', nichts: 'Im Moment nichts Besonderes. Hier erscheinen Rechnungen, bei denen Ihr Kind Hilfe gebraucht hat.',
+      rat: 'Das Spiel bringt diese Rechnungen von selbst wieder. Lassen Sie sich eine davon im Bild erklären.',
+      dabei: 'Daran spielt Ihr Kind', schritte: (n) => `${n} von 4 Schritten`, geschafft: 'Geschafft', weitere: (n) => `und ${n} weitere`,
+      hinweis: 'Das Alter bestimmt, welche Ideen offen sind und wo es weitergeht. Wenn Sie es ändern, geht nichts verloren.' },
+    en: { leer: 'Once your child has played on this device, you will see their progress here.', alter: 'Age',
+      stand: (f) => `${f.geschafft.length} of ${f.orte} ideas completed, ${f.dabei.length} started. Rounds played: ${f.runden}.`,
+      schwer: 'Difficult at the moment', nichts: 'Nothing in particular right now. Calculations your child needed help with appear here.',
+      rat: 'The game brings these calculations back by itself. Ask your child to explain one of them with the picture.',
+      dabei: 'What your child is playing', schritte: (n) => `${n} of 4 steps`, geschafft: 'Completed', weitere: (n) => `and ${n} more`,
+      hinweis: 'The age decides which ideas are open and where your child continues. Nothing is lost when you change it.' },
+    ne: { leer: 'बच्चाले यस उपकरणमा खेलेपछि उसको प्रगति यहाँ देखिन्छ।', alter: 'उमेर',
+      stand: (f) => `${f.orte} मध्ये ${f.geschafft.length} विचार पूरा, ${f.dabei.length} सुरु भएका। खेलेका पालो: ${f.runden}।`,
+      schwer: 'अहिले गाह्रो लागेको', nichts: 'अहिले विशेष केही छैन। बच्चालाई सहयोग चाहिएका हिसाब यहाँ देखिन्छन्।',
+      rat: 'खेलले यी हिसाब आफैँ फेरि ल्याउँछ। तीमध्ये एउटा चित्रमा बुझाउन बच्चालाई भन्नुहोस्।',
+      dabei: 'बच्चाले अहिले खेलिरहेको', schritte: (n) => `4 मध्ये ${n} चरण`, geschafft: 'पूरा भएका', weitere: (n) => `र अरू ${n}`,
+      hinweis: 'कुन विचार खुला हुन्छन् र कहाँबाट अघि बढ्ने भन्ने उमेरले तय गर्छ। उमेर बदल्दा केही हराउँदैन।' },
+  };
+  const HOECHSTENS = 6;
+  const lies = () => { try { return leseAblage(localStorage.getItem(SCHLUESSEL)); } catch { return leseAblage(null); } };
+  const el = (tag, attr = {}, ...kinder) => { const e = Object.assign(document.createElement(tag), attr); e.append(...kinder.flat().filter((k) => k !== null)); return e; };
+
+  // Die Rechnungen brauchen die Logik ihres Ortes. Geladen wird nur, was vorkommt.
+  const logik = new Map();
+  async function rechnungen({ id, schluessel }) {
+    if (!logik.has(id)) logik.set(id, await import(`./src/orte/${id}.mjs`));
+    return schluessel.map((k) => alsText(id, logik.get(id), k)).filter((t) => t !== null);
+  }
+
+  async function profilKarte(p, sprache) {
+    const t = TEXTE[sprache], f = fortschritt(p), z = (text) => uebersetze(text, sprache), name = (id) => ORTSNAMEN[id][sprache];
+    const wahl = el('select', { onchange: () => aendereAlter(p.id, Number(wahl.value)) }, ALTER.map((a) => el('option', { value: a, selected: a === p.alter }, z(a))));
+    const farbe = el('i'); farbe.style.background = p.farbe;
+    const schwer = await Promise.all(f.schwer.map(async (s) => el('li', {}, name(s.id), ...(await rechnungen(s)).flatMap((r, i) => [i ? ' ' : ': ', el('span', { className: 'rechnung' }, z(r))]))));
+    const mehr = f.dabei.length - HOECHSTENS;
+    return el('article', { className: 'profil' },
+      el('header', {}, el('h3', {}, farbe, p.name), el('label', {}, `${t.alter} `, wahl)),
+      el('p', {}, z(t.stand(f))),
+      el('h4', {}, t.schwer), schwer.length ? el('ul', {}, schwer) : el('p', { className: 'klein' }, t.nichts), schwer.length ? el('p', { className: 'klein' }, t.rat) : null,
+      f.dabei.length ? el('h4', {}, t.dabei) : null,
+      f.dabei.length ? el('ul', {}, f.dabei.slice(0, HOECHSTENS).map((d) => el('li', {}, `${name(d.id)} (${z(t.schritte(d.schritte))})`)), mehr > 0 ? el('li', {}, z(t.weitere(mehr))) : null) : null,
+      f.geschafft.length ? el('h4', {}, t.geschafft) : null, f.geschafft.length ? el('p', {}, f.geschafft.map(name).join(', ')) : null);
+  }
+  async function zeigeFortschritt() {
+    const { profile } = lies();
+    for (const platz of document.querySelectorAll('.fortschritt')) {
+      const sprache = platz.closest('section').lang, t = TEXTE[sprache];
+      platz.replaceChildren(...(profile.length ? [...await Promise.all(profile.map((p) => profilKarte(p, sprache))), el('p', { className: 'klein' }, t.hinweis)] : [el('p', {}, t.leer)]));
+    }
+  }
+  // Vor dem Ändern neu lesen: In einem anderen Fenster kann das Kind inzwischen weitergespielt haben.
+  function aendereAlter(id, alter) {
+    try { localStorage.setItem(SCHLUESSEL, JSON.stringify(mitAlter(lies(), id, alter))); } catch { /* gesperrt: Die Auswahl springt zurück */ }
+    zeigeFortschritt();
+  }
+  zeigeFortschritt();
+  window.addEventListener('pageshow', (e) => { if (e.persisted) zeigeFortschritt(); });
+
   // Den Spielstand als Datei sichern und laden (Entscheidung 99). Was eine Sicherung ist, steht in src/sicherung.mjs.
   // Alles geschieht im Browser: Die Datei geht an niemanden, außer jemand gibt sie selbst weiter.
-  import { SCHLUESSEL, leseAblage } from './src/profile.mjs';
-  import { packe, dateiname, liesSicherung, vergleiche, uebernimm } from './src/sicherung.mjs';
-  import { uebersetze } from './src/land.mjs';
-
   const alle = (wahl) => [...document.querySelectorAll(wahl)];
-  const ablage = () => { try { return leseAblage(localStorage.getItem(SCHLUESSEL)); } catch { return leseAblage(null); } };
   const melde = (name) => { for (const m of alle('[data-meldung]')) m.hidden = m.dataset.meldung !== name; };
   const eingabe = document.getElementById('datei');
   // kinder: die Kinder aus der geladenen Datei. gewaehlt: ihre Nummern in dieser Liste. Beides gilt für alle drei Sprachen.
@@ -214,19 +292,16 @@
     for (const k of alle('[data-tu="nehmen"]')) k.disabled = gewaehlt.size === 0;
   }
   function zeigeWahl() {
-    const zeilen = vergleiche(ablage(), kinder);
+    const zeilen = vergleiche(lies(), kinder);
     gewaehlt = new Set(zeilen.flatMap((z, i) => (z.vor ? [i] : [])));
     for (const w of alle('.wahl')) {
-      const sprache = w.closest('section').lang, zahl = (n) => (sprache === 'ne' ? uebersetze(n, 'ne') : String(n));
+      const sprache = w.closest('section').lang, zahl = (n) => uebersetze(n, sprache);
       w.querySelector('.zeilen').replaceChildren(...zeilen.map(({ kind, hier }, i) => {
-        const zeile = document.createElement('label'), haken = document.createElement('input'), text = document.createElement('span'), name = document.createElement('b'), stand = document.createElement('small');
-        haken.type = 'checkbox'; haken.value = i;
+        const haken = el('input', { type: 'checkbox', value: i });
         haken.addEventListener('change', () => { if (haken.checked) gewaehlt.add(i); else gewaehlt.delete(i); zeichneHaken(); });
-        name.textContent = kind.name;
-        stand.textContent = w.querySelector(`[data-text="${hier ? 'da' : 'neu'}"]`).content.textContent.replace('{datei}', zahl(kind.runden)).replace('{hier}', zahl(hier?.runden ?? 0));
-        text.append(name, ` (${zahl(kind.alter)})`, stand);
-        zeile.append(haken, text);
-        return zeile;
+        const vorlage = w.querySelector(`[data-text="${hier ? 'da' : 'neu'}"]`).content.textContent;
+        const stand = vorlage.replace('{datei}', zahl(kind.runden)).replace('{hier}', zahl(hier?.runden)).replace('{alter}', zahl(hier?.alter));
+        return el('label', {}, haken, el('span', {}, el('b', {}, kind.name), ` (${zahl(kind.alter)})`, el('small', {}, stand)));
       }));
       w.hidden = false;
     }
@@ -234,7 +309,7 @@
   }
 
   async function sichern() {
-    const a = ablage();
+    const a = lies();
     if (a.profile.length === 0) return melde('leer');
     const datei = new File([packe(a)], dateiname(), { type: 'application/json' });
     // Auf Handy und Tablet öffnet sich, wo der Browser es kann, das Teilen-Menü: Dort lässt sich die Datei ablegen oder
@@ -250,10 +325,10 @@
   }
   function nehmen() {
     // Neu vergleichen: In einem anderen Fenster kann inzwischen gespielt worden sein
-    const neu = uebernimm(ablage(), vergleiche(ablage(), kinder).filter((_, i) => gewaehlt.has(i)));
+    const neu = uebernimm(lies(), vergleiche(lies(), kinder).filter((_, i) => gewaehlt.has(i)));
     if (!neu) return melde('voll');
     try { localStorage.setItem(SCHLUESSEL, JSON.stringify(neu)); } catch { return melde('gesperrt'); }
-    schliesse(); melde('fertig');
+    schliesse(); melde('fertig'); zeigeFortschritt();
   }
   const TU = { sichern, nehmen, laden: () => eingabe.click(), abbrechen: () => { schliesse(); melde(null); } };
   for (const k of alle('[data-tu]')) k.addEventListener('click', () => TU[k.dataset.tu]());

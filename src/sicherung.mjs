@@ -25,16 +25,19 @@ export function liesSicherung(text) {
 }
 
 // Jedes Kind aus der Datei neben dem, was am Gerät liegt: { kind, hier, vor }.
-//   hier  dasselbe Kind an diesem Gerät oder null. Dasselbe heißt: gleicher Name, gleiches Alter, gleiche Farbe. Diese
-//         drei ändern sich nie. Die Nummer hilft nicht, denn jedes Gerät zählt für sich.
+//   hier  dasselbe Kind an diesem Gerät oder null. Dasselbe heißt: gleicher Name und gleiche Farbe. Das Alter kann die
+//         Elternseite ändern (Entscheidung 103). Es entscheidet nur, wenn mehrere Kinder passen. Die Nummer hilft nicht,
+//         denn jedes Gerät zählt für sich.
 //   vor   Der Vorschlag: Neue Kinder kommen dazu. Ein Kind, das hier schon weiter ist, bleibt, wie es ist.
 export function vergleiche(ablage, kinder) {
-  const vergeben = new Set();
-  return kinder.map((kind) => {
-    const hier = ablage.profile.find((p) => !vergeben.has(p.id) && p.name === kind.name && p.alter === kind.alter && p.farbe === kind.farbe) ?? null;
-    if (hier) vergeben.add(hier.id);
-    return { kind, hier, vor: !hier || kind.runden >= hier.runden };
-  });
+  const paare = new Map(), vergeben = new Set();
+  const suche = (passt) => { for (const kind of kinder) if (!paare.has(kind)) {
+    const hier = ablage.profile.find((p) => !vergeben.has(p.id) && p.name === kind.name && p.farbe === kind.farbe && passt(p, kind));
+    if (hier) { paare.set(kind, hier); vergeben.add(hier.id); }
+  } };
+  suche((p, kind) => p.alter === kind.alter);
+  suche(() => true);
+  return kinder.map((kind) => { const hier = paare.get(kind) ?? null; return { kind, hier, vor: !hier || kind.runden >= hier.runden }; });
 }
 
 // Die gewählten Zeilen aus vergleiche übernehmen. Ein Kind, das es hier gibt, bekommt den Stand aus der Datei, ein neues
