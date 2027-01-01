@@ -5,7 +5,7 @@
 // Eine Ebene ist nur eine Beschreibung (app/ebenen/…):
 //   start    der Zustand am Anfang, ein einfaches Objekt
 //   regler   [feld, von, bis, { um, farbe }]: ein Paar Knöpfe, − und +
-//   knoepfe  [{ text oder bild, tut(z) }]: ein einzelner Knopf. tut gibt den neuen Zustand zurück
+//   knoepfe  [{ text oder bild, name, tut(z) }]: ein einzelner Knopf. tut gibt den neuen Zustand zurück. name: für Bildschirmleser
 //   passt    welche Zustände erlaubt sind. Ein Knopf, der hinausführt, ist aus
 //   oben     (z) => die Sätze über dem Bild, jeder eine Liste aus Zahlen und Zeichen (app/bausteine.mjs)
 //   bild     (z, tipp) => die Teile des Bildes, 320 × 250. tipp(neu) macht ein Teil antippbar
@@ -58,7 +58,7 @@ export function zeigeEbene(e, { anzeige, erstesMal, zurueck, fertig }) {
   let z = { ...e.start }, getippt = false;
   const gesehen = new Set(), soll = e.soll ?? SOLL, ziel = ziele(soll), w = wesen(28, 28), saetze = el('div', { class: 'zaehler saetze' }), bild = svg('g');
   const weiter = el('button', { class: 'gross versteckt', 'aria-label': '▶', onclick: fertig }, ZEICHEN.los());
-  const knoepfe = zuege(e).map((k) => ({ ...k, knopf: el('button', { class: `neben${k.text ? ` schritt-knopf${k.text.length > 6 ? ' schmal' : k.text.length > 4 ? ' lang' : ''}` : ''}${k.farbe ? ` farbe-${k.farbe}` : ''}`, 'aria-label': k.text ?? (k.richtung ? (k.richtung < 0 ? '−' : '+') : '↻'), onclick: () => gehe(k.tut(z)) },
+  const knoepfe = zuege(e).map((k) => ({ ...k, knopf: el('button', { class: `neben${k.text ? ` schritt-knopf${k.text.length > 6 ? ' schmal' : k.text.length > 4 ? ' lang' : ''}` : ''}${k.farbe ? ` farbe-${k.farbe}` : ''}`, 'aria-label': k.text ?? k.name ?? (k.richtung ? (k.richtung < 0 ? '−' : '+') : '↻'), onclick: () => gehe(k.tut(z)) },
     k.text ?? (k.richtung ? (k.richtung < 0 ? ZEICHEN.minus() : ZEICHEN.plus()) : k.bild?.() ?? ZEICHEN.wieder())) }));
   // Lange Sätze werden kleiner, bis sie passen, und bleiben dann so, damit nichts springt.
   let schrift = 1;
