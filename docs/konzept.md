@@ -82,7 +82,7 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 | Im Modell | Was das Kind sieht |
 | --- | --- |
 | Aufgabenart | ein Ort im Wald, gebaut um eine Idee und ihr Bild |
-| Stufe | der Ort wächst um einen Schritt, ein neues Wesen zieht ein |
+| Stufe | der Ort wächst um einen Schritt, und sein Wesen mit ihm |
 | Kante | ein Weg, der sich öffnet |
 | Front | Orte, die leuchten. Das Kind wählt |
 | Gekonnt | der Ort ist ausgewachsen |
@@ -112,8 +112,10 @@ ermüdet (Entscheidung 28):
 
 - **Sich klug fühlen:** Jeder Besuch beginnt mit einem Rätsel, das das Kind schafft. Eine Hilfe ist immer einen Tipp entfernt.
 - **Selbst entscheiden:** Das Kind wählt den Ort und hört auf, wann es will.
-- **Ein Freund:** Ein Begleiter schlüpft am Anfang, reist mit und reagiert auf alles. Jede Stufe bringt ein Wesen zum Sammeln.
-- **Etwas Eigenes:** „Meine Lichtung“. Das Kind ordnet an, was es bekommen hat, und spielt frei mit jedem Bild, das offen ist.
+- **Ein Freund:** Ein Begleiter schlüpft am Anfang, reist mit und reagiert auf alles. Jeder Ort hat ein Wesen zum Sammeln,
+  das mit dem Baum wächst: Ei, offenes Ei, geschlüpft, groß. Gebaut (Entscheidung 101).
+- **Etwas Eigenes:** „Meine Lichtung“. Das Kind ordnet an, was es bekommen hat. Ein Tipp auf ein Wesen führt zu seinem Ort und
+  dem freien Spiel dort. Nach einer gemischten Runde und an einem neuen Tag liegt ein Päckchen da. Gebaut (Entscheidung 101).
 - **Lachen und staunen:** Eine falsche Antwort hat eine lustige, harmlose Folge. Die richtige bekommt immer die
   schönere, damit niemand mit Absicht falsch antwortet. Abseits der Wege warten versteckte Orte.
 - **Teilen:** Den Wald zu Hause zeigen, manche Rätsel zu zweit an einem Gerät. Kein Kontakt zu Fremden.
@@ -222,7 +224,7 @@ mit einem Hauptbild.
 | --- | --- |
 | – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 88). Neue Ideen kommen hier dazu. |
 
-Danach: der Begleiter, der schlüpft, die eigene Lichtung.
+Der Begleiter, der schlüpft, und die eigene Lichtung sind gebaut (Entscheidung 101).
 
 Die Ansicht für Eltern ist gebaut: Die Elternseite zeigt je Kind, was geschafft ist, woran es spielt und was ihm gerade
 schwerfällt. Dort lässt sich auch das Alter ändern (Entscheidung 103).

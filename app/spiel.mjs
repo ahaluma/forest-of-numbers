@@ -10,6 +10,7 @@ import { el, svg, wurzel, zeige, leer, ZEICHEN, baumBild, schritte, adresse, wes
 import { zeigeProfile, zeigeNeu } from './profile.mjs';
 import { starteFassung, sprachknopf, elternknopf } from './land.mjs';
 import { zeigeRaetsel } from './raetsel.mjs';
+import { lichtungsknopf, ortswesen, zeigeLichtung, zeigeSchluepfen } from './lichtung.mjs';
 import { EBENEN, ebenenKnopf, ebenenZahl, zeigeEbene } from './ebenen.mjs';
 import { ort as zehn } from './orte/zehn.mjs';
 import { ort as plus } from './orte/plus.mjs';
@@ -78,7 +79,8 @@ import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUe
 import { stufenZahl, uebungsrunde, vorgemacht } from '../src/uebungsstufen.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
-import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
+import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt, mitLichtung } from '../src/profile.mjs';
+import { lichtungVon, nachNeuemTag, bringePaeckchen, wachstum } from '../src/lichtung.mjs';
 import { zufall } from '../src/zufall.mjs';
 
 const OBERFLAECHE = { zehn, vierecke, achsen, kombi, dreieckarten, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
@@ -131,7 +133,9 @@ function zeigeStart() {
 }
 function neuesKind(angaben) {
   sichere(legeAn(ablage, angaben, ablage.profile.length === 0 ? alterStand() : {}));
-  zeigeWelt();
+  // Der Begleiter schlüpft in der Farbe, die das Kind gewählt hat (Entscheidung 101)
+  setzeWesenFarbe(kind().farbe);
+  zeigeSchluepfen(kind().farbe, zeigeWelt);
 }
 
 // ---------- Die Welt: eine Karte, jeder Ort ein Baum an einem Weg ----------
@@ -141,6 +145,9 @@ function zeigeWelt() {
   const k = kind();
   if (!k) return zeigeStart();
   setzeWesenFarbe(k.farbe);
+  // Kommt das Kind an einem neuen Tag wieder, liegt auf der Lichtung ein Päckchen (Entscheidung 101)
+  const heim = nachNeuemTag(k, heute());
+  if (heim !== lichtungVon(k) && heim.runde !== lichtungVon(k).runde) sichere(mitLichtung(ablage, k.id, heim));
   // Der Ort, an dem es für dieses Kind weitergeht, lockt
   const lockt = dran(alleStaende(), adresse.has('offen') ? 99 : k.alter, gespielt());
   const lage = (i) => ({ x: SEITEN.at(i % 2), y: 100 + i * ABSTAND });
@@ -165,6 +172,8 @@ function zeigeWelt() {
       [1, 2, 3].map((n) => el('i', { class: stand(o.braucht.ort).gewachsen >= n ? 'voll' : '' })));
     const knopf = el('button', { class: `ortknopf${auf ? '' : ' zu'}${o.id === lockt ? ' puls' : ''}`, style: `left:${x}%;top:${y}px`, 'aria-disabled': auf ? null : 'true',
       'aria-label': String(i + 1), onclick: () => (auf ? zeigeOrt(o.id) : zeigeWeg(o, knopf)) }, baumBild(auf ? stand(o.id).gewachsen : 0, false, o.id === lockt), schild(o.id), schloss,
+      // Wer hier wohnt: erst ein leerer Umriss, dann Ei, geschlüpft, groß (Entscheidung 101)
+      auf && ortswesen(o.id, stand(o.id).gewachsen, 'bewohner'),
       auf && el('span', { class: 'punkte' }, PHASEN.map((_, n) => el('i', { class: stand(o.id).gewachsen > n ? 'voll' : PHASEN.indexOf(stand(o.id).mitten?.phase) === n || (n === PHASEN.length - 1 && uebungVon(stand(o.id)) > 0) ? 'halb' : '' }))));
     knoepfe.set(o.id, knopf);
     return knopf;
@@ -180,8 +189,17 @@ function zeigeWelt() {
   zeige(
     el('div', { class: 'kopf' }, ich, el('b', { class: 'wer', 'data-roh': '' }, k.name), el('span', { class: 'rechts' }, gemischt, sprachknopf(), elternknopf())),
     el('div', { class: 'karte' }, el('div', { class: 'land', style: `height:${hoehe}px` },
-      svg('svg', { class: 'wege', viewBox: `0 0 100 ${hoehe}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }, wege), orte)));
+      svg('svg', { class: 'wege', viewBox: `0 0 100 ${hoehe}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }, wege), orte)),
+    lichtungsknopf(kind(), zurLichtung));
   ziel?.scrollIntoView({ block: 'center' });
+}
+
+// ---------- Meine Lichtung (Entscheidung 101) ----------
+function zurLichtung() {
+  const sichereLichtung = (l) => sichere(mitLichtung(ablage, kind().id, l));
+  sichereLichtung({ ...lichtungVon(kind()), gesehen: wachstum(kind()) });
+  zeigeLichtung({ profil: kind, sichere: sichereLichtung, zurueck: zeigeWelt, zuOrt: (id) => zeigeOrt(id),
+    naechster: dran(alleStaende(), kind().alter, gespielt()) });
 }
 
 // ---------- Ein Ort: sein Baum ----------
@@ -199,7 +217,9 @@ function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false, neueSt
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: weg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
       letzte ? schritte(letzte.length, -1, letzte, true) : mitten ? schritte(mitten.von, mitten.ergebnis.length, phase === 'anwenden' ? mitten.ergebnis : mitten.ergebnis.map(() => 'ohne')) : null, el('span', { class: 'rund schildplatz' }, schild(id))),
-    el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen), (gewachsen || neueStufe) && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
+    el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen),
+      // Das Wesen dieses Ortes. Ein Tipp führt zur Lichtung.
+      s.gewachsen > 0 && el('button', { class: `wohnt${gewachsen ? ' neu' : ''}`, 'aria-label': '✿', onclick: zurLichtung }, ortswesen(id, s.gewachsen)), (gewachsen || neueStufe) && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
     phasenLeiste(s.gewachsen, PHASEN.length, gewachsen, s.gewachsen >= PHASEN.length - 1 ? { geschafft: uebungVon(s), von: stufen, neu: neueStufe } : null, { geschafft: ebenenVon(s), von: ebenenZahl(id) }),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
 }
@@ -292,7 +312,8 @@ function gemischtFertig(folge, rd, vorher) {
     });
     neu = mitStand(neu, k.id, id, nachRunde(s, werte, vorher));
   }
-  neu = mitGemischt(neu, k.id, null);
+  // Jede gemischte Runde bringt ein Päckchen auf die Lichtung, gleich wie viel richtig war (Entscheidung 101)
+  neu = mitLichtung(mitGemischt(neu, k.id, null), k.id, bringePaeckchen(lichtungVon(k)));
   sichere(mitRunde(neu, k.id, { ort: 'gemischt', phase: 'gemischt', ergebnis: rd.ergebnis, jetzt: heute() * 86400000 }));
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()), schritte(rd.ergebnis.length, -1, rd.ergebnis, true), leer()),
