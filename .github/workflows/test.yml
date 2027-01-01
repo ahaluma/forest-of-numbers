@@ -1,5 +1,5 @@
 # Die Tests laufen bei jedem Pull Request und auf main, damit kein roter Stand nach main kommt.
-# Auf main laufen sie gründlich, bei Pull Requests schnell.
+# Sie laufen immer gründlich (Entscheidung 104): Ein seltener Fehler soll vor dem Zusammenführen auffallen, nicht danach.
 name: Tests
 on:
   pull_request:
@@ -20,5 +20,4 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm test
         env:
-          # Bei Pull Requests die schnelle Fassung, auf main gründlich
-          GRUENDLICH: ${{ github.event_name == 'push' && '1' || '' }}
+          GRUENDLICH: '1'

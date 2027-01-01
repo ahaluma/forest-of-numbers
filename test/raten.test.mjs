@@ -1,4 +1,4 @@
-// Raten bringt nicht weiter (Entscheidung 99, Regel 43).
+// Raten bringt nicht weiter (Entscheidung 100, Regel 43).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { FRAGEN, urteil, verstanden, nachPhase, naechstePhase, neuerStand, pruefeStand } from '../src/ort.mjs';

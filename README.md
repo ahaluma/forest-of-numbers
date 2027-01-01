@@ -63,8 +63,8 @@ Fassung, der Sprachknopf (Deutsch, English, नेपाली) oben auf der Kar
 Für Eltern gibt es eine eigene Seite mit Text. Der Knopf mit dem großen und dem kleinen Menschen führt aus dem Spiel
 dorthin: <https://ahaluma.github.io/forest-of-numbers/eltern.html>.
 
-Als Nächstes: die weiteren Orte für 6 bis 12 Jahre (Liste in [docs/konzept.md](docs/konzept.md)) und die Prüfung mit
-Kindern.
+Die Prüfung mit Kindern ist gemacht und bestanden. Eltern sehen auf der Elternseite, wie weit ihr Kind ist und was ihm
+schwerfällt, und können dort sein Alter ändern. Was noch offen ist, steht in [docs/konzept.md](docs/konzept.md).
 
 ## Loslegen
 
@@ -76,7 +76,7 @@ Zum Entwickeln:
 Node.js 20 oder neuer, sonst nichts.
 
 ```sh
-npm test    # alle Tests
+npm test    # alle Tests, gründlich mit GRUENDLICH=1
 npm start   # Spiel lokal unter http://localhost:8080
 ```
 
@@ -89,6 +89,7 @@ npm start   # Spiel lokal unter http://localhost:8080
 | `src/ort.mjs`, `src/welt.mjs` | was für jeden Ort gilt, und welche Wege die Orte verbinden |
 | `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens und die vorgemachten Beispiele |
 | `src/regeln.mjs`, `src/zufall.mjs` | wann Anwenden bestanden ist, Zufall mit Startwert |
+| `eltern.html`, `src/fortschritt.mjs`, `src/ortsnamen.mjs` | die Elternseite mit dem Fortschritt jedes Kindes |
 | `sw.js`, `manifest.webmanifest` | installierbar und offline |
 | `test/` | Tests mit `node:test` |
 | `docs/konzept.md` | das Konzept in Kurzfassung |

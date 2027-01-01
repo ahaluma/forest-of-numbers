@@ -596,6 +596,11 @@ a.rund svg { display: block; width: 100%; height: 100%; }
 .zeile.knapp { gap: 5px; font-size: 1.9rem; white-space: nowrap; }
 .zeile.lang.knapp { gap: 3px; font-size: 1.6rem; }
 .zeile.lang.knapp .feld { min-width: 46px; height: 50px; }
+/* Schriftlich gerechnet: eine Spalte je Stelle, die Felder unter dem Strich (Entscheidung 102) */
+.zeile.untereinander { flex: none; display: grid; grid-template-columns: repeat(4, 48px); gap: 0 6px; text-align: center; font-size: 2.1rem; line-height: 1.15; }
+.zeile.untereinander .summenstrich { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: #1f2a24; margin: 3px 0 6px; }
+.zeile.untereinander .feld { min-width: 0; height: 48px; }
+.zeile.untereinander .feld.dran { background: #e3eefb; }
 
 /* Handy quer: links das Bild, rechts die Rechnung und die Knöpfe (Entscheidung 62) */
 @media (orientation: landscape) and (max-height: 500px) {
@@ -608,6 +613,7 @@ a.rund svg { display: block; width: 100%; height: 100%; }
   #spiel > .hand { grid-column: auto; }
   .zeile, .zaehler, .zaehler.rechnung { min-height: 52px; }
   .zeile .feld { height: 50px; }
+  .zeile.untereinander { font-size: 1.35rem; line-height: 1; } .zeile.untereinander .feld { height: 34px; } .zeile.untereinander .summenstrich { margin: 2px 0 4px; }
   .tasten { gap: 6px; }
   .tasten button { height: 44px; padding: 6px; }
   .weiter { align-self: center; min-height: 0; }

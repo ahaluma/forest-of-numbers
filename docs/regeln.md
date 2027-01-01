@@ -96,7 +96,9 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 16. **Plus und Minus auf Knöpfen sind dick gezeichnet.** Ändert ein Knopf Dinge einer Farbe, hat sein Zeichen diese
     Farbe, zum Beispiel Blau und Gelb wie die Punkte.
 17. **Der Ziffernblock hat nur Ziffern.** Braucht eine Antwort ein Minus oder ein Komma, steht es schon in der
-    Rechnung (3 − 5 = −☐) oder im Feld selbst (☐,☐ und ☐ × 4 + ☐, Entscheidungen 73 und 74). Sind Zeichen oder Formen gefragt (<, =, >, ●, ▲, ■), wählt das Kind aus. Test: `test/regeln.test.mjs`.
+    Rechnung (3 − 5 = −☐) oder im Feld selbst (☐,☐ und ☐ × 4 + ☐, Entscheidungen 73 und 74). Sind Zeichen oder Formen gefragt (<, =, >, ●, ▲, ■), wählt das Kind aus. Wird
+    schriftlich gerechnet, steht die Rechnung untereinander, und die Ziffern kommen in der Reihenfolge des Rechnens ins Feld:
+    die Einer zuerst (Entscheidung 102). Test: `test/regeln.test.mjs` und `test/spalten.test.mjs`.
 18. **Farbe ist nie das einzige Merkmal.** Richtig und falsch unterscheiden sich auch durch Form: durchgezogen oder
     gestrichelt, voll oder leer.
 19. **Alles passt auf ein Handy** mit 360 × 640 Punkten, ohne Scrollen innerhalb eines Ortes. Knöpfe sind groß
@@ -127,7 +129,7 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     jede Art ab, die der Ort lehrt. Unter den ersten vier Rechnungen einer späteren Stufe sind drei neue und eine frühere.
     Nach einer bestandenen Stufe ruht der Ort zwei Runden, damit das Kind dazwischen etwas anderes übt. Es darf trotzdem
     gleich weiterspielen. Eine geschaffte Stufe bleibt geschafft (Entscheidung 92). Test: `test/uebungsstufen.test.mjs`.
-43. **Raten bringt nicht weiter** (Entscheidung 99). Entdecken ist geschafft, wenn mindestens vier der fünf Rätsel beim
+43. **Raten bringt nicht weiter** (Entscheidung 100). Entdecken ist geschafft, wenn mindestens vier der fünf Rätsel beim
     ersten Versuch stimmen, Verbinden bei mindestens fünf von sechs. Das Auge ist dort erlaubt, denn wer hinsieht, rät nicht. Sonst
     kommt die Phase noch einmal, mit neuen Rätseln und neuem Beispiel. Im Anwenden zählt eine ausgewählte Antwort in der Reihe
     zwei Drittel einer getippten. Weggehen und Wiederkommen bringt keinen neuen ersten Versuch. Raten schafft an keinem Ort
@@ -166,7 +168,11 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 36. **Keine Abhängigkeiten, kein Bauschritt, kein Server, kein Konto.** Alles läuft auf dem Gerät, alle Daten bleiben
     dort.
 
+45. **Bild und Lösung sagen dasselbe.** Zu jedem Ort steht in `test/bild.test.mjs`, wie man die Antwort aus seinem Bild
+    abliest, ohne seine Logik zu fragen. `test/nachrechnen.test.mjs` rechnet jede Rechenzeile unabhängig nach. Auf GitHub
+    laufen alle Tests gründlich, auch bei Pull Requests (Entscheidung 104).
+
 ## Noch nicht geprüft
 
-Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 14, 16, 18, 19, 22, 23 und 38. Offen ist auch die
-Prüfung mit Kindern (konzept.md, „Prüfung mit Kindern“): Erst sie zeigt, ob die Regeln reichen.
+Diese Regeln prüft noch kein Test, sie brauchen das Auge: 9, 14, 16, 18, 19, 22, 23 und 38. Die Prüfung
+mit Kindern ist gemacht und bestanden (Entscheidung 105).

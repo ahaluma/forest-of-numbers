@@ -607,7 +607,7 @@ Repository für sich lesbar ist.
     hängen. Jetzt darf in diesem Fall ein Dreieck noch einmal vorkommen. Gefunden hat es der gründliche Testlauf auf main,
     der seit dem 30.12.2026 rot war. Die schnelle Fassung bei Pull Requests prüft zu wenige Startwerte für so
     seltene Fälle.
-99. **Raten bringt nicht weiter** (31.12.2026): Wunsch des Auftraggebers. Entdecken und Verbinden galten immer als geschafft, auch
+100. **Raten bringt nicht weiter** (31.12.2026): Wunsch des Auftraggebers. Entdecken und Verbinden galten immer als geschafft, auch
     wenn jede Antwort falsch war. So ließen sich alle Orte öffnen, ohne einmal richtig zu rechnen. Jetzt müssen in beiden
     Phasen alle Rätsel bis auf eines beim ersten Versuch stimmen. Sonst kommt die Phase mit neuen Rätseln wieder, und die Hand
     macht wieder etwas vor. Der Baum schrumpft dabei nicht. Die Punkte oben zeigen auch dort, was beim ersten Versuch stimmte.
@@ -617,10 +617,26 @@ Repository für sich lesbar ist.
     geöffnete Auge. Eine Runde Entdecken oder Verbinden endet nicht vorzeitig, sonst käme schneller zur nächsten, wer rät.
     Verworfen: eine Wartezeit nach Fehlern, denn sie straft auch das Kind, das nachdenkt, und alle Rätsel fehlerlos zu
     verlangen, denn ein Vertippen darf keine Runde kosten. → [regeln.md](regeln.md), Regel 43
+102. **Schriftlich plus und minus: untereinander und von rechts nach links** (31.12.2026): Das Kind lernt, bei den Einern
+    anzufangen, musste das Ergebnis aber von links nach rechts tippen, und im Anwenden stand 463 + 471 nebeneinander.
+    Jetzt steht jede getippte Rechnung untereinander, mit einem Feld je Ziffer. Die erste Ziffer kommt zu den Einern, das
+    nächste Feld ist hervorgehoben. Die Hand macht es genauso vor. Weil die Rechnung selbst schon untereinander steht,
+    öffnet das Auge jetzt die Stellentafel. Nach einem Fehler ist nur die falsche Ziffer rot. Mal und geteilt bleiben, wie
+    sie sind: Dort tippt das Kind Teilergebnisse.
+103. **Die Elternseite zeigt den Fortschritt, und das Alter lässt sich ändern** (31.12.2026): Das Spiel merkte sich längst, was
+    einem Kind schwerfällt, zeigte es aber niemandem. Jetzt steht je Kind da, wie viele Ideen geschafft sind, woran es
+    spielt und höchstens drei Orte mit je drei Rechnungen, die ihm schwerfallen. Mehr wäre eine Liste zum Abarbeiten.
+    Das Alter ließ sich nur beim Anlegen wählen. Es steht jetzt dort zur Auswahl, weil es die Erwachsenen angeht. Wer es senkt,
+    verschließt keinen Ort, an dem das Kind schon etwas geschafft hat. Alles bleibt auf dem Gerät.
+104. **Tests vergleichen Bild und Lösung, und Pull Requests laufen gründlich** (31.12.2026): Bisher prüfte kein Test, ob das Bild
+    dasselbe sagt wie die Lösung. Jetzt liest einer an allen 63 Orten die Antwort aus der Zeichnung ab, ein zweiter
+    rechnet jede Rechenzeile unabhängig nach. Der erste fand gleich einen Fehler: Bei 202 + 502 ließ das vorgerechnete
+    Bild die Null in der Mitte weg und zeigte 7 4 statt 704. Behoben. Die gründliche Fassung lief nur auf main und fand
+    seltene Fehler deshalb zu spät (98). Sie läuft jetzt auch bei Pull Requests und braucht dort ein paar Minuten.
+105. **Die Prüfung mit Kindern ist bestanden** (31.12.2026): So berichtet es der Auftraggeber. Einzelne Beobachtungen sind hier
+    nicht festgehalten. Der Maßstab im Konzept gilt für Neues weiter.
 
 ## Noch offen
 
-- Den nepalischen Text der Elternseite prüfen lassen (18).
-
-- Die drei Orte mit Kindern prüfen (2, 4, 5).
+- Den nepalischen Text der Elternseite prüfen lassen (18), auch die Namen der Orte und die Sätze zum Fortschritt (103).
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).

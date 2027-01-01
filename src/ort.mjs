@@ -1,6 +1,6 @@
 // Was für jeden Ort gleich ist (docs/konzept.md): Ein Ort ist eine Idee in vier Phasen. Nur Anwenden zählt, mit der
 // Regel der Station, und die beiden Phasen davor sind nur geschafft, wer fast alles beim ersten Versuch weiß
-// (Entscheidung 99). Der Stand eines Ortes ist, wie weit sein Baum gewachsen ist.
+// (Entscheidung 100). Der Stand eines Ortes ist, wie weit sein Baum gewachsen ist.
 // Jeder Ort unter src/orte/ liefert dazu: raetselFuer(phase, seed), beispiel(), loesung(raetsel),
 // pruefe(raetsel, antwort) und zeile(raetsel).
 import { STATION, bewerteStation } from './regeln.mjs';
@@ -19,7 +19,7 @@ export function wertung({ versuche, hilfe, gezeigt }) {
 export const FRAGEN = STATION.fragen;
 export const bestanden = (antworten) => bewerteStation(antworten) === 'gekonnt';
 
-// ---------- Entdecken und Verbinden: Raten genügt nicht (Entscheidung 99) ----------
+// ---------- Entdecken und Verbinden: Raten genügt nicht (Entscheidung 100) ----------
 // So viele Rätsel dürfen beim ersten Versuch danebengehen. Sonst kommt die Phase mit neuen Rätseln noch einmal.
 export const FEHLER_ERLAUBT = 1;
 export const verstanden = (antworten) => antworten.length > 0 && antworten.filter((a) => a === 'ohne').length >= antworten.length - FEHLER_ERLAUBT;
@@ -31,7 +31,7 @@ export const REIHE = 4;
 // Wie viele 'ohne' am Ende hintereinander stehen
 export const reihe = (antworten) => { let n = 0; while (n < antworten.length && antworten.at(-1 - n) === 'ohne') n += 1; return n; };
 // Bei drei Angeboten trifft Raten jedes dritte Mal. Eine gewählte Antwort zählt in der Reihe deshalb nur zwei Drittel
-// einer getippten: Es braucht vier getippte oder sechs gewählte hintereinander (Entscheidung 99).
+// einer getippten: Es braucht vier getippte oder sechs gewählte hintereinander (Entscheidung 100).
 const GETIPPT = 3, GEWAEHLT = 2;
 const REIHE_VOLL = REIHE * GETIPPT;
 // Das Urteil nach den bisherigen Antworten: 'gekonnt', 'nochmal' oder null (es geht weiter).
@@ -59,7 +59,7 @@ export function urteil(antworten, auswahl = []) {
 //   mitten     eine angefangene Runde (Entscheidung 65): { phase, seed, von, ergebnis }. von: wie viele Rätsel sie hat.
 //              Aus phase und seed entstehen dieselben Rätsel noch einmal. Fehlt, wenn keine Runde angefangen ist.
 //              Dazu versuche und hilfe, wenn das Kind am nächsten Rätsel schon falsch geantwortet oder das Auge
-//              geöffnet hat: Weggehen und Wiederkommen bringt keinen neuen ersten Versuch (Entscheidung 99).
+//              geöffnet hat: Weggehen und Wiederkommen bringt keinen neuen ersten Versuch (Entscheidung 100).
 //   uebung     wie viele Stufen des Anwendens geschafft sind (src/uebungsstufen.mjs). Erst nach der letzten ist der Baum
 //              ausgewachsen. Fehlt es an einem ausgewachsenen Baum, stammt er aus der Zeit mit nur einer Stufe.
 //   ebenen     wie viele Ebenen des freien Spiels geschafft sind (app/ebenen.mjs, Entscheidung 97). Fehlt es an einem

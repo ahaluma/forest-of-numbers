@@ -5,7 +5,7 @@
 // Die vier Phasen, nur als Logik:
 //   spielen    von 352 gelbe Zahlen abziehen (±1, ±10), das Bild rechnet Stelle für Stelle mit und entbündelt
 //   entdecken  die Stellentafel mit Plättchen: erst ohne Entbündeln, dann bei den Einern, bei den Zehnern, bei beiden
-//   verbinden  dieselbe Rechnung untereinander geschrieben, dann ohne Bild
+//   verbinden  dieselbe Rechnung untereinander geschrieben, dann ohne Bild: Das Kind tippt Ziffer für Ziffer von rechts
 //   anwenden   10 Rechnungen mit Entbündeln: drei bei den Einern, drei bei den Zehnern, vier mit beiden
 // Was für jeden Ort gleich ist (Wertung, Stand), steht in src/ort.mjs. Gezeichnet wird in app/orte/schriftminus.mjs.
 import { zufall } from '../zufall.mjs';
@@ -42,7 +42,8 @@ export function kleinerVonGroesser(a, b) {
 
 // ---------- Rätsel ----------
 // Ein Rätsel: { bild, offen, eingabe, a, b, wahl }: gefragt ist immer a − b.
-//   bild    'tafel' (drei Spalten mit blauen Plättchen, darunter in Gelb, was weggeht) oder 'schrift' (untereinander)
+//   bild    'tafel' (drei Spalten mit blauen Plättchen, darunter in Gelb, was weggeht) oder 'schrift' (untereinander).
+//           Wo getippt wird, steht die Rechnung selbst untereinander. Hinter dem Auge liegt deshalb die Tafel.
 export const loesung = (r) => r.a - r.b;
 // Passt diese Rechnung? b ab 11 und nicht auf 0 endend, a höchstens 999, es bleiben mindestens 11. Und: Holen die
 // Einer, dann hat a mindestens einen Zehner. Über eine Null hinweg geholt wird
@@ -91,7 +92,7 @@ export function raetselFuer(phase, seed) {
       return r.eingabe === 'tasten' ? r : { ...r, wahl: angebote(z, r) };
     }
   };
-  const offen = (bild) => ({ bild, offen: true, eingabe: 'zahl' }), zu = { bild: 'schrift', offen: false, eingabe: 'tasten' };
+  const offen = (bild) => ({ bild, offen: true, eingabe: 'zahl' }), zu = { bild: 'tafel', offen: false, eingabe: 'tasten' };
   if (phase === 'entdecken') {
     const t = offen('tafel');
     return [mit('einer', t, true), mit('kein', t), mit('einer', t), mit('zehner', t), mit('beide', t)];
@@ -120,7 +121,7 @@ export const zeile = (r) => [r.a, '−', r.b, '=', null];
 export function ausSchluessel(text) {
   const teile = String(text).split('|'), [a, b] = teile.map(Number);
   if (teile.length !== 2 || !(passt(a, b) || passtNull(a, b)) || art(a, b) === 'kein') return null;
-  return { a, b, wahl: null, bild: 'schrift', offen: false, eingabe: 'tasten' };
+  return { a, b, wahl: null, bild: 'tafel', offen: false, eingabe: 'tasten' };
 }
 
 const passtNull = (a, b) => [a, b].every(Number.isInteger) && a >= 201 && a <= 908 && b >= 112 && b % 10 !== 0 && a - b >= 11 && ueberNull(a, b);
