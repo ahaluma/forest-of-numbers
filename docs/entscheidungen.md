@@ -625,6 +625,11 @@ Repository für sich lesbar ist.
     seltene Fehler deshalb zu spät (98). Sie läuft jetzt auch bei Pull Requests und braucht dort ein paar Minuten.
 105. **Die Prüfung mit Kindern ist bestanden** (31.12.2026): So berichtet es der Auftraggeber. Einzelne Beobachtungen sind hier
     nicht festgehalten. Der Maßstab im Konzept gilt für Neues weiter.
+106. **„Muster aus Farben und Formen“: Die zweite Ebene ließ sich nicht beenden** (1.1.2027): Der Auftraggeber kam auf dem Handy
+    nicht weiter. Die drei Knöpfe änderten nur die Länge der Gruppe und brachten zwei der vier nötigen Entdeckungen. Für
+    den Rest musste man Perlen im Bild antippen, und nichts zeigte das. Jetzt sind die Knöpfe dieselben wie auf der
+    ersten Ebene: ●, ▲, ■ und zurück. Das Antippen im Bild bleibt als Zugabe. Ein Test prüft jetzt für alle Orte, dass
+    eine Ebene mit Knöpfen allein mit ihnen zu schaffen ist. Die Ausnahme war nur dieser Ort.
 
 ## Noch offen
 

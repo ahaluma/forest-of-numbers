@@ -4344,7 +4344,8 @@ Anfang an offen.
 
 1. **Ausprobieren.** Eine Gruppe aus Perlen bauen, die Kette wiederholt sie.
 2. Dieselbe Regel in drei Bildern untereinander: als Perlen, als Türme und als Zahlen 1, 2, 3. Das Muster ist die
-   Regel, nicht die Farbe.
+   Regel, nicht die Farbe. Die Knöpfe sind dieselben wie auf der ersten Ebene: drei Perlen und zurück. Wer eine Perle
+   im Rahmen antippt, tauscht sie aus.
 
 ### Ablauf
 

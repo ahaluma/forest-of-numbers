@@ -11,12 +11,12 @@ const alle = Object.entries(EBENEN).flatMap(([id, liste]) => liste.map((e, i) =>
 
 // Alle Zustände, die ein Kind durch Tippen erreicht, höchstens so viele wie nötig
 const HOECHSTENS = 400;
-function erreichbar(e) {
+function erreichbar(e, mitBild = true) {
   const gesehen = new Map([[JSON.stringify(e.start), e.start]]), offen = [e.start];
   while (offen.length && gesehen.size < HOECHSTENS) {
     // Abwechselnd vom Anfang und vom Ende: erst in die Breite, dann in die Tiefe
     const z = gesehen.size % 2 ? offen.shift() : offen.pop(), neu = zuege(e).map((k) => k.tut(z));
-    e.bild(z, (n) => { neu.push({ ...n }); return {}; });
+    if (mitBild) e.bild(z, (n) => { neu.push({ ...n }); return {}; });
     for (const n of neu) { const k = JSON.stringify(n); if (erlaubt(e, n) && !gesehen.has(k)) { gesehen.set(k, n); offen.push(n); } }
   }
   return [...gesehen.values()];
@@ -62,6 +62,13 @@ test('Jede Ebene ist zu schaffen: genug zu entdecken, und jeder Zustand lässt s
       for (const k of teile.flatMap((t) => t.alle())) for (const [a, v] of Object.entries(k.attr)) assert.doesNotMatch(v, /NaN|undefined|Infinity/, `${name} ${JSON.stringify(z)}: ${k.name} ${a}="${v}"`);
       for (const satz of e.oben(z)) for (const t of satz) assert.doesNotMatch(wort(t).textContent, /NaN|undefined|null|object/, `${name} ${JSON.stringify(z)}`);
     }
+  }
+});
+
+test('Hat eine Ebene Knöpfe, ist sie allein mit ihnen zu schaffen', () => {
+  for (const { name, e } of alle.filter((x) => zuege(x.e).length)) {
+    const funde = new Set(erreichbar(e, false).filter((z) => z !== e.start).map((z) => fundVon(e, z)).filter((f) => f !== null));
+    assert(funde.size >= (e.soll ?? SOLL), `${name}: mit den Knöpfen nur ${funde.size} Funde`);
   }
 });
 

@@ -1,5 +1,5 @@
 // Forest of Numbers: weitere Ebenen im freien Spiel (app/ebenen.mjs) für die Orte mit Zahlen, Plus und Minus.
-import { svg } from '../basis.mjs';
+import { el, svg, ZEICHEN } from '../basis.mjs';
 import { form, formBild, ecken, ECKE, STAB } from '../formen.mjs';
 import { B, G, Q, T, K, R, L, W, V, reihe, vergleiche, gross, pfeil, klammer, karte, haufen, dinge, korb, ding, stange, zahlbild, zahlbreit, gitter, streifen, strahl, sprung, waage, aufSchale, tafel, amKreis } from '../bausteine.mjs';
 
@@ -34,9 +34,11 @@ export const EBENEN = {
       bild: ({ a, b }) => [streifen(15, 60, 56, 29, [[a + b, 'gruen']]), streifen(15, 126, 56, 29, [[a, 'blau'], [b, 'gelb']]), L(15, 46, 15, 196, 'duenn'), L(15 + (a + b) * 29, 46, 15 + (a + b) * 29, 196, 'duenn'), reihe(11, (i) => T(15 + i * 29, 222, i, i === a + b ? '' : 'klein'))] },
   ],
   kette: [
-    // Dieselbe Regel als Formen, als Türme und als Zahlen. Die ersten Perlen antippen ändert alle drei.
-    { start: { m: [0, 1] }, knoepfe: [2, 3, 4].map((n) => ({ text: '•'.repeat(n), tut: ({ m }) => ({ m: reihe(n, (i) => m[i] ?? 0) }) })), fund: ({ m }) => new Set(m).size > 1 && m.join(''),
-      oben: ({ m }) => [m.map((i) => formBild(PERLEN[i]))],
+    // Dieselbe Regel als Formen, als Türme und als Zahlen. Die Knöpfe bauen die Gruppe wie auf der ersten Ebene
+    // (Entscheidung 106). Wer eine Perle im Rahmen antippt, tauscht sie aus.
+    { start: { m: [0, 1] }, knoepfe: [...PERLEN.map((p, i) => ({ name: p, bild: () => formBild(p), tut: ({ m }) => ({ m: [...m, i] }) })), { name: '⌫', bild: ZEICHEN.weg, tut: ({ m }) => ({ m: m.slice(0, -1) }) }],
+      passt: ({ m }) => m.length >= 1 && m.length <= 4, fund: ({ m }) => new Set(m).size > 1 && m.join(''),
+      oben: ({ m }) => [reihe(4, (i) => (i < m.length ? formBild(PERLEN[m[i]]) : el('i', { class: 'platz' })))],
       bild: ({ m }, tipp) => [L(8, 46, 312, 46, 'schnur'), reihe(8, (i) => { const w = m[i % m.length], x = 25 + i * 38.5, drin = i < m.length; return [form(PERLEN[w], x, 46, 17), reihe(w + 1, (j) => R(x - 13, 150 - j * 20, 26, 18, ['blau', 'gelb', 'gruen'][w])), K(x, 212, 16, 'weiss'), T(x, 218, w + 1), i % m.length === 0 && i > 0 && L(x - 19, 20, x - 19, 238, 'duenn gestrichelt'), drin && R(x - 18, 22, 36, 212, 'unsichtbar', tipp({ m: m.map((v, k) => (k === i ? (v + 1) % 3 : v)) }))]; }), R(6, 20, m.length * 38.5, 220, 'rahmen')] },
   ],
   doppelt: [

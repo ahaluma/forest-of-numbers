@@ -67,6 +67,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
     - Ein Bildschirm zeigt eine Darstellung. Das Kind tippt selbst, und Bild und Sätze ändern sich zusammen.
     - Höchstens drei Sätze stehen über dem Bild, und jeder stimmt in jedem Zustand. Zusammengehörige Zahlen haben im
       Satz und im Bild dieselbe Farbe.
+    - Hat eine Ebene Knöpfe, ist sie allein mit ihnen zu schaffen. Antippen im Bild darf dazukommen, aber nie nötig sein:
+      Ein Kind sieht nicht, dass das Bild antwortet (Entscheidung 106).
     - Nichts ist richtig oder falsch. Drei bis sechs Entdeckungen genügen, dann geht es weiter.
     - Eine geschaffte Ebene bleibt geschafft und offen. Der Knopf mit den Blättern zeigt, wo das Kind ist.
 
