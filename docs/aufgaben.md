@@ -25,9 +25,9 @@ Fassungen gleich.
 | Phase | Was passiert | Zählt richtig und falsch? |
 | --- | --- | --- |
 | 1. Spielen | Das Kind probiert das Bild frei aus. Danach sieht es dieselbe Idee noch ein- oder zweimal anders (Ebenen). Es gibt keine Frage. | nein |
-| 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | nein, eine falsche Antwort darf noch einmal versucht werden |
-| 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. Davor macht die Hand wieder ein Beispiel vor. | nein |
-| 4. Anwenden | Zwei oder drei Übungsstufen, jede eine Runde mit höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde. | ja |
+| 2. Entdecken | Fünf Rätsel im Bild. Davor löst eine Hand stumm ein Beispiel. | ja: Mindestens vier müssen beim ersten Versuch stimmen, sonst kommt die Phase mit neuen Rätseln noch einmal |
+| 3. Verbinden | Sechs Rätsel: dieselbe Idee in einem zweiten Bild, dann mit Zahlen und Zeichen. Davor macht die Hand wieder ein Beispiel vor. | ja: Mindestens fünf müssen beim ersten Versuch stimmen, das Auge ist erlaubt |
+| 4. Anwenden | Zwei oder drei Übungsstufen, jede eine Runde mit höchstens zehn Rechnungen ohne Bild. Vier hintereinander sofort richtig beenden die Runde, bei Antworten zur Auswahl sechs. | ja |
 
 **Das freie Spiel hat zwei oder drei Ebenen** (Entscheidung 97). Die erste ist das Hauptbild zum Ausprobieren. Die zweite und
 dritte erklären dieselbe Idee anders: als kleine Geschichte mit Dingen, in einem anderen Bild oder in anders geschriebenen
@@ -38,6 +38,10 @@ Ortes zeigen, steht unten bei jedem Ort. Der Abschnitt „Ablauf“ beschreibt b
 **Der Knopf mit den Blättern** oben rechts zeigt, auf welcher Ebene das Kind ist: blau ist hier, grün ist geschafft,
 gestrichelt ist noch zu. Ein Tipp wechselt zwischen den offenen Ebenen. Hört das Kind auf, geht es bei der ersten
 Ebene weiter, die es noch nicht geschafft hat.
+
+**Raten bringt nicht weiter** (Entscheidung 100). Wer in Entdecken oder Verbinden mehr als einmal beim ersten Versuch
+danebenliegt, spielt die Phase noch einmal, mit neuen Rätseln. Auch wer nach einem Fehler weggeht und wiederkommt, hat
+am selben Rätsel keinen neuen ersten Versuch.
 
 **Anwenden ist kurz.** Löst das Kind vier Rechnungen hintereinander beim ersten Versuch und ohne das Bild zu öffnen,
 ist die Runde zu Ende und bestanden. Sonst geht sie bis zu zehn Rechnungen. Kann das Kind sie nicht mehr bestehen,
@@ -85,7 +89,8 @@ Dazu wachsen innerhalb einer Phase die Zahlen von klein nach groß. Welche Zahle
 
 **Wann eine Übungsstufe geschafft ist:** In Anwenden wird jede Rechnung gewertet: ohne Hilfe richtig (erster Versuch,
 Auge nicht benutzt), mit Hilfe richtig (zweiter Versuch oder Auge benutzt) oder falsch (die Hand hat die Lösung
-gezeigt). Bestanden ist, sobald vier Rechnungen hintereinander ohne Hilfe richtig sind. Kommt es dazu nicht, zählen
+gezeigt). Bestanden ist, sobald vier Rechnungen hintereinander ohne Hilfe richtig sind. Wählt das Kind aus drei Antworten
+aus, sind es sechs, gemischt fünf oder sechs, denn dort trifft Raten jedes dritte Mal. Kommt es dazu nicht, zählen
 alle zehn: bestanden ist dann mit mindestens 8 ohne Hilfe und mindestens 9 richtig. Sonst kann das Kind Anwenden
 beliebig oft wiederholen, mit neuen Rechnungen.
 

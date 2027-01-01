@@ -29,8 +29,8 @@ Jeder Ort im Wald ist eine Idee, etwa „zehn Einer sind ein Zehner“ oder „M
 | Phase | Was das Kind tut | Zählt für „gekonnt“ |
 | --- | --- | --- |
 | Spielen | bewegt das Bild frei und sieht dieselbe Idee dann noch ein- oder zweimal anders (Ebenen), nichts ist richtig oder falsch | nein |
-| Entdecken | löst Rätsel, die nur schafft, wer die Regel sieht (Feld drehen: Bleibt die Zahl?) | nein |
-| Verbinden | sieht dieselbe Idee in einem zweiten Bild und dann in Zeichen | nein |
+| Entdecken | löst Rätsel, die nur schafft, wer die Regel sieht (Feld drehen: Bleibt die Zahl?) | nein, aber weiter geht es erst, wenn fast alles beim ersten Versuch stimmt |
+| Verbinden | sieht dieselbe Idee in einem zweiten Bild und dann in Zeichen | nein, aber weiter geht es erst, wenn fast alles beim ersten Versuch stimmt |
 | Anwenden | übt kurz und gemischt | ja, mit der Regel aus dem Modell |
 
 Verstehen und Rechnen stärken einander. Deshalb bleibt das Üben, aber kurz und nie zuerst.
@@ -94,7 +94,8 @@ Der Lernteil bleibt, wie er im [Modell](https://github.com/ahaluma/primary-math/
 Verstehen kommt zuerst, aber ohne Üben bleibt es nicht. Geübt wird so, wie es am meisten bringt und am wenigsten
 ermüdet (Entscheidung 28):
 
-- **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen. Höchstens sind es zehn.
+- **Kurz.** Die Runde „Anwenden“ endet, sobald vier Rechnungen hintereinander sofort stimmen, bei Antworten zur
+  Auswahl sechs (Entscheidung 100). Höchstens sind es zehn.
 - **In Stufen.** Vier richtige zeigen eine Art Aufgabe, nicht die ganze Idee. Deshalb hat das Anwenden zwei oder drei
   Übungsstufen, jede eine eigene kurze Runde mit einer neuen Art. Dazwischen ruht der Ort zwei Runden (Entscheidung 92).
 - **Erst vorgemacht.** Vor jedem neuen Bild und jeder neuen Art löst die Hand eine Aufgabe vor. Wer etwas Neues lernt,

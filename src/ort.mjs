@@ -1,5 +1,6 @@
 // Was für jeden Ort gleich ist (docs/konzept.md): Ein Ort ist eine Idee in vier Phasen. Nur Anwenden zählt, mit der
-// Regel der Station. Der Stand eines Ortes ist, wie weit sein Baum gewachsen ist.
+// Regel der Station, und die beiden Phasen davor sind nur geschafft, wer fast alles beim ersten Versuch weiß
+// (Entscheidung 100). Der Stand eines Ortes ist, wie weit sein Baum gewachsen ist.
 // Jeder Ort unter src/orte/ liefert dazu: raetselFuer(phase, seed), beispiel(), loesung(raetsel),
 // pruefe(raetsel, antwort) und zeile(raetsel).
 import { STATION, bewerteStation } from './regeln.mjs';
@@ -18,19 +19,31 @@ export function wertung({ versuche, hilfe, gezeigt }) {
 export const FRAGEN = STATION.fragen;
 export const bestanden = (antworten) => bewerteStation(antworten) === 'gekonnt';
 
+// ---------- Entdecken und Verbinden: Raten genügt nicht (Entscheidung 100) ----------
+// So viele Rätsel dürfen beim ersten Versuch danebengehen. Sonst kommt die Phase mit neuen Rätseln noch einmal.
+export const FEHLER_ERLAUBT = 1;
+export const verstanden = (antworten) => antworten.length > 0 && antworten.filter((a) => a === 'ohne').length >= antworten.length - FEHLER_ERLAUBT;
+
 // ---------- Anwenden endet früh (Entscheidung 28) ----------
 // Wer so viele Rechnungen hintereinander beim ersten Versuch und ohne Bild löst, kann es: Die Runde ist zu Ende und
 // bestanden. Mehr gleiche Rechnungen am Stück machen müde und bringen wenig.
 export const REIHE = 4;
 // Wie viele 'ohne' am Ende hintereinander stehen
 export const reihe = (antworten) => { let n = 0; while (n < antworten.length && antworten.at(-1 - n) === 'ohne') n += 1; return n; };
+// Bei drei Angeboten trifft Raten jedes dritte Mal. Eine gewählte Antwort zählt in der Reihe deshalb nur zwei Drittel
+// einer getippten: Es braucht vier getippte oder sechs gewählte hintereinander (Entscheidung 100).
+const GETIPPT = 3, GEWAEHLT = 2;
+const REIHE_VOLL = REIHE * GETIPPT;
 // Das Urteil nach den bisherigen Antworten: 'gekonnt', 'nochmal' oder null (es geht weiter).
+// auswahl: je Frage der Runde, ob das Kind die Antwort auswählt. Fehlt es, sind alle Antworten getippt.
 // Die Runde endet auch früh, wenn sie nicht mehr zu bestehen ist: Dann führt der Weg zurück zum Bild.
-export function urteil(antworten) {
-  if (reihe(antworten) >= REIHE) return 'gekonnt';
+export function urteil(antworten, auswahl = []) {
+  const wert = (von, bis) => { let n = 0; for (let i = von; i < bis; i++) n += auswahl[i] ? GEWAEHLT : GETIPPT; return n; };
+  const n = antworten.length, anfang = n - reihe(antworten);
+  if (wert(anfang, n) >= REIHE_VOLL) return 'gekonnt';
   if (antworten.length >= FRAGEN) return bestanden(antworten) ? 'gekonnt' : 'nochmal';
   const rest = FRAGEN - antworten.length;
-  const reiheMoeglich = reihe(antworten) + rest >= REIHE;
+  const reiheMoeglich = wert(anfang, FRAGEN) >= REIHE_VOLL;
   const regelMoeglich = bestanden([...antworten, ...Array.from({ length: rest }, () => 'ohne')]);
   return reiheMoeglich || regelMoeglich ? null : 'nochmal';
 }
@@ -45,6 +58,8 @@ export function urteil(antworten) {
 //              bestanden wurde. Früher stand hier ein Tag (geuebt): Solche Stände gelten als sofort fällig.
 //   mitten     eine angefangene Runde (Entscheidung 65): { phase, seed, von, ergebnis }. von: wie viele Rätsel sie hat.
 //              Aus phase und seed entstehen dieselben Rätsel noch einmal. Fehlt, wenn keine Runde angefangen ist.
+//              Dazu versuche und hilfe, wenn das Kind am nächsten Rätsel schon falsch geantwortet oder das Auge
+//              geöffnet hat: Weggehen und Wiederkommen bringt keinen neuen ersten Versuch (Entscheidung 100).
 //   uebung     wie viele Stufen des Anwendens geschafft sind (src/uebungsstufen.mjs). Erst nach der letzten ist der Baum
 //              ausgewachsen. Fehlt es an einem ausgewachsenen Baum, stammt er aus der Zeit mit nur einer Stufe.
 //   ebenen     wie viele Ebenen des freien Spiels geschafft sind (app/ebenen.mjs, Entscheidung 97). Fehlt es an einem
@@ -58,11 +73,14 @@ export const neuerStand = () => ({ gewachsen: 0, zurueck: false, schwer: {} });
 const WERTE = ['ohne', 'mit', 'falsch'];
 export const istErgebnis = (e, von) => Array.isArray(e) && e.length >= 1 && e.length < von && e.every((w) => WERTE.includes(w));
 const istStufe = (n) => Number.isInteger(n) && n >= 0;
+// Was am nächsten Rätsel schon geschehen ist: { versuche, hilfe }, nur was es gibt
+const schonVersucht = (m) => ({ ...(Number.isInteger(m?.versuche) && m.versuche >= 1 ? { versuche: Math.min(m.versuche, VERSUCHE) } : {}), ...(m?.hilfe === true ? { hilfe: true } : {}) });
 function pruefeMitten(m) {
-  const gut = PHASEN.indexOf(m?.phase) >= 1 && Number.isInteger(m.seed) && Number.isInteger(m.von) && m.von <= FRAGEN && istErgebnis(m.ergebnis, m.von);
+  const schon = schonVersucht(m), leer = Array.isArray(m?.ergebnis) && m.ergebnis.length === 0 && Object.keys(schon).length > 0;
+  const gut = PHASEN.indexOf(m?.phase) >= 1 && Number.isInteger(m.seed) && Number.isInteger(m.von) && m.von >= 1 && m.von <= FRAGEN && (leer || istErgebnis(m.ergebnis, m.von));
   // Ein Anwenden ohne Stufe stammt aus der Zeit davor: Seine Rechnungen gibt es so nicht mehr.
   if (gut && m.phase === 'anwenden' && !istStufe(m.uebung)) return {};
-  return gut ? { mitten: { ...(m.phase === 'anwenden' ? { uebung: m.uebung } : {}), phase: m.phase, seed: m.seed, von: m.von, ergebnis: [...m.ergebnis] } } : {};
+  return gut ? { mitten: { ...(m.phase === 'anwenden' ? { uebung: m.uebung } : {}), phase: m.phase, seed: m.seed, von: m.von, ergebnis: [...m.ergebnis], ...schon } } : {};
 }
 export function pruefeStand(s) {
   if (!Number.isInteger(s?.gewachsen) || s.gewachsen < 0 || s.gewachsen > PHASEN.length) return neuerStand();
@@ -78,7 +96,8 @@ export function leseStand(text) {
   try { return pruefeStand(JSON.parse(text ?? 'null')); } catch { return neuerStand(); }
 }
 // Eine Phase ist geschafft. Der Baum wächst nur, wenn es die nächste offene war: Wiederholen lässt ihn nicht schrumpfen.
-// Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste Verbinden hebt das wieder auf.
+// Ein nicht bestandenes Anwenden schickt zurück zum Bild. Das nächste geschaffte Verbinden hebt das wieder auf.
+// Ein nicht geschafftes Entdecken oder Verbinden ändert nichts: Dieselbe Phase kommt noch einmal.
 // runde: die wievielte gespielte Runde des Kindes das war. Ein bestandenes Anwenden merkt sie sich, damit der Ort erst
 // nach einer Pause von einigen Runden in einer gemischten Runde wiederkommt.
 // stufen: so viele Stufen hat das Anwenden an diesem Ort. Der Baum wächst erst nach der letzten.
@@ -87,13 +106,14 @@ export function nachPhase(alt, phase, geschafft = true, runde = null, stufen = 1
   const { mitten, ...ohne } = alt, stand = angefangen(alt, phase) ? ohne : alt;
   const i = PHASEN.indexOf(phase), offen = stand.gewachsen === PHASEN.length - 1;
   if (phase === 'anwenden' && !geschafft) return { ...stand, zurueck: offen };
+  if (!geschafft) return stand;
   if (phase === 'anwenden' && stufen > 1 && stand.gewachsen >= PHASEN.length - 1) {
     const { ruht, ...rest } = stand, uebung = Math.min(stufen, uebungVon(stand) + 1);
     if (offen && uebung < stufen) return { ...rest, zurueck: false, uebung, ...(Number.isInteger(runde) ? { ruht: runde } : {}) };
     return { ...nachPhase(rest, phase, true, runde), uebung };
   }
   const zurueck = phase === 'verbinden' || phase === 'anwenden' ? false : stand.zurueck;
-  const gewachsen = geschafft && i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen;
+  const gewachsen = i === stand.gewachsen ? stand.gewachsen + 1 : stand.gewachsen;
   const ruhe = phase === 'anwenden' && gewachsen === PHASEN.length && Number.isInteger(runde) ? { runde, stufe: stand.stufe ?? 0 } : {};
   return { ...stand, zurueck, gewachsen, ...ruhe };
 }

@@ -47,7 +47,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
    Satz in seinem Abschnitt in aufgaben.md.
 5. **Jeder Ort hat vier Phasen in fester Reihenfolge:** Spielen (frei, ohne Frage), Entdecken (fünf Rätsel im
    Hauptbild), Verbinden (sechs Rätsel: zweites Bild, dann Zeichen, zuletzt ohne Bild), Anwenden (Rechnungen ohne
-   Bild, in Übungsstufen nach Regel 39). Richtig und falsch zählen nur im Anwenden. Test: `test/regeln.test.mjs`.
+   Bild, in Übungsstufen nach Regel 39). Im freien Spiel zählt richtig
+   und falsch nicht, danach nach Regel 43. Test: `test/regeln.test.mjs`.
 6. **Vor allem Neuen macht die Hand stumm ein Beispiel vor:** vor dem Entdecken, vor dem Verbinden (zweites Bild) und vor
    jeder neuen Übungsstufe, immer mit offenem Bild. Das Beispiel kommt in der Runde nicht noch einmal. Ist ein Ort ganz
    geschafft, entfällt es vor dem Verbinden und Anwenden (Entscheidung 93). Test: `test/uebungsstufen.test.mjs`.
@@ -122,13 +123,19 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 
 ## Üben
 
-24. **Kurz.** Eine Runde Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen. Die
+24. **Kurz.** Eine Runde Anwenden endet, sobald vier Rechnungen hintereinander beim ersten Versuch und ohne Bild stimmen.
+    Wählt das Kind die Antworten aus, sind es sechs (Regel 43). Die
     Liste hat zehn verschiedene Rechnungen, mehr werden es nie. Test: `test/wiederholen.test.mjs`.
 39. **In Übungsstufen.** Vier richtige Rechnungen zeigen eine Art, nicht die ganze Idee. Jeder Ort teilt sein Anwenden in
     zwei oder drei Stufen, vom Leichten zum Schweren. Jede ist eine eigene kurze Runde nach Regel 24. Zusammen decken sie
     jede Art ab, die der Ort lehrt. Unter den ersten vier Rechnungen einer späteren Stufe sind drei neue und eine frühere.
     Nach einer bestandenen Stufe ruht der Ort zwei Runden, damit das Kind dazwischen etwas anderes übt. Es darf trotzdem
     gleich weiterspielen. Eine geschaffte Stufe bleibt geschafft (Entscheidung 92). Test: `test/uebungsstufen.test.mjs`.
+43. **Raten bringt nicht weiter** (Entscheidung 100). Entdecken ist geschafft, wenn mindestens vier der fünf Rätsel beim
+    ersten Versuch stimmen, Verbinden bei mindestens fünf von sechs. Das Auge ist dort erlaubt, denn wer hinsieht, rät nicht. Sonst
+    kommt die Phase noch einmal, mit neuen Rätseln und neuem Beispiel. Im Anwenden zählt eine ausgewählte Antwort in der Reihe
+    zwei Drittel einer getippten. Weggehen und Wiederkommen bringt keinen neuen ersten Versuch. Raten schafft an keinem Ort
+    mehr als etwa jede achte Runde Entdecken und jede zwanzigste Runde Verbinden oder Anwenden. Test: `test/raten.test.mjs`.
 25. **Gemischt.** Ein ausgewachsener Ort kommt in gemischten Runden wieder: höchstens drei Orte, je zwei Rechnungen,
     abwechselnd. Dafür muss sich jede Rechnung aus dem Anwenden an ihrem Schlüssel wiedererkennen lassen
     (`schluessel` und `ausSchluessel`). Test: `test/regeln.test.mjs`.

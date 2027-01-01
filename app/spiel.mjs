@@ -74,7 +74,7 @@ import { ort as grosszahl } from './orte/grosszahl.mjs';
 import { ort as dezimal } from './orte/dezimal.mjs';
 import { ort as negativ } from './orte/negativ.mjs';
 import { ort as waage } from './orte/waage.mjs';
-import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUebung, uebungVon, ebenenVon, nachEbene, urteil, merke, passeAn, PHASEN } from '../src/ort.mjs';
+import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUebung, uebungVon, ebenenVon, nachEbene, urteil, verstanden, merke, passeAn, PHASEN } from '../src/ort.mjs';
 import { stufenZahl, uebungsrunde, vorgemacht } from '../src/uebungsstufen.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
@@ -185,7 +185,7 @@ function zeigeWelt() {
 }
 
 // ---------- Ein Ort: sein Baum ----------
-// gewachsen: Der Baum ist gerade größer geworden. letzte: die Wertung der zehn Rechnungen aus Anwenden, als Punkte.
+// gewachsen: Der Baum ist gerade größer geworden. letzte: die Wertung der gerade gespielten Runde, als Punkte.
 // neueStufe: Gerade ist eine Stufe des Anwendens geschafft. Unter der letzten Phase füllt sich ein Punkt. Ruht
 // der Ort danach, lockt der Pfeil zur Welt: Weiter geht es woanders, die nächste Stufe kommt später (Entscheidung 92).
 // neuerWeg: Gerade hat sich ein Weg zu einem anderen Ort geöffnet, der Pfeil zurück zur Welt lockt.
@@ -198,7 +198,7 @@ function zeigeOrt(id, gewachsen = false, letzte = null, neuerWeg = false, neueSt
   const frei = s.gewachsen >= 1 ? el('button', { class: 'neben', 'aria-label': '○', onclick: () => starte(id, 'spielen') }, ZEICHEN.feld()) : el('span', { class: 'neben versteckt' });
   zeige(
     el('div', { class: 'kopf' }, el('button', { class: weg ? 'rund puls' : 'rund', 'aria-label': '←', onclick: zeigeWelt }, ZEICHEN.zurueck()),
-      letzte ? schritte(letzte.length, -1, letzte, true) : mitten ? schritte(mitten.von, mitten.ergebnis.length, phase === 'anwenden' ? mitten.ergebnis : mitten.ergebnis.map(() => 'ohne')) : null, el('span', { class: 'rund schildplatz' }, schild(id))),
+      letzte ? schritte(letzte.length, -1, letzte, true) : mitten ? schritte(mitten.von, mitten.ergebnis.length, mitten.ergebnis) : null, el('span', { class: 'rund schildplatz' }, schild(id))),
     el('div', { class: 'buehne' }, baumBild(s.gewachsen, gewachsen), (gewachsen || neueStufe) && el('div', { class: 'funken' }, Array.from({ length: 10 }, (_, i) => el('i', { style: `--w:${i * 36}deg` })))),
     phasenLeiste(s.gewachsen, PHASEN.length, gewachsen, s.gewachsen >= PHASEN.length - 1 ? { geschafft: uebungVon(s), von: stufen, neu: neueStufe } : null, { geschafft: ebenenVon(s), von: ebenenZahl(id) }),
     el('div', { class: 'weiter' }, frei, los, el('span', { class: 'neben versteckt' })));
@@ -215,16 +215,18 @@ function starte(id, phase) {
   let liste = anwenden ? uebungsrunde(ort.logik, uebung, rundenSeed) : ort.logik.raetselFuer(phase, rundenSeed);
   // Anwenden passt sich an: Was diesem Kind schwerfällt, kommt wieder (Entscheidung 9)
   if (anwenden) liste = passeAn(liste, stand(id).schwer, ort.logik, zufall(rundenSeed + 1));
-  // Anwenden endet früh: nach vier Rechnungen hintereinander ohne Hilfe, oder wenn es nicht mehr zu bestehen ist
-  const genug = anwenden ? (ergebnis) => urteil(ergebnis) !== null : null;
-  const ergebnis = alt && alt.von === liste.length && !genug?.(alt.ergebnis) ? [...alt.ergebnis] : [];
-  const sichereRunde = (e) => sichere(mitStand(ablage, kind().id, id, { ...stand(id), mitten: { ...(anwenden ? { uebung } : {}), phase, seed: rundenSeed, von: liste.length, ergebnis: [...e] } }));
-  const rd = { phase, liste, nr: ergebnis.length, ergebnis, genug, sichere: sichereRunde, beispiel: vorgemacht(ort.logik, phase, uebung, liste, rundenSeed) };
-  const fertig = () => phaseFertig(id, phase, phase !== 'anwenden' || urteil(rd.ergebnis) === 'gekonnt', rd);
+  // Anwenden endet früh: nach vier Rechnungen hintereinander ohne Hilfe (sechs, wenn das Kind die Antworten auswählt),
+  // oder wenn es nicht mehr zu bestehen ist. Entdecken und Verbinden gehen immer bis zum letzten Rätsel.
+  const auswahl = liste.map((r) => r.eingabe !== 'tasten'), genug = anwenden ? (ergebnis) => urteil(ergebnis, auswahl) !== null : null;
+  const weiter = alt && alt.von === liste.length && !genug?.(alt.ergebnis), ergebnis = weiter ? [...alt.ergebnis] : [];
+  const sichereRunde = (e, schon = {}) => sichere(mitStand(ablage, kind().id, id, { ...stand(id), mitten: { ...(anwenden ? { uebung } : {}), phase, seed: rundenSeed, von: liste.length, ergebnis: [...e], ...(schon.versuche ? { versuche: schon.versuche } : {}), ...(schon.hilfe ? { hilfe: true } : {}) } }));
+  const schon = weiter ? { versuche: alt.versuche, hilfe: alt.hilfe } : null;
+  const rd = { phase, liste, nr: ergebnis.length, ergebnis, schon, genug, sichere: sichereRunde, beispiel: vorgemacht(ort.logik, phase, uebung, liste, rundenSeed) };
+  const fertig = () => phaseFertig(id, phase, anwenden ? urteil(rd.ergebnis, auswahl) === 'gekonnt' : verstanden(rd.ergebnis), rd);
   // Vor jedem neuen Bild und jeder neuen Art macht die Hand stumm ein Beispiel vor (Entscheidung 93). Wer einen
   // ausgewachsenen Ort noch einmal spielt und alle Stufen kennt, beginnt gleich.
   const neu = !anwenden || uebungVon(stand(id)) < stufenZahl(ort.logik);
-  return zeigeRaetsel(ort, rd, { vormachen: rd.beispiel !== null && neu && rd.nr === 0, zurueck, fertig });
+  return zeigeRaetsel(ort, rd, { vormachen: rd.beispiel !== null && neu && rd.nr === 0 && !(schon?.versuche || schon?.hilfe), zurueck, fertig });
 }
 
 // Das freie Spiel hat mehrere Ebenen (Entscheidung 97): zuerst das Hauptbild des Ortes, dann dieselbe Idee in anderen
@@ -252,7 +254,7 @@ function phaseFertig(id, phase, geschafft = true, rd = null) {
   // Jede gespielte Phase zählt als Runde, auch das freie Spiel (docs/regeln.md, Regel 26)
   neu = mitRunde(neu, k.id, { ort: id, phase, ergebnis: rd?.ergebnis ?? [], jetzt: heute() * 86400000 });
   sichere(neu);
-  zeigeOrt(id, s.gewachsen > vorher, phase === 'anwenden' ? rd.ergebnis : null, ORTE.filter((o) => istOffen(o.id)).length > offenVorher, uebungVon(s) > stufenVorher);
+  zeigeOrt(id, s.gewachsen > vorher, rd?.ergebnis ?? null, ORTE.filter((o) => istOffen(o.id)).length > offenVorher, uebungVon(s) > stufenVorher);
 }
 
 // ---------- Die gemischte Runde: wenige Aufgaben aus verschiedenen Orten, abwechselnd (Entscheidung 28) ----------
