@@ -45,7 +45,8 @@ Bei „Brüche als Teile“ teilt das Kind einen Streifen und färbt Teile. Der 
 
 Bei „Fläche“ zählt das Kind Quadrate und findet: Im Rechteck sind es Breite mal Höhe.
 
-Bei „Zehntel“ werden zehn Teile zu einem Ganzen: 1,3 sind 13 Zehntel. Komma oder Punkt folgt dem Gerät.
+Bei „Zehntel“ werden zehn Teile zu einem Ganzen: 1,3 sind 13 Zehntel. Ob Komma oder Punkt dasteht, folgt der gewählten
+Fassung.
 
 Bei „Unter null“ taucht das Wesen am Zahlenstrahl unter die Null: 3 − 5 = −2.
 

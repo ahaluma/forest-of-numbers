@@ -17,7 +17,8 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 2. **Text für Erwachsene steht nur auf der Elternseite** `eltern.html`, in Deutsch, Englisch und Nepali mit demselben
    Inhalt. Das Spiel verlinkt sie nur mit dem Elternknopf (ein großer und ein kleiner Mensch), ohne Wort. Er steht auf
    der Karte und auf den Seiten mit den Kindern. Test: `test/app.test.mjs`.
-3. **Schreibweisen folgen dem Gerät**, wo sie sich zwischen Ländern unterscheiden, zum Beispiel Komma oder Punkt.
+3. **Schreibweisen folgen der gewählten Fassung** (Regel 37), wo sie sich zwischen Ländern unterscheiden, zum Beispiel
+   Komma oder Punkt. Beim ersten Start schlägt die Sprache des Geräts die Fassung vor.
    Zahlen unter null stehen mit dem Minuszeichen (−3), nicht mit dem Bindestrich.
 
 37. **Jeder Ort schreibt in der Grundform:** Ziffern 0 bis 9, × für mal, ÷ für geteilt und ein Komma vor den Zehnteln.
@@ -145,8 +146,9 @@ Wie die einzelnen Orte aussehen, steht in [aufgaben.md](aufgaben.md). Warum das 
 ## Dokumentation
 
 29. **Jeder Ort steht in aufgaben.md**, in einfachen Worten und ohne Code, mit denselben Überschriften: Was das Kind
-    lernen soll, Was es vorher können muss, Die Bilder, Ablauf, Schwierigkeitsstufen (mit den Übungsstufen), Typische Fehler und was das
-    Bild zeigt, Noch nicht enthalten. Test: `test/doku.test.mjs`.
+    lernen soll, Was es vorher können muss, Die Bilder, Ebenen im freien Spiel, Ablauf, Schwierigkeitsstufen (mit den
+    Übungsstufen), Typische Fehler und was das Bild zeigt, Noch nicht enthalten. Test:
+    `test/doku.test.mjs` und `test/ebenen.test.mjs`.
 30. **Jede Entscheidung steht sofort in entscheidungen.md**, mit Datum und Grund. Dazu konzept.md oder technik.md
     und bei Bedarf das README.
 31. **Code, Tests und Dokumentation ändern sich im selben Commit.** Sprache überall: Deutsch.

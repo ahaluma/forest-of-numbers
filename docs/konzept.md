@@ -1,6 +1,6 @@
 # Konzept: Forest of Numbers, ein Mathespiel ohne Wörter
 
-Stand: 28. Dezember 2026, Entscheidung 1 in [entscheidungen.md](entscheidungen.md). Das Konzept mit Bildern,
+Stand: 1. Januar 2027. Beschlossen am 28. Dezember 2026, Entscheidung 1 in [entscheidungen.md](entscheidungen.md). Das Konzept mit Bildern,
 Begründungen und Quellen steht im Dokument
 [Concept for a wordless math game](https://claude.ai/artifact/NXmodMHQpXf2tsnuWMh757). Hier steht die Kurzfassung,
 an die sich der Bau hält. **Gebaut sind alle dreiundsechzig Orte der Liste unten, und Kinder haben das Spiel geprüft und bestanden**
@@ -39,12 +39,11 @@ Verstehen und Rechnen stärken einander. Deshalb bleibt das Üben, aber kurz und
 
 - **Vor der Aufgabe:** freies Spiel mit dem Bild.
 - **In der Aufgabe:** Der Knopf mit dem Auge öffnet die Rechnung als Bild.
-- **Nach einem Fehler:** die falsche und die richtige Antwort nebeneinander im Bild. Kein rotes Kreuz, das Spiel
-  spielt die Antwort aus (die Brücke hat ein Loch).
-- **Mit der Zeit:** Das Bild tritt zurück, wenn das Kind ohne es auskommt, und kommt wieder, wenn ein Fehler wiederkehrt.
-
-Die drei Hilfen bleiben, ohne Sätze: Erst leuchtet der Teil des Bildes, auf den es ankommt, dann macht die Hand
-den ersten Schritt, dann löst sie die Aufgabe, und eine Zwillingsaufgabe folgt.
+- **Nach einem Fehler:** Kein rotes Kreuz, das Bild spielt die Antwort aus (die Brücke hat ein Loch). Die Lösung bleibt
+  nach dem ersten Fehler verborgen, damit das Kind noch einmal denkt (Entscheidung 63).
+- **Nach zwei Fehlern:** Die Hand zeigt die Lösung, und das Bild spielt sie aus.
+- **Mit der Zeit:** Das Bild tritt zurück: Im Anwenden ist es zugedeckt. Ist eine Runde nicht bestanden, führt der Weg
+  zurück zu den Rätseln mit Bild.
 
 ## Ein Hauptbild je Idee
 
@@ -124,11 +123,13 @@ ermüdet (Entscheidung 28):
 
 ## Weltweit
 
-- **Ziffern:** 0 bis 9, je Kind umstellbar auf die Ziffern der Schule (etwa Devanagari).
-- **Zeichen und Richtung:** · oder ×, : oder ÷, Punkt oder Komma nach Land. Die Oberfläche nutzt Anfang und Ende statt links und rechts.
-- **Bilder:** abstraktes Material und erfundene Wesen. Keine Menschen, kein Essen, keine Flaggen, Gesten oder religiösen Zeichen.
+- **Ziffern und Zeichen:** drei Fassungen, Deutsch, Englisch und Nepali (Entscheidung 56). Sie bestimmen die Ziffern (0 bis 9
+  oder ० bis ९), · oder ×, : oder ÷ und Komma oder Punkt. Der Sprachknopf gilt für das ganze Gerät, nicht je Kind.
+- **Richtung:** Die Oberfläche nutzt Anfang und Ende statt links und rechts.
+- **Bilder:** abstraktes Material, erfundene Wesen und wenige einfache Dinge, etwa Apfel, Blatt, Nuss und Blume aus dem
+  Wald oder Hut und Hemd. Keine Menschen, keine Flaggen, Gesten oder religiösen Zeichen.
 - **Farbe** ist nie das einzige Signal.
-- **Geld:** Spielmünzen zu 1, 2, 5 und 10 ohne Währung. Echte Währung und andere Einheiten sind eine Einstellung je Land.
+- **Geld:** Spielmünzen zu 1, 2, 5, 10, 20 und 50 ohne Währung. Echte Währungen gibt es nicht.
 - **Aufgaben mit Zahlwörtern** fallen im Spiel ohne Wörter weg. **Sachaufgaben** werden Bildgeschichten in drei Bildern.
 - **Geräte:** alte und günstige Android-Geräte, kleiner Umfang, offline.
 - **Ton** gibt es nur, wenn er dem Lernen hilft (Entscheidung 66). Keine Hintergrundmusik, kein Ton für richtig oder
@@ -136,11 +137,14 @@ ermüdet (Entscheidung 28):
 
 ## Inhalt für 6 bis 12 Jahre
 
-Der Wald deckt heute 6 bis 10 Jahre ab. Für 11 und 12 Jahre kommen neue Aufgabenarten dazu, geschätzt etwa zehn:
-Brüche, Dezimalzahlen, negative Zahlen, Prozent, Verhältnis, Unbekannte, Winkel, Koordinaten, Volumen.
+Der Wald deckt 6 bis 12 Jahre ab. Ab 6 Jahren passen 7 Orte, ab 7 Jahren 6, ab 8 Jahren 10, ab 9 Jahren 14, ab
+10 Jahren 14 und ab 11 Jahren 12. Kinder von 12 Jahren beginnen bei den Orten ab 11.
 Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 
 ## Gebaute Orte
+
+Die letzte Spalte sagt, ab welchem Alter ein Ort von Anfang an offen ist. Für jüngere Kinder öffnet er sich, wenn am Ort
+davor Spielen, Entdecken und Verbinden geschafft sind. Welcher Ort das ist, steht in [aufgaben.md](aufgaben.md).
 
 | Ort | Idee | Hauptbild | zweites Bild | öffnet sich |
 | --- | --- | --- | --- | --- |
@@ -148,12 +152,12 @@ Das Kind sieht keine Klasse. Ein Profil fragt nach dem Alter.
 | Plus und Minus bis 10 | Dazu und weg, Sprung vor und zurück | Zehnerfeld in zwei Farben | Zahlenstrahl bis 10 | ab 6 Jahren |
 | Verdoppeln und Halbieren | Dasselbe noch einmal, zwei gleiche Teile | Spiegel | zwei gleich hohe Türme | ab 6 Jahren |
 | Vergleichen | Mehr, weniger, gleich: <, =, > | zwei Reihen, Paar für Paar | zwei Stellen am Zahlenstrahl | ab 6 Jahren |
-| Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | wenn am ersten Ort Entdecken und Verbinden geschafft sind |
+| Zehner und Einer | Zehn Einzelne sind ein Zehner | Würfel, die zu Stangen einrasten | Zehnerfelder | ab 7 Jahren |
 | Über den Zehner | In zwei Schritten über die 10 | Zwanzigerfeld | zwei Sprünge am Zahlenstrahl bis 20 | ab 7 Jahren |
 | Im Hunderterfeld | Zur Seite einer mehr, nach unten zehn mehr | Hunderterfeld | Stangen und Würfel | ab 7 Jahren |
 | Plus und Minus bis 100 | Erst die Zehner, dann die Einer | Stangen und Würfel in zwei Farben | zwei Sprünge am Zahlenstrahl bis 100 | ab 7 Jahren |
 | Über den Zehner bis 100 | Zehn Einer werden ein neuer Zehner, am Zehner hält man an | Stangen und Würfel, zehn Würfel eingerahmt | Zahlenstrahl mit Halt am Zehner | ab 7 Jahren |
-| Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | wenn bei „Zehner und Einer“ Entdecken und Verbinden geschafft sind |
+| Malnehmen als Reihen | Gleiche Reihen kann man malnehmen | Punktefeld aus gleichen Reihen | Sprünge am Zahlenstrahl | ab 8 Jahren |
 | Teilen als Verteilen | Teilen heißt gerecht verteilen | Teller mit gleich vielen Punkten | Punktefeld aus gleichen Reihen | ab 8 Jahren |
 | Das ganze Einmaleins | Schwere Aufgaben aus leichten: fünf Reihen und der Rest | geteiltes Punktefeld | ein weiter und kurze Sprünge am Zahlenstrahl | ab 8 Jahren |
 | Spielmünzen | Jede Münze zählt so viel, wie auf ihr steht. Was fehlt bis zum Ziel? | Münzen mit Zahl | Streifen, jede Münze so lang wie ihr Wert | ab 8 Jahren |
