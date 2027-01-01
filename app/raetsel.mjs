@@ -33,18 +33,29 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     : Array.isArray(t) ? el('span', { class: 'bruch' }, stueck(t[0]), el('i', { class: 'bruchstrich' }), stueck(t[1]))
       // Auch ein Text mit Ziffern ist eine Zahl, etwa „1,3“ oder „0,“ vor dem Feld.
       : el('span', { class: typeof t === 'number' || /\d/.test(t) ? 'zahl' : 'zeichen' }, String(t)));
+  // Schriftlich gerechnet wird untereinander und von rechts nach links (ort.spalten, Entscheidung 102): Jede Ziffer hat ihr
+  // eigenes Feld unter ihrer Spalte, und die zuerst getippte Ziffer kommt ganz nach rechts, zu den Einern.
+  const spalten = r.eingabe === 'tasten' ? ort.spalten ?? 0 : 0;
+  const inSpalten = (n) => [...String(n).padStart(spalten)].map((z) => z.trim());
+  const untereinander = ([a, zeichen, b]) => el('div', { class: 'zeile untereinander' }, el('span'), inSpalten(a).map((z) => el('span', {}, z)),
+    el('span', { class: 'zeichen' }, zeichen), inSpalten(b).map((z) => el('span', {}, z)), el('i', { class: 'summenstrich' }), el('span'), inSpalten('').map(neuesFeld));
   // Vierstellige Zahlen brauchen kleinere Schrift, sonst passen Zeile und Angebote nicht auf das Handy.
   const breit = ort.ziffern >= 4 ? ' breit' : '';
   // Ein Ort mit sehr langen Zahlen in der Rechnung (ort.eng) bekommt noch kleinere Schrift, einer mit vielen kurzen
   // Teilen (ort.knapp) weniger Abstand.
-  const zeileEl = teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${typeof ort.zeilenart === 'function' ? ort.zeilenart(r) : ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
+  const zeileEl = spalten ? untereinander(teile) : teile && el('div', { class: `${teile.length > 5 ? 'zeile lang' : 'zeile'}${breit}${ort.eng ? ' eng' : ''}${ort.knapp ? ' knapp' : ''}${ort.zeilenart ? ` ${typeof ort.zeilenart === 'function' ? ort.zeilenart(r) : ort.zeilenart}` : ''}${typeof loesung(r) === 'string' ? ' mitzeichen' : ''}` }, teile.map(stueck));
   // Eine Zahl unter null steht mit dem Minuszeichen da, nicht mit dem Bindestrich.
   const lies = (n) => (typeof n === 'number' && n < 0 ? `−${-n}` : String(n));
   // Hat jede Antwort gleich viele Ziffern (ort.stellen, auch je Rätsel), steht die Null vorn mit da: 07 für 0,7.
   const stellen = (typeof ort.stellen === 'function' ? ort.stellen(r) : ort.stellen) ?? 0;
   const volle = (n) => (stellen ? String(n).padStart(stellen, '0') : lies(n));
   // Ist die Antwort eine Form oder eine Zahl mit Komma, zeichnet der Ort sie ins Feld (ort.feldbild).
-  const schreibe = (text, klasse = '') => { for (const f of felder) { const b = (text !== '' || stellen) && ort.feldbild?.(text, r); if (b) f.replaceChildren(b); else f.textContent = text; f.className = `feld ${klasse}`; } };
+  // In den Spalten ist nach einem Fehler nur rot, was nicht stimmt, wie im Bild. Das nächste Feld ist hervorgehoben.
+  const schreibeSpalten = (text, klasse) => {
+    const ist = inSpalten(text), soll = inSpalten(loesung(r)), jetzt = klasse === '' ? spalten - 1 - text.length : -1;
+    felder.forEach((f, i) => { f.textContent = ist[i]; f.className = `feld ${klasse === 'schlecht' && ist[i] === soll[i] ? '' : ist[i] || klasse === 'schlecht' ? klasse : ''}${i === jetzt ? ' dran' : ''}`; });
+  };
+  const schreibe = (text, klasse = '') => { if (spalten) return schreibeSpalten(text, klasse); for (const f of felder) { const b = (text !== '' || stellen) && ort.feldbild?.(text, r); if (b) f.replaceChildren(b); else f.textContent = text; f.className = `feld ${klasse}`; } };
 
   // Eingabe: Bündel oder Ziffern zur Auswahl, sonst der Ziffernblock
   const knoepfe = new Map();
@@ -52,7 +63,8 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   if (r.eingabe === 'tasten') {
     const tippe = (zeichen) => {
       if (gesperrt) return;
-      wert = zeichen === 'weg' ? wert.slice(0, -1) : (wert + zeichen).slice(0, ort.ziffern);
+      if (spalten) wert = zeichen === 'weg' ? wert.slice(1) : wert.length < spalten ? zeichen + wert : wert;
+      else wert = zeichen === 'weg' ? wert.slice(0, -1) : (wert + zeichen).slice(0, ort.ziffern);
       schreibe(wert);
       fertigKnopf.disabled = wert.length < Math.max(1, stellen);
     };
@@ -64,7 +76,7 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
     for (const n of r.wahl) knoepfe.set(n, el('button', { 'aria-label': lies(n), onclick: () => antworte(n) }, r.eingabe === 'zahl' ? lies(n) : ort.knopf(n, r)));
     eingabe = el('div', { class: 'wahl' }, [...knoepfe.values()]);
   }
-  if (stellen) schreibe('');
+  if (stellen || spalten) schreibe('');
   const markiere = (n) => { for (const [k, knopf] of knoepfe) knopf.classList.toggle('gewaehlt', k === n); };
 
   async function antworte(n) {
@@ -96,9 +108,14 @@ export function zeigeRaetsel(einOrt, rd, { vormachen = false, zurueck, fertig })
   async function machVor() {
     const meiner = laufNr(), n = loesung(r);
     schreibe('');
+    // In den Spalten tippt die Hand jede Ziffer, von rechts nach links
+    for (let i = String(n).length - 1; spalten && i >= 0; i--) {
+      if (!await handZu(knoepfe.get(Number(String(n)[i])))) return false;
+      schreibe(String(n).slice(i), 'gezeigt');
+    }
     // Bei einer Zahl mit zwei Ziffern tippt die Hand auf die erste und schreibt dann die ganze Zahl
     const erste = knoepfe.get(Number(volle(n).at(0)));
-    if (!await handZu(stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return false;
+    if (!spalten && !await handZu(stellen && r.eingabe === 'tasten' ? erste : knoepfe.get(n) ?? erste)) return false;
     if (r.eingabe !== 'tasten') markiere(n);
     schreibe(volle(n), 'gezeigt');
     await bild.spiele(pruefe(r, n));

@@ -30,12 +30,15 @@ const kopf = (i) => {
     : i === 1 ? svg('rect', { class: 'baustein blau', x: x - 2.5, y: 22, width: 5, height: 16, rx: 1.5 }) : svg('rect', { class: 'baustein blau', x: x - 2.5, y: 27.5, width: 5, height: 5, rx: 1.5 });
 };
 // Die Plättchen einer Spalte: blau blaue, ein leerer Ring (wenn eins nach rechts ging), gruen grüne darunter.
-// Die letzten fort Plättchen sind verblasst: Sie gehen weg.
+// Die letzten fort Plättchen sind verblasst: Sie gehen weg. Gibt eine leere Spalte eins ab (blau −1, wie bei 304 − 128),
+// fehlt es an den zehn grünen, die sie selbst gerade geholt hat.
 function plaettchen(i, { blau, hohl = false, gruen = 0, fort = 0 }) {
   const ort = (j, y) => ({ cx: SPALTE[i] + ((j % 5) - 2) * 12, cy: y + Math.floor(j / 5) * 12 });
+  const leer = blau < 0;
+  if (leer) { blau = 0; gruen -= 1; }
   const alle = [...Array.from({ length: blau }, (_, j) => ({ ...ort(j, 62), klasse: 'da' })), ...Array.from({ length: gruen }, (_, j) => ({ ...ort(j, 90), klasse: 'gutpunkt' }))];
   alle.slice(alle.length - fort).forEach((p) => { p.klasse += ' fort'; });
-  return [...alle.map((p) => svg('circle', { class: `punkt ${p.klasse}`, cx: p.cx, cy: p.cy, r: 4.6 })), ...(hohl ? [svg('circle', { class: 'punkt hohl', ...ort(blau, 62), r: 4.2 })] : [])];
+  return [...alle.map((p) => svg('circle', { class: `punkt ${p.klasse}`, cx: p.cx, cy: p.cy, r: 4.6 })), ...(hohl ? [svg('circle', { class: 'punkt hohl', ...(leer ? ort(gruen, 90) : ort(blau, 62)), r: 4.2 })] : [])];
 }
 function tafelGrund(a, b) {
   const y = stellen(b);
@@ -65,7 +68,14 @@ function tafelBild(r) {
         if (s.holt) {
           // Links wird ein Plättchen zum leeren Ring, hier kommen zehn grüne dazu.
           const links = alle.find((t) => t.i === s.i - 1);
-          spalten[links.i].replaceChildren(...plaettchen(links.i, { blau: links.oben - 1, hohl: true }));
+          if (links.oben === 0) {
+            // Links liegt nichts: Zuerst holt sich die Spalte links selbst zehn.
+            const ganzLinks = alle.find((t) => t.i === links.i - 1);
+            spalten[ganzLinks.i].replaceChildren(...plaettchen(ganzLinks.i, { blau: ganzLinks.oben - 1, hohl: true }));
+            spalten[links.i].replaceChildren(...plaettchen(links.i, { blau: 0, gruen: 10 }));
+            await warte(650); if (meiner !== laufNr()) return;
+          }
+          spalten[links.i].replaceChildren(...plaettchen(links.i, { blau: links.oben - 1, hohl: true, gruen: links.oben === 0 ? 10 : 0 }));
           spalten[s.i].replaceChildren(...geholt(s));
           await warte(650); if (meiner !== laufNr()) return;
         }
@@ -147,4 +157,4 @@ function zeigeSpielen({ erstesMal, zurueck, fertig }) {
   }
 }
 
-export const ort = { id: 'schriftminus', logik, ziffern: 3, zeigeSpielen, bild: (r) => (r.bild === 'tafel' ? tafelBild(r) : schriftBild(r)), knopf: () => null };
+export const ort = { id: 'schriftminus', logik, ziffern: 3, spalten: 3, zeigeSpielen, bild: (r) => (r.bild === 'tafel' ? tafelBild(r) : schriftBild(r)), knopf: () => null };
