@@ -98,6 +98,14 @@ function sichere(neu) {
   ablage = neu;
   try { speicher.setItem(SCHLUESSEL, JSON.stringify(ablage)); } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
 }
+// Die Elternseite ändert das Alter eines Kindes (Entscheidung 103). Kommt das Spiel danach aus dem Gedächtnis des Browsers
+// zurück oder ist es in einem anderen Fenster offen, darf es den neuen Stand nicht mit seinem alten überschreiben.
+window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
+window.addEventListener('storage', (e) => {
+  if (e.key !== SCHLUESSEL) return;
+  const neu = leseAblage(e.newValue);
+  if (neu.profile.some((p) => p.id === ablage.aktiv)) ablage = { ...neu, aktiv: ablage.aktiv };
+});
 // Vor den Profilen hatte jeder Ort seinen eigenen Eintrag. Das erste Kind, das angelegt wird, bekommt diesen Stand.
 function alterStand() {
   const alt = Object.fromEntries(ORTE.map((o) => [o.id, speicher.getItem(`forest-of-numbers-${o.id}`)]).filter(([, text]) => text).map(([id, text]) => [id, leseStand(text)]));

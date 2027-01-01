@@ -3,7 +3,8 @@
 Stand: 28. Dezember 2026, Entscheidung 1 in [entscheidungen.md](entscheidungen.md). Das Konzept mit Bildern,
 Begründungen und Quellen steht im Dokument
 [Concept for a wordless math game](https://claude.ai/artifact/NXmodMHQpXf2tsnuWMh757). Hier steht die Kurzfassung,
-an die sich der Bau hält. **Gebaut ist der erste Ort, „Ergänzen zur 10“, als rohes Spielzeug mit einfachen Formen** (Entscheidung 2). Der Lernteil,
+an die sich der Bau hält. **Gebaut sind alle dreiundsechzig Orte der Liste unten, und Kinder haben das Spiel geprüft und bestanden**
+(Entscheidungen 88 und 105, Stand 31. Dezember 2026). Der Lernteil,
 der Aufgabenwald, steht im Repository [primary-math](https://github.com/ahaluma/primary-math) und wird übernommen, sobald
 die Orte mit dem Lernstand verbunden werden (Entscheidung 3).
 
@@ -223,7 +224,10 @@ mit einem Hauptbild.
 | --- | --- |
 | – | Alle Orte dieser Liste sind gebaut (Entscheidungen 55 und 67 bis 88). Neue Ideen kommen hier dazu. |
 
-Danach: eine Ansicht für Eltern. Der Begleiter, der schlüpft, und die eigene Lichtung sind gebaut (Entscheidung 101).
+Der Begleiter, der schlüpft, und die eigene Lichtung sind gebaut (Entscheidung 101).
+
+Die Ansicht für Eltern ist gebaut: Die Elternseite zeigt je Kind, was geschafft ist, woran es spielt und was ihm gerade
+schwerfällt. Dort lässt sich auch das Alter ändern (Entscheidung 103).
 
 ## Reihenfolge
 
@@ -236,6 +240,8 @@ Danach: eine Ansicht für Eltern. Der Begleiter, der schlüpft, und die eigene L
 5. **Drei Fassungen** statt Einstellungen je Land: Deutsch, Englisch, Nepali (Entscheidung 56). Gebaut.
 
 ## Prüfung mit Kindern
+
+**Gemacht und bestanden** (Auskunft des Auftraggebers vom 31.12.2026, Entscheidung 105). Für Neues gilt der Maßstab weiter:
 
 Kinder entscheiden, vom ersten Entwurf an. Vor jedem Bild wird ein Ort als rohes Spielzeug mit einfachen Formen
 gebaut. Fünf bis acht Kinder von 6 bis 8 Jahren spielen, niemand erklärt etwas. Der Pilot besteht, wenn die meisten

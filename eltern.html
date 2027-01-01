@@ -1,6 +1,7 @@
 <!doctype html>
 <!-- Die Seite für Eltern (Entscheidung 18). Nur hier steht Text, in Deutsch, Englisch und Nepali. Das Spiel selbst
-     bleibt ohne Wörter. Die Seite braucht kein Netz und speichert nur die gewählte Sprache, dieselbe wie im Spiel. -->
+     bleibt ohne Wörter. Die Seite braucht kein Netz. Sie zeigt aus dem Spielstand auf diesem Gerät, wie weit jedes Kind
+     ist (Entscheidung 103), und speichert nur zwei Dinge: die gewählte Sprache, dieselbe wie im Spiel, und das Alter. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -22,6 +23,15 @@
   .kern { background: #fff; border-left: 5px solid #f2b632; border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
   a.spiel { display: inline-block; margin-top: 24px; padding: 12px 22px; border-radius: 999px; background: #2e6b4f; color: #fff; text-decoration: none; font-weight: 700; }
   section[hidden] { display: none; }
+  .profil { background: #fff; border: 2px solid #d8d2c2; border-radius: 16px; padding: 12px 16px; margin: 12px 0; }
+  .profil header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .profil h3 { font-size: 1.15rem; margin: 0; display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; }
+  .profil h3 i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #1f2a24; flex: none; }
+  .profil h4 { font-size: 1rem; margin: 14px 0 2px; }
+  .profil select { font: inherit; padding: 6px 10px; border-radius: 10px; border: 2px solid #d8d2c2; background: #fff; color: inherit; }
+  .profil .rechnung { white-space: nowrap; font-weight: 700; }
+  .profil .rechnung + .rechnung { margin-left: 14px; }
+  .klein { font-size: .9rem; color: #5b645f; }
 </style>
 </head>
 <body>
@@ -39,6 +49,8 @@
 <p><strong>Viele von uns können rechnen, ohne zu wissen, warum es stimmt.</strong> Wir haben Regeln gelernt: „Eins gemerkt“, „mal 10 heißt Null anhängen“. Erklären können wir sie oft nicht, und dann fällt es schwer, dem eigenen Kind zu helfen.</p>
 <p>Dieses Spiel zeigt jede Idee als Bild. Wenn Sie Ihrem Kind zusehen, sehen Sie das Warum gleich mit. Das Spiel ist für Ihr Kind gemacht, aber es erklärt auch Ihnen etwas.</p>
 </div>
+<h2>Der Fortschritt Ihres Kindes</h2>
+<div class="fortschritt"></div>
 <h2>Wie das Spiel lehrt</h2>
 <ul>
 <li>Jeder Baum im Wald ist eine Idee, zum Beispiel „zehn Einzelne sind ein Zehner“.</li>
@@ -66,6 +78,8 @@
 <p><strong>Many of us can calculate without knowing why it works.</strong> We learned rules: “carry the one”, “to multiply by 10, add a zero”. Often we cannot explain them, and then it is hard to help our own child.</p>
 <p>This game shows every idea as a picture. When you watch your child play, you see the why as well. The game is made for your child, but it explains something to you too.</p>
 </div>
+<h2>Your child’s progress</h2>
+<div class="fortschritt"></div>
 <h2>How the game teaches</h2>
 <ul>
 <li>Every tree in the forest is one idea, for example “ten ones make one ten”.</li>
@@ -93,6 +107,8 @@
 <p><strong>हामीमध्ये धेरैलाई हिसाब गर्न आउँछ, तर त्यो किन मिल्छ भन्ने थाहा हुँदैन।</strong> हामीले नियम सिक्यौँ: “हातमा एक राख्ने”, “१० ले गुणन गर्दा शून्य थप्ने”। तर ती नियम किन काम गर्छन् भनेर बुझाउन प्रायः सक्दैनौँ, र त्यसैले आफ्नै बच्चालाई सघाउन गाह्रो हुन्छ।</p>
 <p>यो खेलले हरेक विचारलाई चित्रमा देखाउँछ। बच्चाले खेलेको हेर्दा तपाईंले पनि “किन” देख्नुहुन्छ। खेल बच्चाका लागि बनाइएको हो, तर यसले तपाईंलाई पनि केही बुझाउँछ।</p>
 </div>
+<h2>तपाईंको बच्चाको प्रगति</h2>
+<div class="fortschritt"></div>
 <h2>खेलले कसरी सिकाउँछ</h2>
 <ul>
 <li>जङ्गलको हरेक रूख एउटा विचार हो, जस्तै “दस वटा एकले एउटा दस बन्छ”।</li>
@@ -131,6 +147,74 @@
     zeige(k.dataset.sprache);
     try { localStorage.setItem(SCHLUESSEL, k.dataset.sprache); } catch { /* dann eben nicht gemerkt */ }
   });
+</script>
+<script type="module">
+  // Der Fortschritt (Entscheidung 103). Alles kommt aus dem Spielstand auf diesem Gerät, nichts geht ins Netz.
+  import { leseAblage, mitAlter, ALTER } from './src/profile.mjs';
+  import { fortschritt, alsText } from './src/fortschritt.mjs';
+  import { ORTSNAMEN } from './src/ortsnamen.mjs';
+  import { uebersetze } from './src/land.mjs';
+
+  const ABLAGE = 'forest-of-numbers-profile';
+  const TEXTE = {
+    de: { leer: 'Hier steht, wie weit Ihr Kind ist, sobald es auf diesem Gerät gespielt hat.', alter: 'Alter',
+      stand: (f) => `${f.geschafft.length} von ${f.orte} Ideen geschafft, ${f.dabei.length} angefangen. Gespielte Runden: ${f.runden}.`,
+      schwer: 'Das fällt gerade schwer', nichts: 'Im Moment nichts Besonderes. Hier erscheinen Rechnungen, bei denen Ihr Kind Hilfe gebraucht hat.',
+      rat: 'Das Spiel bringt diese Rechnungen von selbst wieder. Lassen Sie sich eine davon im Bild erklären.',
+      dabei: 'Daran spielt Ihr Kind', schritte: (n) => `${n} von 4 Schritten`, geschafft: 'Geschafft', weitere: (n) => `und ${n} weitere`,
+      hinweis: 'Das Alter bestimmt, welche Ideen offen sind und wo es weitergeht. Wenn Sie es ändern, geht nichts verloren.' },
+    en: { leer: 'Once your child has played on this device, you will see their progress here.', alter: 'Age',
+      stand: (f) => `${f.geschafft.length} of ${f.orte} ideas completed, ${f.dabei.length} started. Rounds played: ${f.runden}.`,
+      schwer: 'Difficult at the moment', nichts: 'Nothing in particular right now. Calculations your child needed help with appear here.',
+      rat: 'The game brings these calculations back by itself. Ask your child to explain one of them with the picture.',
+      dabei: 'What your child is playing', schritte: (n) => `${n} of 4 steps`, geschafft: 'Completed', weitere: (n) => `and ${n} more`,
+      hinweis: 'The age decides which ideas are open and where your child continues. Nothing is lost when you change it.' },
+    ne: { leer: 'बच्चाले यस उपकरणमा खेलेपछि उसको प्रगति यहाँ देखिन्छ।', alter: 'उमेर',
+      stand: (f) => `${f.orte} मध्ये ${f.geschafft.length} विचार पूरा, ${f.dabei.length} सुरु भएका। खेलेका पालो: ${f.runden}।`,
+      schwer: 'अहिले गाह्रो लागेको', nichts: 'अहिले विशेष केही छैन। बच्चालाई सहयोग चाहिएका हिसाब यहाँ देखिन्छन्।',
+      rat: 'खेलले यी हिसाब आफैँ फेरि ल्याउँछ। तीमध्ये एउटा चित्रमा बुझाउन बच्चालाई भन्नुहोस्।',
+      dabei: 'बच्चाले अहिले खेलिरहेको', schritte: (n) => `4 मध्ये ${n} चरण`, geschafft: 'पूरा भएका', weitere: (n) => `र अरू ${n}`,
+      hinweis: 'कुन विचार खुला हुन्छन् र कहाँबाट अघि बढ्ने भन्ने उमेरले तय गर्छ। उमेर बदल्दा केही हराउँदैन।' },
+  };
+  const HOECHSTENS = 6;
+  const lies = () => { try { return leseAblage(localStorage.getItem(ABLAGE)); } catch { return leseAblage(null); } };
+  const el = (tag, attr = {}, ...kinder) => { const e = Object.assign(document.createElement(tag), attr); e.append(...kinder.flat().filter((k) => k !== null)); return e; };
+
+  // Die Rechnungen brauchen die Logik ihres Ortes. Geladen wird nur, was vorkommt.
+  const logik = new Map();
+  async function rechnungen({ id, schluessel }) {
+    if (!logik.has(id)) logik.set(id, await import(`./src/orte/${id}.mjs`));
+    return schluessel.map((k) => alsText(id, logik.get(id), k)).filter((t) => t !== null);
+  }
+
+  async function profilKarte(p, sprache) {
+    const t = TEXTE[sprache], f = fortschritt(p), z = (text) => uebersetze(text, sprache), name = (id) => ORTSNAMEN[id][sprache];
+    const wahl = el('select', { onchange: () => aendereAlter(p.id, Number(wahl.value)) }, ALTER.map((a) => el('option', { value: a, selected: a === p.alter }, z(a))));
+    const farbe = el('i'); farbe.style.background = p.farbe;
+    const schwer = await Promise.all(f.schwer.map(async (s) => el('li', {}, name(s.id), ...(await rechnungen(s)).flatMap((r, i) => [i ? ' ' : ': ', el('span', { className: 'rechnung' }, z(r))]))));
+    const mehr = f.dabei.length - HOECHSTENS;
+    return el('article', { className: 'profil' },
+      el('header', {}, el('h3', {}, farbe, p.name), el('label', {}, `${t.alter} `, wahl)),
+      el('p', {}, z(t.stand(f))),
+      el('h4', {}, t.schwer), schwer.length ? el('ul', {}, schwer) : el('p', { className: 'klein' }, t.nichts), schwer.length ? el('p', { className: 'klein' }, t.rat) : null,
+      f.dabei.length ? el('h4', {}, t.dabei) : null,
+      f.dabei.length ? el('ul', {}, f.dabei.slice(0, HOECHSTENS).map((d) => el('li', {}, `${name(d.id)} (${z(t.schritte(d.schritte))})`)), mehr > 0 ? el('li', {}, z(t.weitere(mehr))) : null) : null,
+      f.geschafft.length ? el('h4', {}, t.geschafft) : null, f.geschafft.length ? el('p', {}, f.geschafft.map(name).join(', ')) : null);
+  }
+  async function zeigeFortschritt() {
+    const { profile } = lies();
+    for (const platz of document.querySelectorAll('.fortschritt')) {
+      const sprache = platz.closest('section').lang, t = TEXTE[sprache];
+      platz.replaceChildren(...(profile.length ? [...await Promise.all(profile.map((p) => profilKarte(p, sprache))), el('p', { className: 'klein' }, t.hinweis)] : [el('p', {}, t.leer)]));
+    }
+  }
+  // Vor dem Ändern neu lesen: In einem anderen Fenster kann das Kind inzwischen weitergespielt haben.
+  function aendereAlter(id, alter) {
+    try { localStorage.setItem(ABLAGE, JSON.stringify(mitAlter(lies(), id, alter))); } catch { /* gesperrt: Die Auswahl springt zurück */ }
+    zeigeFortschritt();
+  }
+  zeigeFortschritt();
+  window.addEventListener('pageshow', (e) => { if (e.persisted) zeigeFortschritt(); });
 </script>
 </body>
 </html>
