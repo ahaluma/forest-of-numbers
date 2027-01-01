@@ -1,7 +1,8 @@
 <!doctype html>
 <!-- Die Seite für Eltern (Entscheidung 18). Nur hier steht Text, in Deutsch, Englisch und Nepali. Das Spiel selbst
      bleibt ohne Wörter. Die Seite braucht kein Netz. Sie zeigt aus dem Spielstand auf diesem Gerät, wie weit jedes Kind
-     ist (Entscheidung 103), und speichert nur zwei Dinge: die gewählte Sprache, dieselbe wie im Spiel, und das Alter. -->
+     ist (Entscheidung 103), und speichert die gewählte Sprache, dieselbe wie im Spiel, und das Alter.
+     Den Spielstand sichert und lädt sie als Datei (Entscheidung 99). -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -23,6 +24,15 @@
   .kern { background: #fff; border-left: 5px solid #f2b632; border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
   a.spiel { display: inline-block; margin-top: 24px; padding: 12px 22px; border-radius: 999px; background: #2e6b4f; color: #fff; text-decoration: none; font-weight: 700; }
   section[hidden] { display: none; }
+  .knoepfe { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  .knoepfe button { font: inherit; font-weight: 700; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 2px solid #2e6b4f; background: #fff; color: #2e6b4f; }
+  .knoepfe button:first-child { background: #2e6b4f; color: #fff; }
+  .knoepfe button:disabled { opacity: .45; }
+  .wahl { background: #fff; border-radius: 8px; padding: 6px 16px; }
+  .zeilen label { display: flex; gap: 12px; align-items: center; min-height: 44px; padding: 6px 0; }
+  .zeilen input { width: 24px; height: 24px; flex: none; accent-color: #2e6b4f; }
+  .zeilen small { display: block; font-size: .9rem; }
+  .meldung p { background: #fff; border-left: 5px solid #f2b632; border-radius: 8px; padding: 10px 16px; }
   .profil { background: #fff; border: 2px solid #d8d2c2; border-radius: 16px; padding: 12px 16px; margin: 12px 0; }
   .profil header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .profil h3 { font-size: 1.15rem; margin: 0; display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; }
@@ -68,6 +78,23 @@
 </ul>
 <h2>Ihre Daten</h2>
 <p>Alles bleibt auf diesem Gerät: kein Konto, keine Werbung, keine Daten im Netz. Auf dem iPhone und iPad legen Sie das Spiel am besten auf den Home-Bildschirm, damit der Spielstand erhalten bleibt.</p>
+<h2>Spielstand sichern und übertragen</h2>
+<p>Der Spielstand liegt nur in diesem Browser. Sichern Sie ihn ab und zu als Datei. Mit der Datei holen Sie ihn zurück, auch auf einem anderen Gerät: Öffnen Sie dort das Spiel und diese Seite, und laden Sie die Datei. In der Datei stehen Name, Alter und Lernstand aller Kinder. Wohin Sie sie legen, entscheiden nur Sie.</p>
+<div class="knoepfe"><button type="button" data-tu="sichern">Spielstand als Datei sichern</button><button type="button" data-tu="laden">Datei laden</button></div>
+<div class="wahl" hidden>
+<p>Welche Kinder möchten Sie aus der Datei übernehmen? Bei einem Kind, das es hier schon gibt, ersetzt die Datei den Stand auf diesem Gerät.</p>
+<div class="zeilen"></div>
+<template data-text="neu">neu auf diesem Gerät, {datei} Runden gespielt</template><template data-text="da">in der Datei {datei} Runden gespielt, hier {hier} (Alter {alter})</template>
+<div class="knoepfe"><button type="button" data-tu="nehmen">Übernehmen</button><button type="button" data-tu="abbrechen">Abbrechen</button></div>
+</div>
+<div class="meldung" role="status">
+<p data-meldung="leer" hidden>Auf diesem Gerät gibt es noch keinen Spielstand.</p>
+<p data-meldung="gesichert" hidden>Die Datei ist erstellt. Heben Sie sie gut auf.</p>
+<p data-meldung="kaputt" hidden>Diese Datei ist keine Sicherung aus Forest of Numbers, oder sie ist beschädigt. Es wurde nichts geändert.</p>
+<p data-meldung="voll" hidden>Auf einem Gerät haben höchstens 8 Kinder Platz. Wählen Sie weniger Kinder aus. Es wurde nichts geändert.</p>
+<p data-meldung="gesperrt" hidden>Der Browser lässt das Speichern nicht zu, zum Beispiel im privaten Modus. Es wurde nichts geändert.</p>
+<p data-meldung="fertig" hidden>Der Spielstand ist übernommen.</p>
+</div>
 <a class="spiel" href="./">Zum Spiel</a>
 </section>
 
@@ -96,6 +123,23 @@
 </ul>
 <h2>Your data</h2>
 <p>Everything stays on this device: no account, no ads, no data sent anywhere. On iPhone and iPad, add the game to the Home Screen so that progress is kept.</p>
+<h2>Back up and move progress</h2>
+<p>Progress is stored only in this browser. Save it as a file from time to time. With the file you can restore it, also on another device: open the game and this page there, and load the file. The file contains the name, age and progress of every child. Only you decide where to keep it.</p>
+<div class="knoepfe"><button type="button" data-tu="sichern">Save progress as a file</button><button type="button" data-tu="laden">Load a file</button></div>
+<div class="wahl" hidden>
+<p>Which children do you want to take from the file? For a child who is already here, the file replaces the progress on this device.</p>
+<div class="zeilen"></div>
+<template data-text="neu">new on this device, {datei} rounds played</template><template data-text="da">{datei} rounds played in the file, {hier} here (age {alter})</template>
+<div class="knoepfe"><button type="button" data-tu="nehmen">Use selected</button><button type="button" data-tu="abbrechen">Cancel</button></div>
+</div>
+<div class="meldung" role="status">
+<p data-meldung="leer" hidden>There is no progress on this device yet.</p>
+<p data-meldung="gesichert" hidden>The file has been created. Keep it in a safe place.</p>
+<p data-meldung="kaputt" hidden>This file is not a Forest of Numbers backup, or it is damaged. Nothing was changed.</p>
+<p data-meldung="voll" hidden>One device has room for at most 8 children. Select fewer children. Nothing was changed.</p>
+<p data-meldung="gesperrt" hidden>The browser does not allow saving, for example in private mode. Nothing was changed.</p>
+<p data-meldung="fertig" hidden>The progress has been restored.</p>
+</div>
 <a class="spiel" href="./">To the game</a>
 </section>
 
@@ -124,8 +168,26 @@
 </ul>
 <h2>तपाईंको डाटा</h2>
 <p>सबै कुरा यही उपकरणमा रहन्छ: खाता छैन, विज्ञापन छैन, डाटा कतै पठाइँदैन। iPhone र iPad मा खेललाई Home Screen मा राख्नुहोस्, ताकि खेलको प्रगति नहराओस्।</p>
+<h2>खेलको प्रगति जोगाउने र सार्ने</h2>
+<p>खेलको प्रगति यही ब्राउजरमा मात्र रहन्छ। बेलाबेलामा यसलाई फाइलमा सुरक्षित गर्नुहोस्। त्यो फाइलबाट प्रगति फिर्ता ल्याउन सकिन्छ, अर्को उपकरणमा पनि: त्यहाँ खेल र यो पाना खोल्नुहोस्, अनि फाइल लोड गर्नुहोस्। फाइलमा सबै बच्चाको नाम, उमेर र सिकाइको प्रगति हुन्छ। फाइल कहाँ राख्ने भन्ने तपाईं मात्र तय गर्नुहुन्छ।</p>
+<div class="knoepfe"><button type="button" data-tu="sichern">प्रगति फाइलमा सुरक्षित गर्नुहोस्</button><button type="button" data-tu="laden">फाइल लोड गर्नुहोस्</button></div>
+<div class="wahl" hidden>
+<p>फाइलबाट कुन बच्चाको प्रगति ल्याउने? यहाँ पहिल्यै भएको बच्चाको हकमा फाइलको प्रगतिले यस उपकरणको प्रगतिलाई बदल्छ।</p>
+<div class="zeilen"></div>
+<template data-text="neu">यस उपकरणमा नयाँ, {datei} पटक खेलेको</template><template data-text="da">फाइलमा {datei} पटक खेलेको, यहाँ {hier} पटक (उमेर {alter})</template>
+<div class="knoepfe"><button type="button" data-tu="nehmen">छानिएका ल्याउनुहोस्</button><button type="button" data-tu="abbrechen">रद्द गर्नुहोस्</button></div>
+</div>
+<div class="meldung" role="status">
+<p data-meldung="leer" hidden>यस उपकरणमा अहिलेसम्म कुनै प्रगति छैन।</p>
+<p data-meldung="gesichert" hidden>फाइल तयार भयो। यसलाई सुरक्षित ठाउँमा राख्नुहोस्।</p>
+<p data-meldung="kaputt" hidden>यो फाइल Forest of Numbers को होइन वा बिग्रिएको छ। केही पनि बदलिएको छैन।</p>
+<p data-meldung="voll" hidden>एउटा उपकरणमा बढीमा ८ जना बच्चा अटाउँछन्। कम बच्चा छान्नुहोस्। केही पनि बदलिएको छैन।</p>
+<p data-meldung="gesperrt" hidden>ब्राउजरले सुरक्षित गर्न दिएन, जस्तै निजी मोडमा। केही पनि बदलिएको छैन।</p>
+<p data-meldung="fertig" hidden>खेलको प्रगति फिर्ता आयो।</p>
+</div>
 <a class="spiel" href="./">खेलमा जानुहोस्</a>
 </section>
+<input type="file" id="datei" accept=".json,application/json" hidden>
 </main>
 <script>
   // Sprache wählen (Entscheidung 58): Es gilt dieselbe Wahl wie im Spiel. Ohne Wahl gilt die Sprache des Geräts,
@@ -147,12 +209,12 @@
 </script>
 <script type="module">
   // Der Fortschritt (Entscheidung 103). Alles kommt aus dem Spielstand auf diesem Gerät, nichts geht ins Netz.
-  import { leseAblage, mitAlter, ALTER } from './src/profile.mjs';
+  import { SCHLUESSEL, leseAblage, mitAlter, ALTER } from './src/profile.mjs';
   import { fortschritt, alsText } from './src/fortschritt.mjs';
   import { ORTSNAMEN } from './src/ortsnamen.mjs';
   import { uebersetze } from './src/land.mjs';
+  import { packe, dateiname, liesSicherung, vergleiche, uebernimm } from './src/sicherung.mjs';
 
-  const ABLAGE = 'forest-of-numbers-profile';
   const TEXTE = {
     de: { leer: 'Hier steht, wie weit Ihr Kind ist, sobald es auf diesem Gerät gespielt hat.', alter: 'Alter',
       stand: (f) => `${f.geschafft.length} von ${f.orte} Ideen geschafft, ${f.dabei.length} angefangen. Gespielte Runden: ${f.runden}.`,
@@ -174,7 +236,7 @@
       hinweis: 'कुन विचार खुला हुन्छन् र कहाँबाट अघि बढ्ने भन्ने उमेरले तय गर्छ। उमेर बदल्दा केही हराउँदैन।' },
   };
   const HOECHSTENS = 6;
-  const lies = () => { try { return leseAblage(localStorage.getItem(ABLAGE)); } catch { return leseAblage(null); } };
+  const lies = () => { try { return leseAblage(localStorage.getItem(SCHLUESSEL)); } catch { return leseAblage(null); } };
   const el = (tag, attr = {}, ...kinder) => { const e = Object.assign(document.createElement(tag), attr); e.append(...kinder.flat().filter((k) => k !== null)); return e; };
 
   // Die Rechnungen brauchen die Logik ihres Ortes. Geladen wird nur, was vorkommt.
@@ -207,11 +269,78 @@
   }
   // Vor dem Ändern neu lesen: In einem anderen Fenster kann das Kind inzwischen weitergespielt haben.
   function aendereAlter(id, alter) {
-    try { localStorage.setItem(ABLAGE, JSON.stringify(mitAlter(lies(), id, alter))); } catch { /* gesperrt: Die Auswahl springt zurück */ }
+    try { localStorage.setItem(SCHLUESSEL, JSON.stringify(mitAlter(lies(), id, alter))); } catch { /* gesperrt: Die Auswahl springt zurück */ }
     zeigeFortschritt();
   }
   zeigeFortschritt();
   window.addEventListener('pageshow', (e) => { if (e.persisted) zeigeFortschritt(); });
+
+  // Den Spielstand als Datei sichern und laden (Entscheidung 99). Was eine Sicherung ist, steht in src/sicherung.mjs.
+  // Alles geschieht im Browser: Die Datei geht an niemanden, außer jemand gibt sie selbst weiter.
+  const alle = (wahl) => [...document.querySelectorAll(wahl)];
+  const melde = (name) => { for (const m of alle('[data-meldung]')) m.hidden = m.dataset.meldung !== name; };
+  const eingabe = document.getElementById('datei');
+  // kinder: die Kinder aus der geladenen Datei. gewaehlt: ihre Nummern in dieser Liste. Beides gilt für alle drei Sprachen.
+  let kinder = [], gewaehlt = new Set();
+
+  function schliesse() {
+    kinder = []; gewaehlt = new Set();
+    for (const w of alle('.wahl')) w.hidden = true;
+  }
+  function zeichneHaken() {
+    for (const h of alle('.zeilen input')) h.checked = gewaehlt.has(Number(h.value));
+    for (const k of alle('[data-tu="nehmen"]')) k.disabled = gewaehlt.size === 0;
+  }
+  function zeigeWahl() {
+    const zeilen = vergleiche(lies(), kinder);
+    gewaehlt = new Set(zeilen.flatMap((z, i) => (z.vor ? [i] : [])));
+    for (const w of alle('.wahl')) {
+      const sprache = w.closest('section').lang, zahl = (n) => uebersetze(n, sprache);
+      w.querySelector('.zeilen').replaceChildren(...zeilen.map(({ kind, hier }, i) => {
+        const haken = el('input', { type: 'checkbox', value: i });
+        haken.addEventListener('change', () => { if (haken.checked) gewaehlt.add(i); else gewaehlt.delete(i); zeichneHaken(); });
+        const vorlage = w.querySelector(`[data-text="${hier ? 'da' : 'neu'}"]`).content.textContent;
+        const stand = vorlage.replace('{datei}', zahl(kind.runden)).replace('{hier}', zahl(hier?.runden)).replace('{alter}', zahl(hier?.alter));
+        return el('label', {}, haken, el('span', {}, el('b', {}, kind.name), ` (${zahl(kind.alter)})`, el('small', {}, stand)));
+      }));
+      w.hidden = false;
+    }
+    zeichneHaken();
+  }
+
+  async function sichern() {
+    const a = lies();
+    if (a.profile.length === 0) return melde('leer');
+    const datei = new File([packe(a)], dateiname(), { type: 'application/json' });
+    // Auf Handy und Tablet öffnet sich, wo der Browser es kann, das Teilen-Menü: Dort lässt sich die Datei ablegen oder
+    // an das andere Gerät geben. Sonst lädt der Browser sie herunter.
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [datei] })) {
+      try { await navigator.share({ files: [datei] }); return melde('gesichert'); } catch (e) { if (e.name === 'AbortError') return melde(null); }
+    }
+    const verweis = document.createElement('a');
+    verweis.href = URL.createObjectURL(datei); verweis.download = datei.name;
+    document.body.append(verweis); verweis.click(); verweis.remove();
+    setTimeout(() => URL.revokeObjectURL(verweis.href), 60000);
+    melde('gesichert');
+  }
+  function nehmen() {
+    // Neu vergleichen: In einem anderen Fenster kann inzwischen gespielt worden sein
+    const neu = uebernimm(lies(), vergleiche(lies(), kinder).filter((_, i) => gewaehlt.has(i)));
+    if (!neu) return melde('voll');
+    try { localStorage.setItem(SCHLUESSEL, JSON.stringify(neu)); } catch { return melde('gesperrt'); }
+    schliesse(); melde('fertig'); zeigeFortschritt();
+  }
+  const TU = { sichern, nehmen, laden: () => eingabe.click(), abbrechen: () => { schliesse(); melde(null); } };
+  for (const k of alle('[data-tu]')) k.addEventListener('click', () => TU[k.dataset.tu]());
+  eingabe.addEventListener('change', async () => {
+    const datei = eingabe.files[0];
+    if (!datei) return;
+    schliesse(); melde(null);
+    const gelesen = liesSicherung(await datei.text().catch(() => ''));
+    eingabe.value = '';                     // sonst meldet der Browser dieselbe Datei kein zweites Mal
+    if (!gelesen) return melde('kaputt');
+    kinder = gelesen; zeigeWahl();
+  });
 </script>
 </body>
 </html>

@@ -607,6 +607,14 @@ Repository für sich lesbar ist.
     hängen. Jetzt darf in diesem Fall ein Dreieck noch einmal vorkommen. Gefunden hat es der gründliche Testlauf auf main,
     der seit dem 30.12.2026 rot war. Die schnelle Fassung bei Pull Requests prüft zu wenige Startwerte für so
     seltene Fälle.
+99. **Spielstand als Datei sichern und laden** (31.12.2026): Der Stand lag nur in einem Browser. Wer das Gerät wechselte oder
+    die Browserdaten löschte, verlor alles. Der Auftraggeber möchte, dass das Spiel lokal bleibt, und eine Datei zum Sichern
+    und Hochladen. Beides steht auf der Elternseite, denn es braucht Worte und ist Sache der Erwachsenen. Die Datei enthält
+    alle Kinder und ist lesbarer Text. Beim Laden zeigt die Seite jedes Kind aus der Datei mit seinen gespielten Runden,
+    und erst „Übernehmen“ ändert etwas. Neue Kinder kommen dazu. Dasselbe Kind wird
+    ersetzt. Erkannt wird es an Name und Farbe, denn das Alter lässt sich ändern (103). Gibt es mehrere, zählt das mit dem
+    gleichen Alter zuerst. Ist es am Gerät schon weiter als in der Datei, ist es nicht vorgewählt. Verworfen: alles am Gerät durch die
+    Datei ersetzen, denn dann verschwänden Kinder, die nur hier spielen, und ein Konto oder ein Server (Regel 36).
 102. **Schriftlich plus und minus: untereinander und von rechts nach links** (31.12.2026): Das Kind lernt, bei den Einern
     anzufangen, musste das Ergebnis aber von links nach rechts tippen, und im Anwenden stand 463 + 471 nebeneinander.
     Jetzt steht jede getippte Rechnung untereinander, mit einem Feld je Ziffer. Die erste Ziffer kommt zu den Einern, das
@@ -633,5 +641,6 @@ Repository für sich lesbar ist.
 
 ## Noch offen
 
-- Den nepalischen Text der Elternseite prüfen lassen (18), auch die Namen der Orte und die Sätze zum Fortschritt (103).
+- Den nepalischen Text der Elternseite prüfen lassen (18), auch die Namen der Orte, die Sätze zum Fortschritt (103)
+  und zur Sicherung (99).
 - Den Aufgabenwald aus primary-math übernehmen, wenn die Orte den Lernstand brauchen (3).

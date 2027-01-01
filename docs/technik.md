@@ -7,7 +7,7 @@ Stand: 31. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 
 | Pfad | Inhalt |
 | --- | --- |
-| `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali. Zeigt den Fortschritt je Kind und ändert das Alter, mit der Logik aus `src/` (Entscheidung 103) |
+| `eltern.html` | die Elternseite: die einzige Seite mit Text, in Deutsch, Englisch und Nepali. Zeigt den Fortschritt je Kind und ändert das Alter, mit der Logik aus `src/` (Entscheidung 103). Sichert und lädt den Spielstand als Datei (Entscheidung 99) |
 | `index.html` | die eine Seite, ohne Text und ohne Sprache (`lang="und"`) |
 | `app/spiel.mjs` | die Welt und der Bildschirm eines Ortes, Ablauf der Phasen, Speichern |
 | `app/profile.mjs` | wer spielt, neues Kind, Kind entfernen |
@@ -23,6 +23,7 @@ Stand: 31. Dezember 2026. Ein Überblick. Was und warum steht in [konzept.md](ko
 | `src/ort.mjs` | was für jeden Ort gilt: Phasen, Versuche, Wertung, wann Anwenden endet, Stand (mit der Runde der letzten Übung und der Stufe der Pause), Anpassen |
 | `src/uebungsstufen.mjs` | die Übungsstufen des Anwendens: wie viele ein Ort hat, welche Rechnungen in eine Stufe kommen, was die Hand vormacht |
 | `src/profile.mjs` | die Kinder an diesem Gerät: anlegen, wählen, entfernen, Stand und Verlauf |
+| `src/sicherung.mjs` | die Sicherung als Datei: packen, lesen und prüfen, mit dem Gerät vergleichen, übernehmen (Entscheidung 99) |
 | `src/fortschritt.mjs`, `src/ortsnamen.mjs` | für die Elternseite: was geschafft ist und was schwerfällt, eine Rechnung als Text, die Namen der Orte in drei Sprachen |
 | `src/land.mjs` | die drei Fassungen Deutsch, Englisch, Nepali: Ziffern und Zeichen, Wahl nach Gerätesprache, Übersetzen. Reine Logik |
 | `src/wiederholen.mjs` | die gemischte Runde: wann ein Ort wieder dran ist, welche Orte in die Runde kommen, wie die Pause wächst |
@@ -149,6 +150,19 @@ Fenster offen ist, lädt sich dann neu, damit es das Alter nicht überschreibt (
 Beim Lesen wird alles geprüft: Ein kaputter Wert fängt leer an, ein kaputtes Profil fällt heraus. Ohne
 `localStorage` spielt das Spiel und merkt sich nichts. Das Spiel bittet den Browser um dauerhaften Speicher
 (`navigator.storage.persist()`).
+
+### Sicherung als Datei
+
+Die Elternseite schreibt alle Kinder in eine Datei `forest-of-numbers-JJJJ-MM-TT.json` und liest sie wieder (Entscheidung 99):
+
+```json
+{ "art": "forest-of-numbers-sicherung", "fassung": 1, "gesichert": "2026-12-31T12:00:00.000Z", "profile": [ … ] }
+```
+
+`profile` ist dasselbe wie in der Ablage und geht beim Lesen durch dieselbe Prüfung (`leseAblage`). Ein neues Feld am Kind
+oder am Ort kommt also von selbst in die Datei, sobald `src/profile.mjs` oder `src/ort.mjs` es kennt. `fassung` wird nur
+hochgezählt, wenn ein älteres Spiel die Datei falsch läse. Ist das Spiel
+beim Laden in einem anderen Fenster offen, übernimmt es den neuen Stand. Sonst überschriebe es ihn.
 
 Bis Entscheidung 8 hatte jeder Ort einen eigenen Schlüssel (`forest-of-numbers-zehn` und so weiter). Das erste Kind,
 das angelegt wird, bekommt diesen Stand, danach werden die alten Schlüssel gelöscht.

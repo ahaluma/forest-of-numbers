@@ -30,6 +30,7 @@ Bei „Zehner und Einer“ rasten zehn Würfel zu einer Stange ein. Die Rechnung
 
 Jedes Kind hat ein Profil mit Name, Alter und einem Wesen in seiner Farbe. Mehrere Kinder können an einem Gerät
 spielen. Das Spiel speichert je Kind auf dem Gerät, was geschafft ist und was schwerfällt, und passt sich damit an.
+Auf der Elternseite lässt sich der Spielstand als Datei sichern und wieder laden, auch auf einem anderen Gerät.
 
 Bei „Malnehmen als Reihen“ baut das Kind Punktefelder aus gleichen Reihen. Aus 4 + 4 + 4 wird 3 × 4.
 

@@ -175,6 +175,7 @@ const DATEIEN = [
   'src/orte/zwanzig.mjs',
   'src/profile.mjs',
   'src/regeln.mjs',
+  'src/sicherung.mjs',
   'src/welt.mjs',
   'src/wiederholen.mjs',
   'src/angebote.mjs', 'src/zufall.mjs',

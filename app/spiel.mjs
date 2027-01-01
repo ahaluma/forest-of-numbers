@@ -78,7 +78,7 @@ import { leseStand, neuerStand, nachPhase, angefangen, naechstePhase, naechsteUe
 import { stufenZahl, uebungsrunde, vorgemacht } from '../src/uebungsstufen.mjs';
 import { orteDerRunde, abwechselnd, aufgabenAus, nachRunde } from '../src/wiederholen.mjs';
 import { ORTE, offen, dran } from '../src/welt.mjs';
-import { leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
+import { SCHLUESSEL, leseAblage, aktives, legeAn, waehle, entferne, mitStand, mitRunde, mitGemischt } from '../src/profile.mjs';
 import { zufall } from '../src/zufall.mjs';
 
 const OBERFLAECHE = { zehn, vierecke, achsen, kombi, dreieckarten, drehen, grossmal, chance, winkelsumme, gewicht, koerper, teiler, dreieck, rest, vorrang, mittel, anteil, bruchplus, dezimalplus, plus, kette, formen, wachsen, balken, doppelt, vergleich, fuenf, stellen, zwanzig, hundert, bis100, uebertrag, muster, mal, teilen, einmaleins, muenzen, laengen, tausch, uhr, hunderter, tausender, bruch, schriftlich, schriftminus, schriftmal, schriftgeteilt, symmetrie, flaeche, umfang, runden, grosszahl, bruchvgl, erweitern, dezimal, hundertstel, negativ, prozent, volumen, verhaeltnis, winkel, koordinaten, waage };
@@ -86,7 +86,6 @@ let seed = Number(adresse.get('seed')) || Date.now() % 1e9;
 
 // ---------- Speicher: alle Kinder und ihre Stände in einem Wert (Entscheidungen 8 und 9) ----------
 // Ohne localStorage (etwa im privaten Modus mancher Browser) spielt das Spiel, merkt sich aber nichts.
-const SCHLUESSEL = 'forest-of-numbers-profile';
 const speicher = (() => {
   try { localStorage.setItem('forest-of-numbers-probe', '1'); localStorage.removeItem('forest-of-numbers-probe'); return localStorage; }
   catch { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
@@ -96,13 +95,15 @@ function sichere(neu) {
   ablage = neu;
   try { speicher.setItem(SCHLUESSEL, JSON.stringify(ablage)); } catch { /* Speicher voll oder gesperrt: Das Spiel läuft weiter */ }
 }
-// Die Elternseite ändert das Alter eines Kindes (Entscheidung 103). Kommt das Spiel danach aus dem Gedächtnis des Browsers
-// zurück oder ist es in einem anderen Fenster offen, darf es den neuen Stand nicht mit seinem alten überschreiben.
+// Die Elternseite ändert das Alter eines Kindes (Entscheidung 103) oder lädt eine Sicherung (Entscheidung 99).
+// Kommt das Spiel danach aus dem Gedächtnis des Browsers zurück oder ist es in einem anderen Fenster offen, darf es den
+// neuen Stand nicht mit seinem alten überschreiben.
 window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
 window.addEventListener('storage', (e) => {
   if (e.key !== SCHLUESSEL) return;
   const neu = leseAblage(e.newValue);
   if (neu.profile.some((p) => p.id === ablage.aktiv)) ablage = { ...neu, aktiv: ablage.aktiv };
+  else location.reload();                   // Es spielt gerade niemand: Die Auswahl zeigt die neuen Kinder
 });
 // Vor den Profilen hatte jeder Ort seinen eigenen Eintrag. Das erste Kind, das angelegt wird, bekommt diesen Stand.
 function alterStand() {
